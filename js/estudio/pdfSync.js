@@ -43,7 +43,7 @@
     const c = cli(); if (!c) return { ok: false, motivo: 'sin-cliente' };
     if (!(await uid())) return { ok: false, motivo: 'sin-sesion' };
     corriendo = true;
-    let subidas = 0, fallos = 0;
+    let subidas = 0, fallos = 0; const tocados = new Set();
     try {
       const abierto = (() => { try { const s = window.NikaPdf && window.NikaPdf.estado && window.NikaPdf.estado(); return s ? s.fileId : null; } catch (_) { return null; } })();
 
@@ -61,6 +61,7 @@
       for (const k of claves(P_HL)) {
         const fileId = k.slice(P_HL.length), lista = leer(k, []) || [];
         if (!lista.length) { quitar(k); continue; }
+        tocados.add(fileId);
         let remotos = [];
         try { const r = await c.from('pdf_subrayados').select('id,pagina,rects').eq('file_id', fileId); if (r.error) { if (reintentable(r.error)) fallos++; continue; } remotos = r.data || []; }
         catch (_) { fallos++; continue; }
@@ -85,6 +86,7 @@
       for (const k of claves(P_PROG)) {
         const fileId = k.slice(P_PROG.length), loc = leer(k, null);
         if (!loc || !(loc.ultima_pagina || (loc.leidas && loc.leidas.length))) { quitar(k); continue; }
+        tocados.add(fileId);
         let rem = null;
         try { const r = await c.from('pdf_progreso').select('ultima_pagina,total_paginas,leidas,updated_at').eq('file_id', fileId).maybeSingle(); if (r.error) { if (reintentable(r.error)) fallos++; continue; } rem = r.data; }
         catch (_) { fallos++; continue; }
@@ -121,6 +123,7 @@
     } finally { corriendo = false; }
 
     if (!fallos && contar() === 0) quitar(FLAG);
+    if (subidas && tocados.size) { try { const d = new Set(await idsDescargados()); const ids = [...tocados].filter((i) => d.has(i)); if (ids.length) await actualizar(ids); } catch (_) {} }   // lo que acabás de subir ya es parte de la copia local
     if (subidas) {
       emitir({ tipo: 'listo', subidas });
       try { if (window.NikaPdf && window.NikaPdf.activo && window.NikaPdf.activo() && window.NikaPdf.aviso) window.NikaPdf.aviso('☁️ Se subió lo que marcaste sin conexión'); else if (typeof window.showToast === 'function') window.showToast('☁️ Se subió a tu cuenta lo que marcaste sin conexión'); } catch (_) {}
@@ -128,10 +131,52 @@
     return { ok: true, subidas, fallos };
   }
 
+  // ---- Copia de marcas de los PDF descargados: lo que hay en la cuenta se guarda en el dispositivo (nika_pdf_rc_<id>) para verlo sin conexión.
+  //      Si otro dispositivo cambió algo, revisar() lo detecta y el usuario elige actualizar (panel «PDFs de las materias» del Modo Sin conexión).
+  const P_RC = 'nika_pdf_rc_';
+  let _cambios = new Set();
+  const firma = (marcas) => (marcas || []).map((m) => m.id + ':' + m.color).sort().join(',');
+  async function idsDescargados() { try { return window.NikaPdfOffline ? (await window.NikaPdfOffline.lista()).map((x) => x.id) : []; } catch (_) { return []; } }
+  async function bajarMarcas(c, fileId) {
+    const [a, b] = await Promise.all([
+      c.from('pdf_subrayados').select('id,pagina,color,texto,rects').eq('file_id', fileId).order('created_at').range(0, 4999),
+      c.from('pdf_progreso').select('ultima_pagina,total_paginas,leidas,updated_at').eq('file_id', fileId).maybeSingle(),
+    ]);
+    if (a.error || b.error) throw (a.error || b.error);
+    return { marcas: a.data || [], prog: b.data || null };
+  }
+  // devuelve los ids de PDF descargados cuya copia de marcas está desactualizada o no existe
+  async function revisar() {
+    if (!navigator.onLine) return { ok: false, motivo: 'sin-red', ids: [..._cambios] };
+    const c = cli(); if (!c || !(await uid())) return { ok: false, motivo: 'sin-sesion', ids: [] };
+    const ids = await idsDescargados(), cambian = new Set();
+    for (const id of ids) {
+      try {
+        const r = await bajarMarcas(c, id), cp = leer(P_RC + id, null);
+        const progCp = cp && cp.prog, nLeidas = (r.prog && r.prog.leidas || []).length;
+        if (!cp || firma(r.marcas) !== firma(cp.marcas) || (nLeidas !== ((progCp && progCp.leidas) || []).length)) {
+          if (r.marcas.length || nLeidas || cp) cambian.add(id);   // sin nada marcado en ninguna parte no hay qué actualizar
+        }
+      } catch (_) {}
+    }
+    _cambios = cambian; emitir({ tipo: 'cambios', ids: [...cambian] });
+    return { ok: true, ids: [...cambian], revisados: ids.length };
+  }
+  async function actualizar(ids) {
+    if (!navigator.onLine) return { ok: false, motivo: 'sin-red' };
+    const c = cli(); if (!c || !(await uid())) return { ok: false, motivo: 'sin-sesion' };
+    ids = ids || [..._cambios]; let n = 0;
+    for (const id of ids) {
+      try { const r = await bajarMarcas(c, id); escribir(P_RC + id, { t: Date.now(), marcas: r.marcas, prog: r.prog }); _cambios.delete(id); n++; } catch (_) {}
+    }
+    emitir({ tipo: 'cambios', ids: [..._cambios] });
+    return { ok: true, actualizados: n };
+  }
+
   window.addEventListener('online', () => setTimeout(() => { if (contar()) sincronizar(); }, 800 + Math.random() * 2500));
   document.addEventListener('visibilitychange', () => { if (!document.hidden && navigator.onLine && contar()) sincronizar(); });
   setInterval(() => { if (!document.hidden && navigator.onLine && contar()) sincronizar(); }, 60000);
   setTimeout(() => { if (navigator.onLine && contar()) sincronizar(); }, 2500);
 
-  window.NikaPdfSync = { sincronizar, contar, marcarPendiente };
+  window.NikaPdfSync = { sincronizar, contar, marcarPendiente, revisar, actualizar, cambios: () => [..._cambios] };
 })();

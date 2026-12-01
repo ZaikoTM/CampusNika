@@ -129,7 +129,7 @@
     libPromesa = (async () => {
       try { await poner(PDFJS + 'pdf.min.js'); window.pdfjsLib.GlobalWorkerOptions.workerSrc = PDFJS + 'pdf.worker.min.js'; }
       catch (e) {   // sin conexión: se usan las copias que guardó pdfOffline.js en el dispositivo
-        const OFF = await cargarModulo('js/estudio/pdfOffline.js?v=5', () => window.NikaPdfOffline);
+        const OFF = await cargarModulo('js/estudio/pdfOffline.js?v=6', () => window.NikaPdfOffline);
         const u = OFF && await OFF.libUrl('pdf.min.js'), w = OFF && await OFF.libUrl('pdf.worker.min.js');
         if (!u || !w) throw new Error('No se pudo cargar pdf.js');
         await poner(u); window.__nikaPdfWorker = w; window.pdfjsLib.GlobalWorkerOptions.workerSrc = w;
@@ -421,25 +421,37 @@ html.nkpdf-sin-scroll,html.nkpdf-sin-scroll body{overflow:hidden!important}
     return { ultima_pagina: ultima, total_paginas: loc.total_paginas || rem.total_paginas, leidas };
   }
 
+  // copia local de lo que hay en la cuenta (nika_pdf_rc_<id>): así el PDF descargado muestra tus subrayados aun sin conexión y pdfSync detecta cambios hechos en otros dispositivos
+  function copiaRemota(f) { return lsGet('rc', f, null); }
+  function guardarCopia() {
+    if (!S || !S.uid || S.remoto === false) return;
+    lsSet('rc', S.fileId, { t: Date.now(), marcas: S.marcas.filter((x) => !x.local).map((m) => ({ id: m.id, pagina: m.pagina, color: m.color, texto: m.texto, rects: m.rects })), prog: S.prog || null });
+  }
+  function desdeCopia(fileId, locales, borrados) {
+    const cp = copiaRemota(fileId); if (!cp) return locales;
+    const firmas = new Set(locales.map((l) => l.pagina + '|' + JSON.stringify(l.rects)));
+    return (cp.marcas || []).filter((m) => !borrados.includes(m.id) && !firmas.has(m.pagina + '|' + JSON.stringify(m.rects))).concat(locales);
+  }
   async function cargarMarcas(fileId) {
     const uid = await usuarioId(); S.uid = uid;
     const locales = lsGet('hl', fileId, []), borrados = lsGet('hldel', fileId, []), progL = lsGet('prog', fileId, null);
-    if (!uid) { S.marcas = locales; S.prog = progL; return; }
+    if (!uid) { S.marcas = desdeCopia(fileId, locales, borrados); S.prog = unirProg((copiaRemota(fileId) || {}).prog || null, progL); return; }
     const c = cliente();
     try {
       const [a, b] = await Promise.all([
         c.from('pdf_subrayados').select('id,pagina,color,texto,rects').eq('file_id', fileId).order('created_at'),
         c.from('pdf_progreso').select('ultima_pagina,total_paginas,leidas,updated_at').eq('file_id', fileId).maybeSingle(),
       ]);
-      if (a.error) { S.marcas = locales; S.remoto = sinRed(a.error) ? undefined : false; }   // sin señal se sigue intentando con la cuenta; si la tabla no existe, queda todo local
+      if (a.error) { S.marcas = sinRed(a.error) ? desdeCopia(fileId, locales, borrados) : locales; S.remoto = sinRed(a.error) ? undefined : false; }   // sin señal se sigue intentando con la cuenta; si la tabla no existe, queda todo local
       else {
         S.remoto = true;
         const firmas = new Set((a.data || []).map((m) => m.pagina + '|' + JSON.stringify(m.rects)));
         S.marcas = (a.data || []).filter((m) => !borrados.includes(m.id)).map((m) => ({ id: m.id, pagina: m.pagina, color: m.color, texto: m.texto, rects: m.rects }))
           .concat(locales.filter((l) => !firmas.has(l.pagina + '|' + JSON.stringify(l.rects))));   // las que ya estaban en la cuenta no se muestran dos veces
       }
-      S.prog = b.error ? progL : unirProg(b.data || null, progL);
-    } catch (_) { S.marcas = locales; S.prog = progL; }
+      S.prog = b.error ? unirProg((copiaRemota(fileId) || {}).prog || null, progL) : unirProg(b.data || null, progL);
+      if (!a.error) guardarCopia();
+    } catch (_) { S.marcas = desdeCopia(fileId, locales, borrados); S.prog = unirProg((copiaRemota(fileId) || {}).prog || null, progL); }
     if (locales.length || borrados.length || progL) marcarPend();   // había cosas sin subir de una sesión anterior
   }
 
@@ -447,7 +459,7 @@ html.nkpdf-sin-scroll,html.nkpdf-sin-scroll body{overflow:hidden!important}
     if (S.uid && S.remoto !== false) {
       try {
         const { data, error } = await cliente().from('pdf_subrayados').insert({ file_id: S.fileId, pagina: m.pagina, color: m.color, texto: m.texto, rects: m.rects }).select('id').single();
-        if (!error && data) { m.id = data.id; return; }
+        if (!error && data) { m.id = data.id; setTimeout(guardarCopia, 50); return; }
         if (error && error.code === '23514' && !S.avisoColor) { S.avisoColor = true; aviso('Ese color se guardó solo en este dispositivo (falta activar los colores libres en tu cuenta)'); }
       } catch (_) {}
     }
@@ -462,6 +474,7 @@ html.nkpdf-sin-scroll,html.nkpdf-sin-scroll body{overflow:hidden!important}
       if (!ok) { const d = lsGet('hldel', S.fileId, []); if (!d.includes(m.id)) d.push(m.id); lsSet('hldel', S.fileId, d); marcarPend(); }   // sin señal: se borra de la cuenta al volver
     }
     lsSet('hl', S.fileId, S.marcas.filter((x) => x.local && x !== m));
+    setTimeout(guardarCopia, 50);
   }
 
   let _t = null;
@@ -474,7 +487,7 @@ html.nkpdf-sin-scroll,html.nkpdf-sin-scroll body{overflow:hidden!important}
     if (s.uid && s.remoto !== false) {
       try {
         const r = await cliente().from('pdf_progreso').upsert({ file_id: s.fileId, titulo: s.title, ...p, updated_at: new Date().toISOString() }, { onConflict: 'user_id,file_id' });
-        if (!r.error) { lsDel('prog', s.fileId); avisar(); return; }
+        if (!r.error) { lsDel('prog', s.fileId); avisar(); if (s === S) guardarCopia(); return; }
       } catch (_) {}
     }
     lsSet('prog', s.fileId, Object.assign({}, p, { t: Date.now(), titulo: s.title }));   // sin señal: queda en el dispositivo y se sube después
@@ -1459,7 +1472,7 @@ html.nkpdf-sin-scroll,html.nkpdf-sin-scroll body{overflow:hidden!important}
   async function ponerMs(ms) { ms.forEach((m) => { delete m.id; delete m.local; S.marcas.push(m); }); repintarTodas(); actualizarBarra(); for (const m of ms) await guardarMarca(m); }
   async function fijarColor(m, c) {
     m.color = c; repintarTodas();
-    if (m.id && !m.local && S.uid) { try { await cliente().from('pdf_subrayados').update({ color: c }).eq('id', m.id); } catch (_) {} }
+    if (m.id && !m.local && S.uid) { try { await cliente().from('pdf_subrayados').update({ color: c }).eq('id', m.id); setTimeout(guardarCopia, 50); } catch (_) {} }
     else lsSet('hl', S.fileId, S.marcas.filter((x) => x.local));
   }
   async function aplicar(a, dir) {      // dir: 1 = rehacer, -1 = deshacer
@@ -1805,7 +1818,7 @@ html.nkpdf-sin-scroll,html.nkpdf-sin-scroll body{overflow:hidden!important}
       if (window.NikaPdfOffline) window.NikaPdfOffline.estado(fileId).then((e) => { if (e) window.NikaPdfOffline.asegurarLibs(); });
     };
     try {
-      await cargarModulo('js/estudio/pdfOffline.js?v=5', () => window.NikaPdfOffline);
+      await cargarModulo('js/estudio/pdfOffline.js?v=6', () => window.NikaPdfOffline);
       await cargarLib();
       // ¿Está guardado en este dispositivo? Se abre desde ahí si sigue igual que en Drive (o si no hay conexión)
       let guardado = null;

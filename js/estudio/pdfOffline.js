@@ -251,6 +251,8 @@
 .pdfo-prog.on{display:block}.pdfo-prog b{display:block;margin-bottom:6px;font-size:.8rem}
 .pdfo-pb{height:6px;border-radius:6px;background:var(--border,#e2e8f0);overflow:hidden}.pdfo-pb i{display:block;height:100%;width:0;background:linear-gradient(90deg,#0ea5e9,#6366f1);transition:width .2s}
 .pdfo-prog .f{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:6px;color:var(--text-muted,#64748b)}
+.pdfo-marcas{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:0 0 10px;padding:9px 12px;border-radius:12px;background:var(--bg-body,#f1f5f9);border:1px solid var(--border,#e2e8f0);font-size:.76rem}
+.pdfo-nv{font-size:.68rem;font-weight:800;color:#b45309;background:rgba(245,158,11,.16);padding:2px 8px;border-radius:999px;white-space:nowrap}
 .pdfo-vacio{padding:10px;font-size:.78rem;color:var(--text-muted,#64748b)}
 .pdfo-total{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 10px;font-size:.78rem}
 `;
@@ -265,11 +267,38 @@
   const pend = (archivos) => archivos.filter((a) => !_estados.has(a.id));
   const sizeDe = (id) => (_estados.get(id) || {}).size || (metaTodos()[id] || {}).size || 0;
 
+  const cambiosMarcas = () => (window.NikaPdfSync && window.NikaPdfSync.cambios) ? window.NikaPdfSync.cambios() : [];
+  // Estado de los subrayados/progreso de los PDF guardados frente a la cuenta (otros dispositivos)
+  function pintarMarcas(msg) {
+    const el = _root && _root.querySelector('.pdfo-marcas'); if (!el) return;
+    const S = window.NikaPdfSync; if (!S || !S.revisar) { el.innerHTML = ''; return; }
+    if (!_estados.size) { el.style.display = 'none'; return; }
+    el.style.display = '';
+    const n = cambiosMarcas().length;
+    if (msg) el.innerHTML = `<span>${msg}</span>`;
+    else if (!_red) el.innerHTML = `<span>📴 Sin conexión: se muestran tus subrayados y progreso guardados en este dispositivo. Los cambios se suben solos al volver internet.</span>`;
+    else if (n) el.innerHTML = `<span><b>🔄 ${n} PDF${n === 1 ? ' tiene' : 's tienen'} subrayados o progreso nuevos</b> hechos en otro dispositivo.</span><button class="gm-mini dl" data-pdfo="marcas-act">Actualizar marcas</button>`;
+    else el.innerHTML = `<span>✅ Subrayados y progreso al día con tu cuenta.</span><button class="gm-mini" data-pdfo="marcas-rev">Revisar ahora</button>`;
+  }
+  async function revisarMarcas() {
+    const S = window.NikaPdfSync; if (!S || !S.revisar || !_red || !_estados.size) return pintarMarcas();
+    pintarMarcas('Revisando si hay cambios de otros dispositivos…');
+    try { await S.revisar(); } catch (_) {}
+    pintarMarcas(); repintar();
+  }
+  async function aplicarMarcas() {
+    const S = window.NikaPdfSync; if (!S) return;
+    pintarMarcas('Actualizando subrayados y progreso…');
+    try { const r = await S.actualizar(); aviso(r && r.ok ? `✅ Marcas actualizadas en ${r.actualizados} PDF${r.actualizados === 1 ? '' : 's'}. Si lo tenés abierto, cerralo y volvé a abrirlo.` : 'No se pudo actualizar ahora. Probá de nuevo con conexión.'); } catch (_) { aviso('No se pudo actualizar ahora.'); }
+    pintarMarcas(); repintar();
+  }
+  window.addEventListener('nika-pdf-sync', (e) => { if (e.detail && e.detail.tipo === 'cambios') pintarMarcas(); });
+
   function filaArchivo(a, deshab) {
     const g = _estados.get(a.id), sz = sizeDe(a.id);
     return `<div class="pdfo-arch" data-id="${esc(a.id)}"><div class="n">${esc(a.titulo)}<small>${sz ? fmt(sz) : 'Tamaño al descargar'}</small></div>
       <div class="pdfo-acc">${g
-        ? `<span class="pdfo-ok">✓ Guardado</span><button class="gm-mini" data-pdfo="quitar" data-id="${esc(a.id)}" title="Quitar de este dispositivo" ${deshab ? 'disabled' : ''}>🗑️</button>`
+        ? `${cambiosMarcas().includes(a.id) ? '<span class="pdfo-nv" title="Hay subrayados o progreso nuevos de otro dispositivo">↻ marcas nuevas</span>' : ''}<span class="pdfo-ok">✓ Guardado</span><button class="gm-mini" data-pdfo="quitar" data-id="${esc(a.id)}" title="Quitar de este dispositivo" ${deshab ? 'disabled' : ''}>🗑️</button>`
         : `<button class="gm-mini dl" data-pdfo="uno" data-id="${esc(a.id)}" data-t="${esc(a.titulo)}" ${deshab || !_red ? 'disabled' : ''}>⬇ Descargar</button>`}</div></div>`;
   }
 
@@ -343,6 +372,7 @@
         try {
           await descargar(a.id, a.titulo, { signal: ctl.signal, alProgreso: (b, t) => avance(`Descargando ${ok + falla.length + 1} de ${falt.length} · ${a.titulo}`, total ? ((n0 + b) / total) * 100 : ((ok + falla.length) / falt.length) * 100, `${fmt(b)}${t ? ' de ' + fmt(t) : ''}`) });
           ok++; acum += sizeDe(a.id) || 0; await refrescarEstados();
+          if (window.NikaPdfSync && window.NikaPdfSync.actualizar) { try { window.NikaPdfSync.actualizar([a.id]); } catch (_) {} }   // copia de tus subrayados para verlos sin conexión
         } catch (e) { if (e && e.name === 'AbortError') break; falla.push(a.titulo); }
       }
       await refrescarEstados();
@@ -363,6 +393,8 @@
     e.preventDefault(); e.stopPropagation();
     const a = b.dataset.pdfo, mat = FUENTES.find((x) => x.id === b.dataset.m), cat = mat && _cat[mat.id];
     if (a === 'cancelar') { if (_cancelar) _cancelar(); return; }
+    if (a === 'marcas-act') return aplicarMarcas();
+    if (a === 'marcas-rev') return revisarMarcas();
     if (_ocupado) return;
     if (a === 'uno') return descargarLote([{ id: b.dataset.id, titulo: b.dataset.t }], 'un archivo');
     if (a === 'unidad' && cat) { const u = cat.unidades.find((x) => x.id === b.dataset.u); if (u) descargarLote(u.archivos, 'la unidad «' + u.titulo + '»'); return; }
@@ -382,6 +414,7 @@
         <div class="gm-gh"><span class="ic">📄</span><h4>PDFs de las materias<small>para leer sin conexión en el Lector Nika</small></h4></div>
         <p class="pdfo-nota">Descargá solo lo que vayas a estudiar: un archivo, una unidad o la materia entera. Se guardan en <b>este dispositivo</b> (no se suben a ningún lado) y el lector los abre con tus subrayados, notas y progreso de siempre.</p>
         <div class="pdfo-total"></div>
+        <div class="pdfo-marcas" style="display:none"></div>
         <div class="pdfo-prog"><b></b><div class="pdfo-pb"><i></i></div><div class="f"><span></span><button class="gm-mini" data-pdfo="cancelar">Cancelar</button></div></div>
         <div class="pdfo-lista">${FUENTES.map((f) => `<details class="pdfo-mat" data-m="${f.id}"><summary><span style="font-size:1.3rem">${f.icono}</span><span class="pdfo-t">${esc(f.nombre)}<small>${f.sub} · tocá para ver los PDFs</small></span></summary><div class="pdfo-cuerpo"></div></details>`).join('')}</div></section>`;
       cont.appendChild(_root);
@@ -391,7 +424,9 @@
     await refrescarEstados();
     if (!_ocupado) repintar();
     else { const t = _root.querySelector('.pdfo-total'); if (t) repintar(); }
+    pintarMarcas(); if (_red && !_revisado) { _revisado = true; setTimeout(() => { _revisado = false; }, 120000); revisarMarcas(); }
   }
+  let _revisado = false;
 
   // ------------------------------------------------------------------ marca «✓ Sin conexión» en la lista de materiales de la sala de estudio
   let _ids = new Set(), _obsMat = null, _tMat = null;
