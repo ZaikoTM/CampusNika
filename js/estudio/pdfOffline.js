@@ -164,9 +164,20 @@
     const md = metaTodos()[id] || await metaDrive(id, 8000) || {};
     const sp = await espacio();
     if (sp.disponible && md.size && sp.libre && md.size * 1.1 > sp.libre) throw new Error('No hay espacio suficiente en este dispositivo para ' + fmt(md.size) + '.');
-    let r = await fetch(`${DRIVE}${encodeURIComponent(id)}?alt=media&supportsAllDrives=true&key=${API_KEY}`, { signal: op.signal });
-    if (!r.ok) r = await fetch(`${DRIVE}${encodeURIComponent(id)}/export?mimeType=application%2Fpdf&key=${API_KEY}`, { signal: op.signal });   // presentaciones y documentos de Google
-    if (!r.ok) throw new Error('Drive respondió ' + r.status);
+    // Si Google corta las descargas por exceso de pedidos (devuelve una página «We're sorry…» sin cabeceras CORS), el navegador lo ve como un error de red:
+    // se distingue para no seguir insistiendo (cada reintento alarga el bloqueo) y avisar con claridad.
+    const bloqueo = () => { const e = new Error('Google frenó temporalmente las descargas desde esta conexión por exceso de pedidos.'); e.bloqueo = true; return e; };
+    let r;
+    try { r = await fetch(`${DRIVE}${encodeURIComponent(id)}?alt=media&supportsAllDrives=true&key=${API_KEY}`, { signal: op.signal }); }
+    catch (e) { if (e && e.name === 'AbortError') throw e; throw bloqueo(); }
+    if (!r.ok) {
+      const json = /json/i.test(r.headers.get('content-type') || '');
+      if (r.status === 429 || (r.status === 403 && !json)) throw bloqueo();
+      // presentaciones y documentos de Google (la descarga directa no aplica): se exportan a PDF
+      try { r = await fetch(`${DRIVE}${encodeURIComponent(id)}/export?mimeType=application%2Fpdf&key=${API_KEY}`, { signal: op.signal }); }
+      catch (e) { if (e && e.name === 'AbortError') throw e; throw bloqueo(); }
+    }
+    if (!r.ok) { if (r.status === 429) throw bloqueo(); throw new Error('Drive respondió ' + r.status); }
     const total = Number(r.headers.get('content-length')) || md.size || 0;
     if (total > 2e9) throw new Error('El archivo es demasiado grande para guardarlo.');
     const partes = []; let n = 0;
@@ -351,9 +362,9 @@
       // 1) peso total (consulta liviana a Drive, 5 a la vez)
       let hechos = 0, total = 0, i = 0;
       avance('Calculando el peso de ' + falt.length + ' archivo' + (falt.length === 1 ? '' : 's') + '…', 3, '');
-      await Promise.all(Array.from({ length: Math.min(5, falt.length) }, async () => {
+      await Promise.all(Array.from({ length: Math.min(2, falt.length) }, async () => {
         while (i < falt.length && !ctl.signal.aborted) {
-          const a = falt[i++]; const m = metaTodos()[a.id] || await metaDrive(a.id, 8000);
+          const a = falt[i++]; const m = metaTodos()[a.id] || (await new Promise((ok) => setTimeout(ok, 120)), await metaDrive(a.id, 8000));
           hechos++; avance('Calculando el peso… ' + hechos + '/' + falt.length, 3 + (hechos / falt.length) * 12, '');
         }
       }));
@@ -365,18 +376,25 @@
       if (!confirm(`Vas a descargar ${falt.length} PDF${falt.length === 1 ? '' : 's'} de ${nombre} (${total ? fmt(total) : 'peso a confirmar'}).\nQuedan guardados en este dispositivo para leerlos sin conexión en el Lector Nika.\n\n¿Descargar?`)) throw new DOMException('no confirmado', 'AbortError');
       // 2) descarga
       await asegurarLibs();
-      let ok = 0, falla = [], acum = 0;
+      let ok = 0, falla = [], acum = 0, seguidos = 0, bloqueado = false;
       for (const a of falt) {
         if (ctl.signal.aborted) break;
+        if (ok + falla.length) await new Promise((res) => setTimeout(res, 700));   // pausa entre archivos: bajar cientos de golpe hace que Google corte la conexión
         const n0 = acum;
         try {
           await descargar(a.id, a.titulo, { signal: ctl.signal, alProgreso: (b, t) => avance(`Descargando ${ok + falla.length + 1} de ${falt.length} · ${a.titulo}`, total ? ((n0 + b) / total) * 100 : ((ok + falla.length) / falt.length) * 100, `${fmt(b)}${t ? ' de ' + fmt(t) : ''}`) });
           ok++; acum += sizeDe(a.id) || 0; await refrescarEstados();
           if (window.NikaPdfSync && window.NikaPdfSync.actualizar) { try { window.NikaPdfSync.actualizar([a.id]); } catch (_) {} }   // copia de tus subrayados para verlos sin conexión
-        } catch (e) { if (e && e.name === 'AbortError') break; falla.push(a.titulo); }
+          seguidos = 0;
+        } catch (e) {
+          if (e && e.name === 'AbortError') break;
+          falla.push(a.titulo);
+          if (e && e.bloqueo && ++seguidos >= 2) { bloqueado = true; break; }   // dos cortes seguidos: se frena para no empeorar el bloqueo
+        }
       }
       await refrescarEstados();
-      aviso(ctl.signal.aborted ? `Descarga cancelada: ${ok} guardado${ok === 1 ? '' : 's'}.` : `✅ ${ok} PDF${ok === 1 ? '' : 's'} guardado${ok === 1 ? '' : 's'} para leer sin conexión.` + (falla.length ? ` No se pudieron bajar ${falla.length}: ${falla.slice(0, 3).join(', ')}${falla.length > 3 ? '…' : ''}.` : ''));
+      if (bloqueado) aviso(`⏸️ Google frenó temporalmente las descargas desde tu conexión (demasiados pedidos seguidos). Se guardaron ${ok} PDF${ok === 1 ? '' : 's'}. Esperá entre 30 y 60 minutos, o probá con otra red (por ejemplo los datos del celular), y tocá Descargar de nuevo: lo ya guardado se conserva y sigue donde quedó.`);
+      else aviso(ctl.signal.aborted ? `Descarga cancelada: ${ok} guardado${ok === 1 ? '' : 's'}.` : `✅ ${ok} PDF${ok === 1 ? '' : 's'} guardado${ok === 1 ? '' : 's'} para leer sin conexión.` + (falla.length ? ` No se pudieron bajar ${falla.length}: ${falla.slice(0, 3).join(', ')}${falla.length > 3 ? '…' : ''}.` : ''));
     } catch (e) { if (!(e && e.name === 'AbortError')) aviso('No se pudo descargar: ' + ((e && e.message) || e)); else aviso('Descarga cancelada.'); }
     _ocupado = false; _cancelar = null; quitarAvance(); await repintar();
   }
