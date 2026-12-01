@@ -109,3 +109,21 @@ UNIDADES = {
     'up10': 'UP10 · Enfermedad vascular periférica',
     'up11': 'UP11 · Obstrucción urinaria baja',
 }
+
+# ---- Ampliación (2.ª tanda): capítulos que quedaron afuera de la primera lista; se generan en la subcarpeta «Faltantes»
+EXTRA = {
+    45: ({'up3': 2, 'up2': 2}, 'Náusea, vómito y dispepsia'),
+    50: ({'up5': 2, 'up2': 2}, 'Distensión abdominal y ascitis'),
+    304: ({'up9': 2, 'up2': 2}, 'Septicemia y choque séptico'),
+    301: ({'up9': 2}, 'Síndrome de insuficiencia respiratoria aguda'),
+    345: ({'up9': 2, 'up5': 2}, 'Trasplante hepático (procuración y trasplante de órganos)'),
+    313: ({'up9': 2}, 'Trasplante en el tratamiento de la insuficiencia renal (procuración de órganos)'),
+    372: ({'up8': 2}, 'Gota y otras artropatías relacionadas con cristales'),
+    363: ({'up10': 2}, 'Síndromes vasculíticos (enfermedad de Buerger y arteritis)'),
+    383: ({'up7': 2}, 'Hipotiroidismo'),
+    85: ({'up11': 2}, 'Carcinoma de células renales'),
+    318: ({'up11': 2}, 'Nefrolitiasis (cólico renal y litiasis urinaria)'),
+    13: ({'up1': 2}, 'Dolor: fisiopatología y tratamiento (incluye dolor regional complejo)'),
+}
+NUEVOS = set(EXTRA)
+CAPS.update(EXTRA)
