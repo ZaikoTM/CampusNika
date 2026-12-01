@@ -1501,12 +1501,21 @@ function nkLibDe(r) {
     const m = /^📖\s+(.+?)\s+·\s+([^·]+)$/.exec(String(r.title || ''));
     return m ? { cap: m[1], libro: m[2].trim() } : null;
 }
+// Portadas reales de los libros (assets/libros, generadas con tools/iconos_libros): se usan en el mosaico del libro y en «Libro completo»
+const PORTADAS = [[/^Harrison/i, 'harrison'], [/^Farreras/i, 'farreras'], [/^ATLS/i, 'atls'], [/^Gim[eé]nez/i, 'gimenez'], [/^Ginecolog[ií]a de Gori/i, 'gori'], [/^Manual de Urolog[ií]a SCHU/i, 'schu'],
+    [/^(Obstetricia de )?Schwarcz/i, 'schwarcz'], [/^Michans/i, 'michans'], [/^Schwartz/i, 'schwartz'], [/^Smith y Tanagho/i, 'tanagho'], [/^Salud de la Mujer/i, 'salud'], [/^Williams/i, 'williams'],
+    [/^Manual CTO/i, 'cto'], [/^Orrego|^Ortopedia y Traumatolog[ií]a B[aá]sica/i, 'orrego'], [/^Guzm[aá]n|^Traumatolog[ií]a \(Dr\. William Guzm/i, 'guzman']];
+function nkPortadaLibro(t) { return nkPortadaDe(t); }
+const nkPortadaDe = (t) => { const p = PORTADAS.find((x) => x[0].test(t)); return p ? `assets/libros/${p[1]}.webp?v=2` : ''; };   // ícono con la portada real del libro (tools/iconos_libros)
 function renderMaterialesAgrupados(materiales, uid) {
+    const portadaLibro = nkPortadaDe;
     const grupos = {};
     materiales.forEach(r => { const l = nkLibDe(r); if (l) (grupos[l.libro] = grupos[l.libro] || []).push(r); });
     let abiertos = {}; try { abiertos = JSON.parse(localStorage.getItem('nika_lib_abiertos') || '{}'); } catch (_) {}
     const hechos = new Set();
     const hue = (t) => { let h = 0; for (const c of t) h = (h * 31 + c.charCodeAt(0)) % 360; return h; };
+    // colores propios de algunos libros (si no, el tono sale del nombre): Harrison rojo, Farreras violeta
+    const colorLibro = (t) => /^Harrison/i.test(t) ? '--h:355;--c1:hsl(355 78% 46%);--c2:hsl(345 82% 56%)' : /^Farreras/i.test(t) ? '--h:272;--c1:hsl(272 70% 46%);--c2:hsl(288 78% 62%)' : `--h:${hue(t)}`;
     const sueltos = [], libros = [];   // los PDFs sueltos van arriba y los libros (mosaicos) al final
     materiales.forEach(r => {
         const l = nkLibDe(r);
@@ -1518,8 +1527,8 @@ function renderMaterialesAgrupados(materiales, uid) {
         const items = lista.map((x, i) => { const cap = nkLibDe(x).cap, m = /^Cap\.\s*(\d+)\s+(.*)$/.exec(cap); return renderResourceItem({ ...x, title: m ? m[2] : cap, _num: m ? m[1] : i + 1, _i: Math.min(i, 24) }); }).join('');
         const barra = `<div class="nk-lib-barra">${lista.length >= 8 ? `<input type="search" class="nk-lib-buscar" placeholder="Buscar un capítulo…" aria-label="Buscar un capítulo">` : ''}<div class="nk-chips" role="group" aria-label="Filtrar capítulos"><button type="button" class="nk-chip on" data-f="todos">Todos</button><button type="button" class="nk-chip" data-f="no">Sin leer</button><button type="button" class="nk-chip" data-f="curso">En curso</button><button type="button" class="nk-chip" data-f="ok">Leídos</button></div></div>`;
         const nom = l.libro.replace(/</g, '&lt;');
-        libros.push(`<details class="nk-lib" style="--h:${hue(l.libro)}" data-k="${k.replace(/"/g, '&quot;')}" ${abierto ? 'open' : ''}>
-            <summary>${l.libro === NK_LIB_PROPIO ? '<span class="nk-lib-ico nk-lib-ico-n"><img src="assets/n-nika-hd-256.webp" srcset="assets/n-nika-hd-512.webp 2x" width="50" height="50" alt="NikaMed" decoding="async"></span>' : '<span class="nk-lib-ico">📖</span>'}<span class="nk-lib-tit"><b>${nom}</b><small>${lista.length} ${lista.length === 1 ? 'capítulo' : 'capítulos'}${nkUsoChip(nkUsoDe(l.libro))}<span class="nk-lib-leidos"></span></small></span><span class="nk-anillo" aria-hidden="true"><svg viewBox="0 0 44 44"><circle class="f" cx="22" cy="22" r="18"/><circle class="v" cx="22" cy="22" r="18"/></svg><i>0%</i></span><span class="nk-lib-chev"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></summary>
+        libros.push(`<details class="nk-lib" style="${colorLibro(l.libro)}" data-k="${k.replace(/"/g, '&quot;')}" ${abierto ? 'open' : ''}>
+            <summary>${l.libro === NK_LIB_PROPIO ? '<span class="nk-lib-ico nk-lib-ico-n"><img src="assets/n-nika-hd-256.webp" srcset="assets/n-nika-hd-512.webp 2x" width="50" height="50" alt="NikaMed" decoding="async"></span>' : (portadaLibro(l.libro) ? `<span class="nk-lib-ico nk-lib-ico-n nk-lib-ico-libro"><img src="${portadaLibro(l.libro)}" width="66" height="66" alt="" decoding="async" loading="lazy"></span>` : '<span class="nk-lib-ico">📖</span>')}<span class="nk-lib-tit"><b>${nom}</b><small>${lista.length} ${lista.length === 1 ? 'capítulo' : 'capítulos'}${nkUsoChip(nkUsoDe(l.libro))}<span class="nk-lib-leidos"></span></small></span><span class="nk-anillo" aria-hidden="true"><svg viewBox="0 0 44 44"><circle class="f" cx="22" cy="22" r="18"/><circle class="v" cx="22" cy="22" r="18"/></svg><i>0%</i></span><span class="nk-lib-chev"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></summary>
             <div class="nk-lib-cuerpo">${barra}<div class="nk-lib-grid">${items}<div class="nk-lib-vacio" style="display:none">Ningún capítulo coincide 🔍</div></div></div>
         </details>`);
     });
@@ -1565,7 +1574,8 @@ function renderResourceItem(resource) {
 
     // Clases de YouTube: miniatura real del video (si no carga, queda el ícono de siempre)
     const ytm = String(resource.url).match(/(?:youtube\.com\/watch\?v=|youtu\.be\/)([A-Za-z0-9_-]{11})/);
-    const iconoHtml = resource._num != null ? `<div class="nk-cap-num">${resource._num}</div>` : ytm
+    const lc = /^📚\s*Libro completo\s*·\s*(.+)$/.exec(String(resource.title || '')), portada = lc ? nkPortadaDe(lc[1]) : '';
+    const iconoHtml = portada ? `<div class="resource-portada"><img src="${portada}" width="44" height="44" alt="" loading="lazy" decoding="async"></div>` : resource._num != null ? `<div class="nk-cap-num">${resource._num}</div>` : ytm
         ? `<div class="resource-thumb" style="position:relative;width:72px;height:44px;border-radius:8px;overflow:hidden;flex-shrink:0;background:${meta.bg};">
                 <img src="https://i.ytimg.com/vi/${ytm[1]}/mqdefault.jpg" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;" onerror="this.remove()">
                 <span style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;"><span style="width:22px;height:22px;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font-size:10px;display:flex;align-items:center;justify-content:center;">&#9654;</span></span>
