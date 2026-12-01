@@ -381,6 +381,11 @@ html.nkpdf-sin-scroll,html.nkpdf-sin-scroll body{overflow:hidden!important}
 .nkpdf-eta.listo{border-color:rgba(74,222,128,.7)!important;color:#bbf7d0!important;background:rgba(34,197,94,.22)!important}
 .nkpdf-etapop{position:absolute;top:100%;left:50%;transform:translateX(-50%);margin-top:8px;width:min(310px,90vw);padding:14px;border-radius:16px;background:linear-gradient(150deg,#0b1535,#1e1b4b 60%,#312e81);border:1px solid rgba(168,85,247,.5);box-shadow:0 18px 40px rgba(2,6,23,.6);color:#e2e8f0;font-weight:600;font-size:.78rem;z-index:20;animation:nkEtaPop .32s cubic-bezier(.34,1.4,.64,1);cursor:default}
 @keyframes nkEtaPop{from{opacity:0;transform:translateX(-50%) translateY(-8px) scale(.94)}to{opacity:1;transform:translateX(-50%)}}
+.nkpdf-progw{position:relative;display:flex}.nkpdf-prog[data-accion]{cursor:pointer;border-radius:10px;padding:3px 6px}.nkpdf-prog[data-accion]:hover{background:rgba(255,255,255,.1)}
+.nkpdf-pendpop{position:absolute;top:100%;left:50%;transform:translateX(-50%);margin-top:8px;width:min(330px,90vw);padding:14px;border-radius:16px;background:linear-gradient(150deg,#0b1535,#1e1b4b 60%,#312e81);border:1px solid rgba(168,85,247,.5);box-shadow:0 18px 40px rgba(2,6,23,.6);color:#e2e8f0;font-weight:600;font-size:.78rem;z-index:20;cursor:default}
+.nkpdf-pendpop h5{margin:0 0 6px;font-size:.95rem;font-weight:800;color:#fff}.nkpdf-pendpop .n{color:#a5b4fc;font-size:.7rem;line-height:1.35;margin-bottom:10px}
+.nkpdf-pendpop .ir{width:100%;padding:8px;border:0;border-radius:10px;background:linear-gradient(90deg,#38bdf8,#a855f7);color:#fff;font:inherit;font-weight:800;cursor:pointer;margin-bottom:10px}
+.nkpdf-pendpop .ch{display:flex;flex-wrap:wrap;gap:6px;max-height:160px;overflow:auto}.nkpdf-pendpop .ch button{padding:4px 9px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#e2e8f0;font:inherit;cursor:pointer}.nkpdf-pendpop .ch button:hover{background:#a855f7;border-color:#a855f7}
 .nkpdf-etapop h5{margin:0 0 8px;font-size:.95rem;font-weight:800;color:#fff}
 .nkpdf-etapop .f{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-bottom:1px solid rgba(255,255,255,.08)}
 .nkpdf-etapop .f b{color:#a5f3fc;text-align:right}
@@ -812,7 +817,7 @@ html.nkpdf-sin-scroll,html.nkpdf-sin-scroll body{overflow:hidden!important}
     color: { t: 'Color favorito', d: 'Es el color con el que subrayás y pintás. Usá las teclas 1 a 6 para cambiar rápido. Con ＋ cambiás cuáles son tus favoritos.' },
     rango: { t: 'Tamaño', k: '[  ]', d: 'Grosor del Pincel y de la Goma. Movés la barra o escribís el número (2 a 120 px) y Enter. También con las teclas [ y ].' },
     pag: { t: 'Ir a una página', d: 'Escribí un número de página y tocá Enter para saltar directo.' },
-    prog: { t: 'Tu avance', d: 'Páginas leídas sobre el total. Se guarda en tu cuenta y se sincroniza entre dispositivos.' },
+    prog: { t: 'Tu avance', d: 'Páginas leídas sobre el total. Tocá para ver las que te faltan. Se guarda en tu cuenta y se sincroniza entre dispositivos.' },
   };
   function tipDe(b) {
     if (b.dataset.modo) return TIPS['m_' + b.dataset.modo];
@@ -1158,6 +1163,30 @@ html.nkpdf-sin-scroll,html.nkpdf-sin-scroll body{overflow:hidden!important}
     const p = document.createElement('div'); p.className = 'nkpdf-etapop'; p.innerHTML = '<div data-r></div>';
     b.parentNode.appendChild(p); b.setAttribute('aria-expanded', 'true'); rellenarEta(p);
     const cierra = (ev) => { if (!p.contains(ev.target) && !b.contains(ev.target)) { p.remove(); b.setAttribute('aria-expanded', 'false'); document.removeEventListener('pointerdown', cierra, true); } };
+    setTimeout(() => document.addEventListener('pointerdown', cierra, true), 0);
+  }
+
+  function rangosPend(l) {
+    const r = []; let a = 0, b = 0;
+    l.forEach((n) => { if (a && n === b + 1) b = n; else { if (a) r.push([a, b]); a = b = n; } });
+    if (a) r.push([a, b]); return r;
+  }
+  function panelPend(b) {
+    const w = b.parentNode, ya = $('.nkpdf-pendpop', w);
+    if (ya) { ya.remove(); b.setAttribute('aria-expanded', 'false'); return; }
+    const pend = []; for (let n = 1; n <= S.n; n++) if (!S.leidas.has(n)) pend.push(n);
+    const p = document.createElement('div'); p.className = 'nkpdf-pendpop';
+    const cerrar = () => { p.remove(); b.setAttribute('aria-expanded', 'false'); document.removeEventListener('pointerdown', cierra, true); };
+    const cierra = (ev) => { if (!p.contains(ev.target) && !b.contains(ev.target)) cerrar(); };
+    if (!pend.length) { p.innerHTML = '<h5>¡Leíste todo el PDF! 🎉</h5><div class="n">No quedan páginas pendientes.</div>'; }
+    else {
+      const sig = pend.find((n) => n > S.actual) || pend[0];
+      p.innerHTML = `<h5>Te faltan ${pend.length} ${pend.length === 1 ? 'página' : 'páginas'}</h5><div class="n">Tocá una para ir a ella. Las que saltaste o no leíste aparecen acá.</div>
+        <button type="button" class="ir" data-p="${sig}">Ir a la siguiente sin leer (pág. ${sig})</button>
+        <div class="ch">${rangosPend(pend).map(([x, y]) => `<button type="button" data-p="${x}" title="Ir a la página ${x}">${x === y ? x : x + '–' + y}</button>`).join('')}</div>`;
+      p.addEventListener('click', (e) => { const t = e.target.closest('[data-p]'); if (!t) return; if (window.NikaPdfNav) window.NikaPdfNav.alSaltar(S, +t.dataset.p); irA(+t.dataset.p, true); cerrar(); });
+    }
+    w.appendChild(p); b.setAttribute('aria-expanded', 'true');
     setTimeout(() => document.addEventListener('pointerdown', cierra, true), 0);
   }
 
@@ -1871,7 +1900,7 @@ html.nkpdf-sin-scroll,html.nkpdf-sin-scroll body{overflow:hidden!important}
           <button data-accion="nav-indice" title="Ir al índice del libro">${ICO.indice}<span class="nkpdf-txt">Índice</span></button>
           <button data-accion="nav-marcadores" title="Marcadores (K)">${ICO.marcador}<span class="nkpdf-txt">Marcadores</span></button>
         </div>
-        <div class="nkpdf-prog" title="Tu avance de lectura"><i><b></b></i><span></span></div>
+        <div class="nkpdf-progw"><div class="nkpdf-prog" data-accion="pend" role="button" tabindex="0" aria-expanded="false" title="Ver las páginas que todavía no leíste"><i><b></b></i><span></span></div></div>
         <div class="nkpdf-grupo" style="position:relative"><button class="nkpdf-eta calc" data-accion="eta" title="Tiempo estimado para terminar este PDF" aria-expanded="false"><span class="nk-eta-ic">⏱</span><span class="nk-eta-num">calculando…</span><span class="nk-eta-ful">restantes</span></button></div>
         <div class="nkpdf-grupo"><button data-accion="notas" class="nkpdf-notas" title="Tomar notas mientras leés (se guardan en Mis notas)">📒<span class="nkpdf-txt">Notas</span></button></div>
         <span class="nkpdf-sep"></span>
@@ -1959,6 +1988,7 @@ html.nkpdf-sin-scroll,html.nkpdf-sin-scroll body{overflow:hidden!important}
       if (b.dataset.modo) { usarGrupo(b.dataset.modo, b); return; }
       if (b.dataset.color) { mi.color = b.dataset.color; marcarColor(); if (!['sub', 'pincel', 'forma', 'sello'].includes(mi.modo)) modo('sub'); return; }
       switch (b.dataset.accion) {
+        case 'pend': panelPend(b); break;
         case 'zm': zoom(-1); break;
         case 'zp': zoom(1); break;
         case 'ajustar': ajustarAncho(); break;
