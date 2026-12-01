@@ -1617,6 +1617,7 @@ function openInlineViewer(url, title, element) {
                     <div style="display: flex; gap: 8px; align-items: center;">
                         <button onclick="toggleNotasFs()" id="nika-notas-btn" class="nk-fs-solo" title="Mostrar u ocultar las notas" style="display:none; background: rgba(255,255,255,0.2); border: none; color: #fff; padding: 6px 10px; border-radius: 6px; cursor: pointer; font-size: 0.78rem; font-weight: 600;">📝 Notas</button>
                         <button onclick="cambiarModoVisor('nika')" id="nika-subrayar-btn" class="nk-fs-solo" title="Abrir en el Lector NikaMed: subrayado, pincel, marcadores y barra de páginas" style="display:none; background: linear-gradient(135deg,#7e22ce,#a855f7); border: none; color: #fff; padding: 6px 10px; border-radius: 6px; cursor: pointer; font-size: 0.78rem; font-weight: 700;">🖍️ Subrayar y marcar (Lector NikaMed)</button>
+                        <button onclick="toggleViewerTeatro()" id="nika-teatro-btn" class="nk-teatro-solo" title="Modo teatro: el video ocupa toda la ventana sin pasar a pantalla completa (Esc para salir)" style="background: rgba(255,255,255,0.2); border: none; color: #fff; padding: 6px 10px; border-radius: 6px; cursor: pointer; font-size: 0.78rem; font-weight: 600;">🎬 Teatro</button>
                         <button onclick="toggleViewerFullscreen()" id="nika-fs-btn" style="background: rgba(255,255,255,0.2); border: none; color: #fff; padding: 6px 10px; border-radius: 6px; cursor: pointer; font-size: 0.78rem; font-weight: 600;">Pantalla Completa</button>
                         <button onclick="closeInlineViewer()" style="background: rgba(255,255,255,0.2); border: none; color: #fff; padding: 6px 12px; border-radius: 6px; cursor: pointer; font-size: 0.78rem; font-weight: 600;">✕ Cerrar</button>
                     </div>
@@ -1787,6 +1788,7 @@ function cambiarModoVisor(modo) {
 }
 
 function closeInlineViewer() {
+    try { _salirTeatroV(); } catch (_) {}
     // salir de la pantalla completa (real o ficticia) antes de cerrar
     try { if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); } catch (_) {}
     { const cf = document.getElementById('nika-inline-viewer-container'); if (cf) { cf.classList.remove('is-fs', 'nkpdf-fsfix', 'nkpdf-teatro', 'nk-sin-notas', 'nk-con-notas'); document.documentElement.classList.remove('nkpdf-sin-scroll'); } }
@@ -1807,6 +1809,35 @@ function closeInlineViewer() {
         if (rightSidePanel) rightSidePanel.style.display = '';
     }
 }
+
+// ---- Modo teatro para videos y demás recursos del visor (el lector de PDF tiene el suyo): ocupa toda la ventana, sin pantalla completa del navegador
+function _teatroEstilos() {
+    if (document.getElementById('nk-teatro-v-css')) return;
+    const st = document.createElement('style'); st.id = 'nk-teatro-v-css';
+    st.textContent = `#nika-inline-viewer-container.nk-teatro-v{position:fixed!important;inset:0!important;width:100vw!important;height:100vh!important;height:100dvh!important;margin:0!important;border:0!important;border-radius:0!important;z-index:2147482000!important;display:flex!important;flex-direction:column;background:#0f172a!important}
+#nika-inline-viewer-container.nk-teatro-v #nika-inline-frame-wrapper{flex:1 1 auto;height:auto!important;min-height:0!important;max-height:none!important;background:#000!important}
+#nika-inline-viewer-container.nk-teatro-v #nika-visor-ayuda{display:none!important}
+html.nk-teatro-v-scroll,html.nk-teatro-v-scroll body{overflow:hidden!important}`;
+    document.head.appendChild(st);
+}
+function _salirTeatroV() {
+    const c = document.getElementById('nika-inline-viewer-container'); if (!c) return;
+    c.classList.remove('nk-teatro-v'); document.documentElement.classList.remove('nk-teatro-v-scroll');
+    if (c._phV) { if (c._phV.parentNode) { c._phV.parentNode.insertBefore(c, c._phV); c._phV.remove(); } c._phV = null; }
+    const b = document.getElementById('nika-teatro-btn'); if (b) b.textContent = '🎬 Teatro';
+}
+function toggleViewerTeatro() {
+    if (window.NikaPdf && window.NikaPdf.activo()) return;   // el lector de PDF trae su propio teatro
+    const c = document.getElementById('nika-inline-viewer-container'); if (!c) return;
+    if (c.classList.contains('nk-teatro-v')) { _salirTeatroV(); return; }
+    _teatroEstilos();
+    try { if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); } catch (_) {}
+    c.classList.remove('is-fs');
+    if (!c._phV) { c._phV = document.createComment('nk-teatro-v'); c.parentNode.insertBefore(c._phV, c); document.body.appendChild(c); }
+    c.classList.add('nk-teatro-v'); document.documentElement.classList.add('nk-teatro-v-scroll');
+    const b = document.getElementById('nika-teatro-btn'); if (b) b.textContent = '↩ Salir del teatro';
+}
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { const c = document.getElementById('nika-inline-viewer-container'); if (c && c.classList.contains('nk-teatro-v')) _salirTeatroV(); } });
 
 function toggleViewerFullscreen() {
     if (window.NikaPdf && window.NikaPdf.activo()) { window.NikaPdf.pantalla(); return; }

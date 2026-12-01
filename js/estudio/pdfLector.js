@@ -1774,7 +1774,7 @@ html.nkpdf-sin-scroll,html.nkpdf-sin-scroll body{overflow:hidden!important}
   async function abrir(op) {
     cerrar(); css(); ultimoOp = op; quitarVolver();
     const { wrapper, fileId, title, fallback } = op;
-    const fbAzul = document.getElementById('nika-fs-btn'); if (fbAzul) fbAzul.style.display = 'none';   // el lector trae su propio botón de pantalla completa
+    const fbAzul = document.getElementById('nika-fs-btn'); if (fbAzul) fbAzul.style.display = 'none'; { const tb = document.getElementById('nika-teatro-btn'); if (tb) tb.style.display = 'none'; }   // el lector trae su propio botón de pantalla completa
     const iframe = $('iframe', wrapper); if (iframe) iframe.style.display = 'none';
     const root = document.createElement('div'); root.className = 'nkpdf m-sel'; wrapper.appendChild(root);
     const ui = cargaUI(root);
@@ -2098,7 +2098,7 @@ html.nkpdf-sin-scroll,html.nkpdf-sin-scroll body{overflow:hidden!important}
     if (S.teclas) document.removeEventListener('keydown', S.teclas);
     if (window.NikaDicc) window.NikaDicc.cerrar();
     if (S.tlKey) document.removeEventListener('keydown', S.tlKey);
-    const fbAzul = document.getElementById('nika-fs-btn'); if (fbAzul) fbAzul.style.display = '';
+    const fbAzul = document.getElementById('nika-fs-btn'); if (fbAzul) fbAzul.style.display = ''; { const tb = document.getElementById('nika-teatro-btn'); if (tb) tb.style.display = ''; }
     const s = S; s.cerrando = true; persistir(s);
     if (!s.fcAvisado && s.leidas && s.leidas.size - (s.leidas0 || 0) >= 10) setTimeout(() => cartelFlashcards(s, s.leidas.size >= s.n, null), 700);
     S = null; s.tok = -1;
