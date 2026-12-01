@@ -3,6 +3,8 @@
 «📖 Cap. N Título · Harrison, Principios de Medicina Interna 21.ª ed.»: la sala los agrupa sola en un mosaico desplegable por unidad.
 Idempotente: no repite una URL y corrige el título de las que ya estaban. Los capítulos sin id en drive_ids.json (aún no subidos) se omiten."""
 import json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from spec import CAPS
 sys.stdout.reconfigure(encoding='utf-8')
 HERE = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.abspath(os.path.join(HERE, '..', '..'))
@@ -15,9 +17,14 @@ for f in json.load(open(os.path.join(HERE, 'drive_ids.json'), encoding='utf-8'))
     if m: ids[int(m.group(1))] = f['id']
 ruta = os.path.join(RAIZ, 'data', 'cirugia.json')
 d = json.load(open(ruta, encoding='utf-8'))
-nuevos = corregidos = 0; omitidos = []
+nuevos = corregidos = quitados = 0; omitidos = []
 for u in d['units']:
-    caps = sorted([c for c in man.values() if u['id'] in c['unidades']], key=lambda c: (c['unidades'][u['id']], c['n']))
+    caps = sorted([c for c in man.values() if c['n'] in CAPS and u['id'] in CAPS[c['n']][0]], key=lambda c: (CAPS[c['n']][0][u['id']], c['n']))
+    urls_ok = {f"https://drive.google.com/file/d/{ids[c['n']]}/view?usp=drive_link" for c in caps if c['n'] in ids}
+    # sale lo que ya no corresponde a esta unidad según el programa
+    antes = len(u['materiales'])
+    u['materiales'] = [m for m in u['materiales'] if LIBRO not in (m.get('title') or '') or m.get('url') in urls_ok]
+    quitados += antes - len(u['materiales'])
     por_url = {m.get('url'): m for m in u['materiales']}
     for c in caps:
         if c['n'] not in ids: omitidos.append(c['n']); continue
@@ -28,4 +35,4 @@ for u in d['units']:
             continue
         u['materiales'].append({'type': 'pdf', 'title': titulo, 'url': url}); nuevos += 1
 json.dump(d, open(ruta, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
-print('enlaces nuevos', nuevos, '| títulos corregidos', corregidos, '| sin subir a Drive aún', sorted(set(omitidos)))
+print('enlaces quitados', quitados, '| nuevos', nuevos, '| títulos corregidos', corregidos, '| sin subir a Drive aún', sorted(set(omitidos)))
