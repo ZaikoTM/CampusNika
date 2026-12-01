@@ -22,7 +22,10 @@ LIBROS = {
     'atls': dict(pdf=_C + 'ATLS 2025.pdf', pagina=1, nombre='ATLS 11 ed'),
     'gimenez': dict(pdf=_M + 'GIMENEZ CIRUGIA.pdf', pagina=1, nombre='Gimenez - Cirugia 2 ed'),
     'gori': dict(pdf=_M + 'Ginecologia de Gori - limpio.pdf', pagina=1, nombre='Gori - Ginecologia 3 ed'),
-    'schu': dict(pdf=_M + 'Manual_Urologia_SCHU/00 - Manual de Urología SCHU 3ed (libro completo).pdf', pagina=1, nombre='SCHU - Manual de Urologia 3 ed'),
+    'schu': dict(imagen='fuentes/schu.png', recorte='contenido', nombre='SCHU - Manual de Urologia 3 ed'),   # portada oficial 3.ª ed. (schu.cl)
+    'silberman': dict(imagen='fuentes/silberman.jpg', nombre='Silberman y Varaona - Ortopedia y Traumatologia 3 ed'),
+    'ramos': dict(imagen='fuentes/ramos.jpg', nombre='Ramos Vertiz - Traumatologia y Ortopedia 2 ed'),
+    'galindo': dict(imagen='fuentes/galindo.jpg', caja=[(0.20, 0.93, 0.74, 0.985)], umbral=165, nombre='Galindo - Enciclopedia de Cirugia Digestiva'),
     'schwarcz': dict(pdf=_M + 'OBSTETRICIA SCHWARZ 7MA ED - A4 OCR y marcadores.pdf', pagina=1, nombre='Schwarcz - Obstetricia 7 ed'),
     'michans': dict(pdf=_C + 'Cirugia de Michans 5a Edicion_booksmedicos.org.pdf', pagina=1, caja=[(0.07, 0.745, 0.95, 0.845)], umbral=75, modo='oscuro', nombre='Michans - Cirugia 5 ed'),
     'schwartz': dict(pdf=_C + 'Schwartz Principios de Cirugiia 10a Edicion_booksmedicos.org.pdf', pagina=1, caja=[(0.10, 0.785, 0.95, 0.85)], umbral=75, modo='oscuro', nombre='Schwartz - Principios de Cirugia 10 ed'),
@@ -55,10 +58,18 @@ def quitar_marca(img, caja, umbral=185, modo='blanco'):
 
 
 def portada(cfg, ancho=520):
-    d = pymupdf.open(cfg['pdf']); p = d[cfg['pagina'] - 1]
-    k = 1100 / p.rect.width
-    pm = p.get_pixmap(matrix=pymupdf.Matrix(k, k), colorspace=pymupdf.csRGB)
-    img = Image.frombytes('RGB', (pm.width, pm.height), pm.samples)
+    if cfg.get('imagen'):
+        img = Image.open(os.path.join(HERE, cfg['imagen'])).convert('RGB')
+        if cfg.get('recorte') == 'contenido':       # recorta el margen blanco
+            a = np.array(img); mask = (a.min(axis=2) < 245); ys, xs = np.where(mask)
+            x0, x1, y0, y1 = xs.min(), xs.max(), ys.min(), ys.max(); mx, my = int((x1 - x0) * .05), int((y1 - y0) * .04)
+            img = img.crop((max(0, x0 - mx), max(0, y0 - my), min(img.width, x1 + mx), min(img.height, y1 + my)))
+        if img.width < 1100: k = 1100 / img.width; img = img.resize((1100, round(img.height * k)), Image.LANCZOS)
+    else:
+        d = pymupdf.open(cfg['pdf']); p = d[cfg['pagina'] - 1]
+        k = 1100 / p.rect.width
+        pm = p.get_pixmap(matrix=pymupdf.Matrix(k, k), colorspace=pymupdf.csRGB)
+        img = Image.frombytes('RGB', (pm.width, pm.height), pm.samples)
     if cfg.get('caja'):
         img, n = quitar_marca(img, cfg['caja'], cfg['umbral'], cfg.get('modo', 'blanco'))
         print('  píxeles repintados', n)
