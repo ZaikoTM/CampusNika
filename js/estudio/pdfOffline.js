@@ -412,16 +412,19 @@
     if (!document.body) return;
     if (!document.getElementById('pdfo-chip-css')) {
       const st = document.createElement('style'); st.id = 'pdfo-chip-css';
-      st.textContent = '#pdfo-chip{position:fixed;left:14px;bottom:14px;z-index:2147482500;max-width:min(360px,calc(100vw - 28px));background:#0f172a;color:#e2e8f0;border:1px solid rgba(56,189,248,.5);border-radius:16px;padding:10px 12px;font:600 .76rem/1.35 system-ui,sans-serif;box-shadow:0 14px 34px rgba(2,6,23,.5)}#pdfo-chip b{color:#fff}#pdfo-chip .b{height:5px;border-radius:5px;background:rgba(255,255,255,.15);overflow:hidden;margin:6px 0}#pdfo-chip .b i{display:block;height:100%;background:linear-gradient(90deg,#38bdf8,#a855f7);width:0}#pdfo-chip button{border:0;border-radius:999px;padding:4px 10px;margin:2px 6px 0 0;font:inherit;font-weight:800;cursor:pointer;background:rgba(255,255,255,.14);color:#fff}#pdfo-chip button:hover{background:rgba(255,255,255,.26)}#pdfo-chip small{display:block;opacity:.75;font-weight:600}';
+      st.textContent = '#pdfo-chip{position:fixed;left:14px;bottom:14px;z-index:2147482500;max-width:min(360px,calc(100vw - 28px));background:#0f172a;color:#e2e8f0;border:1px solid rgba(56,189,248,.5);border-radius:16px;padding:10px 12px;font:600 .76rem/1.35 system-ui,sans-serif;box-shadow:0 14px 34px rgba(2,6,23,.5)}#pdfo-chip b{color:#fff}#pdfo-chip .b{height:5px;border-radius:5px;background:rgba(255,255,255,.15);overflow:hidden;margin:6px 0}#pdfo-chip .b i{display:block;height:100%;background:linear-gradient(90deg,#38bdf8,#a855f7);width:0}#pdfo-chip button{border:0;border-radius:999px;padding:4px 10px;margin:2px 6px 0 0;font:inherit;font-weight:800;cursor:pointer;background:rgba(255,255,255,.14);color:#fff}#pdfo-chip button:hover{background:rgba(255,255,255,.26)}#pdfo-chip small{display:block;opacity:.75;font-weight:600}#pdfo-chip .pdfo-g{margin:6px 0 2px;padding:8px 10px;border-radius:10px;background:rgba(245,158,11,.16);border:1px solid rgba(245,158,11,.5);color:#fde68a;font-weight:600}#pdfo-chip .pdfo-g b{color:#fff}#pdfo-chip .pdfo-tip{margin-top:6px;opacity:.9}';
       document.head.appendChild(st);
     }
     if (!_chip) { _chip = document.createElement('div'); _chip.id = 'pdfo-chip'; _chip.setAttribute('role', 'status'); _chip.addEventListener('click', (e) => { const b = e.target.closest('[data-a]'); if (!b) return; cambiarCola(b.dataset.a); }); document.body.appendChild(_chip); }
     if (msg && !c) { _chip.innerHTML = `<b>${msg}</b>`; return; }
     const hechos = c.ok, tot = c.total || (hechos + c.pend.length), pct = tot ? Math.round(hechos / tot * 100) : 0;
-    const esp = c.pausaHasta > Date.now() ? ` · ⏸ Google pidió una pausa: sigue sola a las ${new Date(c.pausaHasta).toLocaleTimeString('es-AR', { hour: '2-digit', minute: '2-digit' })}` : '';
+    const enPausaGoogle = c.pausaHasta > Date.now();
+    const hora = enPausaGoogle ? new Date(c.pausaHasta).toLocaleTimeString('es-AR', { hour: '2-digit', minute: '2-digit' }) : '';
+    const esp = enPausaGoogle ? `<div class="pdfo-g">⏸ <b>Pausa de Google, no es un problema de NikaMed.</b> Google limita las descargas cuando se piden muchos archivos seguidos. Es normal: la descarga se reanuda sola a las ${hora} y no hace falta que hagas nada.</div>` : '';
+    const tip = !enPausaGoogle && !c.pausada ? '<small class="pdfo-tip">💡 Podés cerrar esta ventana o minimizar el navegador: la descarga sigue mientras NikaMed esté abierto en alguna pestaña.</small>' : '';
     const actual = _prog ? `<small>${esc(_prog.t).slice(0, 70)} · ${fmt(_prog.b)}${_prog.tot ? ' de ' + fmt(_prog.tot) : ''}</small>` : '';
     if (solo && _chip.querySelector('.pdfo-act')) { const a = _chip.querySelector('.pdfo-act'); if (a) a.innerHTML = actual; return; }
-    _chip.innerHTML = `<b>⬇ PDFs sin conexión: ${hechos} de ${tot}</b>${c.pausada ? ' · en pausa' : ''}${esp}<div class="b"><i style="width:${pct}%"></i></div><span class="pdfo-act">${actual}</span>
+    _chip.innerHTML = `<b>⬇ PDFs sin conexión: ${hechos} de ${tot}</b>${c.pausada ? ' · en pausa (la pausaste vos)' : ''}${esp}<div class="b"><i style="width:${pct}%"></i></div><span class="pdfo-act">${actual}</span>${tip}
       <button type="button" data-a="${c.pausada ? 'seguir' : 'pausa'}">${c.pausada ? '▶ Seguir' : '⏸ Pausar'}</button><button type="button" data-a="cancelar">✕ Cancelar</button>`;
   }
   function cambiarCola(a) {
@@ -460,7 +463,7 @@
       // 2) en segundo plano: la cola sigue aunque cierres esta ventana o navegues a otra página (se reanuda sola)
       await asegurarLibs();
       encolar(falt, nombre);
-      aviso(`⬇ Descargando ${falt.length} PDF${falt.length === 1 ? '' : 's'} en segundo plano. Cerrá esta ventana y seguí leyendo: el avance se ve en la burbuja de abajo a la izquierda.`);
+      aviso(`⬇ Descargando ${falt.length} PDF${falt.length === 1 ? '' : 's'} en segundo plano. Podés cerrar o minimizar esta ventana y seguir leyendo: el avance se ve en la burbuja de abajo a la izquierda. Si Google frena las descargas por exceso de pedidos, vas a ver un aviso y se reanudan solas.`);
     } catch (e) { if (!(e && e.name === 'AbortError')) aviso('No se pudo descargar: ' + ((e && e.message) || e)); else aviso('Descarga cancelada.'); }
     _ocupado = false; _cancelar = null; quitarAvance(); await repintar();
   }
