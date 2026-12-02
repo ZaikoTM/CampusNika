@@ -1506,9 +1506,9 @@ const PORTADAS = [[/^Harrison/i, 'harrison'], [/^Farreras/i, 'farreras'], [/^ATL
     [/^(Obstetricia de )?Schwarcz/i, 'schwarcz'], [/^Michans/i, 'michans'], [/^Schwartz/i, 'schwartz'], [/^Smith y Tanagho/i, 'tanagho'], [/^Salud de la Mujer/i, 'salud'], [/^Williams/i, 'williams'],
     [/^Manual CTO/i, 'cto'], [/^Galindo|^Enciclopedia de Cirug[ií]a Digestiva/i, 'galindo'], [/^Ramos V[eé]rtiz/i, 'ramos'], [/^Silberman/i, 'silberman'], [/^Apunte de Obstetricia/i, 'apunte_hc'], [/^Orrego|^Ortopedia y Traumatolog[ií]a B[aá]sica/i, 'orrego'], [/^Guzm[aá]n|^Traumatolog[ií]a \(Dr\. William Guzm/i, 'guzman']];
 function nkPortadaLibro(t) { return nkPortadaDe(t); }
-const nkPortadaDe = (t) => { const p = PORTADAS.find((x) => x[0].test(t)); return p ? `assets/libros/${p[1]}.webp?v=3` : ''; };   // ícono con la portada real del libro (tools/iconos_libros)
+const nkPortadaDe = (t) => { const p = PORTADAS.find((x) => x[0].test(t)); return p ? `assets/libros/${p[1]}.webp?v=4` : ''; };   // ícono con la portada real del libro (tools/iconos_libros)
 // «Guías NikaMed»: libro diseñado en el color y con el símbolo de cada área (assets/libros/guia_<área>.webp)
-function nkIconoGuia() { const m = (EstudioState && EstudioState.modulo) || 'cirugia'; return `assets/libros/guia_${/^[a-z]+$/.test(m) ? m : 'cirugia'}.webp?v=3`; }
+function nkIconoGuia() { const m = (EstudioState && EstudioState.modulo) || 'cirugia'; return `assets/libros/guia_${/^[a-z]+$/.test(m) ? m : 'cirugia'}.webp?v=4`; }
 function renderMaterialesAgrupados(materiales, uid) {
     const portadaLibro = nkPortadaDe;
     const grupos = {};

@@ -20,7 +20,7 @@ LIBROS = {
     'harrison': dict(pdf=_M + 'CUARTO AÑO/Harrison Principios de Medicina Interna 21a Edicion.pdf', pagina=1, caja=[(0.14, 0.428, 0.62, 0.509), (0.62, 0.428, 0.90, 0.496)], umbral=120, nombre='Harrison - Principios de Medicina Interna 21 ed'),
     'farreras': dict(pdf=_M + 'CUARTO AÑO/Farreras Rozman Medicina Interna 20a Edicion.pdf', pagina=1, caja=[(0.06, 0.60, 0.92, 0.70)], umbral=185, nombre='Farreras-Rozman - Medicina Interna 20 ed'),
     'atls': dict(pdf=_C + 'ATLS 2025.pdf', pagina=1, nombre='ATLS 11 ed'),
-    'gimenez': dict(pdf=_M + 'GIMENEZ CIRUGIA.pdf', pagina=1, nombre='Gimenez - Cirugia 2 ed'),
+    'gimenez': dict(pdf=_C + 'GIMENEZ 2EDOCR enfoque.pdf', pagina=1, nombre='Gimenez - Cirugia 2 ed'),
     'gori': dict(pdf=_M + 'Ginecologia de Gori - limpio.pdf', pagina=1, nombre='Gori - Ginecologia 3 ed'),
     'schu': dict(imagen='fuentes/schu.png', recorte='contenido', nombre='SCHU - Manual de Urologia 3 ed'),   # portada oficial 3.ª ed. (schu.cl)
     'silberman': dict(imagen='fuentes/silberman.jpg', nombre='Silberman y Varaona - Ortopedia y Traumatologia 3 ed'),
