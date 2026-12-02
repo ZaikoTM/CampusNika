@@ -677,6 +677,8 @@
     try {
       const subirPdf = () => { if (navigator.onLine && localStorage.getItem('nika_pdf_sync_pend') === '1') cargarScript('estudio/pdfSync.js?v=1', () => !!window.NikaPdfSync).then(() => { if (window.NikaPdfSync) window.NikaPdfSync.sincronizar(); }); };
       subirPdf(); window.addEventListener('online', () => setTimeout(subirPdf, 1500 + Math.random() * 2500));
+      // descargas de PDF para leer sin conexión en curso: se reanudan solas al cambiar de página (js/estudio/pdfOffline.js)
+      if (localStorage.getItem('nika_pdf_off_cola')) cargarScript('estudio/pdfOffline.js?v=8', () => !!window.NikaPdfOffline).then(() => { if (window.NikaPdfOffline) window.NikaPdfOffline.reanudar(); });
     } catch (_) {}
     sondeo = setInterval(() => { if (!document.hidden) cargarRemotas(false); }, 60000);
     document.addEventListener('visibilitychange', () => { if (!document.hidden) cargarRemotas(false); });

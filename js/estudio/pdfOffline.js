@@ -352,7 +352,90 @@
   const quitarAvance = () => { const p = _root && _root.querySelector('.pdfo-prog'); if (p) p.classList.remove('on'); };
   const aviso = (m) => { const e = document.getElementById('gm-msg'); if (e) e.textContent = m; };
 
-  // Descarga una lista de archivos: calcula el peso, pide confirmación y baja de a uno con progreso
+
+  // ------------------------------------------------------------------ cola de descargas en segundo plano
+  // Vive en localStorage y la corre cualquier página con este script (una sola a la vez, con «candado»): si navegás, se reanuda sola en la página nueva.
+  // Si Google frena las descargas por exceso de pedidos, la cola espera 20-45 minutos y sigue sola.
+  const K_COLA = 'nika_pdf_off_cola', K_LOCK = 'nika_pdf_off_lock';
+  const colaLeer = () => { try { return JSON.parse(localStorage.getItem(K_COLA) || 'null'); } catch (_) { return null; } };
+  const esperar = (ms) => new Promise((r) => setTimeout(r, ms));
+  let _corriendo = false, _ctlCola = null, _lockT = null, _prog = null;
+  function colaGuardar(c) { try { if (c) localStorage.setItem(K_COLA, JSON.stringify(c)); else localStorage.removeItem(K_COLA); } catch (_) {} try { window.dispatchEvent(new CustomEvent('nika-pdf-cola')); } catch (_) {} pintarChip(); }
+  function encolar(archivos, nombre) {
+    const c = colaLeer() || { nombre, pend: [], ok: 0, total: 0, falla: [], pausaHasta: 0, pausada: false, seguidos: 0 };
+    const ya = new Set(c.pend.map((x) => x.id));
+    archivos.forEach((a) => { if (!ya.has(a.id)) { c.pend.push({ id: a.id, t: a.titulo }); c.total++; } });
+    c.pausada = false; c.cancelada = false; colaGuardar(c); correrCola();
+  }
+  async function correrCola() {
+    if (_corriendo) return;
+    if (Date.now() - Number(localStorage.getItem(K_LOCK) || 0) < 12000) return;   // otra pestaña ya la está corriendo
+    _corriendo = true; const lock = () => { try { localStorage.setItem(K_LOCK, String(Date.now())); } catch (_) {} };
+    lock(); _lockT = setInterval(lock, 3000);
+    try {
+      await asegurarLibs();
+      for (;;) {
+        let c = colaLeer(); if (!c || !c.pend.length || c.cancelada) break;
+        if (c.pausada) { await esperar(1500); continue; }
+        if (c.pausaHasta > Date.now()) { _prog = null; pintarChip(); await esperar(5000); continue; }
+        if (!hayRed()) { await esperar(4000); continue; }
+        const it = c.pend[0];
+        if (await estado(it.id)) { c.pend.shift(); c.ok++; colaGuardar(c); continue; }
+        _ctlCola = new AbortController();
+        try {
+          await descargar(it.id, it.t, { signal: _ctlCola.signal, alProgreso: (b, t) => { _prog = { t: it.t, b, tot: t }; pintarChip(true); } });
+          c = colaLeer() || c; c.pend = c.pend.filter((x) => x.id !== it.id); c.ok++; c.seguidos = 0; c.pausaHasta = 0; colaGuardar(c); _prog = null;
+          try { if (window.NikaPdfSync && window.NikaPdfSync.actualizar) window.NikaPdfSync.actualizar([it.id]); } catch (_) {}
+          avisarCambio(); await esperar(1500);   // pausa entre archivos: bajar muchos de golpe hace que Google corte la conexión
+        } catch (e) {
+          c = colaLeer(); if (!c) break;
+          if (e && e.name === 'AbortError') continue;   // pausa o cancelación
+          if (e && e.bloqueo) { c.seguidos = (c.seguidos || 0) + 1; c.pausaHasta = Date.now() + (c.seguidos >= 3 ? 45 : 20) * 60000; }
+          else { c.pend = c.pend.filter((x) => x.id !== it.id); c.falla.push(it.t); }
+          colaGuardar(c); await esperar(2000);
+        }
+      }
+    } finally { _corriendo = false; clearInterval(_lockT); try { localStorage.removeItem(K_LOCK); } catch (_) {} _prog = null; }
+    const c = colaLeer();
+    if (c && (c.cancelada || !c.pend.length)) {
+      colaGuardar(null); avisarCambio();
+      if (!c.cancelada) { const m = `✅ ${c.ok} PDF${c.ok === 1 ? '' : 's'} guardado${c.ok === 1 ? '' : 's'} para leer sin conexión.` + (c.falla.length ? ` No se pudieron bajar ${c.falla.length}.` : ''); if (typeof window.showToast === 'function') window.showToast(m); else mostrarChipMsg(m); }
+    }
+  }
+  function reanudar() { const c = colaLeer(); if (c && c.pend && c.pend.length && !c.cancelada) { pintarChip(); correrCola(); } }
+  // burbuja de avance, flotante, en cualquier página
+  let _chip = null;
+  function mostrarChipMsg(m) { pintarChip(false, m); setTimeout(() => { if (!colaLeer() && _chip) { _chip.remove(); _chip = null; } }, 6000); }
+  function pintarChip(solo, msg) {
+    const c = colaLeer();
+    if (!c && !msg) { if (_chip) { _chip.remove(); _chip = null; } return; }
+    if (!document.body) return;
+    if (!document.getElementById('pdfo-chip-css')) {
+      const st = document.createElement('style'); st.id = 'pdfo-chip-css';
+      st.textContent = '#pdfo-chip{position:fixed;left:14px;bottom:14px;z-index:2147482500;max-width:min(360px,calc(100vw - 28px));background:#0f172a;color:#e2e8f0;border:1px solid rgba(56,189,248,.5);border-radius:16px;padding:10px 12px;font:600 .76rem/1.35 system-ui,sans-serif;box-shadow:0 14px 34px rgba(2,6,23,.5)}#pdfo-chip b{color:#fff}#pdfo-chip .b{height:5px;border-radius:5px;background:rgba(255,255,255,.15);overflow:hidden;margin:6px 0}#pdfo-chip .b i{display:block;height:100%;background:linear-gradient(90deg,#38bdf8,#a855f7);width:0}#pdfo-chip button{border:0;border-radius:999px;padding:4px 10px;margin:2px 6px 0 0;font:inherit;font-weight:800;cursor:pointer;background:rgba(255,255,255,.14);color:#fff}#pdfo-chip button:hover{background:rgba(255,255,255,.26)}#pdfo-chip small{display:block;opacity:.75;font-weight:600}';
+      document.head.appendChild(st);
+    }
+    if (!_chip) { _chip = document.createElement('div'); _chip.id = 'pdfo-chip'; _chip.setAttribute('role', 'status'); _chip.addEventListener('click', (e) => { const b = e.target.closest('[data-a]'); if (!b) return; cambiarCola(b.dataset.a); }); document.body.appendChild(_chip); }
+    if (msg && !c) { _chip.innerHTML = `<b>${msg}</b>`; return; }
+    const hechos = c.ok, tot = c.total || (hechos + c.pend.length), pct = tot ? Math.round(hechos / tot * 100) : 0;
+    const esp = c.pausaHasta > Date.now() ? ` · ⏸ Google pidió una pausa: sigue sola a las ${new Date(c.pausaHasta).toLocaleTimeString('es-AR', { hour: '2-digit', minute: '2-digit' })}` : '';
+    const actual = _prog ? `<small>${esc(_prog.t).slice(0, 70)} · ${fmt(_prog.b)}${_prog.tot ? ' de ' + fmt(_prog.tot) : ''}</small>` : '';
+    if (solo && _chip.querySelector('.pdfo-act')) { const a = _chip.querySelector('.pdfo-act'); if (a) a.innerHTML = actual; return; }
+    _chip.innerHTML = `<b>⬇ PDFs sin conexión: ${hechos} de ${tot}</b>${c.pausada ? ' · en pausa' : ''}${esp}<div class="b"><i style="width:${pct}%"></i></div><span class="pdfo-act">${actual}</span>
+      <button type="button" data-a="${c.pausada ? 'seguir' : 'pausa'}">${c.pausada ? '▶ Seguir' : '⏸ Pausar'}</button><button type="button" data-a="cancelar">✕ Cancelar</button>`;
+  }
+  function cambiarCola(a) {
+    const c = colaLeer(); if (!c) return;
+    if (a === 'pausa') { c.pausada = true; colaGuardar(c); try { _ctlCola && _ctlCola.abort(); } catch (_) {} }
+    else if (a === 'seguir') { c.pausada = false; c.pausaHasta = 0; colaGuardar(c); correrCola(); }
+    else if (a === 'cancelar') { if (!confirm('¿Cancelar las descargas que faltan? Lo ya guardado se conserva.')) return; c.cancelada = true; colaGuardar(c); try { _ctlCola && _ctlCola.abort(); } catch (_) {} if (!_corriendo) { colaGuardar(null); avisarCambio(); } }
+  }
+  window.addEventListener('pagehide', () => { if (_corriendo) { try { localStorage.removeItem(K_LOCK); } catch (_) {} } });
+  window.addEventListener('storage', (e) => { if (e.key === K_COLA) pintarChip(); });
+  window.addEventListener('online', () => setTimeout(reanudar, 1500));
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', () => setTimeout(reanudar, 1200)); else setTimeout(reanudar, 1200);
+
+  // Descarga una lista de archivos: calcula el peso, pide confirmación y la pasa a la cola de segundo plano
   async function descargarLote(archivos, nombre) {
     if (_ocupado) return;
     const falt = archivos.filter((a, i, v) => !_estados.has(a.id) && v.findIndex((x) => x.id === a.id) === i);
@@ -362,7 +445,7 @@
       // 1) peso total (consulta liviana a Drive, 5 a la vez)
       let hechos = 0, total = 0, i = 0;
       avance('Calculando el peso de ' + falt.length + ' archivo' + (falt.length === 1 ? '' : 's') + '…', 3, '');
-      await Promise.all(Array.from({ length: Math.min(2, falt.length) }, async () => {
+      await Promise.all(Array.from({ length: falt.length > 40 ? 0 : Math.min(2, falt.length) }, async () => {   // con muchos archivos no se consulta el peso de cada uno (menos pedidos a Drive)
         while (i < falt.length && !ctl.signal.aborted) {
           const a = falt[i++]; const m = metaTodos()[a.id] || (await new Promise((ok) => setTimeout(ok, 120)), await metaDrive(a.id, 8000));
           hechos++; avance('Calculando el peso… ' + hechos + '/' + falt.length, 3 + (hechos / falt.length) * 12, '');
@@ -374,27 +457,10 @@
       if (sp.disponible && sp.libre && total > sp.libre * 0.9) { alert('Estos archivos pesan ' + fmt(total) + ' y en este dispositivo quedan ' + fmt(sp.libre) + ' libres. Elegí menos unidades o liberá espacio.'); throw new DOMException('sin espacio', 'AbortError'); }
       quitarAvance();
       if (!confirm(`Vas a descargar ${falt.length} PDF${falt.length === 1 ? '' : 's'} de ${nombre} (${total ? fmt(total) : 'peso a confirmar'}).\nQuedan guardados en este dispositivo para leerlos sin conexión en el Lector Nika.\n\n¿Descargar?`)) throw new DOMException('no confirmado', 'AbortError');
-      // 2) descarga
+      // 2) en segundo plano: la cola sigue aunque cierres esta ventana o navegues a otra página (se reanuda sola)
       await asegurarLibs();
-      let ok = 0, falla = [], acum = 0, seguidos = 0, bloqueado = false;
-      for (const a of falt) {
-        if (ctl.signal.aborted) break;
-        if (ok + falla.length) await new Promise((res) => setTimeout(res, 700));   // pausa entre archivos: bajar cientos de golpe hace que Google corte la conexión
-        const n0 = acum;
-        try {
-          await descargar(a.id, a.titulo, { signal: ctl.signal, alProgreso: (b, t) => avance(`Descargando ${ok + falla.length + 1} de ${falt.length} · ${a.titulo}`, total ? ((n0 + b) / total) * 100 : ((ok + falla.length) / falt.length) * 100, `${fmt(b)}${t ? ' de ' + fmt(t) : ''}`) });
-          ok++; acum += sizeDe(a.id) || 0; await refrescarEstados();
-          if (window.NikaPdfSync && window.NikaPdfSync.actualizar) { try { window.NikaPdfSync.actualizar([a.id]); } catch (_) {} }   // copia de tus subrayados para verlos sin conexión
-          seguidos = 0;
-        } catch (e) {
-          if (e && e.name === 'AbortError') break;
-          falla.push(a.titulo);
-          if (e && e.bloqueo && ++seguidos >= 2) { bloqueado = true; break; }   // dos cortes seguidos: se frena para no empeorar el bloqueo
-        }
-      }
-      await refrescarEstados();
-      if (bloqueado) aviso(`⏸️ Google frenó temporalmente las descargas desde tu conexión (demasiados pedidos seguidos). Se guardaron ${ok} PDF${ok === 1 ? '' : 's'}. Esperá entre 30 y 60 minutos, o probá con otra red (por ejemplo los datos del celular), y tocá Descargar de nuevo: lo ya guardado se conserva y sigue donde quedó.`);
-      else aviso(ctl.signal.aborted ? `Descarga cancelada: ${ok} guardado${ok === 1 ? '' : 's'}.` : `✅ ${ok} PDF${ok === 1 ? '' : 's'} guardado${ok === 1 ? '' : 's'} para leer sin conexión.` + (falla.length ? ` No se pudieron bajar ${falla.length}: ${falla.slice(0, 3).join(', ')}${falla.length > 3 ? '…' : ''}.` : ''));
+      encolar(falt, nombre);
+      aviso(`⬇ Descargando ${falt.length} PDF${falt.length === 1 ? '' : 's'} en segundo plano. Cerrá esta ventana y seguí leyendo: el avance se ve en la burbuja de abajo a la izquierda.`);
     } catch (e) { if (!(e && e.name === 'AbortError')) aviso('No se pudo descargar: ' + ((e && e.message) || e)); else aviso('Descarga cancelada.'); }
     _ocupado = false; _cancelar = null; quitarAvance(); await repintar();
   }
@@ -439,6 +505,7 @@
       _root.addEventListener('click', alClick);
       _root.addEventListener('toggle', (ev) => { const d = ev.target; if (d.classList && d.classList.contains('pdfo-mat') && d.open && !_cat[d.dataset.m]) cargarMateria(d); }, true);
     } else _root = cont.querySelector('.pdfo-root');
+    if (!window._pdfoRepinta) { window._pdfoRepinta = true; let t = 0; window.addEventListener('nika-pdf-offline', () => { clearTimeout(t); t = setTimeout(async () => { if (_root && document.body.contains(_root) && !_ocupado) { await refrescarEstados(); repintar(); } }, 600); }); }
     await refrescarEstados();
     if (!_ocupado) repintar();
     else { const t = _root.querySelector('.pdfo-total'); if (t) repintar(); }
@@ -474,6 +541,7 @@
 
   window.NikaPdfOffline = {
     estado, leer, leerConv, guardarConv, guardarBuffer, descargar, quitar, lista, espacio, borrarTodo, pintar, asegurarLibs, libUrl, refrescarSiGuardado, metaDrive,
+    encolar, reanudar, cola: colaLeer,
     ocupado: () => _ocupado, fmt, FUENTES, catalogo, tieneConv, metaCache: (id) => metaTodos()[id] || null,
   };
 })();
