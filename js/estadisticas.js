@@ -100,7 +100,7 @@
     try {
       if (T) await T.hidratar();
       if (c) {
-        const r = await c.from('pdf_progreso').select('file_id,titulo,ultima_pagina,total_paginas,leidas,updated_at').order('updated_at', { ascending: false }).limit(200);
+        const r = await c.from('pdf_progreso').select('file_id,titulo,ultima_pagina,total_paginas,leidas,updated_at').order('updated_at', { ascending: false }).limit(1000);
         prog = r.data || [];
         const desde = new Date(Date.now() - 14 * 864e5);
         const d = await c.from('pdf_lectura_dia').select('dia,segs').gte('dia', iso(desde));
@@ -133,7 +133,56 @@
     pp.innerHTML = '<h4>📚 PDFs en curso</h4><p class="est-nota">Lo que empezaste y cuánto te falta, según tu ritmo.</p>'
       + (filas.length ? '<div class="est-pdfs">' + filas.slice(0, 12).map(({ r, e }) => { const l = (r.leidas || []).filter((x) => x > 0).length, p = Math.round(l / r.total_paginas * 100); return '<div class="est-pdf"><b title="' + esc(r.titulo || '') + '">' + esc(r.titulo || 'Material') + '</b><div class="bar"><i data-w="' + p + '"></i></div><div class="m"><span>' + l + '/' + r.total_paginas + ' págs · ' + p + '%</span><span>' + (e ? '⏱ ~' + T.fmt(e.seg) : '') + '</span></div></div>'; }).join('') + '</div>' : '<p class="est-vacio">No tenés PDFs empezados. Cuando abras uno en la sala de estudio, aparece acá.</p>');
     revelar($('#est-lectura'));
+    try { filtroPaginas(prog); } catch (e) { console.warn('[Estadísticas] filtro de páginas', e); }
     if (window.NikaGuiaEstTipLectura) window.NikaGuiaEstTipLectura(restante ? 'te faltan <b>~' + hm(restante / 60) + '</b> para terminar lo que empezaste.' + (rc.cumplida ? ' ¡Y hoy ya cumpliste tu meta!' : ' Hoy llevás ' + Math.round(rc.hoy / 60) + ' de ' + Math.round(rc.meta / 60) + ' min de lectura.') : (rg.n ? 'tu ritmo es de <b>' + ritmo + '</b> por página. Seguí leyendo y lo afino.' : 'abrí un PDF en el Lector NikaMed y empiezo a medir tu ritmo de lectura.'));
+  }
+
+  // ---------- páginas leídas por período y área ----------
+  const AREAS = [['cirugia', 'Cirugía', '#0f6cbf', 'data/cirugia.json'], ['gineco', 'Ginecología y Obstetricia', '#be3a8f', 'data/gineco_data.json'], ['siam', 'S.I.A.M.', '#be123c', 'data/siam_data.json'], ['legal', 'Medicina Legal', '#b9803a', 'data/medicinalegal.json'], ['deportiva', 'Medicina Deportiva', '#16a34a', 'data/medicinadeportiva.json'], ['pfo', 'PFO', '#0f766e', 'data/pfo_data.json'], ['otros', 'Otros materiales', '#64748b', null]];
+  let _mapaArea = null;
+  async function mapaAreas() {
+    if (_mapaArea) return _mapaArea;
+    const m = {};
+    await Promise.all(AREAS.filter((a) => a[3]).map(async (a) => { try { const t = await (await fetch(a[3])).text(); (t.match(/\/d\/[A-Za-z0-9_-]{20,}/g) || []).forEach((x) => { const id = x.slice(3); if (!m[id]) m[id] = a[0]; }); } catch (_) {} }));
+    return (_mapaArea = m);
+  }
+  const areaDe = (m, fileId) => m[String(fileId).replace(/^.*?([A-Za-z0-9_-]{20,}).*$/, '$1')] || 'otros';
+  function filtroPaginas(prog) {
+    let cont = $('#est-lec-filtro');
+    if (!cont) { cont = document.createElement('div'); cont.id = 'est-lec-filtro'; cont.className = 'est-card est-fil'; const kp = $('#est-lec-kpis'); kp.parentNode.insertBefore(cont, kp.nextSibling); }
+    const hoy = new Date(), mes = iso(hoy).slice(0, 7);
+    cont.innerHTML = '<h4>📄 Páginas leídas por período</h4><div class="est-fil-b" role="group" aria-label="Período">'
+      + [['hoy', 'Hoy'], ['semana', 'Última semana'], ['mes', 'Último mes'], ['elegir', 'Elegir mes'], ['todo', 'Histórico']].map((x) => '<button type="button" data-p="' + x[0] + '">' + x[1] + '</button>').join('')
+      + '<input type="month" id="est-fil-mes" value="' + mes + '" max="' + mes + '" hidden aria-label="Mes a consultar"></div><div id="est-fil-res" aria-live="polite"></div>';
+    let sel = 'todo';
+    const pintar = async () => {
+      $$('.est-fil-b button', cont).forEach((b) => { b.classList.toggle('on', b.dataset.p === sel); b.setAttribute('aria-pressed', b.dataset.p === sel); });
+      const inp = $('#est-fil-mes'); inp.hidden = sel !== 'elegir';
+      const res = $('#est-fil-res'); res.innerHTML = '<p class="est-nota">Calculando…</p>';
+      const mapa = await mapaAreas(); const porPdf = {}; let titulo = 'en todo tu historial';
+      if (sel === 'todo') prog.forEach((r) => { const n = (r.leidas || []).filter((x) => x > 0).length; if (n) porPdf[r.file_id] = { n, t: r.titulo }; });
+      else {
+        let desde, hasta = iso(hoy);
+        if (sel === 'hoy') { desde = hasta; titulo = 'hoy'; }
+        else if (sel === 'semana') { desde = iso(new Date(hoy.getFullYear(), hoy.getMonth(), hoy.getDate() - 6)); titulo = 'en los últimos 7 días'; }
+        else if (sel === 'mes') { desde = iso(new Date(hoy.getFullYear(), hoy.getMonth(), hoy.getDate() - 29)); titulo = 'en los últimos 30 días'; }
+        else { const v = inp.value || mes, p = v.split('-').map(Number); desde = v + '-01'; hasta = iso(new Date(p[0], p[1], 0)); titulo = 'en ' + new Date(p[0], p[1] - 1, 1).toLocaleDateString('es-AR', { month: 'long', year: 'numeric' }); }
+        const filas = window.NikaPaginas ? await window.NikaPaginas.leer(desde, hasta) : [];
+        filas.forEach((f) => { const x = porPdf[f.file_id] || (porPdf[f.file_id] = { s: new Set(), t: f.titulo }); f.paginas.forEach((n) => x.s.add(n)); x.n = x.s.size; });
+      }
+      const lista = Object.keys(porPdf).map((id) => ({ id, n: porPdf[id].n, t: porPdf[id].t || 'Material', a: areaDe(mapa, id) })).sort((a, b) => b.n - a.n);
+      const total = lista.reduce((s, x) => s + x.n, 0);
+      const areas = AREAS.map((a) => ({ n: a[1], c: a[2], p: lista.filter((x) => x.a === a[0]).reduce((s, x) => s + x.n, 0), k: lista.filter((x) => x.a === a[0]).length })).filter((a) => a.p).sort((a, b) => b.p - a.p);
+      const aviso = sel === 'todo' ? '' : '<p class="est-fil-av">El registro por fecha empezó el 2/12/2026: lo leído antes solo figura en «Histórico».</p>';
+      res.innerHTML = '<div class="est-fil-tot"><b>' + total.toLocaleString('es-AR') + '</b><span>página' + (total === 1 ? '' : 's') + ' leída' + (total === 1 ? '' : 's') + ' ' + titulo + ' · ' + lista.length + ' PDF' + (lista.length === 1 ? '' : 's') + '</span></div>'
+        + (total ? '<div class="est-fil-pila">' + areas.map((a) => '<i style="flex:' + a.p + ';background:' + a.c + '" title="' + a.n + ': ' + a.p + ' páginas"></i>').join('') + '</div>'
+          + '<div class="est-fil-areas">' + areas.map((a) => '<div style="--c:' + a.c + '"><small>' + a.n + '</small><b>' + a.p.toLocaleString('es-AR') + '</b><em>' + Math.round(a.p / total * 100) + '% · ' + a.k + ' PDF' + (a.k === 1 ? '' : 's') + '</em></div>').join('') + '</div>'
+          + '<details class="est-fil-det"><summary>Ver los PDF más leídos</summary>' + lista.slice(0, 10).map((x) => { const a = AREAS.find((y) => y[0] === x.a); return '<div><i style="background:' + a[2] + '"></i><span>' + esc(x.t) + '</span><b>' + x.n + ' págs</b></div>'; }).join('') + '</details>'
+          : '<p class="est-vacio">No hay páginas registradas ' + titulo + '.</p>') + aviso;
+    };
+    $('.est-fil-b', cont).addEventListener('click', (e) => { const b = e.target.closest('[data-p]'); if (!b) return; sel = b.dataset.p; pintar(); });
+    $('#est-fil-mes').addEventListener('change', pintar);
+    pintar();
   }
 
   // ---------- constancia ----------
@@ -144,13 +193,15 @@
     const min = {};
     (datos.sesiones || []).forEach((s) => { if (s.completed === false || !s.completed_at) return; const d = new Date(s.completed_at); if (isNaN(d)) return; const k = iso(d); min[k] = (min[k] || 0) + (Number(s.duration_minutes) || 0); });
     (datos.examenes || []).forEach((x) => { const d = new Date(x.created_at); if (isNaN(d)) return; const k = iso(d); min[k] = (min[k] || 0) + 15; });
-    const celdas = []; let activos = 0, mejor = { k: null, m: 0 }, tot = 0;
+    const celdas = []; let activos = 0, mejor = { k: null, m: 0 }, tot = 0, mesAnt = -1;
+    ['', 'Lun', '', 'Mié', '', 'Vie', '', 'Dom'].forEach((t) => celdas.push('<span class="est-dsem">' + t + '</span>'));
     for (let i = 0; i < 12 * 7; i++) {
       const d = new Date(inicio); d.setDate(inicio.getDate() + i); const k = iso(d), m = min[k] || 0, fut = d > hoy;
+      if (i % 7 === 0) { const dom = new Date(d); dom.setDate(d.getDate() + 6); const mm = dom.getMonth(); celdas.push('<span class="est-mes">' + (mm !== mesAnt ? dom.toLocaleDateString('es-AR', { month: 'short' }).replace('.', '') : '') + '</span>'); mesAnt = mm; }
       if (!fut && m > 0) activos++; if (!fut) tot += m; if (m > mejor.m) mejor = { k, m, d };
       const lv = fut ? -1 : m === 0 ? 0 : m <= 25 ? 1 : m <= 60 ? 2 : m <= 120 ? 3 : 4;
       if (lv >= 0) celdas.push('<i class="l' + lv + (k === iso(hoy) ? ' hoy' : '') + '" style="--d:' + (i * 0.008).toFixed(3) + 's" title="' + d.toLocaleDateString('es-AR', { weekday: 'long', day: 'numeric', month: 'short' }) + ': ' + (m ? hm(m) : 'sin actividad') + '"></i>');
-      else celdas.push('<i style="visibility:hidden"></i>');
+      else celdas.push('<i class="fut"></i>');
     }
     const box = $('#est-mapa');
     box.innerHTML = '<h4>🗓️ Mapa de constancia</h4><p class="est-nota">Cada cuadrito es un día: cuanto más oscuro, más estudiaste.</p>'
@@ -162,7 +213,7 @@
     if (!T) { dbox.innerHTML = '<h4>🥧 Tiempo por materia</h4><p class="est-vacio">Todavía no hay minutos registrados.</p>'; return; }
     const r0 = 80, circ = 2 * Math.PI * r0; let off = 0;
     const arcos = R.map((r, i) => { const frac = r.minutos / T, largo = frac * circ; const el = '<circle class="est-dn" cx="110" cy="110" r="' + r0 + '" stroke="' + COLORES[i % COLORES.length] + '" stroke-dashoffset="' + (-off).toFixed(2) + '" data-dash="' + Math.max(0, largo - 2).toFixed(2) + ' ' + circ.toFixed(2) + '" style="--d:' + (i * 0.12) + 's"><title>' + esc(r.label) + ': ' + hm(r.minutos) + ' (' + Math.round(frac * 100) + '%)</title></circle>'; off += largo; return el; }).join('');
-    dbox.innerHTML = '<h4>🥧 Tiempo por materia</h4><p class="est-nota">Cómo repartís tus horas de estudio.</p><div class="est-dona-w"><svg viewBox="0 0 220 220" role="img" aria-label="Tiempo de estudio por materia"><circle cx="110" cy="110" r="' + r0 + '" fill="none" stroke="rgba(148,163,184,.2)" stroke-width="26"/>' + arcos + '</svg><div class="est-dona-c"><b>' + hm(T) + '</b><small>en total</small></div>'
+    dbox.innerHTML = '<h4>🥧 Tiempo por materia</h4><p class="est-nota">Cómo repartís tus horas de estudio.</p><div class="est-dona-w"><div class="est-dona-g"><svg viewBox="0 0 220 220" role="img" aria-label="Tiempo de estudio por materia"><circle cx="110" cy="110" r="' + r0 + '" fill="none" stroke="rgba(148,163,184,.2)" stroke-width="26"/>' + arcos + '</svg><div class="est-dona-c"><b>' + hm(T) + '</b><small>en total</small></div></div>'
       + '<div class="est-dleg">' + R.map((r, i) => '<div><i style="background:' + COLORES[i % COLORES.length] + '"></i>' + esc(r.label) + '<span>' + hm(r.minutos) + ' · ' + Math.round(r.minutos / T * 100) + '%</span></div>').join('') + '</div></div>';
   }
 

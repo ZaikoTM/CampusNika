@@ -482,6 +482,7 @@ html.nkpdf-sin-scroll,html.nkpdf-sin-scroll body{overflow:hidden!important}
     if (!s || !s.n) return;
     const p = { ultima_pagina: s.actual, total_paginas: s.n, leidas: Array.from(s.leidas).sort((a, b) => a - b) };
     s.prog = p;
+    if (window.NikaPaginas && s.logBase) { const nuevas = p.leidas.filter((n) => !s.logBase.has(n)), quitadas = Array.from(s.logBase).filter((n) => !s.leidas.has(n)); if (nuevas.length || quitadas.length) { window.NikaPaginas.registrar(s.fileId, s.title, nuevas, quitadas); s.logBase = new Set(s.leidas); } }   // qué páginas se leyeron hoy (Estadísticas)
     if (window.NikaTiempo && s.tl) window.NikaTiempo.guardar(s.tl, s.actual, !!s.cerrando);
     const avisar = () => { try { document.dispatchEvent(new CustomEvent('nika-pdf-progreso')); } catch (_) {} };
     if (s.uid && s.remoto !== false) {
@@ -1809,7 +1810,7 @@ html.nkpdf-sin-scroll,html.nkpdf-sin-scroll body{overflow:hidden!important}
       if (S !== mi) return;
       mi.leidas = new Set((mi.prog && mi.prog.leidas) || []);
       if (mi.prog && mi.prog.total_paginas === 0 && mi.leidas.size) mi.leidas = new Set(Array.from({ length: mi.n }, (_, i) => i + 1));   // marcado como leído a mano desde la lista
-      mi.leidas0 = mi.leidas.size;
+      mi.leidas0 = mi.leidas.size; mi.logBase = new Set(mi.leidas);
       if (window.NikaTiempo) { try { window.NikaTiempo.css(); mi.tl = window.NikaTiempo.nuevo(fileId, mi.n); await window.NikaTiempo.cargar(mi.tl); } catch (_) {} }
       const p1 = await mi.pdf.getPage(1); const v1 = p1.getViewport({ scale: 1 });
       const ancho = Math.max(280, wrapper.clientWidth - 28);
