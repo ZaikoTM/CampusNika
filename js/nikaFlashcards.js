@@ -160,9 +160,47 @@
       '<button type="button" class="fc-fx-b" data-fcd-ir="' + esc(f.id) + '">Ver la ficha completa del fármaco →</button></div>';
   }).join('');
   const farmTxt = (p) => farmacosDe(p).map((f) => '• ' + f.titulo + ' — ' + (f.definicion || '') + (((f.dosis || [])[0] || {}).pasos || []).slice(0, 2).map((x) => '\n   ' + x.etiqueta + ': ' + x.texto).join('')).join('\n');
+  // Imágenes de la ficha (esquemas propios o de licencia libre, siempre con crédito)
+  const figuras = (p) => (p.imagenes || []).map((im) => '<figure class="fc-img"><a href="' + esc(im.src) + '" target="_blank" rel="noopener" title="Ver en pantalla completa"><img src="' + esc(im.src) + '" alt="' + esc(im.pie) + '"' + (im.ancho ? ' width="' + im.ancho + '" height="' + im.alto + '"' : '') + ' loading="lazy"><span class="fc-img-mas" aria-hidden="true">⛶ Ampliar</span></a><figcaption>' + esc(im.pie) + '<small>' + (im.url ? '<a href="' + esc(im.url) + '" target="_blank" rel="noopener">' + esc(im.credito) + '</a>' : esc(im.credito)) + (im.licencia ? ' · <a href="' + esc(im.licencia_url) + '" target="_blank" rel="noopener license">' + esc(im.licencia) + '</a>' : '') + '</small></figcaption></figure>').join('');
+  // Visor a pantalla completa: se abre al tocar cualquier imagen de una ficha. Tocar la imagen alterna entre ajustar y ampliar.
+  function verImagen(origen) {
+    const img = origen.querySelector('img'); if (!img) return;
+    const pie = (origen.parentElement.querySelector('figcaption') || {}).innerHTML || '';
+    const antes = document.activeElement, scrollAntes = document.body.style.overflow;
+    const ov = document.createElement('div');
+    ov.className = 'fc-visor'; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true'); ov.setAttribute('aria-label', img.alt);
+    ov.innerHTML = '<div class="fc-visor-top"><button type="button" data-v="zoom">🔍 Ampliar</button><button type="button" data-v="cerrar">✕ Cerrar</button></div>' +
+      '<div class="fc-visor-area"><img src="' + esc(img.getAttribute('src')) + '" alt="' + esc(img.alt) + '"></div><div class="fc-visor-pie">' + pie + '</div>';
+    const area = ov.querySelector('.fc-visor-area'), bz = ov.querySelector('[data-v="zoom"]');
+    const zoom = (e) => {
+      const grande = ov.classList.toggle('zoom'); bz.textContent = grande ? '↙ Ajustar' : '🔍 Ampliar';
+      if (grande) { const r = e && e.target.tagName === 'IMG' ? [e.offsetX / e.target.offsetWidth, e.offsetY / e.target.offsetHeight] : [0.5, 0.5];
+        ov.classList.add('zoom'); area.scrollLeft = (area.scrollWidth - area.clientWidth) * r[0]; area.scrollTop = (area.scrollHeight - area.clientHeight) * r[1]; }
+    };
+    const cerrar = () => {
+      window.removeEventListener('keydown', tecla, true); ov.remove(); document.body.style.overflow = scrollAntes;
+      if (antes && antes.focus) antes.focus({ preventScroll: true });
+    };
+    // mientras el visor está abierto, las teclas no llegan a la tarjeta de atrás
+    const tecla = (e) => { e.stopImmediatePropagation(); if (e.key === 'Escape') { e.preventDefault(); cerrar(); } };
+    ov.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (e.target.closest('a')) return;
+      if (e.target.closest('[data-v="cerrar"]') || e.target === area || e.target === ov) return cerrar();
+      if (e.target.closest('[data-v="zoom"]') || e.target.tagName === 'IMG') zoom(e);
+    });
+    window.addEventListener('keydown', tecla, true);
+    (document.fullscreenElement || document.body).appendChild(ov); document.body.style.overflow = 'hidden';
+    ov.querySelector('[data-v="cerrar"]').focus({ preventScroll: true });
+  }
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest && e.target.closest('.fc-img > a'); if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault(); e.stopPropagation(); verImagen(a);
+  }, true);
   const SECS = [
     { id: 'dx', ico: '🩺', nom: 'Diagnóstico y definición', html: (p) => (p.definicion ? '<p class="fc-def">' + fmt(p.definicion) + '</p>' : '') + lista(p.diagnostico),
       txt: (p) => (p.definicion ? p.definicion + '\n' : '') + (p.diagnostico || []).map((x) => '• ' + x).join('\n'), filas: (p) => (p.definicion ? [{ t: p.definicion }] : []).concat(punt(p.diagnostico)) },
+    { id: 'img', ico: '🖼️', nom: 'Imágenes y esquemas', html: (p) => figuras(p), txt: (p) => viñ((p.imagenes || []).map((x) => x.pie)), filas: (p) => punt((p.imagenes || []).map((x) => x.pie)) },
     { id: 'tnm', ico: '🔢', nom: 'TNM y estadios', html: (p) => bloquesDe(p.tnm), txt: (p) => bloquesTxt(p.tnm), filas: (p) => bloquesFilas(p.tnm) },
     { id: 'fis', ico: '🧬', nom: 'Fisiopatología', html: (p) => lista(p.fisiopatologia), txt: (p) => viñ(p.fisiopatologia), filas: (p) => punt(p.fisiopatologia) },
     { id: 'scr', ico: '🔍', nom: 'Screening y prevención', html: (p) => lista(p.tamizaje), txt: (p) => viñ(p.tamizaje), filas: (p) => punt(p.tamizaje) },
@@ -498,7 +536,7 @@
     cargar().then((d) => {
       const p = d && d.byId[id]; if (!p) return;
       const disp = secsDe(p).filter((s) => tieneSec(p, s));
-      const abiertas = new Set((p.tipo === 'farmaco' ? ['ind', 'dos'] : p.tnm ? ['tnm'] : ['tx', 'dx']).filter((x) => disp.some((s) => s.id === x)));
+      const abiertas = new Set((p.tipo === 'farmaco' ? ['ind', 'dos'] : p.tnm ? ['tnm'] : p.imagenes ? ['img', 'dx'] : ['tx', 'dx']).filter((x) => disp.some((s) => s.id === x)));
       const papel = colorDe(p);
       const f = p.fuente || {};
       const pintar = () => {
@@ -744,7 +782,7 @@
   const PARCIAL_UPS = ['up1', 'up2', 'up3-sec1', 'up3-sec2', 'up3-sec3', 'up3-sec4', 'up3-sec5'];
   const PARCIAL_CX = ['cx1', 'cx2', 'cx3', 'cx4', 'cx5', 'cx6'];
   const seccionesDe = (c) => c.secs.map((s) => SECS_TODAS.find((x) => x.id === s)).filter(Boolean);
-  const bloquesHtml = (p, c) => seccionesDe(c).filter((s) => tieneSec(p, s)).map((s) => '<div class="fc-bloque"><h5>' + s.ico + ' ' + esc(s.nom) + '</h5>' + s.html(p) + '</div>').join('');
+  const bloquesHtml = (p, c) => seccionesDe(c).concat(p.imagenes ? [SECS.find((x) => x.id === 'img')] : []).filter((s) => tieneSec(p, s)).map((s) => '<div class="fc-bloque"><h5>' + s.ico + ' ' + esc(s.nom) + '</h5>' + s.html(p) + '</div>').join('');
   const barajar = (a) => { a = a.slice(); for (let k = a.length - 1; k > 0; k--) { const j = Math.floor(Math.random() * (k + 1)); [a[k], a[j]] = [a[j], a[k]]; } return a; };
   const poolDe = (st) => {
     let ups = null;
@@ -856,7 +894,7 @@
         const ck = t.closest('[data-chk]'); if (ck) { st.soloPend = ck.checked; return setup(); }
         if (t.closest('[data-go]')) { mazo = poolDe(st); if (!mazo.length) return; i = 0; vista = false; enMazo = true; miResp = ''; res = null; return mostrar(); }
         if (t.closest('[data-verificar]')) { const ta = host.querySelector('#fcs-input'); miResp = ta ? ta.value : ''; res = verificar(mazo[i], CONTENIDOS.find((x) => x.id === st.cont), miResp); vista = true; return mostrar(); }
-        if (t.closest('textarea, .fcs-escribe')) return;       // escribir dentro de la tarjeta no la da vuelta
+        if (t.closest('textarea, .fcs-escribe, a')) return;       // escribir dentro de la tarjeta no la da vuelta
         if (t.closest('[data-voltear]')) { const ta = host.querySelector('#fcs-input'); if (ta) miResp = ta.value; vista = !vista; return mostrar(); }
         if (t.closest('[data-next]')) return ir(1);
         if (t.closest('[data-prev]')) return ir(-1);

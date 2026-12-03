@@ -121,7 +121,11 @@
           "type": "pdf",
           "title": "📖 Cap. 1 La toma de decisiones en la práctica quirúrgica · Giménez, Cirugía 2.ª ed.",
           "url": "https://drive.google.com/file/d/1LMibqinYzCkPkCEx02GQ9Oh2LvNrGkfR/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-cirugia-minima-invasion-tecnologia",
+            "cx-evaluacion-preoperatoria"
+          ]
         },
         {
           "type": "pdf",
@@ -169,7 +173,11 @@
           "type": "pdf",
           "title": "📖 Cap. 11 Simulación y entrenamiento en Cirugía · Giménez, Cirugía 2.ª ed.",
           "url": "https://drive.google.com/file/d/1wmr6mCrt6ty3IpuOGSkIDr0fBuPWMpAt/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-cirugia-minima-invasion-tecnologia",
+            "cx-evaluacion-preoperatoria"
+          ]
         },
         {
           "type": "pdf",
@@ -192,37 +200,62 @@
         {
           "type": "pdf",
           "title": "📖 Cap. 101 Evaluación preoperatoria del paciente quirúrgico · Galindo, Enciclopedia de Cirugía Digestiva",
-          "url": "https://drive.google.com/file/d/1dR5t8Dh0mXaVD6Z4mJ6ckmHS7_Kypnex/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1dR5t8Dh0mXaVD6Z4mJ6ckmHS7_Kypnex/view?usp=drive_link",
+          "fichas": [
+            "cx-evaluacion-preoperatoria"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 105 Materiales de sutura: hilos y mallas · Galindo, Enciclopedia de Cirugía Digestiva",
-          "url": "https://drive.google.com/file/d/1UE2bCK5DVBDeEQcxHkrhrqyl3ejFD7aw/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1UE2bCK5DVBDeEQcxHkrhrqyl3ejFD7aw/view?usp=drive_link",
+          "fichas": [
+            "cx-suturas-materiales-nudos"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 107 Suturas manuales en cirugía gastroenterológica · Galindo, Enciclopedia de Cirugía Digestiva",
-          "url": "https://drive.google.com/file/d/10GnD8WpgCh4MrHDOvuHUEh4Ky95hzl6B/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/10GnD8WpgCh4MrHDOvuHUEh4Ky95hzl6B/view?usp=drive_link",
+          "fichas": [
+            "cx-suturas-materiales-nudos"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 110 Infección del sitio quirúrgico · Galindo, Enciclopedia de Cirugía Digestiva",
-          "url": "https://drive.google.com/file/d/1QERWW1h5SawdudXl848De3FKMQOv64We/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1QERWW1h5SawdudXl848De3FKMQOv64We/view?usp=drive_link",
+          "fichas": [
+            "cx-isq-paquete",
+            "cx-profilaxis-antibiotica",
+            "cx-infecciones-piel-forunculo-antrax",
+            "cx-infecciones-severas-partes-blandas"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 112 Riesgo de transmisión de enfermedades virales en la práctica quirúrgica · Galindo, Enciclopedia de Cirugía Digestiva",
-          "url": "https://drive.google.com/file/d/1Nfe1czt3qU6tARxqLgka2aIUqHmgrWE1/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1Nfe1czt3qU6tARxqLgka2aIUqHmgrWE1/view?usp=drive_link",
+          "fichas": [
+            "cx-asepsia-bioseguridad",
+            "cx-asepsia-higiene-manos"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 116 Generalidades de la cirugía laparoscópica · Galindo, Enciclopedia de Cirugía Digestiva",
-          "url": "https://drive.google.com/file/d/18hONw8mkERkL51CAfVELSs7nHVlGMKxd/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/18hONw8mkERkL51CAfVELSs7nHVlGMKxd/view?usp=drive_link",
+          "fichas": [
+            "cx-cirugia-minima-invasion-tecnologia"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 124 Nutrición en cirugía · Galindo, Enciclopedia de Cirugía Digestiva",
-          "url": "https://drive.google.com/file/d/1svHq0V0vbu73WUmuLIptBKf5heW5ogwW/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1svHq0V0vbu73WUmuLIptBKf5heW5ogwW/view?usp=drive_link",
+          "fichas": [
+            "cx-soporte-nutricional-quirurgico"
+          ]
         },
         {
           "type": "pdf",
@@ -263,147 +296,249 @@
           "type": "pdf",
           "title": "📖 Cap. 1 Respuesta a la injuria · Michans, Cirugía 5.ª ed.",
           "url": "https://drive.google.com/file/d/1FW1YPN32Fni-r76GF6g2e_PvMweqTTLS/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-sepsis-respuesta-lesion"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 2 Desequilibrios hidroelectrolíticos · Michans, Cirugía 5.ª ed.",
           "url": "https://drive.google.com/file/d/1jMZXvltpHpEM2B3vyPaHVUX0AyFrgowQ/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-postoperatorio"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 4 Infección en cirugía · Michans, Cirugía 5.ª ed.",
           "url": "https://drive.google.com/file/d/1YjhnIWjtJLKyViMq-P1uxx8jyTC4e97s/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-isq-paquete",
+            "cx-profilaxis-antibiotica",
+            "cx-infecciones-piel-forunculo-antrax",
+            "cx-infecciones-severas-partes-blandas"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 5 Soporte nutricional del paciente quirúrgico · Michans, Cirugía 5.ª ed.",
           "url": "https://drive.google.com/file/d/1PhorAG2njyQMA7YA861Y7ArIWaYz8uPG/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-soporte-nutricional-quirurgico"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 6 Hemostasia y trombosis en cirugía · Michans, Cirugía 5.ª ed.",
           "url": "https://drive.google.com/file/d/1uU5sHYOqmT2YElsnB3zT9n19O8J7Fv9r/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-evaluacion-preoperatoria",
+            "cx-postoperatorio"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 7 Anestesiología · Michans, Cirugía 5.ª ed.",
           "url": "https://drive.google.com/file/d/1UH-A32OMoEglEfuQD_581PO_vXrJCjTK/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-anestesia-tipos-riesgo",
+            "cx-anestesia-neuroaxial-general"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 8 Dolor en cirugía · Michans, Cirugía 5.ª ed.",
           "url": "https://drive.google.com/file/d/1hG3MoW-Yp14Teq6cZunQqLjQwjDmldB8/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-postoperatorio"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 9 Heridas y cicatrización · Michans, Cirugía 5.ª ed.",
           "url": "https://drive.google.com/file/d/1PRn8kpghADDxkVX5gCg1gL8X7qTdIsvi/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-herida-aguda",
+            "cx-cicatrizacion"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 10 Bioseguridad · Michans, Cirugía 5.ª ed.",
           "url": "https://drive.google.com/file/d/1UCy9vJnyfWOVrV7ubxPmNLi7ehjIvYiX/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-asepsia-bioseguridad",
+            "cx-asepsia-higiene-manos"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 12 Aspectos medicolegales de la práctica quirúrgica · Michans, Cirugía 5.ª ed.",
           "url": "https://drive.google.com/file/d/15205elXxMpyriqL8aOLZZQj6TzX_mgCT/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-consentimiento-bioetica"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 19 Trauma de los miembros · Michans, Cirugía 5.ª ed.",
           "url": "https://drive.google.com/file/d/1pKSnHj9LnQSqfTKgVi3BcQBoCK0D0W8y/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-fracturas-generalidades",
+            "cx-fracturas-expuestas"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 2 Respuesta sistémica a la lesión y apoyo metabólico · Schwartz, Principios de Cirugía 10.ª ed.",
-          "url": "https://drive.google.com/file/d/1vEnpYRdVHU2w0dhstMny8r8HYLOOPzX4/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1vEnpYRdVHU2w0dhstMny8r8HYLOOPzX4/view?usp=drive_link",
+          "fichas": [
+            "cx-sepsis-respuesta-lesion"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 3 Manejo de líquidos y electrólitos en el paciente quirúrgico · Schwartz, Principios de Cirugía 10.ª ed.",
-          "url": "https://drive.google.com/file/d/1pEdrKz1qsBSt3hopV0IO8mbItpSx21KB/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1pEdrKz1qsBSt3hopV0IO8mbItpSx21KB/view?usp=drive_link",
+          "fichas": [
+            "cx-postoperatorio"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 4 Hemostasia, hemorragia quirúrgica y transfusión · Schwartz, Principios de Cirugía 10.ª ed.",
-          "url": "https://drive.google.com/file/d/1HViFEKdv6cRN_ifZM1FQvQvrtgPCgVXA/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1HViFEKdv6cRN_ifZM1FQvQvrtgPCgVXA/view?usp=drive_link",
+          "fichas": [
+            "cx-evaluacion-preoperatoria",
+            "cx-postoperatorio"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 6 Infecciones quirúrgicas · Schwartz, Principios de Cirugía 10.ª ed.",
-          "url": "https://drive.google.com/file/d/1AgrNnwrNOVgq4pNC6mH6abiCPVi5lrrC/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1AgrNnwrNOVgq4pNC6mH6abiCPVi5lrrC/view?usp=drive_link",
+          "fichas": [
+            "cx-isq-paquete",
+            "cx-profilaxis-antibiotica",
+            "cx-infecciones-piel-forunculo-antrax",
+            "cx-infecciones-severas-partes-blandas"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 9 Cicatrización de heridas · Schwartz, Principios de Cirugía 10.ª ed.",
-          "url": "https://drive.google.com/file/d/1Iqf7Q7tSk62JAYiKGpCzudqeeBB2aUD_/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1Iqf7Q7tSk62JAYiKGpCzudqeeBB2aUD_/view?usp=drive_link",
+          "fichas": [
+            "cx-herida-aguda",
+            "cx-cicatrizacion"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 12 Seguridad del paciente · Schwartz, Principios de Cirugía 10.ª ed.",
-          "url": "https://drive.google.com/file/d/1jIrfAi6mx8hRuAz6ZykP4Ilr_34w-HAR/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1jIrfAi6mx8hRuAz6ZykP4Ilr_34w-HAR/view?usp=drive_link",
+          "fichas": [
+            "cx-asepsia-bioseguridad",
+            "cx-asepsia-higiene-manos"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 13 Vigilancia fisiológica del paciente quirúrgico · Schwartz, Principios de Cirugía 10.ª ed.",
-          "url": "https://drive.google.com/file/d/1F1VNXcEc7k4D_ya1ZbNE4v4NTzei6kK5/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1F1VNXcEc7k4D_ya1ZbNE4v4NTzei6kK5/view?usp=drive_link",
+          "fichas": [
+            "cx-postoperatorio"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 14 Cirugía de mínima invasión, robótica y endoscópica transluminal · Schwartz, Principios de Cirugía 10.ª ed.",
-          "url": "https://drive.google.com/file/d/1OJ85FnuA68J94ALtk6bTsSR_TQhfkoZV/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1OJ85FnuA68J94ALtk6bTsSR_TQhfkoZV/view?usp=drive_link",
+          "fichas": [
+            "cx-cirugia-minima-invasion-tecnologia"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 43 Cirugía ortopédica · Schwartz, Principios de Cirugía 10.ª ed.",
-          "url": "https://drive.google.com/file/d/1xnMIu_Fnkwyv2rjG_puB1RCgNthHACZu/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1xnMIu_Fnkwyv2rjG_puB1RCgNthHACZu/view?usp=drive_link",
+          "fichas": [
+            "cx-fracturas-generalidades",
+            "cx-fracturas-expuestas"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 44 Cirugía de mano y muñeca · Schwartz, Principios de Cirugía 10.ª ed.",
-          "url": "https://drive.google.com/file/d/1NjwuvbWUzD-I0Tnut3MKCLe4okv6LjyR/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1NjwuvbWUzD-I0Tnut3MKCLe4okv6LjyR/view?usp=drive_link",
+          "fichas": [
+            "cx-herida-mano-tendones-nervios-vasos"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 46 Anestesia del paciente quirúrgico · Schwartz, Principios de Cirugía 10.ª ed.",
-          "url": "https://drive.google.com/file/d/1_PIcp579psZZ7d1rGrGxtCqKX5AORMyB/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1_PIcp579psZZ7d1rGrGxtCqKX5AORMyB/view?usp=drive_link",
+          "fichas": [
+            "cx-anestesia-tipos-riesgo",
+            "cx-anestesia-neuroaxial-general"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 1 Fracturas (1.1 a 1.4): concepto, consolidación, tratamiento y complicaciones generales · Manual CTO de Medicina y Cirugía 11.ª ed. (2019): Traumatología y cirugía ortopédica",
-          "url": "https://drive.google.com/file/d/13D7hjgMLLf8GPTL3udfpaOoiUIGlQgdc/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/13D7hjgMLLf8GPTL3udfpaOoiUIGlQgdc/view?usp=drive_link",
+          "fichas": [
+            "cx-fracturas-generalidades",
+            "cx-fracturas-tratamiento-osteosintesis"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 1 Fracturas del miembro superior (1.5) · Manual CTO de Medicina y Cirugía 11.ª ed. (2019): Traumatología y cirugía ortopédica",
-          "url": "https://drive.google.com/file/d/13SNFce18klsrJsFM7z7xxbShT4oLnn8C/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/13SNFce18klsrJsFM7z7xxbShT4oLnn8C/view?usp=drive_link",
+          "fichas": [
+            "cx-fractura-clavicula",
+            "cx-fractura-radio-distal",
+            "cx-fractura-escafoides"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 2 Luxaciones · Manual CTO de Medicina y Cirugía 11.ª ed. (2019): Traumatología y cirugía ortopédica",
-          "url": "https://drive.google.com/file/d/1dTjWORpaueb124HYebLj0SAX7R8XlwXf/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1dTjWORpaueb124HYebLj0SAX7R8XlwXf/view?usp=drive_link",
+          "fichas": [
+            "cx-luxacion-glenohumeral"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 3 Lesiones traumáticas e inflamatorias de partes blandas · Manual CTO de Medicina y Cirugía 11.ª ed. (2019): Traumatología y cirugía ortopédica",
-          "url": "https://drive.google.com/file/d/1RLH1-d6GlfI1u4iGrdAdc58KKjUjPsl7/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1RLH1-d6GlfI1u4iGrdAdc58KKjUjPsl7/view?usp=drive_link",
+          "fichas": [
+            "cx-luxacion-glenohumeral",
+            "cx-herida-mano-tendones-nervios-vasos"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 4 Sistema nervioso periférico · Manual CTO de Medicina y Cirugía 11.ª ed. (2019): Traumatología y cirugía ortopédica",
-          "url": "https://drive.google.com/file/d/1iCt_4Im4WGkpSb8HP74bXKAjIFx-1Uaz/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1iCt_4Im4WGkpSb8HP74bXKAjIFx-1Uaz/view?usp=drive_link",
+          "fichas": [
+            "cx-nomenclatura-lesiones-tejidos",
+            "cx-herida-mano-tendones-nervios-vasos"
+          ]
         },
         {
           "type": "pdf",
@@ -413,42 +548,67 @@
         {
           "type": "pdf",
           "title": "📖 Cap. 1 Conceptos básicos y terminología · Orrego y Morán, Ortopedia y Traumatología Básica (2014)",
-          "url": "https://drive.google.com/file/d/17scjSyOdP9scq9CciT8YW3c6xZlDzV-i/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/17scjSyOdP9scq9CciT8YW3c6xZlDzV-i/view?usp=drive_link",
+          "fichas": [
+            "cx-nomenclatura-lesiones-tejidos"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 2 Semiología en ortopedia y traumatología · Orrego y Morán, Ortopedia y Traumatología Básica (2014)",
-          "url": "https://drive.google.com/file/d/1H2qA5OX329_bQWbSNi41ltBOFK9EVh4F/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1H2qA5OX329_bQWbSNi41ltBOFK9EVh4F/view?usp=drive_link",
+          "fichas": [
+            "cx-imagenes-musculoesqueleticas"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 3 Lesiones de tejidos musculoesqueléticos · Orrego y Morán, Ortopedia y Traumatología Básica (2014)",
-          "url": "https://drive.google.com/file/d/1ojNMjIfTWJ4xVvOZi86wLpKj2VuOyXYV/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1ojNMjIfTWJ4xVvOZi86wLpKj2VuOyXYV/view?usp=drive_link",
+          "fichas": [
+            "cx-nomenclatura-lesiones-tejidos"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 4 Fracturas expuestas · Orrego y Morán, Ortopedia y Traumatología Básica (2014)",
-          "url": "https://drive.google.com/file/d/1w0lJrJ1c-XSyJwbVRhJ8SzzmEX6PnW-7/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1w0lJrJ1c-XSyJwbVRhJ8SzzmEX6PnW-7/view?usp=drive_link",
+          "fichas": [
+            "cx-fracturas-expuestas"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 7 Cervicobraquialgia · Orrego y Morán, Ortopedia y Traumatología Básica (2014)",
-          "url": "https://drive.google.com/file/d/1_bwr4kT8oH0VSixzhNIbhpEM0f9QIQQB/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1_bwr4kT8oH0VSixzhNIbhpEM0f9QIQQB/view?usp=drive_link",
+          "fichas": [
+            "cx-cervicobraquialgia-radiculopatia"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 8 Patología del hombro · Orrego y Morán, Ortopedia y Traumatología Básica (2014)",
-          "url": "https://drive.google.com/file/d/1XpX1OACFOei9NRXvz0F4gdQdK8PHJjwQ/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1XpX1OACFOei9NRXvz0F4gdQdK8PHJjwQ/view?usp=drive_link",
+          "fichas": [
+            "cx-luxacion-glenohumeral"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 9 Patología del codo · Orrego y Morán, Ortopedia y Traumatología Básica (2014)",
-          "url": "https://drive.google.com/file/d/1dPnKL98ykTlo8jYKxs7lIm7IZLY_HdtC/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1dPnKL98ykTlo8jYKxs7lIm7IZLY_HdtC/view?usp=drive_link",
+          "fichas": [
+            "cx-fracturas-humero-codo"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 10 Patología de muñeca y mano · Orrego y Morán, Ortopedia y Traumatología Básica (2014)",
-          "url": "https://drive.google.com/file/d/19SGwTydEq0bb0RCl7F_nDRpDGVDIavgF/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/19SGwTydEq0bb0RCl7F_nDRpDGVDIavgF/view?usp=drive_link",
+          "fichas": [
+            "cx-herida-mano-tendones-nervios-vasos",
+            "cx-fractura-escafoides"
+          ]
         },
         {
           "type": "pdf",
@@ -458,152 +618,251 @@
         {
           "type": "pdf",
           "title": "📖 Cap. 1 Lesiones articulares · Guzmán, Traumatología (QxMedic)",
-          "url": "https://drive.google.com/file/d/1VpUr-5UB1K16V-CwBNZqwnTf1yuzMAJh/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1VpUr-5UB1K16V-CwBNZqwnTf1yuzMAJh/view?usp=drive_link",
+          "fichas": [
+            "cx-luxacion-glenohumeral"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 2 Fracturas: generalidades, clasificación, complicaciones y tratamiento · Guzmán, Traumatología (QxMedic)",
-          "url": "https://drive.google.com/file/d/1g9npgBJTsJGhVPnvRxDYesDl46CqqS0m/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1g9npgBJTsJGhVPnvRxDYesDl46CqqS0m/view?usp=drive_link",
+          "fichas": [
+            "cx-fracturas-generalidades",
+            "cx-fracturas-tratamiento-osteosintesis"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 3 Lesiones de clavícula · Guzmán, Traumatología (QxMedic)",
-          "url": "https://drive.google.com/file/d/1uIzjBaTbEEQARwCYxWyDnY5vt5zZGyeg/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1uIzjBaTbEEQARwCYxWyDnY5vt5zZGyeg/view?usp=drive_link",
+          "fichas": [
+            "cx-fractura-clavicula"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 4 Luxación del hombro · Guzmán, Traumatología (QxMedic)",
-          "url": "https://drive.google.com/file/d/1aTJM5Varsp9C1JLDj7sRGFY4yJFlmX_c/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1aTJM5Varsp9C1JLDj7sRGFY4yJFlmX_c/view?usp=drive_link",
+          "fichas": [
+            "cx-luxacion-glenohumeral"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 5 Fractura del húmero · Guzmán, Traumatología (QxMedic)",
-          "url": "https://drive.google.com/file/d/1xFBvWosoD_aUPRIDw5KNnViwGGLSXfqU/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1xFBvWosoD_aUPRIDw5KNnViwGGLSXfqU/view?usp=drive_link",
+          "fichas": [
+            "cx-fracturas-humero-codo"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 6 Luxación del codo · Guzmán, Traumatología (QxMedic)",
-          "url": "https://drive.google.com/file/d/1iSerAX0OMhFJdf89_pap3ipAOyd4_6oW/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1iSerAX0OMhFJdf89_pap3ipAOyd4_6oW/view?usp=drive_link",
+          "fichas": [
+            "cx-fracturas-humero-codo"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 7 Lesiones del radio y cúbito · Guzmán, Traumatología (QxMedic)",
-          "url": "https://drive.google.com/file/d/1l70uDREtba6NQJ6xjvADxgf9VTSdR0Od/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1l70uDREtba6NQJ6xjvADxgf9VTSdR0Od/view?usp=drive_link",
+          "fichas": [
+            "cx-fractura-radio-distal"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 8 Lesiones de la mano · Guzmán, Traumatología (QxMedic)",
-          "url": "https://drive.google.com/file/d/1ER88O2Q9hsmGyfwQm0UXaKLCMfIheV6H/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1ER88O2Q9hsmGyfwQm0UXaKLCMfIheV6H/view?usp=drive_link",
+          "fichas": [
+            "cx-herida-mano-tendones-nervios-vasos"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 1 Anatomía aplicada del miembro superior: hombro, brazo, codo, antebrazo, muñeca y mano · Ramos Vértiz, Traumatología y Ortopedia, 2.ª ed. (2012)",
-          "url": "https://drive.google.com/file/d/1YqQQaqrIop8oaDEwluCe9w_qyw4B0Ilk/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1YqQQaqrIop8oaDEwluCe9w_qyw4B0Ilk/view?usp=drive_link",
+          "fichas": [
+            "cx-fracturas-humero-codo",
+            "cx-luxacion-glenohumeral",
+            "cx-fractura-radio-distal"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 2 Semiología ortopédico-traumatológica · Ramos Vértiz, Traumatología y Ortopedia, 2.ª ed. (2012)",
-          "url": "https://drive.google.com/file/d/1GsKdU3vNSRa7HiYxMbVRSoyvqGp8hbDO/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1GsKdU3vNSRa7HiYxMbVRSoyvqGp8hbDO/view?usp=drive_link",
+          "fichas": [
+            "cx-imagenes-musculoesqueleticas"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 3 Radiología del miembro superior · Ramos Vértiz, Traumatología y Ortopedia, 2.ª ed. (2012)",
-          "url": "https://drive.google.com/file/d/1mEHC4pobBbTNVCGEvNrgZLzrpx_siZFs/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1mEHC4pobBbTNVCGEvNrgZLzrpx_siZFs/view?usp=drive_link",
+          "fichas": [
+            "cx-imagenes-musculoesqueleticas"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 3 Imágenes complementarias: centellografía, TC y RM. Lectura de una radiografía · Ramos Vértiz, Traumatología y Ortopedia, 2.ª ed. (2012)",
-          "url": "https://drive.google.com/file/d/1NMouTVmC95bE4U53d2pca4zYpQM9Vf4Z/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1NMouTVmC95bE4U53d2pca4zYpQM9Vf4Z/view?usp=drive_link",
+          "fichas": [
+            "cx-imagenes-musculoesqueleticas"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 4 Enyesados · Ramos Vértiz, Traumatología y Ortopedia, 2.ª ed. (2012)",
-          "url": "https://drive.google.com/file/d/1sAGJamh_hfBE-R8Zy9ADa8FL01lvvK6k/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1sAGJamh_hfBE-R8Zy9ADa8FL01lvvK6k/view?usp=drive_link",
+          "fichas": [
+            "cx-inmovilizaciones-yeso"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 4 Tracción continua y mesas ortopédicas · Ramos Vértiz, Traumatología y Ortopedia, 2.ª ed. (2012)",
-          "url": "https://drive.google.com/file/d/1tDN4ecPnLrc-XAxF6Z4vmmgYYHu2GO3l/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1tDN4ecPnLrc-XAxF6Z4vmmgYYHu2GO3l/view?usp=drive_link",
+          "fichas": [
+            "cx-inmovilizaciones-yeso"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 4 Procedimientos quirúrgicos: osteosíntesis, artroplastia, microcirugía y rehabilitación · Ramos Vértiz, Traumatología y Ortopedia, 2.ª ed. (2012)",
-          "url": "https://drive.google.com/file/d/1fTV3hjscEcDwVX3MZjWR7GDZrgVv3Utu/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1fTV3hjscEcDwVX3MZjWR7GDZrgVv3Utu/view?usp=drive_link",
+          "fichas": [
+            "cx-fracturas-tratamiento-osteosintesis"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 6 Las lesiones traumáticas fundamentales: contusión, esguince, luxación y fractura · Ramos Vértiz, Traumatología y Ortopedia, 2.ª ed. (2012)",
-          "url": "https://drive.google.com/file/d/14J30r-Ybmg4M1hlsKyO6J8gNc07WriAq/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/14J30r-Ybmg4M1hlsKyO6J8gNc07WriAq/view?usp=drive_link",
+          "fichas": [
+            "cx-nomenclatura-lesiones-tejidos"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 6 Tratamiento de las fracturas: reducción, inmovilización, osteosíntesis y consolidación · Ramos Vértiz, Traumatología y Ortopedia, 2.ª ed. (2012)",
-          "url": "https://drive.google.com/file/d/1w_eJKU_ynR82-_kKwvRIvAAGW-WANgTM/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1w_eJKU_ynR82-_kKwvRIvAAGW-WANgTM/view?usp=drive_link",
+          "fichas": [
+            "cx-fracturas-generalidades",
+            "cx-fracturas-tratamiento-osteosintesis"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 6 Heridas y fracturas expuestas · Ramos Vértiz, Traumatología y Ortopedia, 2.ª ed. (2012)",
-          "url": "https://drive.google.com/file/d/1YgIZtUYI5Tqe3hM9Qc2dy64lSSb-4BY_/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1YgIZtUYI5Tqe3hM9Qc2dy64lSSb-4BY_/view?usp=drive_link",
+          "fichas": [
+            "cx-fracturas-expuestas"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 6 Lesiones traumáticas de los nervios periféricos de los miembros · Ramos Vértiz, Traumatología y Ortopedia, 2.ª ed. (2012)",
-          "url": "https://drive.google.com/file/d/16g2X0EEOan4HOHi7l0vfbWoulC9ZzZYg/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/16g2X0EEOan4HOHi7l0vfbWoulC9ZzZYg/view?usp=drive_link",
+          "fichas": [
+            "cx-nomenclatura-lesiones-tejidos",
+            "cx-herida-mano-tendones-nervios-vasos"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 6 Complicaciones alejadas: consolidación viciosa, seudoartrosis y secuelas · Ramos Vértiz, Traumatología y Ortopedia, 2.ª ed. (2012)",
-          "url": "https://drive.google.com/file/d/1QI8UmJiCPizmHUcEQo98nlHUwbdcFPUr/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1QI8UmJiCPizmHUcEQo98nlHUwbdcFPUr/view?usp=drive_link",
+          "fichas": [
+            "cx-fracturas-generalidades",
+            "cx-fracturas-tratamiento-osteosintesis"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 6 Amputaciones y prótesis, atrofia de Südeck y síndromes dolorosos · Ramos Vértiz, Traumatología y Ortopedia, 2.ª ed. (2012)",
-          "url": "https://drive.google.com/file/d/1bf6R9wX86YVOTsuNg2VLiLCYB1H9TiBF/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1bf6R9wX86YVOTsuNg2VLiLCYB1H9TiBF/view?usp=drive_link",
+          "fichas": [
+            "cx-amputaciones-munon"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 7 Traumatología del hombro y la cintura escapular · Ramos Vértiz, Traumatología y Ortopedia, 2.ª ed. (2012)",
-          "url": "https://drive.google.com/file/d/199MCfMU-09Kkq9rbTijp1D1SEgvutVk2/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/199MCfMU-09Kkq9rbTijp1D1SEgvutVk2/view?usp=drive_link",
+          "fichas": [
+            "cx-luxacion-glenohumeral",
+            "cx-fractura-clavicula"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 7 Traumatología del brazo · Ramos Vértiz, Traumatología y Ortopedia, 2.ª ed. (2012)",
-          "url": "https://drive.google.com/file/d/1H6SeCnhgRh4QwvAdvRu5p2cppJZzYfEj/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1H6SeCnhgRh4QwvAdvRu5p2cppJZzYfEj/view?usp=drive_link",
+          "fichas": [
+            "cx-fracturas-humero-codo"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 7 Traumatología del codo · Ramos Vértiz, Traumatología y Ortopedia, 2.ª ed. (2012)",
-          "url": "https://drive.google.com/file/d/149D2jE3upjoxiMdSrcc6rnyqrnmrBnrA/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/149D2jE3upjoxiMdSrcc6rnyqrnmrBnrA/view?usp=drive_link",
+          "fichas": [
+            "cx-fracturas-humero-codo"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 7 Traumatología del antebrazo · Ramos Vértiz, Traumatología y Ortopedia, 2.ª ed. (2012)",
-          "url": "https://drive.google.com/file/d/1X5KWMB5vI9GNH2sB8f784wQNfNHGKYNe/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1X5KWMB5vI9GNH2sB8f784wQNfNHGKYNe/view?usp=drive_link",
+          "fichas": [
+            "cx-fractura-radio-distal"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 7 Traumatología de la muñeca · Ramos Vértiz, Traumatología y Ortopedia, 2.ª ed. (2012)",
-          "url": "https://drive.google.com/file/d/1d4_-737BvVtn6keUoUn7jFXwK2jL9eN8/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1d4_-737BvVtn6keUoUn7jFXwK2jL9eN8/view?usp=drive_link",
+          "fichas": [
+            "cx-fractura-radio-distal",
+            "cx-fractura-escafoides"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 7 Traumatología de la mano · Ramos Vértiz, Traumatología y Ortopedia, 2.ª ed. (2012)",
-          "url": "https://drive.google.com/file/d/1t8w7IkGPAq0EmkcDGjrKV9BECTfihB0-/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1t8w7IkGPAq0EmkcDGjrKV9BECTfihB0-/view?usp=drive_link",
+          "fichas": [
+            "cx-herida-mano-tendones-nervios-vasos"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 9 Tunelopatías y síndromes compresivos: entrampamientos y síndrome compartimental · Ramos Vértiz, Traumatología y Ortopedia, 2.ª ed. (2012)",
-          "url": "https://drive.google.com/file/d/1abDqTRj_L7lVMojF61vWyh-AUmbAO0k7/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1abDqTRj_L7lVMojF61vWyh-AUmbAO0k7/view?usp=drive_link",
+          "fichas": [
+            "cx-sindrome-compartimental"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 10 Ortopedia del hombro: plexo braquial y periartritis (lesiones tendinobursales) · Ramos Vértiz, Traumatología y Ortopedia, 2.ª ed. (2012)",
-          "url": "https://drive.google.com/file/d/1kjI1PfCgnVh8c82CNw5PfvwMmpEFxok5/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1kjI1PfCgnVh8c82CNw5PfvwMmpEFxok5/view?usp=drive_link",
+          "fichas": [
+            "cx-luxacion-glenohumeral"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 10 Ortopedia del codo, antebrazo, muñeca y mano · Ramos Vértiz, Traumatología y Ortopedia, 2.ª ed. (2012)",
-          "url": "https://drive.google.com/file/d/1NJEA_xBcZxzlhC_pcAAfaegotmp4ZYlj/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1NJEA_xBcZxzlhC_pcAAfaegotmp4ZYlj/view?usp=drive_link",
+          "fichas": [
+            "cx-fracturas-humero-codo",
+            "cx-fractura-radio-distal"
+          ]
         },
         {
           "type": "pdf",
@@ -613,97 +872,158 @@
         {
           "type": "pdf",
           "title": "📖 Cap. 1 Definiciones, generalidades y conceptos básicos en ortopedia y traumatología · Silberman y Varaona, Ortopedia y Traumatología, 3.ª ed.",
-          "url": "https://drive.google.com/file/d/1JLm3W9X85koh16nXH2yJsuM4a2pjOrz1/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1JLm3W9X85koh16nXH2yJsuM4a2pjOrz1/view?usp=drive_link",
+          "fichas": [
+            "cx-nomenclatura-lesiones-tejidos"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 2 Biología del tejido óseo y crecimiento óseo · Silberman y Varaona, Ortopedia y Traumatología, 3.ª ed.",
-          "url": "https://drive.google.com/file/d/1xw2Box8lS8bBT0IS35clhLFGKp_a-8fW/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1xw2Box8lS8bBT0IS35clhLFGKp_a-8fW/view?usp=drive_link",
+          "fichas": [
+            "cx-nomenclatura-lesiones-tejidos"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 3 Diagnóstico por imágenes · Silberman y Varaona, Ortopedia y Traumatología, 3.ª ed.",
-          "url": "https://drive.google.com/file/d/1TzuMh-pOCuccJOmlqT0QKQz7ri7_Sqvp/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1TzuMh-pOCuccJOmlqT0QKQz7ri7_Sqvp/view?usp=drive_link",
+          "fichas": [
+            "cx-imagenes-musculoesqueleticas"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 11 Semiología del miembro superior · Silberman y Varaona, Ortopedia y Traumatología, 3.ª ed.",
-          "url": "https://drive.google.com/file/d/17HXZS-OF4lBritZnGhVhIlgwgbcKdAYV/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/17HXZS-OF4lBritZnGhVhIlgwgbcKdAYV/view?usp=drive_link",
+          "fichas": [
+            "cx-imagenes-musculoesqueleticas"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 14 Síndrome del túnel carpiano, compresión cubital y enfermedad de Dupuytren · Silberman y Varaona, Ortopedia y Traumatología, 3.ª ed.",
-          "url": "https://drive.google.com/file/d/15OqXgqdcziA2KiQ9FFEws_F2TzmtMvU2/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/15OqXgqdcziA2KiQ9FFEws_F2TzmtMvU2/view?usp=drive_link",
+          "fichas": [
+            "cx-herida-mano-tendones-nervios-vasos"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 15 Lesiones tendinosas de la mano · Silberman y Varaona, Ortopedia y Traumatología, 3.ª ed.",
-          "url": "https://drive.google.com/file/d/1RDdV-gD-HslgIESlv0IqbvWsbip1JOuf/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1RDdV-gD-HslgIESlv0IqbvWsbip1JOuf/view?usp=drive_link",
+          "fichas": [
+            "cx-herida-mano-tendones-nervios-vasos"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 16 Lesiones nerviosas traumáticas · Silberman y Varaona, Ortopedia y Traumatología, 3.ª ed.",
-          "url": "https://drive.google.com/file/d/1I2zlolA_0QJ1OArIoJRi1qSgNmKpGNeT/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1I2zlolA_0QJ1OArIoJRi1qSgNmKpGNeT/view?usp=drive_link",
+          "fichas": [
+            "cx-nomenclatura-lesiones-tejidos",
+            "cx-herida-mano-tendones-nervios-vasos"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 44 Generalidades de traumatología · Silberman y Varaona, Ortopedia y Traumatología, 3.ª ed.",
-          "url": "https://drive.google.com/file/d/1VXWu0Mzc6BO6pp_oowvIMemGNOFSP2m0/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1VXWu0Mzc6BO6pp_oowvIMemGNOFSP2m0/view?usp=drive_link",
+          "fichas": [
+            "cx-fracturas-generalidades",
+            "cx-fracturas-tratamiento-osteosintesis"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 45 Fracturas expuestas y lesiones graves de los miembros. Infecciones anaerobias y gangrena gaseosa · Silberman y Varaona, Ortopedia y Traumatología, 3.ª ed.",
-          "url": "https://drive.google.com/file/d/1btImq-aPXRCidbefdenCcwucKAcmetIF/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1btImq-aPXRCidbefdenCcwucKAcmetIF/view?usp=drive_link",
+          "fichas": [
+            "cx-fracturas-expuestas"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 52 Fracturas y luxaciones del hombro · Silberman y Varaona, Ortopedia y Traumatología, 3.ª ed.",
-          "url": "https://drive.google.com/file/d/1Ay0nN_yEc2wI_qzM5GfUinBtcJBec7q3/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1Ay0nN_yEc2wI_qzM5GfUinBtcJBec7q3/view?usp=drive_link",
+          "fichas": [
+            "cx-luxacion-glenohumeral",
+            "cx-fractura-clavicula"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 53 Fracturas de la diáfisis humeral · Silberman y Varaona, Ortopedia y Traumatología, 3.ª ed.",
-          "url": "https://drive.google.com/file/d/1Eooks-q5IsFGCJTQli3yNS8m7HX7D2hD/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1Eooks-q5IsFGCJTQli3yNS8m7HX7D2hD/view?usp=drive_link",
+          "fichas": [
+            "cx-fracturas-humero-codo"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 54 Lesiones traumáticas del codo · Silberman y Varaona, Ortopedia y Traumatología, 3.ª ed.",
-          "url": "https://drive.google.com/file/d/1PHtCy4NhmeD-WGSRWEdBjb6PTovZhVFf/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1PHtCy4NhmeD-WGSRWEdBjb6PTovZhVFf/view?usp=drive_link",
+          "fichas": [
+            "cx-fracturas-humero-codo"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 55 Lesiones traumáticas del antebrazo · Silberman y Varaona, Ortopedia y Traumatología, 3.ª ed.",
-          "url": "https://drive.google.com/file/d/1rBZqMagsUxcHyaWnGIkaappQTzg5jy5e/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1rBZqMagsUxcHyaWnGIkaappQTzg5jy5e/view?usp=drive_link",
+          "fichas": [
+            "cx-fractura-radio-distal"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 56 Lesiones traumáticas de la muñeca · Silberman y Varaona, Ortopedia y Traumatología, 3.ª ed.",
-          "url": "https://drive.google.com/file/d/1PE_z64sgY0xfKNkKQUPB9PlN9wYLXU7V/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1PE_z64sgY0xfKNkKQUPB9PlN9wYLXU7V/view?usp=drive_link",
+          "fichas": [
+            "cx-fractura-radio-distal",
+            "cx-fractura-escafoides"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 57 Fracturas y luxaciones de la mano · Silberman y Varaona, Ortopedia y Traumatología, 3.ª ed.",
-          "url": "https://drive.google.com/file/d/1ZQ0bVIptdPy5--A65ZHq8I6xLkT1op7M/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1ZQ0bVIptdPy5--A65ZHq8I6xLkT1op7M/view?usp=drive_link",
+          "fichas": [
+            "cx-fractura-escafoides"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 66 Tipos de inmovilización · Silberman y Varaona, Ortopedia y Traumatología, 3.ª ed.",
-          "url": "https://drive.google.com/file/d/1pZDq7X2uKxlo1WLA5ijIXAIBb_DI88U2/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1pZDq7X2uKxlo1WLA5ijIXAIBb_DI88U2/view?usp=drive_link",
+          "fichas": [
+            "cx-inmovilizaciones-yeso"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 67 Fijación externa · Silberman y Varaona, Ortopedia y Traumatología, 3.ª ed.",
-          "url": "https://drive.google.com/file/d/1GEvQbRXsXo8CdMMZrOUct2Q__W5QG1C2/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1GEvQbRXsXo8CdMMZrOUct2Q__W5QG1C2/view?usp=drive_link",
+          "fichas": [
+            "cx-fracturas-tratamiento-osteosintesis"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 68 Biomateriales · Silberman y Varaona, Ortopedia y Traumatología, 3.ª ed.",
-          "url": "https://drive.google.com/file/d/1cbnlYKIUov5M2ytdHg5Gyo9PgQ_yvCWW/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1cbnlYKIUov5M2ytdHg5Gyo9PgQ_yvCWW/view?usp=drive_link",
+          "fichas": [
+            "cx-fracturas-tratamiento-osteosintesis"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 71 Osteosíntesis · Silberman y Varaona, Ortopedia y Traumatología, 3.ª ed.",
-          "url": "https://drive.google.com/file/d/1UCMTvxt25OctsFwnN8YZOtHL8pQRaZZb/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1UCMTvxt25OctsFwnN8YZOtHL8pQRaZZb/view?usp=drive_link",
+          "fichas": [
+            "cx-fracturas-tratamiento-osteosintesis"
+          ]
         },
         {
           "type": "pdf",
@@ -713,32 +1033,53 @@
         {
           "type": "pdf",
           "title": "📖 Cap. 446 Neuropatía periférica · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1TdpyczGxuk1OswlSPzhCANyvaEPEuoyf/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1TdpyczGxuk1OswlSPzhCANyvaEPEuoyf/view?usp=drive_link",
+          "fichas": [
+            "cx-nomenclatura-lesiones-tejidos",
+            "cx-herida-mano-tendones-nervios-vasos"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 17 Cervicalgia y dorsalgia · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1MPmwfdLWDf1dxi6bTUX2YzImKcfHyCWa/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1MPmwfdLWDf1dxi6bTUX2YzImKcfHyCWa/view?usp=drive_link",
+          "fichas": [
+            "cx-cervicobraquialgia-radiculopatia"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 25 Parestesias e hipoestesia · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1g7WEQ1oM7QYo717_p3Hg2ZMjLXnZEu7i/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1g7WEQ1oM7QYo717_p3Hg2ZMjLXnZEu7i/view?usp=drive_link",
+          "fichas": [
+            "cx-nomenclatura-lesiones-tejidos",
+            "cx-herida-mano-tendones-nervios-vasos"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 370 Estudio de los trastornos articulares y musculoesqueléticos · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1zZ1AMBYvRY1VzCejiqb88YYmvqTCimNK/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1zZ1AMBYvRY1VzCejiqb88YYmvqTCimNK/view?usp=drive_link",
+          "fichas": [
+            "cx-imagenes-musculoesqueleticas"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 13 Dolor fisiopatología y tratamiento · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/13Z-ejS1p9-RCnlBBgaXX599vWo82stM0/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/13Z-ejS1p9-RCnlBBgaXX599vWo82stM0/view?usp=drive_link",
+          "fichas": [
+            "cx-postoperatorio"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 188 Neuropatías · Farreras-Rozman, Medicina Interna 20.ª ed.",
-          "url": "https://drive.google.com/file/d/1l5K-DKpfCEfz4vw3r_J9hMesyun6OXYY/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1l5K-DKpfCEfz4vw3r_J9hMesyun6OXYY/view?usp=drive_link",
+          "fichas": [
+            "cx-nomenclatura-lesiones-tejidos",
+            "cx-herida-mano-tendones-nervios-vasos"
+          ]
         }
       ],
       "videos": [
@@ -868,17 +1209,27 @@
         {
           "type": "pdf",
           "title": "📖 Cap. 118 La ecografía en la exploración del aparato digestivo · Galindo, Enciclopedia de Cirugía Digestiva",
-          "url": "https://drive.google.com/file/d/1db3iRMMxdfGNMXreKKRuacs68PIzgzr5/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1db3iRMMxdfGNMXreKKRuacs68PIzgzr5/view?usp=drive_link",
+          "fichas": [
+            "cx-abdomen-agudo-enfoque"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 128 Síndromes obstructivos y seudoobstructivos del tubo digestivo · Galindo, Enciclopedia de Cirugía Digestiva",
-          "url": "https://drive.google.com/file/d/1uk5EA5uZ-Beh2Y53AGFCOJEmJuvJaV37/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1uk5EA5uZ-Beh2Y53AGFCOJEmJuvJaV37/view?usp=drive_link",
+          "fichas": [
+            "cx-obstruccion-intestinal"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 304 Patología quirúrgica del apéndice ceco · Galindo, Enciclopedia de Cirugía Digestiva",
-          "url": "https://drive.google.com/file/d/134WayQ0HGUmzi256gjAI4VChmKvXulQg/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/134WayQ0HGUmzi256gjAI4VChmKvXulQg/view?usp=drive_link",
+          "fichas": [
+            "cx-apendicitis-aguda",
+            "cx-dolor-fosa-iliaca-derecha"
+          ]
         },
         {
           "type": "pdf",
@@ -914,90 +1265,150 @@
           "type": "pdf",
           "title": "📖 Cap. 36 Peritoneo · Michans, Cirugía 5.ª ed.",
           "url": "https://drive.google.com/file/d/1PujFx4wo2nSzykklASOSM7tqapMlDJPN/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-peritonitis-aguda",
+            "cx-colecciones-abdominales"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 42 Intestino delgado · Michans, Cirugía 5.ª ed.",
           "url": "https://drive.google.com/file/d/1K6bLT2bXj0Ocfal0zjJpaHuuSNrnmfrf/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-obstruccion-intestinal"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 43 Apéndice cecal · Michans, Cirugía 5.ª ed.",
           "url": "https://drive.google.com/file/d/1D89wzxNT6KMlstYdKSeYj8npucDXXQNQ/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-apendicitis-aguda",
+            "cx-dolor-fosa-iliaca-derecha"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 47 Abdomen agudo médico · Michans, Cirugía 5.ª ed.",
           "url": "https://drive.google.com/file/d/13eRXFhZvu2udK7VGCSzCTGR7YEr2R_Sq/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-abdomen-agudo-enfoque"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 28 Intestino delgado · Schwartz, Principios de Cirugía 10.ª ed.",
-          "url": "https://drive.google.com/file/d/1LdVEM1VoobmRpn4ERO0ETafr0DmtpBQO/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1LdVEM1VoobmRpn4ERO0ETafr0DmtpBQO/view?usp=drive_link",
+          "fichas": [
+            "cx-obstruccion-intestinal"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 30 El apéndice · Schwartz, Principios de Cirugía 10.ª ed.",
-          "url": "https://drive.google.com/file/d/17TZ8oEB4eibyMD7Xq4b-Lb9MHKM3gfbo/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/17TZ8oEB4eibyMD7Xq4b-Lb9MHKM3gfbo/view?usp=drive_link",
+          "fichas": [
+            "cx-apendicitis-aguda",
+            "cx-dolor-fosa-iliaca-derecha"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 15 Dolor abdominal · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1Mj81GRcKrV61HA8nSmjnBS6rma5EtiEU/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1Mj81GRcKrV61HA8nSmjnBS6rma5EtiEU/view?usp=drive_link",
+          "fichas": [
+            "cx-abdomen-agudo-enfoque"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 330 Obstrucción intestinal aguda · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1Pfd5CHDpUNQtkY4hnMSPtjj7CgKBE3tA/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1Pfd5CHDpUNQtkY4hnMSPtjj7CgKBE3tA/view?usp=drive_link",
+          "fichas": [
+            "cx-obstruccion-intestinal"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 331 Apendicitis aguda y peritonitis · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/11ggmwjlN5CLN8-m0dNeU0fEddyg7kpAb/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/11ggmwjlN5CLN8-m0dNeU0fEddyg7kpAb/view?usp=drive_link",
+          "fichas": [
+            "cx-apendicitis-aguda",
+            "cx-dolor-fosa-iliaca-derecha",
+            "cx-peritonitis-aguda",
+            "cx-colecciones-abdominales"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 348 Pancreatitis aguda y crónica · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1Ru1oJeNQG_teAaxh4HAcm0yvkEthYPQt/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1Ru1oJeNQG_teAaxh4HAcm0yvkEthYPQt/view?usp=drive_link",
+          "fichas": [
+            "cx-pancreatitis-aguda"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 132 Infecciones y abscesos intraabdominales · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1M7Lf7s92kJALulwkzYyBizaNgDoXOlb1/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1M7Lf7s92kJALulwkzYyBizaNgDoXOlb1/view?usp=drive_link",
+          "fichas": [
+            "cx-peritonitis-aguda",
+            "cx-colecciones-abdominales"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 324 Enfermedad ulcerosa péptica y trastornos relacionados · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1GEmmTVl6oA6k9MP8KtZhZVoh-WE5N_Mu/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1GEmmTVl6oA6k9MP8KtZhZVoh-WE5N_Mu/view?usp=drive_link",
+          "fichas": [
+            "cx-ulcera-peptica-complicada"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 329 Insuficiencia vascular mesentérica · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1T5ZmJ2vPkkSyNxNato4Mpj6JdpUHpq90/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1T5ZmJ2vPkkSyNxNato4Mpj6JdpUHpq90/view?usp=drive_link",
+          "fichas": [
+            "cx-isquemia-colonica",
+            "cx-abdomen-agudo-enfoque"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 20 Abdomen agudo · Farreras-Rozman, Medicina Interna 20.ª ed.",
-          "url": "https://drive.google.com/file/d/1apBtaSTuCKpj8pRWxUKDPwwuETwjSxzq/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1apBtaSTuCKpj8pRWxUKDPwwuETwjSxzq/view?usp=drive_link",
+          "fichas": [
+            "cx-abdomen-agudo-enfoque"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 28 Enfermedades del páncreas · Farreras-Rozman, Medicina Interna 20.ª ed.",
-          "url": "https://drive.google.com/file/d/1gTBhNXpRXInIv3HagBDibRJN29KwbVNr/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1gTBhNXpRXInIv3HagBDibRJN29KwbVNr/view?usp=drive_link",
+          "fichas": [
+            "cx-pancreatitis-aguda"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 18 Enfermedades del estómago y del duodeno · Farreras-Rozman, Medicina Interna 20.ª ed.",
-          "url": "https://drive.google.com/file/d/1RQdkPzuzra8aqGPcOTe-oHCFVtmqa5Hn/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1RQdkPzuzra8aqGPcOTe-oHCFVtmqa5Hn/view?usp=drive_link",
+          "fichas": [
+            "cx-ulcera-peptica-complicada"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 30 Enfermedades del peritoneo, del mesenterio y del epiplón · Farreras-Rozman, Medicina Interna 20.ª ed.",
-          "url": "https://drive.google.com/file/d/1msOoEr4K_xvjlbs8ZVtxCYbt1W84lGL3/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1msOoEr4K_xvjlbs8ZVtxCYbt1W84lGL3/view?usp=drive_link",
+          "fichas": [
+            "cx-peritonitis-aguda",
+            "cx-colecciones-abdominales"
+          ]
         }
       ],
       "videos": [
@@ -1188,91 +1599,144 @@
           "type": "pdf",
           "title": "📖 Cap. 126 Hemorragia digestiva · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1JTBcpaJmkjNYF58s7t9DfqxxIfKEutVk/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-hemorragia-digestiva-alta"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 150 Anatomía quirúrgica del esófago · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1xlG_xNK-AzFvuK67MSsoUGX4zNiBI33t/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-disfagia"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 152 Estudios funcionales del esófago · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1yf038RH_CEiYNVoX8qfyt1aiFBDn8f4J/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-disfagia"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 157 Trastornos motores primarios del esófago. Acalasia esofágica · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1G5cluCsr6nl7IBAduYL7Q3RLrwetWqaX/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-disfagia",
+            "cx-acalasia"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 163 Divertículo de Zenker · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1nskEonIPIXKD-Pxqhf8Yb108Rir-rJ9K/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-diverticulo-zenker"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 170 Reflujo gastroesofágico patológico: de la anatomía a la clínica · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1_ctsuiRYUeww53gGHyUvVYG7vV05Kaka/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-erge-barrett"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 172 Enfermedad por reflujo gastroesofágico y hernia hiatal: indicación y técnica quirúrgica · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1rIaUy7yd9tq3rJcRNAijF7db9eS9UWuM/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-erge-barrett",
+            "cx-hernia-hiatal"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 175 Esófago de Barrett · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/11F_Kg6PzUXqZweMgsdCvxcI8XtYQIn4o/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-disfagia",
+            "cx-erge-barrett"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 177 Lesiones esofágicas por ingesta de sustancias corrosivas · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1ogNd_CG0RGpC_C_YzOadrArzDqVl5gbV/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-disfagia"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 180 Tumores benignos del esófago · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1YqRTRVGf8dgTYuwLa11Nnb1AIkAgcNYs/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-disfagia"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 184 Cáncer de esófago · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1wb2LizGzwkODWPMvhiCnoaKjit_ncxYl/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-disfagia",
+            "cx-cancer-esofago"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 186 Tratamiento quirúrgico del cáncer de esófago · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1AHAGRyJFY8MN-NDekWXzfXclbkXr84m6/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-disfagia",
+            "cx-cancer-esofago"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 187 Carcinoma de la unión esofagogástrica · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1fsu2DtBIUTAQt9Oay0HBkJ71UjkCwyv3/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-disfagia",
+            "cx-cancer-union-esofagogastrica"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 200 Anatomía quirúrgica del estómago y duodeno · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1TFepuugukZINx8wH0J3ZnIRZn9QkpUuj/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-ulcera-peptica-hp",
+            "cx-ulcera-peptica-complicada"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 206 Úlcera gastroduodenal: etiopatogenia, clínica, diagnóstico y tratamiento médico · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1UsxlZgtYL2Cvnoe60j9qef_RxZ-Q7OV7/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-ulcera-peptica-hp",
+            "cx-ulcera-peptica-complicada"
+          ]
         },
         {
           "type": "pdf",
@@ -1290,74 +1754,128 @@
           "type": "pdf",
           "title": "📖 Cap. 217 Complicaciones de las gastrectomías · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1ToGIiSG-Dny6OQKo-JKvhbyfRRJQH8B4/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-sindromes-posgastrectomia",
+            "cx-estomago-operado-complicaciones"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 220 Tumores benignos del estómago · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1KMRuO3DoR0m-3x2xaC69kH9kAkbqyJBg/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-tumores-gastricos-benignos-gist",
+            "cx-polipos-gastricos"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 223 Carcinoma gástrico · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1jMF1pFfTWlmuNh2fq4R0z4arv4Fisech/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-cancer-gastrico"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 33 Diafragma · Michans, Cirugía 5.ª ed.",
-          "url": "https://drive.google.com/file/d/1O9cw1Tv5GxGCjeEIHXZja2AcHHFkkbeY/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1O9cw1Tv5GxGCjeEIHXZja2AcHHFkkbeY/view?usp=drive_link",
+          "fichas": [
+            "cx-hernia-hiatal"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 34 Esófago · Michans, Cirugía 5.ª ed.",
-          "url": "https://drive.google.com/file/d/1pDfp0kfajqyYf7WWYvAnM2Mpx2CbxfW2/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1pDfp0kfajqyYf7WWYvAnM2Mpx2CbxfW2/view?usp=drive_link",
+          "fichas": [
+            "cx-disfagia"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 41 Estómago y duodeno · Michans, Cirugía 5.ª ed.",
-          "url": "https://drive.google.com/file/d/1Xj7hQUVDSIVNbvmWbeycKTH9QcgShorx/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1Xj7hQUVDSIVNbvmWbeycKTH9QcgShorx/view?usp=drive_link",
+          "fichas": [
+            "cx-ulcera-peptica-hp",
+            "cx-ulcera-peptica-complicada",
+            "cx-cancer-gastrico"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 25 Esófago y hernia diafragmática · Schwartz, Principios de Cirugía 10.ª ed.",
-          "url": "https://drive.google.com/file/d/1ePAt0PfiZOoXdHjM4RU1BWvbibIzfP_f/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1ePAt0PfiZOoXdHjM4RU1BWvbibIzfP_f/view?usp=drive_link",
+          "fichas": [
+            "cx-disfagia",
+            "cx-hernia-hiatal"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 26 Estómago · Schwartz, Principios de Cirugía 10.ª ed.",
-          "url": "https://drive.google.com/file/d/1B1bv48ahsZ1i93mzEFeUb6O2jimvzEs_/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1B1bv48ahsZ1i93mzEFeUb6O2jimvzEs_/view?usp=drive_link",
+          "fichas": [
+            "cx-ulcera-peptica-hp",
+            "cx-ulcera-peptica-complicada",
+            "cx-cancer-gastrico"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 44 Disfagia · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1xaQCzaEgq3Mbxeyv3o0W8ptjjmNQ3dc9/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1xaQCzaEgq3Mbxeyv3o0W8ptjjmNQ3dc9/view?usp=drive_link",
+          "fichas": [
+            "cx-disfagia"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 80 Cánceres del tubo digestivo alto · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1qgy1pgpXjqdfvPiIn4c_jibxzfkNskG-/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1qgy1pgpXjqdfvPiIn4c_jibxzfkNskG-/view?usp=drive_link",
+          "fichas": [
+            "cx-cancer-esofago",
+            "cx-cancer-union-esofagogastrica",
+            "cx-cancer-gastrico"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 323 Enfermedades del esófago · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1pLXklhHs3gwXWJ-eKyb8dnPN2DCkhTB4/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1pLXklhHs3gwXWJ-eKyb8dnPN2DCkhTB4/view?usp=drive_link",
+          "fichas": [
+            "cx-disfagia",
+            "cx-erge-barrett"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 322 Endoscopia gastrointestinal · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1hRIYfsd5mSGlQyKRrKqfbyEkKud7Uanx/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1hRIYfsd5mSGlQyKRrKqfbyEkKud7Uanx/view?usp=drive_link",
+          "fichas": [
+            "cx-disfagia"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 45 Náusea, vómito y dispepsia · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1Rxj8E36KIIEVxuj-x3Xzt_619o3MidCQ/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1Rxj8E36KIIEVxuj-x3Xzt_619o3MidCQ/view?usp=drive_link",
+          "fichas": [
+            "cx-ulcera-peptica-hp",
+            "cx-ulcera-peptica-complicada"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 17 Enfermedades del esófago · Farreras-Rozman, Medicina Interna 20.ª ed.",
-          "url": "https://drive.google.com/file/d/1yF5r0U73YpyE-Pgjkyk-JXfYpF5ULlMe/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1yF5r0U73YpyE-Pgjkyk-JXfYpF5ULlMe/view?usp=drive_link",
+          "fichas": [
+            "cx-disfagia",
+            "cx-erge-barrett"
+          ]
         }
       ],
       "videos": [
@@ -1462,7 +1980,10 @@
           "type": "pdf",
           "title": "📖 Cap. 66 Incontinencia fecal · Giménez, Cirugía 2.ª ed.",
           "url": "https://drive.google.com/file/d/1q0O3eu4FtahkYhQc2X4INpGx1mhdy3xW/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-prolapso-rectal"
+          ]
         },
         {
           "type": "pdf",
@@ -1545,133 +2066,201 @@
           "type": "pdf",
           "title": "📖 Cap. 126 Hemorragia digestiva · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1JTBcpaJmkjNYF58s7t9DfqxxIfKEutVk/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-hemorragia-digestiva-baja"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 300 Anatomía quirúrgica del colon · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/121fgSBy4UisEDWc_YJiCK75KDG8qnmCX/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-cancer-colorrectal"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 309 Colostomía · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1veYPJ9edsCguskAAhvoOiGjJCM9TQcsB/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-ostomias"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 311 Complicaciones de las colostomías · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/13b42vTxgFUDTJk63B1Py-zHd0DSZH3EG/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-ostomias"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 315 Enfermedad diverticular del colon · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1ymuzNl_sDgOca40fLEp20oajl5dnqru4/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-diverticulitis"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 322 Síndrome de Lynch y cáncer familiar · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1loWVDm1mQBRmaqUCNUz-m6No2IQf8rAR/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-polipos-poliposis"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 325 Oligopoliposis intestinales · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1eNuby9ReZsCxe1yVpIWwW10T29lR_uk3/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-polipos-poliposis"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 326 Pesquisa y seguimiento del cáncer colorrectal · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1pTh6Hrd4mCA-jzRlEtYyjfAeYq_IEs9V/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-polipos-poliposis",
+            "cx-cancer-colorrectal"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 330 Carcinoma colorrectal · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/13jBrTLbbDweF7aM692q2zy0XbSGunaFr/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-cancer-colorrectal"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 342 Isquemia colónica · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1tc4qYgVKSYGVq5NhK1Qn4LGcLGZ8tPOQ/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-isquemia-colonica"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 343 Ectasias vasculares del colon · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1EcwKN12vC5LPBrz7L5bBXJAMtZCW6zhB/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-hemorragia-digestiva-baja"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 345 Megacolon · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1bBvk2czMbREqfhjv7mFwTwVd3t_fo0rp/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-megacolon-fecaloma",
+            "cx-volvulo-sigmoides"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 348 Colitis ulcerosa: aspectos generales y clínicos · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1kxQz8lrl1nzR16wEZSTO9my2cuCSBlxH/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-colitis-ulcerosa-crohn"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 355 Enfermedad de Crohn del colon · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1_0oSl1yELURvOoPFfWUEI6Hg6l8__owc/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-colitis-ulcerosa-crohn"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 357 Traumatismos de colon · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1liCPk5N-UvxbPG3e_IWgyPVp0BKSOxEa/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-trauma-colon-recto"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 369 Carcinoma de recto: estudio, estadificación y planificación del tratamiento · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/14PS6sk6vCh0eqEmD3IIWrvLypqBY8eod/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-cancer-recto"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 377 Fisura anal · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1tf4NcFzG3rhGN4Ogmg3FjNzHgmxELX_U/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-fisura-anal"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 379 Abscesos y fístulas perianales · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1DeGaaN38LoRUlbJbDYFh2kO1n0g9XUwJ/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-absceso-fistula-anal"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 381 Quiste dermoideo sacrocoxígeo · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1mhPLnCIo91lyE-E3QvXttLpGdpjdCuKu/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-quiste-sacrococcigeo"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 383 Prolapso rectal · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/17zYb6Manf6FYWLvEOTRzh5fYVQ5TJFGr/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-prolapso-rectal"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 395 Traumatismos anorrectales · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1xiVpHuXPPP803EcHzFhhFLQTxdQsrRoF/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-trauma-colon-recto"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Enfermedad hemorroidal: fisiopatología, clínica y tratamiento · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1W1LME9fN3JSRCxtSN6jjBx-uJSBVvc9J/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-hemorroides"
+          ]
         },
         {
           "type": "pdf",
@@ -1706,17 +2295,33 @@
         {
           "type": "pdf",
           "title": "📖 Cap. 44 Colon y recto · Michans, Cirugía 5.ª ed.",
-          "url": "https://drive.google.com/file/d/1C8rDvk4BkDspIvrcQvZ2QuPjYO4grjbq/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1C8rDvk4BkDspIvrcQvZ2QuPjYO4grjbq/view?usp=drive_link",
+          "fichas": [
+            "cx-cancer-recto"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 45 Ano · Michans, Cirugía 5.ª ed.",
-          "url": "https://drive.google.com/file/d/1XvzqzKGMyEn4Rp4rrWLbSI14Uvy3tB3d/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1XvzqzKGMyEn4Rp4rrWLbSI14Uvy3tB3d/view?usp=drive_link",
+          "fichas": [
+            "cx-fisura-anal",
+            "cx-absceso-fistula-anal",
+            "cx-hemorroides",
+            "cx-cancer-ano",
+            "cx-criptitis-papilitis-cuerpos-extranos"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 29 Colon, recto y ano · Schwartz, Principios de Cirugía 10.ª ed.",
-          "url": "https://drive.google.com/file/d/18f0WCs8P2VXt3onJc3PqmnvOWV8Pwuol/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/18f0WCs8P2VXt3onJc3PqmnvOWV8Pwuol/view?usp=drive_link",
+          "fichas": [
+            "cx-cancer-colorrectal",
+            "cx-cancer-recto",
+            "cx-fisura-anal",
+            "cx-hemorroides"
+          ]
         },
         {
           "type": "pdf",
@@ -1726,52 +2331,88 @@
         {
           "type": "pdf",
           "title": "📖 Cap. 81 Cánceres de tubo digestivo bajo · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1-t_O2fjdouh56m46hLUFg3D8HMFFxorZ/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1-t_O2fjdouh56m46hLUFg3D8HMFFxorZ/view?usp=drive_link",
+          "fichas": [
+            "cx-cancer-colorrectal"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 326 Enfermedad intestinal inflamatoria · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1P0Q5XL7HpiqbMH1-e5VcDmclFAgfEcKj/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1P0Q5XL7HpiqbMH1-e5VcDmclFAgfEcKj/view?usp=drive_link",
+          "fichas": [
+            "cx-colitis-ulcerosa-crohn"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 328 Enfermedad diverticular y trastornos anorrectales comunes · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1Y3-xgqysQjicXnwHoAfhUO0JoXVYSSzt/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1Y3-xgqysQjicXnwHoAfhUO0JoXVYSSzt/view?usp=drive_link",
+          "fichas": [
+            "cx-diverticulitis",
+            "cx-fisura-anal",
+            "cx-absceso-fistula-anal",
+            "cx-hemorroides"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 48 Hemorragia de tubo digestivo · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1Du56ePjF5WvliYpkWzRScxdvEjAZcgTd/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1Du56ePjF5WvliYpkWzRScxdvEjAZcgTd/view?usp=drive_link",
+          "fichas": [
+            "cx-hemorragia-digestiva-baja"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 70 Prevención y detección oportuna del cáncer · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/101IZFIyb3fegqIkzIgwbYSRX4tSmId9_/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/101IZFIyb3fegqIkzIgwbYSRX4tSmId9_/view?usp=drive_link",
+          "fichas": [
+            "cx-polipos-poliposis",
+            "cx-cancer-colorrectal"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 322 Endoscopia gastrointestinal · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1hRIYfsd5mSGlQyKRrKqfbyEkKud7Uanx/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1hRIYfsd5mSGlQyKRrKqfbyEkKud7Uanx/view?usp=drive_link",
+          "fichas": [
+            "cx-polipos-poliposis"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 24 Enfermedad inflamatoria del intestino · Farreras-Rozman, Medicina Interna 20.ª ed.",
-          "url": "https://drive.google.com/file/d/1IC1J8FrdD_L6fEFbmAuEqS1oJkSkyvr7/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1IC1J8FrdD_L6fEFbmAuEqS1oJkSkyvr7/view?usp=drive_link",
+          "fichas": [
+            "cx-colitis-ulcerosa-crohn"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 25 Tumores del intestino · Farreras-Rozman, Medicina Interna 20.ª ed.",
-          "url": "https://drive.google.com/file/d/1wgESuf0st0FpDEtxFMjZJa1NdwEHwNex/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1wgESuf0st0FpDEtxFMjZJa1NdwEHwNex/view?usp=drive_link",
+          "fichas": [
+            "cx-polipos-poliposis",
+            "cx-cancer-colorrectal"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 26 Otras enfermedades intestinales · Farreras-Rozman, Medicina Interna 20.ª ed.",
-          "url": "https://drive.google.com/file/d/13xNO1lIw4H8F_yFWg0RH_CZy9QL7sNpL/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/13xNO1lIw4H8F_yFWg0RH_CZy9QL7sNpL/view?usp=drive_link",
+          "fichas": [
+            "cx-megacolon-fecaloma",
+            "cx-volvulo-sigmoides"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 29 Hemorragia gastrointestinal · Farreras-Rozman, Medicina Interna 20.ª ed.",
-          "url": "https://drive.google.com/file/d/1-djmpULM-qJGlkPAZUIzSzjYGcxrogAn/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1-djmpULM-qJGlkPAZUIzSzjYGcxrogAn/view?usp=drive_link",
+          "fichas": [
+            "cx-hemorragia-digestiva-baja"
+          ]
         }
       ],
       "videos": [
@@ -1880,7 +2521,10 @@
           "type": "pdf",
           "title": "📖 Cap. 47 Anatomía hepática · Giménez, Cirugía 2.ª ed.",
           "url": "https://drive.google.com/file/d/1-wqpF6x5sUo1OyQcpEdr2x11b9YfDsNs/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-tumores-hepaticos"
+          ]
         },
         {
           "type": "pdf",
@@ -2020,7 +2664,10 @@
           "type": "pdf",
           "title": "📖 Cap. 62 Conceptos de tumores neuroendocrinos · Giménez, Cirugía 2.ª ed.",
           "url": "https://drive.google.com/file/d/1Zgxbumd2KOQjGs3ntTpab30iEnBlEUvu/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-tumores-quisticos-pancreas"
+          ]
         },
         {
           "type": "pdf",
@@ -2044,157 +2691,246 @@
           "type": "pdf",
           "title": "📖 Cap. 400 Anatomía quirúrgica del hígado · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1TnB_ZKy-M8At-Tj2jXxpFiXZeyKAYyPa/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-tumores-hepaticos"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 404 Abscesos hepáticos · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/19v7EKbCFvfo01JrYOU-PGJqKTPdEr_z6/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-absceso-hepatico"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 407 Tumores benignos sólidos del hígado · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1UiHRWW9hZEzUAJc0dvvGNhEs91vsk-pC/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-tumores-hepaticos-benignos"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 409 Quistes hepáticos no parasitarios · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1rQ3spCA2du95vaz6_PhX1jEWs9nWKgba/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-tumores-hepaticos-benignos"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 412 Tumores malignos primitivos del hígado. Carcinoma hepatocelular · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1trS1zSXvLnSF8lg9pfxVViPp0t7Gaif0/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-hepatocarcinoma",
+            "cx-tumores-hepaticos"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 414 Metástasis hepáticas colorrectales · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1JyGH1KFPd6CJkgZRoZl2SbNsaK-By5Fh/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-hepatocarcinoma",
+            "cx-tumores-hepaticos"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 416 Tratamiento quirúrgico de las metástasis hepáticas no colorrectales · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1Tyx6_ZqSDwzWQUk_5heTu95gotOi8z9C/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-hepatocarcinoma",
+            "cx-tumores-hepaticos"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 422 Hidatidosis hepática · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1GBaLwqAxx_2Zvg49LvoglzyTmFf5PsDd/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-hidatidosis-hepatica"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 431 Hipertensión portal: fisiopatología y aspectos clínicos · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/11mvlH-eJ2mWZwzLkV4Kgaat-tQbRMxiW/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-tumores-hepaticos"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 437 Anatomía quirúrgica de las vías biliares · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1F4OHMDWCCKJVPgnx2LZyaq8CjjIzTXsc/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-litiasis-biliar-colico",
+            "cx-ictericia-obstructiva"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 440 Litiasis biliar · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1ZRYtoyDgNZV7Wzw0oHlRf5XW7hQ_S0E-/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-litiasis-biliar-colico",
+            "cx-colecistitis-aguda"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 441 Colecistitis aguda · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1kcbkczvrbi_1hs7Y-iz_mvFa6Fy8g4-3/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-colecistitis-aguda"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 444 Colangitis aguda · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1Q54_1YI8NTvwj-0Via-6xtkkUv5hbNPK/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-coledocolitiasis-colangitis"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 445 Colangitis crónica · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1oMAziDGz2ehSnAY27ABXnnYqmIswOPe8/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-colangitis-esclerosante-primaria"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 448 Exploración de la vía biliar y tratamiento de la litiasis coledociana por vía convencional · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/11Jb8y1Gyni99TU42GJar9u1WR4WX1waG/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-coledocolitiasis-colangitis"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 463 Cáncer de la vesícula biliar · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/17guOxwwOItqE9qnxmZrLRr0pJBrxEadZ/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-cancer-vesicula"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 466 Carcinoma de vías biliares. Tumor de Klatskin · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1kikkPcC3K-5WscsUtzfOrOHEHds3G8Nn/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-litiasis-biliar-colico",
+            "cx-ictericia-obstructiva",
+            "cx-cancer-via-biliar"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 468 Anatomía quirúrgica del páncreas · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1LULiJMFBUCYZu0kC6NqC4bFU-9BH8PU5/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-pancreatitis-aguda",
+            "cx-cancer-pancreas"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 472 Pancreatitis aguda · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1nlsh-FxMl_2zgWCZ7NSuZHMiYg8JmvHc/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-pancreatitis-aguda"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 472 Pancreatitis aguda: clínica (anexo) · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1HRSDfB9P68xvgldNhiFftsIZFPBRO-jn/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-pancreatitis-aguda"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 474 Complicaciones locales de las pancreatitis agudas. Necrosis pancreática · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1Vq4torWnx_kHn5APrfDciomEL5VdOqh5/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-pancreatitis-aguda"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 480 Pancreatitis crónica · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1GlDL5uinS2Ru6lAfrQsSCbinbLcDrStB/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-pancreatitis-cronica"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 482 Tumores periampulares · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/197SrFhEg9ZayL2DHiaWwKNAhe2cCUs6C/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-cancer-pancreas"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 484 Lesiones quísticas del páncreas · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/19djYMHVP5TWjjAMM3x3I4ldyRVz1C22g/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-tumores-quisticos-pancreas",
+            "cx-pancreatitis-aguda",
+            "cx-cancer-pancreas"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 485 Carcinoma pancreático · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1c9Q46IP_ZlpPFrJ1xazm4ob6AZou0im8/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-cancer-pancreas"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 491 Traumatismos duodenopancreáticos · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1ThCdax8IGV1b8AwrMf4EnSBQepBiY7n2/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-trauma-duodenopancreatico",
+            "cx-trauma-hepatico-hemobilia"
+          ]
         },
         {
           "type": "pdf",
@@ -2214,72 +2950,128 @@
         {
           "type": "pdf",
           "title": "📖 Cap. 37 Hígado · Michans, Cirugía 5.ª ed.",
-          "url": "https://drive.google.com/file/d/11AYgbW74I5UTFcpS43HnL2Xi1V9jN-nk/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/11AYgbW74I5UTFcpS43HnL2Xi1V9jN-nk/view?usp=drive_link",
+          "fichas": [
+            "cx-tumores-hepaticos"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 38 Vías biliares · Michans, Cirugía 5.ª ed.",
-          "url": "https://drive.google.com/file/d/1MSZnzD-kdNSM_rPUaBsEWVXNojwgc-t8/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1MSZnzD-kdNSM_rPUaBsEWVXNojwgc-t8/view?usp=drive_link",
+          "fichas": [
+            "cx-litiasis-biliar-colico",
+            "cx-ictericia-obstructiva"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 39 Páncreas · Michans, Cirugía 5.ª ed.",
-          "url": "https://drive.google.com/file/d/16GlTkVIT4udLJ3D0rOOXL4lqhphXiUCS/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/16GlTkVIT4udLJ3D0rOOXL4lqhphXiUCS/view?usp=drive_link",
+          "fichas": [
+            "cx-pancreatitis-aguda",
+            "cx-cancer-pancreas"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 31 Hígado · Schwartz, Principios de Cirugía 10.ª ed.",
-          "url": "https://drive.google.com/file/d/1K4MUtjaYsFJf0HcyiiqXIZmR2-2q9oBz/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1K4MUtjaYsFJf0HcyiiqXIZmR2-2q9oBz/view?usp=drive_link",
+          "fichas": [
+            "cx-tumores-hepaticos"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 32 Vesícula biliar y sistema biliar extrahepático · Schwartz, Principios de Cirugía 10.ª ed.",
-          "url": "https://drive.google.com/file/d/1pcWyZrH8o6Zlq-bXpnU_ewu1eN444WtD/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1pcWyZrH8o6Zlq-bXpnU_ewu1eN444WtD/view?usp=drive_link",
+          "fichas": [
+            "cx-litiasis-biliar-colico",
+            "cx-ictericia-obstructiva"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 33 Páncreas · Schwartz, Principios de Cirugía 10.ª ed.",
-          "url": "https://drive.google.com/file/d/1enNvnhf1hB8fuv-csebusETjpCQWdTYd/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1enNvnhf1hB8fuv-csebusETjpCQWdTYd/view?usp=drive_link",
+          "fichas": [
+            "cx-pancreatitis-aguda",
+            "cx-cancer-pancreas"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 49 Ictericia · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1ERnO8xyRjFgnsxHgzYI0TfCCjoMSXKjU/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1ERnO8xyRjFgnsxHgzYI0TfCCjoMSXKjU/view?usp=drive_link",
+          "fichas": [
+            "cx-ictericia-obstructiva"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 82 Tumores del hígado y vías biliares · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1ksH62fWGOupSw-PnB5VMl85RtRhgZRAG/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1ksH62fWGOupSw-PnB5VMl85RtRhgZRAG/view?usp=drive_link",
+          "fichas": [
+            "cx-tumores-hepaticos-benignos",
+            "cx-hepatocarcinoma",
+            "cx-tumores-hepaticos",
+            "cx-litiasis-biliar-colico",
+            "cx-ictericia-obstructiva",
+            "cx-cancer-vesicula"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 346 Enfermedades de la vesícula biliar y las vías biliares · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1_gWPQUpCQtPQZ9bdX8fzHjk2YtlheA-U/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1_gWPQUpCQtPQZ9bdX8fzHjk2YtlheA-U/view?usp=drive_link",
+          "fichas": [
+            "cx-litiasis-biliar-colico",
+            "cx-ictericia-obstructiva",
+            "cx-colecistitis-aguda"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 83 Cáncer de páncreas · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1pFgAiimMRmp1Ga7XgfNSQtvP1D6oCWFx/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1pFgAiimMRmp1Ga7XgfNSQtvP1D6oCWFx/view?usp=drive_link",
+          "fichas": [
+            "cx-cancer-pancreas"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 336 Estudio del paciente con hepatopatía · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1EWzATwZ42dx2dKyGXPOdum7sSB1j-haw/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1EWzATwZ42dx2dKyGXPOdum7sSB1j-haw/view?usp=drive_link",
+          "fichas": [
+            "cx-tumores-hepaticos"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 338 Hiperbilirrubinemias · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1qxWh8-Q7-L6hyNpb6RuiFAU88bNfpBSQ/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1qxWh8-Q7-L6hyNpb6RuiFAU88bNfpBSQ/view?usp=drive_link",
+          "fichas": [
+            "cx-ictericia-obstructiva"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 32 Ictericias y enfermedades de las vías biliares · Farreras-Rozman, Medicina Interna 20.ª ed.",
-          "url": "https://drive.google.com/file/d/1askWzUj8DpfIhHt8oJk9X6mBVSHtvQIp/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1askWzUj8DpfIhHt8oJk9X6mBVSHtvQIp/view?usp=drive_link",
+          "fichas": [
+            "cx-litiasis-biliar-colico",
+            "cx-ictericia-obstructiva"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 44 Tumores del hígado · Farreras-Rozman, Medicina Interna 20.ª ed.",
-          "url": "https://drive.google.com/file/d/1o9UqesnUBXhjG2qNEgOhEiUL0axN9cy_/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1o9UqesnUBXhjG2qNEgOhEiUL0axN9cy_/view?usp=drive_link",
+          "fichas": [
+            "cx-tumores-hepaticos-benignos",
+            "cx-hepatocarcinoma",
+            "cx-tumores-hepaticos"
+          ]
         }
       ],
       "videos": [
@@ -2400,7 +3192,10 @@
           "type": "pdf",
           "title": "📖 Cap. 14 Diástasis de los rectos anteriores · Giménez, Cirugía 2.ª ed.",
           "url": "https://drive.google.com/file/d/1u25KtBzvOyNHAZVI2Ctkqnq7ueCOeckb/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-hernia-umbilical-epigastrica"
+          ]
         },
         {
           "type": "pdf",
@@ -2415,43 +3210,68 @@
           "type": "pdf",
           "title": "📖 Cap. 130 Anatomía quirúrgica de las paredes anterolaterales del abdomen · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1zpBX1YPyHBRQhgDYByX5_svFsqSi_HaW/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-hernia-inguinal",
+            "cx-hernia-crural"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 132 Hernias inguinocrurales: generalidades y técnicas abiertas sin malla · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1zkj7fV7TZ6Pq3LJQGG0X1Y2Kbmg5VCoT/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-hernia-inguinal",
+            "cx-hernia-crural"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 133 Hernioplastia abierta inguinal con malla. Técnica de Lichtenstein · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1XQRPK0K0_NWT9TM0nC8n1aUIvru5HRny/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-hernia-inguinal",
+            "cx-hernia-crural"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 134 Hernioplastia inguinal laparoscópica · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/15VCNe29l8lPknA120hPdGDRReHGuyFO7/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-hernia-inguinal",
+            "cx-hernia-crural"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 135 Hernias de la línea media: umbilical y epigástrica · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1LAR1s5izAmIJQKeNVeuSxY_ploMZTrCu/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-hernia-umbilical-epigastrica"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 138 Hernias poco frecuentes · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1M25kiDDMu8hnU8wJ4fQ0GCjQ89zM3oTp/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-hernias-infrecuentes"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 147 Eventración · Galindo, Enciclopedia de Cirugía Digestiva",
           "url": "https://drive.google.com/file/d/1F-a8p82GF9UPBGGqGnmRMwP4XZ1i_tm1/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-eventracion-evisceracion"
+          ]
         },
         {
           "type": "pdf",
@@ -2466,47 +3286,78 @@
         {
           "type": "pdf",
           "title": "📖 Cap. 35 Pared abdominal. Hernias y eventraciones · Michans, Cirugía 5.ª ed.",
-          "url": "https://drive.google.com/file/d/1hAPaHs8pA1DG_MV9UFdqsrSQn4beLMhu/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1hAPaHs8pA1DG_MV9UFdqsrSQn4beLMhu/view?usp=drive_link",
+          "fichas": [
+            "cx-hernia-inguinal",
+            "cx-hernia-crural",
+            "cx-eventracion-evisceracion"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 35 Pared abdominal, epiplón, mesenterio y retroperitoneo · Schwartz, Principios de Cirugía 10.ª ed.",
-          "url": "https://drive.google.com/file/d/1MTGuROB4SnotURuI_BBBp_48CTAY3p8I/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1MTGuROB4SnotURuI_BBBp_48CTAY3p8I/view?usp=drive_link",
+          "fichas": [
+            "cx-hernia-inguinal",
+            "cx-hernia-crural"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 37 Hernias inguinales · Schwartz, Principios de Cirugía 10.ª ed.",
-          "url": "https://drive.google.com/file/d/1Ep4cl7NC7n64RhqoWPS84yxR5HPrTv1Y/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1Ep4cl7NC7n64RhqoWPS84yxR5HPrTv1Y/view?usp=drive_link",
+          "fichas": [
+            "cx-hernia-inguinal",
+            "cx-hernia-crural"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 66 Linfadenopatía y esplenomegalia · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1lGwnq0e7P52e3x63wjFjcT4anHahRQHB/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1lGwnq0e7P52e3x63wjFjcT4anHahRQHB/view?usp=drive_link",
+          "fichas": [
+            "cx-dolor-inguinal-diferencial"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 88 Cáncer testicular · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1y-wHneABn3r4Sf0cikud2JSKpy07l-9J/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1y-wHneABn3r4Sf0cikud2JSKpy07l-9J/view?usp=drive_link",
+          "fichas": [
+            "cx-trauma-escrotal-orquitis"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 330 Obstrucción intestinal aguda · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1Pfd5CHDpUNQtkY4hnMSPtjj7CgKBE3tA/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1Pfd5CHDpUNQtkY4hnMSPtjj7CgKBE3tA/view?usp=drive_link",
+          "fichas": [
+            "cx-hernia-complicada"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 391 Enfermedades de los testículos y del aparato reproductor masculino · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1-GXQDTKXfBGmH2YKyyxZQ_832g17vyJ5/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1-GXQDTKXfBGmH2YKyyxZQ_832g17vyJ5/view?usp=drive_link",
+          "fichas": [
+            "cx-trauma-escrotal-orquitis"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 20 Abdomen agudo · Farreras-Rozman, Medicina Interna 20.ª ed.",
-          "url": "https://drive.google.com/file/d/1apBtaSTuCKpj8pRWxUKDPwwuETwjSxzq/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1apBtaSTuCKpj8pRWxUKDPwwuETwjSxzq/view?usp=drive_link",
+          "fichas": [
+            "cx-dolor-inguinal-diferencial"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 213 Linfomas y otras enfermedades ganglionares · Farreras-Rozman, Medicina Interna 20.ª ed.",
-          "url": "https://drive.google.com/file/d/1fm4L69zoP36ZtdlQUor-7QGjEs7Cwii_/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1fm4L69zoP36ZtdlQUor-7QGjEs7Cwii_/view?usp=drive_link",
+          "fichas": [
+            "cx-dolor-inguinal-diferencial"
+          ]
         }
       ],
       "videos": [
@@ -2655,13 +3506,19 @@
           "type": "pdf",
           "title": "Estrés en anestesiólogos",
           "url": "https://drive.google.com/file/d/1uxjMPEByrdsHaMPT0CDMSJWSFfnYiun3/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-estres-laboral-burnout"
+          ]
         },
         {
           "type": "pdf",
           "title": "Desgaste psíquico en el equipo de salud",
           "url": "https://drive.google.com/file/d/14rHqPFzAzLcJgsfHiKSDGJ5tb72IWL3V/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-estres-laboral-burnout"
+          ]
         },
         {
           "type": "pdf",
@@ -2672,76 +3529,136 @@
           "type": "pdf",
           "title": "📖 Cap. 21 Tiroides y paratiroides · Michans, Cirugía 5.ª ed.",
           "url": "https://drive.google.com/file/d/1aqlEZpijfgNxFwNGUfH2vsAdbtS51OqI/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-nodulo-tiroideo",
+            "cx-patologia-benigna-tiroides",
+            "cx-cancer-diferenciado-tiroides",
+            "cx-hiperparatiroidismo"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 22 Glándulas salivales · Michans, Cirugía 5.ª ed.",
           "url": "https://drive.google.com/file/d/1WT0YDjCCVbSPIkldbsTs3brcHkuThOBO/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-glandulas-salivales"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 23 Quistes y fístulas congénitas, tumores inflamatorios y neoplasias extraglandulares del cuello · Michans, Cirugía 5.ª ed.",
           "url": "https://drive.google.com/file/d/1vv5G6fOU_d5CWLwX8wqBC_CgFqacvoTi/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-masa-cervical",
+            "cx-niveles-ganglionares-cuello"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 24 Tumores malignos del tracto aerodigestivo superior · Michans, Cirugía 5.ª ed.",
           "url": "https://drive.google.com/file/d/1jRt4nBOJ-FSFnawZJshfznV9oUwZI1v1/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-masa-cervical",
+            "cx-niveles-ganglionares-cuello"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 29 Tráquea · Michans, Cirugía 5.ª ed.",
           "url": "https://drive.google.com/file/d/1nXPfSRqyaTC8__lGrqqKWPNqjYrSiFYc/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-traqueostomia",
+            "cx-via-aerea-dificil"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 18 Trastornos de la cabeza y el cuello · Schwartz, Principios de Cirugía 10.ª ed.",
-          "url": "https://drive.google.com/file/d/1S1oowUlI7Y4n-5SEFOv4MfH3ZDabRD3M/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1S1oowUlI7Y4n-5SEFOv4MfH3ZDabRD3M/view?usp=drive_link",
+          "fichas": [
+            "cx-masa-cervical",
+            "cx-niveles-ganglionares-cuello"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 38 Tiroides, paratiroides y suprarrenales · Schwartz, Principios de Cirugía 10.ª ed.",
-          "url": "https://drive.google.com/file/d/1bmMQDZZFcfdNOc6dW69AaU0L0l8k-mgz/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1bmMQDZZFcfdNOc6dW69AaU0L0l8k-mgz/view?usp=drive_link",
+          "fichas": [
+            "cx-nodulo-tiroideo",
+            "cx-patologia-benigna-tiroides",
+            "cx-cancer-diferenciado-tiroides",
+            "cx-hiperparatiroidismo"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 66 Linfadenopatía y esplenomegalia · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1lGwnq0e7P52e3x63wjFjcT4anHahRQHB/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1lGwnq0e7P52e3x63wjFjcT4anHahRQHB/view?usp=drive_link",
+          "fichas": [
+            "cx-masa-cervical",
+            "cx-niveles-ganglionares-cuello"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 77 Cáncer de cabeza y cuello · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1An3usVKauURuhBcZCsyJ9ctGN3FkxQdO/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1An3usVKauURuhBcZCsyJ9ctGN3FkxQdO/view?usp=drive_link",
+          "fichas": [
+            "cx-masa-cervical",
+            "cx-niveles-ganglionares-cuello"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 382 Trastornos de la glándula tiroides · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1ZJAx_9Nv2h3ey3OdoQyK_HZRCCqCZfa4/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1ZJAx_9Nv2h3ey3OdoQyK_HZRCCqCZfa4/view?usp=drive_link",
+          "fichas": [
+            "cx-nodulo-tiroideo",
+            "cx-patologia-benigna-tiroides"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 385 Nódulos tiroideos y cáncer de tiroides · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1OJj5FAOp8iBwJqbAhuWhaXZ866LMuu3G/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1OJj5FAOp8iBwJqbAhuWhaXZ866LMuu3G/view?usp=drive_link",
+          "fichas": [
+            "cx-nodulo-tiroideo",
+            "cx-patologia-benigna-tiroides",
+            "cx-cancer-diferenciado-tiroides"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 384 Hipertiroidismo y otras causas de tirotoxicosis · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1VmcwMksFpzGyvs6g0Iik5NyWgTUeAktS/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1VmcwMksFpzGyvs6g0Iik5NyWgTUeAktS/view?usp=drive_link",
+          "fichas": [
+            "cx-nodulo-tiroideo",
+            "cx-patologia-benigna-tiroides"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 239 Enfermedades de la glándula tiroides · Farreras-Rozman, Medicina Interna 20.ª ed.",
-          "url": "https://drive.google.com/file/d/1_wuWS8zjoLVWOiHFKSqu7hQ9HpADA0M3/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1_wuWS8zjoLVWOiHFKSqu7hQ9HpADA0M3/view?usp=drive_link",
+          "fichas": [
+            "cx-nodulo-tiroideo",
+            "cx-patologia-benigna-tiroides"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 213 Linfomas y otras enfermedades ganglionares · Farreras-Rozman, Medicina Interna 20.ª ed.",
-          "url": "https://drive.google.com/file/d/1fm4L69zoP36ZtdlQUor-7QGjEs7Cwii_/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1fm4L69zoP36ZtdlQUor-7QGjEs7Cwii_/view?usp=drive_link",
+          "fichas": [
+            "cx-masa-cervical",
+            "cx-niveles-ganglionares-cuello"
+          ]
         }
       ],
       "videos": [
@@ -3916,7 +4833,11 @@
           "type": "pdf",
           "title": "📖 Cap. 2 Función y comunicación del equipo de reanimación · ATLS, Apoyo Vital Avanzado en Trauma, 11.ª ed. (2025)",
           "url": "https://drive.google.com/file/d/1S0rW_CEKR3_SGaBsJDe38MZdErokR_5M/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-trauma-evaluacion-primaria",
+            "cx-trauma-cinematica"
+          ]
         },
         {
           "type": "pdf",
@@ -3931,13 +4852,20 @@
           "type": "pdf",
           "title": "📖 Cap. 4 Evaluación y manejo de la vía aérea · ATLS, Apoyo Vital Avanzado en Trauma, 11.ª ed. (2025)",
           "url": "https://drive.google.com/file/d/1Uu-FmxUe7G-OUcNTiOXt-00i0vTzzVuh/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-via-aerea-dificil"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 5 Evaluación y manejo de la respiración y la ventilación · ATLS, Apoyo Vital Avanzado en Trauma, 11.ª ed. (2025)",
           "url": "https://drive.google.com/file/d/1zLT4MDWRnbT6VwiFiyLZWEwbZbGVP6jC/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-trauma-torax",
+            "cx-neumotorax-derrame-pleural"
+          ]
         },
         {
           "type": "pdf",
@@ -3952,13 +4880,19 @@
           "type": "pdf",
           "title": "📖 Cap. 7 Déficit neurológico: evaluación y manejo neurológico · ATLS, Apoyo Vital Avanzado en Trauma, 11.ª ed. (2025)",
           "url": "https://drive.google.com/file/d/1hR6ky98iuY187R-u54Lcf2WVPx7uNbc2/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-traumatismo-encefalocraneano"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 8 Exposición y amenazas ambientales · ATLS, Apoyo Vital Avanzado en Trauma, 11.ª ed. (2025)",
           "url": "https://drive.google.com/file/d/1Qdckj6c2bmB9ma2rQesxkFWzdAjjjwLt/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-quemaduras"
+          ]
         },
         {
           "type": "pdf",
@@ -3973,7 +4907,11 @@
           "type": "pdf",
           "title": "📖 Cap. 10 Trauma musculoesquelético · ATLS, Apoyo Vital Avanzado en Trauma, 11.ª ed. (2025)",
           "url": "https://drive.google.com/file/d/1YY4upW144l8BuV5J_pzdTYAMhsiOIx7U/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-fracturas-expuestas",
+            "cx-sindrome-compartimental"
+          ]
         },
         {
           "type": "pdf",
@@ -3988,25 +4926,41 @@
           "type": "pdf",
           "title": "📖 Cap. 15 Traslado a cuidado definitivo · ATLS, Apoyo Vital Avanzado en Trauma, 11.ª ed. (2025)",
           "url": "https://drive.google.com/file/d/1gE5sgiYCs6Y_AI6Sd05c0oDSnPCgFK9Q/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-trauma-evaluacion-primaria",
+            "cx-trauma-cinematica"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 16 Sistemas de trauma · ATLS, Apoyo Vital Avanzado en Trauma, 11.ª ed. (2025)",
           "url": "https://drive.google.com/file/d/1z8SZKazuHFZEFym_x7TkspH9t5-dKl80/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-trauma-evaluacion-primaria",
+            "cx-trauma-cinematica"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 17 Triaje y gestión de desastres · ATLS, Apoyo Vital Avanzado en Trauma, 11.ª ed. (2025)",
           "url": "https://drive.google.com/file/d/1zPvyKaMeEIbAzUhp_RlRHhQI1cc68uwt/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-trauma-evaluacion-primaria",
+            "cx-trauma-cinematica"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 20 Comunicar malas noticias en el trauma agudo · ATLS, Apoyo Vital Avanzado en Trauma, 11.ª ed. (2025)",
           "url": "https://drive.google.com/file/d/1izc8MIgMIKllHFGvTeVTBik-LGtpnK2h/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-donacion-comunicacion-equipo",
+            "cx-consentimiento-bioetica"
+          ]
         },
         {
           "type": "pdf",
@@ -4032,13 +4986,20 @@
           "type": "pdf",
           "title": "📖 Cap. 3 Bioética · Giménez, Cirugía 2.ª ed.",
           "url": "https://drive.google.com/file/d/1ZdT3_oRXty4_KrHs7VDZaY_1v6rRRjxW/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-donacion-comunicacion-equipo",
+            "cx-consentimiento-bioetica"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 6 Respuesta a la lesión · Giménez, Cirugía 2.ª ed.",
           "url": "https://drive.google.com/file/d/1LVmAbkSzBAaQR8jNluUvgUqlH54jpJJk/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-sepsis-respuesta-lesion"
+          ]
         },
         {
           "type": "pdf",
@@ -4082,7 +5043,11 @@
           "type": "pdf",
           "title": "📖 Cap. 77 Traumatismos maxilofaciales · Giménez, Cirugía 2.ª ed.",
           "url": "https://drive.google.com/file/d/1c6WPeUi5eSFa06ABsjFwdc9BO7Gzo3Hu/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-trauma-evaluacion-primaria",
+            "cx-via-aerea-dificil"
+          ]
         },
         {
           "type": "pdf",
@@ -4114,7 +5079,11 @@
         {
           "type": "pdf",
           "title": "📖 Cap. 129 Traumatismos abdominales: generalidades, diagnóstico, evaluación y tratamiento · Galindo, Enciclopedia de Cirugía Digestiva",
-          "url": "https://drive.google.com/file/d/13PYAenB-n6sRl4Ox1gMX8kxXgz5KuWuj/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/13PYAenB-n6sRl4Ox1gMX8kxXgz5KuWuj/view?usp=drive_link",
+          "fichas": [
+            "cx-trauma-abdominal",
+            "cx-trauma-hepatico-hemobilia"
+          ]
         },
         {
           "type": "pdf",
@@ -4149,272 +5118,454 @@
         {
           "type": "pdf",
           "title": "📖 Cap. 3 Shock · Michans, Cirugía 5.ª ed.",
-          "url": "https://drive.google.com/file/d/1KR45qMoW2Rd_LyDfR_lA1G0yj5c3KfuD/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1KR45qMoW2Rd_LyDfR_lA1G0yj5c3KfuD/view?usp=drive_link",
+          "fichas": [
+            "cx-shock-hemorragico"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 13 Atención inicial del paciente traumatizado · Michans, Cirugía 5.ª ed.",
-          "url": "https://drive.google.com/file/d/1FjoMkeRzsy9taVq0ncFc2zAMiWZ3I2AG/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1FjoMkeRzsy9taVq0ncFc2zAMiWZ3I2AG/view?usp=drive_link",
+          "fichas": [
+            "cx-trauma-evaluacion-primaria",
+            "cx-trauma-cinematica"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 14 Trauma encefalocraneano · Michans, Cirugía 5.ª ed.",
-          "url": "https://drive.google.com/file/d/1PjUaIDKWCtNuTucyvYbKtulgBf7yHt1f/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1PjUaIDKWCtNuTucyvYbKtulgBf7yHt1f/view?usp=drive_link",
+          "fichas": [
+            "cx-traumatismo-encefalocraneano"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 15 Trauma maxilofacial · Michans, Cirugía 5.ª ed.",
-          "url": "https://drive.google.com/file/d/15V33rsBLWkFyT7owDmaK9CnqVufm_R62/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/15V33rsBLWkFyT7owDmaK9CnqVufm_R62/view?usp=drive_link",
+          "fichas": [
+            "cx-trauma-evaluacion-primaria",
+            "cx-via-aerea-dificil"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 16 Trauma torácico · Michans, Cirugía 5.ª ed.",
-          "url": "https://drive.google.com/file/d/1JeMPyMlpgXnHJ8ZSMASTYrVcL077oIVg/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1JeMPyMlpgXnHJ8ZSMASTYrVcL077oIVg/view?usp=drive_link",
+          "fichas": [
+            "cx-trauma-torax",
+            "cx-neumotorax-derrame-pleural"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 17 Trauma abdominal · Michans, Cirugía 5.ª ed.",
-          "url": "https://drive.google.com/file/d/1dP31wh5LPkgWMKFOrhejay4y2gJ2TtP9/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1dP31wh5LPkgWMKFOrhejay4y2gJ2TtP9/view?usp=drive_link",
+          "fichas": [
+            "cx-trauma-abdominal",
+            "cx-trauma-hepatico-hemobilia"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 18 Trauma pelviano · Michans, Cirugía 5.ª ed.",
-          "url": "https://drive.google.com/file/d/1gn3RTIHq_vG1s8hKDzMETyyh4FvJmKQr/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1gn3RTIHq_vG1s8hKDzMETyyh4FvJmKQr/view?usp=drive_link",
+          "fichas": [
+            "cx-fractura-pelvis-acetabulo"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 19 Trauma de los miembros · Michans, Cirugía 5.ª ed.",
-          "url": "https://drive.google.com/file/d/1pKSnHj9LnQSqfTKgVi3BcQBoCK0D0W8y/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1pKSnHj9LnQSqfTKgVi3BcQBoCK0D0W8y/view?usp=drive_link",
+          "fichas": [
+            "cx-fracturas-expuestas",
+            "cx-sindrome-compartimental"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 20 Quemaduras · Michans, Cirugía 5.ª ed.",
-          "url": "https://drive.google.com/file/d/1SVD1RLuAa06s3AWUfptlol9MKbgHQQ_8/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1SVD1RLuAa06s3AWUfptlol9MKbgHQQ_8/view?usp=drive_link",
+          "fichas": [
+            "cx-quemaduras"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 56 Procuración de órganos para trasplante · Michans, Cirugía 5.ª ed.",
-          "url": "https://drive.google.com/file/d/18205c11_lU3sub6J2nAcYDwg5YUKj_J6/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/18205c11_lU3sub6J2nAcYDwg5YUKj_J6/view?usp=drive_link",
+          "fichas": [
+            "cx-trasplante-rechazo-seguimiento",
+            "cx-procuracion-muerte-encefalica",
+            "cx-donacion-comunicacion-equipo"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 57 Trasplante renal · Michans, Cirugía 5.ª ed.",
-          "url": "https://drive.google.com/file/d/1ybToUaR4neaF3uwb_C5X_ifaBiyOCRnE/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1ybToUaR4neaF3uwb_C5X_ifaBiyOCRnE/view?usp=drive_link",
+          "fichas": [
+            "cx-trasplante-rechazo-seguimiento"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 58 Trasplante de hígado · Michans, Cirugía 5.ª ed.",
-          "url": "https://drive.google.com/file/d/1v82ByoWzks7ql_5Wdn2EGMjQtW3tQfPp/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1v82ByoWzks7ql_5Wdn2EGMjQtW3tQfPp/view?usp=drive_link",
+          "fichas": [
+            "cx-trasplante-rechazo-seguimiento"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 4 Hemostasia, hemorragia quirúrgica y transfusión · Schwartz, Principios de Cirugía 10.ª ed.",
-          "url": "https://drive.google.com/file/d/1HViFEKdv6cRN_ifZM1FQvQvrtgPCgVXA/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1HViFEKdv6cRN_ifZM1FQvQvrtgPCgVXA/view?usp=drive_link",
+          "fichas": [
+            "cx-shock-hemorragico"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 5 Choque · Schwartz, Principios de Cirugía 10.ª ed.",
-          "url": "https://drive.google.com/file/d/1UvjjbWkSM31WPbQ7IfrUrxsuiwXbRy7P/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1UvjjbWkSM31WPbQ7IfrUrxsuiwXbRy7P/view?usp=drive_link",
+          "fichas": [
+            "cx-shock-hemorragico"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 7 Traumatismos · Schwartz, Principios de Cirugía 10.ª ed.",
-          "url": "https://drive.google.com/file/d/12tRa9STmFnDt1GS2KC2FsF7KMWzabC7h/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/12tRa9STmFnDt1GS2KC2FsF7KMWzabC7h/view?usp=drive_link",
+          "fichas": [
+            "cx-trauma-evaluacion-primaria",
+            "cx-trauma-torax"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 8 Quemaduras · Schwartz, Principios de Cirugía 10.ª ed.",
-          "url": "https://drive.google.com/file/d/1Lz9gf9MHGAcIUcw2mSR2FyHwe-Jx4OlY/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1Lz9gf9MHGAcIUcw2mSR2FyHwe-Jx4OlY/view?usp=drive_link",
+          "fichas": [
+            "cx-quemaduras"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 11 Trasplantes · Schwartz, Principios de Cirugía 10.ª ed.",
-          "url": "https://drive.google.com/file/d/1YMVWTVFMrNcFaG4HRktP3isJLQkRp336/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1YMVWTVFMrNcFaG4HRktP3isJLQkRp336/view?usp=drive_link",
+          "fichas": [
+            "cx-trasplante-rechazo-seguimiento"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 48 Ética, cuidados paliativos y atención al final de la vida · Schwartz, Principios de Cirugía 10.ª ed.",
-          "url": "https://drive.google.com/file/d/1zIzBYiSWplVBDPiJ6FCf4zkN-1DMIoN5/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1zIzBYiSWplVBDPiJ6FCf4zkN-1DMIoN5/view?usp=drive_link",
+          "fichas": [
+            "cx-donacion-comunicacion-equipo",
+            "cx-consentimiento-bioetica"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 1 Fracturas (1.1 a 1.4): concepto, consolidación, tratamiento y complicaciones generales · Manual CTO de Medicina y Cirugía 11.ª ed. (2019): Traumatología y cirugía ortopédica",
-          "url": "https://drive.google.com/file/d/13D7hjgMLLf8GPTL3udfpaOoiUIGlQgdc/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/13D7hjgMLLf8GPTL3udfpaOoiUIGlQgdc/view?usp=drive_link",
+          "fichas": [
+            "cx-fracturas-generalidades"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 1 Fracturas de pelvis y miembro inferior (1.6) · Manual CTO de Medicina y Cirugía 11.ª ed. (2019): Traumatología y cirugía ortopédica",
-          "url": "https://drive.google.com/file/d/1Ym7SMobkNeHLaLAunXMTLJs-iNMTNYxv/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1Ym7SMobkNeHLaLAunXMTLJs-iNMTNYxv/view?usp=drive_link",
+          "fichas": [
+            "cx-fractura-pelvis-acetabulo"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 4 Fracturas expuestas · Orrego y Morán, Ortopedia y Traumatología Básica (2014)",
-          "url": "https://drive.google.com/file/d/1w0lJrJ1c-XSyJwbVRhJ8SzzmEX6PnW-7/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1w0lJrJ1c-XSyJwbVRhJ8SzzmEX6PnW-7/view?usp=drive_link",
+          "fichas": [
+            "cx-fracturas-expuestas"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 13 Patología de pelvis y cadera · Orrego y Morán, Ortopedia y Traumatología Básica (2014)",
-          "url": "https://drive.google.com/file/d/1O6MgtX-YMcYhj0PCMOJ859TxxrfzWNlD/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1O6MgtX-YMcYhj0PCMOJ859TxxrfzWNlD/view?usp=drive_link",
+          "fichas": [
+            "cx-fractura-pelvis-acetabulo"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 2 Fracturas: generalidades, clasificación, complicaciones y tratamiento · Guzmán, Traumatología (QxMedic)",
-          "url": "https://drive.google.com/file/d/1g9npgBJTsJGhVPnvRxDYesDl46CqqS0m/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1g9npgBJTsJGhVPnvRxDYesDl46CqqS0m/view?usp=drive_link",
+          "fichas": [
+            "cx-fracturas-generalidades"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 9 Fractura de pelvis · Guzmán, Traumatología (QxMedic)",
-          "url": "https://drive.google.com/file/d/1uUs53Tis_zIT1z3jruZfPqJZW-PJeCG1/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1uUs53Tis_zIT1z3jruZfPqJZW-PJeCG1/view?usp=drive_link",
+          "fichas": [
+            "cx-fractura-pelvis-acetabulo"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 6 Heridas y fracturas expuestas · Ramos Vértiz, Traumatología y Ortopedia, 2.ª ed. (2012)",
-          "url": "https://drive.google.com/file/d/1YgIZtUYI5Tqe3hM9Qc2dy64lSSb-4BY_/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1YgIZtUYI5Tqe3hM9Qc2dy64lSSb-4BY_/view?usp=drive_link",
+          "fichas": [
+            "cx-fracturas-expuestas"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 6 Asociaciones traumáticas y complicaciones iniciales: shock, hemorragia e isquemia · Ramos Vértiz, Traumatología y Ortopedia, 2.ª ed. (2012)",
-          "url": "https://drive.google.com/file/d/1LdKVeW80oj9ATnu04LxTvEkPupEDxeh1/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1LdKVeW80oj9ATnu04LxTvEkPupEDxeh1/view?usp=drive_link",
+          "fichas": [
+            "cx-shock-hemorragico"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 6 Lesiones traumáticas arteriales de los miembros · Ramos Vértiz, Traumatología y Ortopedia, 2.ª ed. (2012)",
-          "url": "https://drive.google.com/file/d/1SSrvdOyfVGyehtL_JVhmlM16kfII6KOs/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1SSrvdOyfVGyehtL_JVhmlM16kfII6KOs/view?usp=drive_link",
+          "fichas": [
+            "cx-fracturas-expuestas",
+            "cx-sindrome-compartimental",
+            "cx-isquemia-arterial-aguda"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 6 Lesiones por agentes específicos: quemaduras, congelaciones, electricidad y explosivos · Ramos Vértiz, Traumatología y Ortopedia, 2.ª ed. (2012)",
-          "url": "https://drive.google.com/file/d/1PeWHgzoxWqjLfOtnbNun40UzweMvkEVv/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1PeWHgzoxWqjLfOtnbNun40UzweMvkEVv/view?usp=drive_link",
+          "fichas": [
+            "cx-quemaduras"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 6 Etiologías traumáticas frecuentes: accidentes, primeros auxilios y poblaciones especiales · Ramos Vértiz, Traumatología y Ortopedia, 2.ª ed. (2012)",
-          "url": "https://drive.google.com/file/d/1ej4UMs4oJtwZ6nLDS022u5X4WcNkBXJt/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1ej4UMs4oJtwZ6nLDS022u5X4WcNkBXJt/view?usp=drive_link",
+          "fichas": [
+            "cx-trauma-evaluacion-primaria",
+            "cx-trauma-cinematica"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 7 El peritaje medicolegal en los traumatizados · Ramos Vértiz, Traumatología y Ortopedia, 2.ª ed. (2012)",
-          "url": "https://drive.google.com/file/d/13bFSgPQSGfc0SWCVkAc_UhOERUM5YMUT/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/13bFSgPQSGfc0SWCVkAc_UhOERUM5YMUT/view?usp=drive_link",
+          "fichas": [
+            "cx-consentimiento-bioetica"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 8 Traumatología de la pelvis · Ramos Vértiz, Traumatología y Ortopedia, 2.ª ed. (2012)",
-          "url": "https://drive.google.com/file/d/1qwjm--mTxuwj3jffjDeTXfg5Y7qNInfG/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1qwjm--mTxuwj3jffjDeTXfg5Y7qNInfG/view?usp=drive_link",
+          "fichas": [
+            "cx-fractura-pelvis-acetabulo"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 9 Tunelopatías y síndromes compresivos: entrampamientos y síndrome compartimental · Ramos Vértiz, Traumatología y Ortopedia, 2.ª ed. (2012)",
-          "url": "https://drive.google.com/file/d/1abDqTRj_L7lVMojF61vWyh-AUmbAO0k7/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1abDqTRj_L7lVMojF61vWyh-AUmbAO0k7/view?usp=drive_link",
+          "fichas": [
+            "cx-fracturas-expuestas",
+            "cx-sindrome-compartimental"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 45 Fracturas expuestas y lesiones graves de los miembros. Infecciones anaerobias y gangrena gaseosa · Silberman y Varaona, Ortopedia y Traumatología, 3.ª ed.",
-          "url": "https://drive.google.com/file/d/1btImq-aPXRCidbefdenCcwucKAcmetIF/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1btImq-aPXRCidbefdenCcwucKAcmetIF/view?usp=drive_link",
+          "fichas": [
+            "cx-fracturas-expuestas",
+            "cx-sindrome-compartimental"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 46 Síndromes compartimentales · Silberman y Varaona, Ortopedia y Traumatología, 3.ª ed.",
-          "url": "https://drive.google.com/file/d/1NodkLtklzPflQOGE-HIRT2PldiGVbtJr/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1NodkLtklzPflQOGE-HIRT2PldiGVbtJr/view?usp=drive_link",
+          "fichas": [
+            "cx-fracturas-expuestas",
+            "cx-sindrome-compartimental"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 47 Politraumatismos · Silberman y Varaona, Ortopedia y Traumatología, 3.ª ed.",
-          "url": "https://drive.google.com/file/d/1F-m7FtyK-htZLAHKg1w2uUQUbU6-lRvU/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1F-m7FtyK-htZLAHKg1w2uUQUbU6-lRvU/view?usp=drive_link",
+          "fichas": [
+            "cx-trauma-evaluacion-primaria",
+            "cx-trauma-cinematica"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 51 Traumatismos torácicos · Silberman y Varaona, Ortopedia y Traumatología, 3.ª ed.",
-          "url": "https://drive.google.com/file/d/1eNTA1mODiLmlpGmoJJbR-YsluHllA3Z3/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1eNTA1mODiLmlpGmoJJbR-YsluHllA3Z3/view?usp=drive_link",
+          "fichas": [
+            "cx-trauma-torax",
+            "cx-neumotorax-derrame-pleural"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 58 Fracturas en general de la pelvis · Silberman y Varaona, Ortopedia y Traumatología, 3.ª ed.",
-          "url": "https://drive.google.com/file/d/1vl2RkSIU2Hj7lhpTxCxSw9UEM0X3V9JA/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1vl2RkSIU2Hj7lhpTxCxSw9UEM0X3V9JA/view?usp=drive_link",
+          "fichas": [
+            "cx-fractura-pelvis-acetabulo"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 28 Coma · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1pKaI8zFNcpYq5dqYEMySNSqYG_sgA4KJ/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1pKaI8zFNcpYq5dqYEMySNSqYG_sgA4KJ/view?usp=drive_link",
+          "fichas": [
+            "cx-traumatismo-encefalocraneano"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 300 Estudio del paciente con enfermedad crítica · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1pqSnNj2ajs8YxquP_kejp1KgyQuXLZkR/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1pqSnNj2ajs8YxquP_kejp1KgyQuXLZkR/view?usp=drive_link",
+          "fichas": [
+            "cx-shock-hemorragico"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 303 Estudio del paciente con estado de choque · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1lqALWk3iUTXnPHpJoPZ-ciifzRktmNKr/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1lqALWk3iUTXnPHpJoPZ-ciifzRktmNKr/view?usp=drive_link",
+          "fichas": [
+            "cx-shock-hemorragico"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 443 Conmoción y otras lesiones por traumatismos craneoencefálicos · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/16KY39VhriKxHxDhYFuWuBDPemTIFBd8K/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/16KY39VhriKxHxDhYFuWuBDPemTIFBd8K/view?usp=drive_link",
+          "fichas": [
+            "cx-traumatismo-encefalocraneano"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 53 Alteraciones de líquidos y electrolitos · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1t_N9Qdkpzy5YOCXngvT3SnK1ZVdVnbkC/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1t_N9Qdkpzy5YOCXngvT3SnK1ZVdVnbkC/view?usp=drive_link",
+          "fichas": [
+            "cx-shock-hemorragico"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 101 Anemia por hemorragia aguda · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1YmQ-tTxl2pqfKbARPhgH3assIsfdvpKi/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1YmQ-tTxl2pqfKbARPhgH3assIsfdvpKi/view?usp=drive_link",
+          "fichas": [
+            "cx-shock-hemorragico"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 113 Biología de la transfusión y tratamiento transfusional · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1nMImUO4rWW40QB1_xGKE3zALrD5v2dBe/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1nMImUO4rWW40QB1_xGKE3zALrD5v2dBe/view?usp=drive_link",
+          "fichas": [
+            "cx-shock-hemorragico"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 272 Traumatismo cardiaco · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1xZr4l5HWXcjLZ14Kz5PeTjv9Q0LB9EdU/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1xZr4l5HWXcjLZ14Kz5PeTjv9Q0LB9EdU/view?usp=drive_link",
+          "fichas": [
+            "cx-trauma-evaluacion-primaria",
+            "cx-trauma-torax"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 306 Colapso cardiovascular, paro cardiaco y muerte cardiaca súbita · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1poFjcfYuZN07sjWM8irolQt5znUnIOhg/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1poFjcfYuZN07sjWM8irolQt5znUnIOhg/view?usp=drive_link",
+          "fichas": [
+            "cx-shock-hemorragico",
+            "cx-reanimacion-cardiopulmonar"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 464 Hipotermia y lesiones periféricas por frío · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1jBfQVPuk6UyPiu0ANyboTQ72I2Wg3xGG/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1jBfQVPuk6UyPiu0ANyboTQ72I2Wg3xGG/view?usp=drive_link",
+          "fichas": [
+            "cx-quemaduras"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 313 Trasplante en el tratamiento de la insuficiencia renal · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1m9SFmQbsxqOrUJR5t2Y1rUxow6HuNEJJ/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1m9SFmQbsxqOrUJR5t2Y1rUxow6HuNEJJ/view?usp=drive_link",
+          "fichas": [
+            "cx-trasplante-rechazo-seguimiento"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 345 Trasplante hepático · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1co37WMRQEA0ogwg-kd8rGmgaXvIgI7yx/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1co37WMRQEA0ogwg-kd8rGmgaXvIgI7yx/view?usp=drive_link",
+          "fichas": [
+            "cx-trasplante-rechazo-seguimiento"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 184 Traumatismo craneoencefálico y raquimedular · Farreras-Rozman, Medicina Interna 20.ª ed.",
-          "url": "https://drive.google.com/file/d/1Xmbckky4El1K1DTN2bCWWnfR0Wlh3UO9/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1Xmbckky4El1K1DTN2bCWWnfR0Wlh3UO9/view?usp=drive_link",
+          "fichas": [
+            "cx-traumatismo-encefalocraneano",
+            "cx-restriccion-espinal"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 12 Fundamentos en la atención al enfermo crítico · Farreras-Rozman, Medicina Interna 20.ª ed.",
-          "url": "https://drive.google.com/file/d/1WXo54r9SUDtQprQPeHCe0rgavPT5LWHV/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1WXo54r9SUDtQprQPeHCe0rgavPT5LWHV/view?usp=drive_link",
+          "fichas": [
+            "cx-shock-hemorragico"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 45 Trasplante hepático · Farreras-Rozman, Medicina Interna 20.ª ed.",
-          "url": "https://drive.google.com/file/d/1OaWMxSXzKJzv7i85swjbzm9snqiqJVoM/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1OaWMxSXzKJzv7i85swjbzm9snqiqJVoM/view?usp=drive_link",
+          "fichas": [
+            "cx-trasplante-rechazo-seguimiento"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 101 Trasplante renal · Farreras-Rozman, Medicina Interna 20.ª ed.",
-          "url": "https://drive.google.com/file/d/1oDeptFkGKyQ0aXBLD2tMaRCNiu1fSNyS/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1oDeptFkGKyQ0aXBLD2tMaRCNiu1fSNyS/view?usp=drive_link",
+          "fichas": [
+            "cx-trasplante-rechazo-seguimiento"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 342 Lesiones derivadas de los incendios: quemados e intoxicación por humo · Farreras-Rozman, Medicina Interna 20.ª ed.",
-          "url": "https://drive.google.com/file/d/1f3Tx2hNKZKoHtXIrTafjEtoKLKlk4AWT/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1f3Tx2hNKZKoHtXIrTafjEtoKLKlk4AWT/view?usp=drive_link",
+          "fichas": [
+            "cx-quemaduras"
+          ]
         }
       ],
       "videos": [
@@ -4593,132 +5744,229 @@
         {
           "type": "pdf",
           "title": "📖 Cap. 49 Arterias · Michans, Cirugía 5.ª ed.",
-          "url": "https://drive.google.com/file/d/1laVm3RljdebOYbVCd_8WWHljH3mLpdg_/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1laVm3RljdebOYbVCd_8WWHljH3mLpdg_/view?usp=drive_link",
+          "fichas": [
+            "cx-eami-claudicacion",
+            "cx-isquemia-arterial-aguda"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 50 Venas · Michans, Cirugía 5.ª ed.",
-          "url": "https://drive.google.com/file/d/11swEODVz5kD_Afhd_FfhQi5pSFGwuChF/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/11swEODVz5kD_Afhd_FfhQi5pSFGwuChF/view?usp=drive_link",
+          "fichas": [
+            "cx-insuficiencia-venosa-varices"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 51 Linfáticos · Michans, Cirugía 5.ª ed.",
-          "url": "https://drive.google.com/file/d/1E4dYJcwQYphshN727qv2_PJaOfjnA4mI/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1E4dYJcwQYphshN727qv2_PJaOfjnA4mI/view?usp=drive_link",
+          "fichas": [
+            "cx-insuficiencia-venosa-varices"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 22 Aneurismas de la aorta torácica y disección aórtica · Schwartz, Principios de Cirugía 10.ª ed.",
-          "url": "https://drive.google.com/file/d/1UMVomIugQjt_zyUjXm8M64cvqXXghO1S/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1UMVomIugQjt_zyUjXm8M64cvqXXghO1S/view?usp=drive_link",
+          "fichas": [
+            "cx-aneurisma-aorta-abdominal",
+            "cx-aneurisma-aorta-toracica-diseccion"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 23 Enfermedades arteriales · Schwartz, Principios de Cirugía 10.ª ed.",
-          "url": "https://drive.google.com/file/d/1e7tsafxTeM9n5rMyfUj9Vx9rExICFyqS/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1e7tsafxTeM9n5rMyfUj9Vx9rExICFyqS/view?usp=drive_link",
+          "fichas": [
+            "cx-eami-claudicacion",
+            "cx-isquemia-arterial-aguda"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 24 Enfermedad venosa y linfática · Schwartz, Principios de Cirugía 10.ª ed.",
-          "url": "https://drive.google.com/file/d/1d7OIs2ITiU3xpZ1I86scXcyVVPXQrzqi/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1d7OIs2ITiU3xpZ1I86scXcyVVPXQrzqi/view?usp=drive_link",
+          "fichas": [
+            "cx-insuficiencia-venosa-varices",
+            "cx-trombosis-venosa-profunda"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 6 Lesiones traumáticas arteriales de los miembros · Ramos Vértiz, Traumatología y Ortopedia, 2.ª ed. (2012)",
-          "url": "https://drive.google.com/file/d/1SSrvdOyfVGyehtL_JVhmlM16kfII6KOs/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1SSrvdOyfVGyehtL_JVhmlM16kfII6KOs/view?usp=drive_link",
+          "fichas": [
+            "cx-isquemia-arterial-aguda"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 281 Enfermedades arteriales de las extremidades · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1qQeqcIVsxNFzy51munyHKdvTws6mw10x/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1qQeqcIVsxNFzy51munyHKdvTws6mw10x/view?usp=drive_link",
+          "fichas": [
+            "cx-eami-claudicacion",
+            "cx-isquemia-arterial-aguda"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 282 Enfermedad venosa crónica y linfedema · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/11xGMVHOJOeofEmV7ykzYSSGUFkAoQvoD/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/11xGMVHOJOeofEmV7ykzYSSGUFkAoQvoD/view?usp=drive_link",
+          "fichas": [
+            "cx-insuficiencia-venosa-varices",
+            "cx-trombosis-venosa-profunda"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 405 Diabetes mellitus: complicaciones · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1RpZB9O01Z_oq5M1cVxbZpUYpoe7ytsC0/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1RpZB9O01Z_oq5M1cVxbZpUYpoe7ytsC0/view?usp=drive_link",
+          "fichas": [
+            "cx-pie-diabetico"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 118 Antiagregantes plaquetarios, anticoagulantes y fibrinolíticos · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1k4FNYHKkjD1ecIN7umvy-gFBz2COtj-T/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1k4FNYHKkjD1ecIN7umvy-gFBz2COtj-T/view?usp=drive_link",
+          "fichas": [
+            "cx-trombosis-venosa-profunda"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 238 Epidemiología de las enfermedades cardiovasculares · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1B3s4f0dr2tMutoqYLKtbrWrAM4mIgR6q/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1B3s4f0dr2tMutoqYLKtbrWrAM4mIgR6q/view?usp=drive_link",
+          "fichas": [
+            "cx-eami-claudicacion",
+            "cx-isquemia-arterial-aguda",
+            "cx-enfermedad-carotidea"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 273 Cardiopatía isquémica · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1NQl1QCdYUeMbb3tP3XJFnVWq5Noj_HSx/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1NQl1QCdYUeMbb3tP3XJFnVWq5Noj_HSx/view?usp=drive_link",
+          "fichas": [
+            "cx-eami-claudicacion",
+            "cx-enfermedad-carotidea"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 277 Hipertensión · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/15cFs9OV0wO0dHvs-05YM3ZNlICTu4eAN/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/15cFs9OV0wO0dHvs-05YM3ZNlICTu4eAN/view?usp=drive_link",
+          "fichas": [
+            "cx-eami-claudicacion",
+            "cx-enfermedad-carotidea"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 279 Trombosis venosa profunda y tromboembolia pulmonar · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1JcspZe9EaWjedESWC7RqYY-Utx_eEhVy/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1JcspZe9EaWjedESWC7RqYY-Utx_eEhVy/view?usp=drive_link",
+          "fichas": [
+            "cx-insuficiencia-venosa-varices",
+            "cx-trombosis-venosa-profunda"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 280 Enfermedades de la aorta · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1mHU_vx-Ps6dkEGQgqGvt5bm4gceEQjDr/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1mHU_vx-Ps6dkEGQgqGvt5bm4gceEQjDr/view?usp=drive_link",
+          "fichas": [
+            "cx-aneurisma-aorta-abdominal",
+            "cx-aneurisma-aorta-toracica-diseccion"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 407 Trastornos del metabolismo de las lipoproteínas · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1mSl4Uw9T_TMdJkAvrrQa6veZnHScMRCM/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1mSl4Uw9T_TMdJkAvrrQa6veZnHScMRCM/view?usp=drive_link",
+          "fichas": [
+            "cx-eami-claudicacion",
+            "cx-enfermedad-carotidea"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 68 Exploración del paciente con una enfermedad vascular · Farreras-Rozman, Medicina Interna 20.ª ed.",
-          "url": "https://drive.google.com/file/d/1iMco8eHxXjRj-H4I-BFcARg0r4rVZ3R8/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1iMco8eHxXjRj-H4I-BFcARg0r4rVZ3R8/view?usp=drive_link",
+          "fichas": [
+            "cx-eami-claudicacion",
+            "cx-isquemia-arterial-aguda"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 69 Enfermedades arteriales de las extremidades · Farreras-Rozman, Medicina Interna 20.ª ed.",
-          "url": "https://drive.google.com/file/d/1EPo-q-x7IrfLER7QYWoSTSKhsbqatc_6/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1EPo-q-x7IrfLER7QYWoSTSKhsbqatc_6/view?usp=drive_link",
+          "fichas": [
+            "cx-eami-claudicacion",
+            "cx-isquemia-arterial-aguda"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 74 Insuficiencia venosa crónica · Farreras-Rozman, Medicina Interna 20.ª ed.",
-          "url": "https://drive.google.com/file/d/1TCVXl4AUO8QVW-bPBETWqLG7pTLN8d3Q/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1TCVXl4AUO8QVW-bPBETWqLG7pTLN8d3Q/view?usp=drive_link",
+          "fichas": [
+            "cx-insuficiencia-venosa-varices"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 59 Hipertensión arterial · Farreras-Rozman, Medicina Interna 20.ª ed.",
-          "url": "https://drive.google.com/file/d/17ETvcisUuSYXxfEDFYeA4dBWRsWccFoc/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/17ETvcisUuSYXxfEDFYeA4dBWRsWccFoc/view?usp=drive_link",
+          "fichas": [
+            "cx-eami-claudicacion",
+            "cx-enfermedad-carotidea"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 70 Aneurismas periféricos · Farreras-Rozman, Medicina Interna 20.ª ed.",
-          "url": "https://drive.google.com/file/d/1OxVJOPQnIEX9IJcXN9ZWUfUljENPjlBN/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1OxVJOPQnIEX9IJcXN9ZWUfUljENPjlBN/view?usp=drive_link",
+          "fichas": [
+            "cx-aneurisma-aorta-abdominal",
+            "cx-aneurisma-aorta-toracica-diseccion"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 71 Enfermedades de la aorta · Farreras-Rozman, Medicina Interna 20.ª ed.",
-          "url": "https://drive.google.com/file/d/1mZDpI7NkxBHOQKF702kPYJ9PbCXUHkIo/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1mZDpI7NkxBHOQKF702kPYJ9PbCXUHkIo/view?usp=drive_link",
+          "fichas": [
+            "cx-aneurisma-aorta-abdominal",
+            "cx-aneurisma-aorta-toracica-diseccion"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 72 Arteriopatías funcionales · Farreras-Rozman, Medicina Interna 20.ª ed.",
-          "url": "https://drive.google.com/file/d/1CIqwYB5zCuJq1VhhijbZ7C1Pz8r1azQJ/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1CIqwYB5zCuJq1VhhijbZ7C1Pz8r1azQJ/view?usp=drive_link",
+          "fichas": [
+            "cx-raynaud-buerger"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 75 Trombosis venosa · Farreras-Rozman, Medicina Interna 20.ª ed.",
-          "url": "https://drive.google.com/file/d/1S3nPxk144-KFXy0nr60iBZcfF7tpb9th/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1S3nPxk144-KFXy0nr60iBZcfF7tpb9th/view?usp=drive_link",
+          "fichas": [
+            "cx-insuficiencia-venosa-varices",
+            "cx-trombosis-venosa-profunda"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 231 Diabetes mellitus · Farreras-Rozman, Medicina Interna 20.ª ed.",
-          "url": "https://drive.google.com/file/d/1pnqwluxRjeYlHvgM5-8uU5Xm22U3-fHR/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1pnqwluxRjeYlHvgM5-8uU5Xm22U3-fHR/view?usp=drive_link",
+          "fichas": [
+            "cx-pie-diabetico"
+          ]
         }
       ],
       "videos": [
@@ -4807,37 +6055,56 @@
         {
           "type": "pdf",
           "title": "📖 Cap. 40 Urología · Schwartz, Principios de Cirugía 10.ª ed.",
-          "url": "https://drive.google.com/file/d/1cRzgAVl1ZdTBbfuNOGRvhKTzEkX9sRhi/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1cRzgAVl1ZdTBbfuNOGRvhKTzEkX9sRhi/view?usp=drive_link",
+          "fichas": [
+            "cx-hpb-obstruccion-urinaria-baja"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 2 Embriología del aparato genitourinario · Smith y Tanagho, Urología general 18.ª ed.",
           "url": "https://drive.google.com/file/d/1vIsFwbxLVbXmCKzxMWx73NpnqRMoeVAo/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-hipospadias",
+            "cx-criptorquidia-teste-no-descendido"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 3 Síntomas de trastornos del aparato genitourinario · Smith y Tanagho, Urología general 18.ª ed.",
           "url": "https://drive.google.com/file/d/130DELnx3TdBMG4DvmSrtEGec26-jAraa/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-hpb-obstruccion-urinaria-baja"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 4 Exploración física del aparato genitourinario · Smith y Tanagho, Urología general 18.ª ed.",
           "url": "https://drive.google.com/file/d/15oppdNlsQ1VJGElgyGoRL9BlVKlX_qLq/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-hpb-obstruccion-urinaria-baja"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 5 Análisis urológicos de laboratorio · Smith y Tanagho, Urología general 18.ª ed.",
           "url": "https://drive.google.com/file/d/1CCs3ya0YcJxzhFUlcwnaCeGBBEHgNaSL/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-obstruccion-urinaria-alta-baja"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 6 Radiología de las vías urinarias · Smith y Tanagho, Urología general 18.ª ed.",
           "url": "https://drive.google.com/file/d/1JEMgkzHd2JzHXcZ11EdWXMmUU3oRj8yO/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-obstruccion-urinaria-alta-baja"
+          ]
         },
         {
           "type": "pdf",
@@ -4852,19 +6119,28 @@
           "type": "pdf",
           "title": "📖 Cap. 13 Reflujo vesicoureteral · Smith y Tanagho, Urología general 18.ª ed.",
           "url": "https://drive.google.com/file/d/1hBXUThm9ujvQkQbWExqRhS8bBewVfPfE/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-obstruccion-urinaria-alta-baja"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 14 Infecciones bacterianas de las vías genitourinarias · Smith y Tanagho, Urología general 18.ª ed.",
           "url": "https://drive.google.com/file/d/1_Ytk69ZCgJtDFKLXzX7MZRBOhm0GSn36/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-itu-cistitis-pielonefritis"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 17 Urolitiasis · Smith y Tanagho, Urología general 18.ª ed.",
           "url": "https://drive.google.com/file/d/1JraRWi-OtwfSayUCLXmH38UMBRe__qYU/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-litiasis-urinaria-colico-renal"
+          ]
         },
         {
           "type": "pdf",
@@ -4899,7 +6175,12 @@
           "type": "pdf",
           "title": "📖 Cap. 23 Neoplasias prostáticas · Smith y Tanagho, Urología general 18.ª ed.",
           "url": "https://drive.google.com/file/d/1pbyqt6Y_aCg4MCRMo4IPko8ipQrmGFY8/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-cancer-prostata-diagnostico",
+            "cx-cancer-prostata-riesgo-tratamiento",
+            "cx-hpb-obstruccion-urinaria-baja"
+          ]
         },
         {
           "type": "pdf",
@@ -4915,31 +6196,47 @@
           "type": "pdf",
           "title": "📖 Cap. 25 Derivación urinaria y sustituciones de vejiga · Smith y Tanagho, Urología general 18.ª ed.",
           "url": "https://drive.google.com/file/d/15JRTLLhUqHw7Re0sSAMzsFVyJmNcfZxC/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-derivaciones-urinarias"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 32 Trastornos renales · Smith y Tanagho, Urología general 18.ª ed.",
           "url": "https://drive.google.com/file/d/16_N-Etji_lQUq3HR--rwAklW5b6BNbt7/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-obstruccion-urinaria-alta-baja"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 35 Nefropatía crónica y tratamiento de reemplazo renal · Smith y Tanagho, Urología general 18.ª ed.",
           "url": "https://drive.google.com/file/d/1QkCqzH5Q4Rq-cwZfKBAc0kPEXYbdRofO/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-accesos-vasculares-hemodialisis"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 37 Trastornos del uréter y la unión ureteropélvica · Smith y Tanagho, Urología general 18.ª ed.",
           "url": "https://drive.google.com/file/d/1VW-RVbFm704muJt0BdWBT5xOSfRB4hDW/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-obstruccion-urinaria-alta-baja"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 38 Trastornos de vejiga, próstata y vesículas seminales · Smith y Tanagho, Urología general 18.ª ed.",
           "url": "https://drive.google.com/file/d/1em8IiTjx9MtNvFZxkf6_nzQoZM3rIbsM/view?usp=drive_link",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "cx-retencion-aguda-orina",
+            "cx-hpb-obstruccion-urinaria-baja"
+          ]
         },
         {
           "type": "pdf",
@@ -4967,12 +6264,18 @@
         {
           "type": "pdf",
           "title": "📖 Cap. 1 Semiología urológica · Manual de Urología SCHU 3.ª ed.",
-          "url": "https://drive.google.com/file/d/1HX7fxN0o-dJP4pwFEAUhlrUUOj7Bolkw/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1HX7fxN0o-dJP4pwFEAUhlrUUOj7Bolkw/view?usp=drive_link",
+          "fichas": [
+            "cx-hpb-obstruccion-urinaria-baja"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 3 Avances imagenológicos en urología · Manual de Urología SCHU 3.ª ed.",
-          "url": "https://drive.google.com/file/d/1QiETtiRfBm0aMW5B8R0R8x6Spaf5_dCQ/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1QiETtiRfBm0aMW5B8R0R8x6Spaf5_dCQ/view?usp=drive_link",
+          "fichas": [
+            "cx-obstruccion-urinaria-alta-baja"
+          ]
         },
         {
           "type": "pdf",
@@ -5124,27 +6427,45 @@
         {
           "type": "pdf",
           "title": "📖 Cap. 87 Enfermedades benignas y malignas de la próstata · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/10kp8gs5eIHptOLZ7IBReypUrRywYGvEN/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/10kp8gs5eIHptOLZ7IBReypUrRywYGvEN/view?usp=drive_link",
+          "fichas": [
+            "cx-cancer-prostata-diagnostico",
+            "cx-cancer-prostata-riesgo-tratamiento",
+            "cx-hpb-obstruccion-urinaria-baja"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 135 Infecciones de vías urinarias, pielonefritis y prostatitis · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1bXuEkDMWZWbEJmWys_6uZEJm56_vCVUJ/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1bXuEkDMWZWbEJmWys_6uZEJm56_vCVUJ/view?usp=drive_link",
+          "fichas": [
+            "cx-itu-cistitis-pielonefritis"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 319 Obstrucción de vías urinarias · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1hrt1YZIXiMUStMov51gT2G4bGiUUyyZK/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1hrt1YZIXiMUStMov51gT2G4bGiUUyyZK/view?usp=drive_link",
+          "fichas": [
+            "cx-obstruccion-urinaria-alta-baja"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 399 Salud del varón · Harrison, Principios de Medicina Interna 21.ª ed.",
-          "url": "https://drive.google.com/file/d/1d7h5BJskA8q04atsFI9ldn3yPTosprl7/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1d7h5BJskA8q04atsFI9ldn3yPTosprl7/view?usp=drive_link",
+          "fichas": [
+            "cx-hpb-obstruccion-urinaria-baja"
+          ]
         },
         {
           "type": "pdf",
           "title": "📖 Cap. 114 Enfermedades de las vías urinarias de interés en medicina interna · Farreras-Rozman, Medicina Interna 20.ª ed.",
-          "url": "https://drive.google.com/file/d/1lWpk-Y6-df6ByYxEp9M44CU9vhl4TpsL/view?usp=drive_link"
+          "url": "https://drive.google.com/file/d/1lWpk-Y6-df6ByYxEp9M44CU9vhl4TpsL/view?usp=drive_link",
+          "fichas": [
+            "cx-itu-cistitis-pielonefritis",
+            "cx-obstruccion-urinaria-alta-baja"
+          ]
         }
       ],
       "videos": [

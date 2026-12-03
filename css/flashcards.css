@@ -435,3 +435,24 @@ body.dark-mode:not(.tema-premium) .fcd-cab .fcd-btn[data-fcd="volver"],body.dark
 .fcd-in .fa-flujo{padding-left:0;margin:0}.fcd-in .fa-flujo li.fa-n{padding-left:0;margin:0;padding-bottom:18px}.fcd-in .fa-flujo li.fa-n:last-child{padding-bottom:0}
 .fcd-in .fa-flujo li.fa-n::before{left:50%;top:auto;bottom:0;width:0;height:0;margin-left:-5px;border-radius:0;background:none;border:5px solid transparent;border-top:7px solid #64748b;border-bottom:0}
 .fcd-in .fa-flujo li.fa-n:last-child::before{display:none}
+
+/* imágenes y esquemas de las fichas */
+.fc-img{margin:0 0 14px;padding:8px;border-radius:14px;background:#fff;border:1px solid #e2e8f0}
+.fc-img img{display:block;width:100%;height:auto;max-height:70vh;object-fit:contain}
+.fc-img figcaption{margin-top:6px;font-size:.82rem;font-weight:700;color:#1e293b;text-align:center}
+.fc-img figcaption small{display:block;font-weight:500;color:#64748b}
+.fc-img figcaption small a{color:inherit}
+
+/* visor de imágenes a pantalla completa */
+.fc-img>a{display:block;position:relative;cursor:zoom-in}
+.fc-img-mas{position:absolute;right:8px;bottom:8px;padding:5px 11px;border-radius:999px;background:rgba(15,23,42,.88);color:#fff;font-size:.78rem;font-weight:700;pointer-events:none}
+.fc-visor{position:fixed;inset:0;z-index:2147483000;display:flex;flex-direction:column;background:rgba(2,6,23,.96);padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+.fc-visor-top{display:flex;justify-content:flex-end;gap:8px;padding:10px}
+.fc-visor-top button{padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:#0f172a;color:#fff;font:700 .9rem "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer}
+.fc-visor-area{flex:1;min-height:0;display:flex;overflow:auto;padding:0 10px;overscroll-behavior:contain}
+.fc-visor-area img{margin:auto;width:100%;height:100%;object-fit:contain;cursor:zoom-in;touch-action:pan-x pan-y pinch-zoom}
+.fc-visor-area img[src$=".svg"]{background:#fff;height:auto;max-height:100%;border-radius:8px}
+.fc-visor.zoom .fc-visor-area img{width:250%;min-width:900px;max-width:none;height:auto;max-height:none;flex:none;cursor:zoom-out}
+.fc-visor-pie{padding:10px 16px 14px;text-align:center;color:#f1f5f9;font-size:.86rem;font-weight:700}
+.fc-visor-pie small{display:block;margin-top:2px;font-weight:500;color:#94a3b8}
+.fc-visor-pie a{color:inherit}
