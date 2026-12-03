@@ -21288,6 +21288,1688 @@
     "tipo": "guia",
     "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
    }
+  },
+  {
+   "id": "cx-anatomia-miembro-inferior",
+   "area": "cirugia",
+   "titulo": "Anatomía aplicada del miembro inferior",
+   "alias": [
+    "triangulo de scarpa",
+    "hueco popliteo",
+    "pata de ganso",
+    "plexo lumbosacro",
+    "nervio ciatico"
+   ],
+   "up": [
+    "cx8"
+   ],
+   "unidad": "UP8 · Ortopedia y traumatología de miembros inferiores",
+   "estado": "guia",
+   "definicion": "Lo normal que hay que tener presente antes de la lesión: regiones topográficas, ligamentos, nervios, arterias y venas, y qué se compromete en cada traumatismo.",
+   "diagnostico": [
+    "Triángulo de Scarpa: arriba el ligamento inguinal, lateral el sartorio, medial el aductor largo, piso pectíneo y psoas ilíaco; contiene nervio, arteria y vena femorales.",
+    "Pata de ganso verdadera: sartorio, grácil y semitendinoso; la profunda es el semimembranoso.",
+    "Hueco poplíteo: vasos poplíteos y nervio tibial; la arteria poplítea tiene escasas colaterales.",
+    "Nervios: femoral (L2-L4, cuádriceps), obturador (aductores), ciático (compartimento posterior; se divide en tibial y peroneo común), glúteos superior e inferior.",
+    "Arterias: ilíaca externa, femoral (con la profunda), poplítea, tibial anterior (pedia), tibial posterior y peronea. Venas profundas: tibiales, peroneas, poplítea y femoral; superficiales: safenas magna y menor."
+   ],
+   "estudios": [
+    "Examen neurovascular completo: pulsos femoral, poplíteo, tibial posterior y pedio, sensibilidad y movilidad, antes y después de reducir o inmovilizar."
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Estructura en riesgo según la lesión",
+     "pasos": [
+      {
+       "etiqueta": "Luxación posterior de cadera y acetábulo",
+       "texto": "Nervio ciático."
+      },
+      {
+       "etiqueta": "Luxación anterior de cadera",
+       "texto": "Nervio y vasos femorales."
+      },
+      {
+       "etiqueta": "Fracturas de pelvis",
+       "texto": "Nervio obturador y vasos pelvianos."
+      },
+      {
+       "etiqueta": "Luxación de rodilla",
+       "texto": "Arteria poplítea y nervio peroneo."
+      },
+      {
+       "etiqueta": "Cuello del peroné, meseta tibial, yeso apretado",
+       "texto": "Nervio peroneo común: pérdida de la dorsiflexión y la eversión."
+      }
+     ]
+    }
+   ],
+   "banderas": [
+    "Pulso ausente o asimétrico después de un traumatismo.",
+    "Pie caído de aparición nueva.",
+    "Déficit que aparece después de una reducción o un yeso."
+   ],
+   "algoritmo": {
+    "titulo": "Examen neurovascular",
+    "nodos": [
+     {
+      "t": "inicio",
+      "txt": "Lesión del miembro inferior"
+     },
+     {
+      "t": "accion",
+      "txt": "Examinar pulsos, sensibilidad y movilidad"
+     },
+     {
+      "t": "decision",
+      "txt": "¿Hay déficit vascular?",
+      "si": [
+       {
+        "t": "fin",
+        "txt": "Reducir o alinear y evaluación vascular urgente"
+       }
+      ],
+      "no": [
+       {
+        "t": "accion",
+        "txt": "Registrar el estado neurológico"
+       },
+       {
+        "t": "fin",
+        "txt": "Reevaluar después de cada maniobra"
+       }
+      ]
+     }
+    ]
+   },
+   "fuente": {
+    "guia": "Netter, Atlas de anatomía humana, 8.ª ed., y seminario de traumatología de miembro inferior",
+    "sociedad": "F. H. Netter; seminario de la cátedra",
+    "anio": "",
+    "archivo": "Netter 8.ª ed.",
+    "tipo": "libro"
+   }
+  },
+  {
+   "id": "cx-nomenclatura-lesiones-tejidos",
+   "area": "cirugia",
+   "titulo": "Nomenclatura traumatológica y respuesta de los tejidos a la injuria",
+   "alias": [
+    "esguince",
+    "luxacion",
+    "contusion",
+    "neurapraxia",
+    "seddon",
+    "cartilago"
+   ],
+   "up": [
+    "cx8"
+   ],
+   "unidad": "UP8 · Ortopedia y traumatología de miembros inferiores",
+   "estado": "guia",
+   "definicion": "Cómo se describe una lesión y por qué cada tejido repara o no. Lesiones fundamentales: contusión (traumatismo cerrado), esguince (lesión ligamentaria), luxación (pérdida completa de la congruencia articular; parcial: subluxación), fractura (interrupción del hueso o cartílago) y luxofractura.",
+   "diagnostico": [
+    "Descripción de una fractura: hueso y lado; lugar (diáfisis, metáfisis, epífisis, fisis); rasgo (transversal, oblicuo, espiroideo, conminuto, segmentario, avulsión; tallo verde y rodete en niños); desplazamiento según el fragmento distal; angulación; cerrada o expuesta; estado neurovascular.",
+    "Esguince: grado I elongación, II rotura parcial, III rotura completa.",
+    "Nervio periférico (Seddon): neurapraxia (sin sección, recupera sola), axonotmesis (axón seccionado con envolturas íntegras, regenera alrededor de 1 mm por día), neurotmesis (sección completa, requiere sutura)."
+   ],
+   "estudios": [
+    "Radiografía en dos proyecciones incluyendo las articulaciones vecinas.",
+    "Electromiograma para el seguimiento de la lesión nerviosa."
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Cómo responde cada tejido",
+     "pasos": [
+      {
+       "etiqueta": "Hueso",
+       "texto": "Consolida en fases inflamatoria, de reparación (callo blando y duro) y de remodelación; corrige angulaciones, no rotaciones."
+      },
+      {
+       "etiqueta": "Cartílago hialino",
+       "texto": "Avascular y aneural, se nutre del líquido sinovial: casi no repara y evoluciona a artrosis."
+      },
+      {
+       "etiqueta": "Tendón",
+       "texto": "Poca capacidad de regeneración; movilización precoz protegida."
+      },
+      {
+       "etiqueta": "Ligamento",
+       "texto": "Inflamación (unas 3 semanas), reparación (6 a 12) y remodelación (meses a años)."
+      },
+      {
+       "etiqueta": "Músculo",
+       "texto": "Se desgarra en la unión miotendinosa; la inmovilización atrofia y deja fibrosis: rehabilitar pronto."
+      }
+     ]
+    }
+   ],
+   "banderas": [
+    "Fractura expuesta.",
+    "Compromiso neurovascular.",
+    "Neurotmesis: herida cortante con déficit completo."
+   ],
+   "algoritmo": {
+    "titulo": "Rutina de descripción",
+    "nodos": [
+     {
+      "t": "inicio",
+      "txt": "Describir la lesión"
+     },
+     {
+      "t": "accion",
+      "txt": "Hueso, segmento, trazo, desplazamiento, angulación y rotación"
+     },
+     {
+      "t": "decision",
+      "txt": "¿Hay herida o compromiso neurovascular?",
+      "si": [
+       {
+        "t": "fin",
+        "txt": "Urgencia"
+       }
+      ],
+      "no": [
+       {
+        "t": "fin",
+        "txt": "Conducta según estabilidad y articulación comprometida"
+       }
+      ]
+     }
+    ]
+   },
+   "fuente": {
+    "guia": "Orrego y Morán, Ortopedia y Traumatología Básica: cap. 3, lesiones de tejidos musculoesqueléticos; nervio periférico según Manual CTO 11.ª ed.",
+    "sociedad": "M. Orrego y N. Morán",
+    "anio": "2014",
+    "archivo": "Orrego y Morán (2014)",
+    "tipo": "libro"
+   }
+  },
+  {
+   "id": "cx-imagenes-musculoesqueleticas",
+   "area": "cirugia",
+   "titulo": "Diagnóstico por imágenes y semiología musculoesquelética",
+   "alias": [
+    "radiografia",
+    "resonancia",
+    "centellograma",
+    "ecografia",
+    "artrocentesis",
+    "liquido sinovial"
+   ],
+   "up": [
+    "cx8"
+   ],
+   "unidad": "UP8 · Ortopedia y traumatología de miembros inferiores",
+   "estado": "guia",
+   "definicion": "Qué estudio pedir y por qué. Primero la anamnesis y el examen (inspección, palpación, rangos de movimiento y pruebas especiales); cada método responde una pregunta distinta.",
+   "diagnostico": [
+    "Radiografía: primer estudio; cinco densidades (aire, grasa, partes blandas, calcio y metal); poco útil para partes blandas.",
+    "TC: fracturas complejas e intraarticulares, pelvis, acetábulo y columna.",
+    "RM: médula, discos, ligamentos, meniscos, cartílago, necrosis avascular, edema óseo, tumores e infecciones.",
+    "Ecografía: tendones, músculos, derrame, caderas del recién nacido y guía de punción; no atraviesa hueso.",
+    "Centellograma con tecnecio 99m: muy sensible y poco específico (metástasis, infección, fractura por estrés). PET: estadificación tumoral."
+   ],
+   "estudios": [
+    "Radiografía en dos proyecciones perpendiculares con las articulaciones vecinas.",
+    "Hemograma, VSG y PCR si se sospecha infección o inflamación."
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Líquido sinovial",
+     "pasos": [
+      {
+       "etiqueta": "Normal",
+       "texto": "Transparente, menos de 200 leucocitos/mm³."
+      },
+      {
+       "etiqueta": "No inflamatorio (artrosis)",
+       "texto": "200 a 2.000."
+      },
+      {
+       "etiqueta": "Inflamatorio (artritis reumatoide, gota)",
+       "texto": "2.000 a 50.000."
+      },
+      {
+       "etiqueta": "Infeccioso",
+       "texto": "Turbio, 75.000 a 100.000 con más de 75 % de polimorfonucleares y glucosa menor del 50 % de la plasmática."
+      }
+     ]
+    }
+   ],
+   "banderas": [
+    "Nunca postergar la artrocentesis ante sospecha de artritis séptica.",
+    "Gotas de grasa en un hemartros: fractura articular."
+   ],
+   "algoritmo": {
+    "titulo": "Elección del estudio",
+    "nodos": [
+     {
+      "t": "inicio",
+      "txt": "Dolor o traumatismo"
+     },
+     {
+      "t": "accion",
+      "txt": "Anamnesis y examen físico"
+     },
+     {
+      "t": "accion",
+      "txt": "Radiografía en dos proyecciones"
+     },
+     {
+      "t": "decision",
+      "txt": "¿Resuelve la pregunta?",
+      "si": [
+       {
+        "t": "fin",
+        "txt": "Tratar"
+       }
+      ],
+      "no": [
+       {
+        "t": "fin",
+        "txt": "TC si es hueso complejo; RM o ecografía si son partes blandas; centellograma si es multifocal u oculto"
+       }
+      ]
+     }
+    ]
+   },
+   "fuente": {
+    "guia": "Orrego y Morán, Ortopedia y Traumatología Básica: caps. 2 (semiología); imágenes según Silberman y Varaona, cap. 3",
+    "sociedad": "M. Orrego y N. Morán",
+    "anio": "2014",
+    "archivo": "Orrego y Morán (2014)",
+    "tipo": "libro"
+   }
+  },
+  {
+   "id": "cx-fracturas-tobillo",
+   "area": "cirugia",
+   "titulo": "Fracturas y luxofracturas de tobillo",
+   "alias": [
+    "danis weber",
+    "maleolo",
+    "maisonneuve",
+    "sindesmosis",
+    "lauge hansen",
+    "salter harris"
+   ],
+   "up": [
+    "cx8"
+   ],
+   "unidad": "UP8 · Ortopedia y traumatología de miembros inferiores",
+   "estado": "guia",
+   "definicion": "La tibia y el peroné forman la mortaja que contiene al astrágalo. La gravedad de la fractura depende de si se lesiona la sindesmosis.",
+   "diagnostico": [
+    "Dolor, deformidad e impotencia; buscar heridas y estado neurovascular.",
+    "Danis-Weber A: infrasindesmótica, sindesmosis indemne. B: transindesmótica, la más frecuente (alrededor del 50 %). C: suprasindesmótica con lesión de sindesmosis y membrana interósea, la más inestable.",
+    "Uni, bi o trimaleolares (el tercer maléolo es el posterior). Maisonneuve: fractura alta del peroné.",
+    "En el niño, Salter-Harris: el tipo II es el más frecuente; el V (compresión) puede cerrar el cartílago de crecimiento."
+   ],
+   "estudios": [
+    "Radiografía de frente, perfil y mortaja; incluir todo el peroné si hay dolor medial.",
+    "TC en trazos articulares complejos."
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Tratamiento",
+     "pasos": [
+      {
+       "etiqueta": "Luxación asociada",
+       "texto": "Reducir de inmediato con analgesia y controlar la radiografía."
+      },
+      {
+       "etiqueta": "Estables y no desplazadas",
+       "texto": "Bota corta de yeso o férula."
+      },
+      {
+       "etiqueta": "Tipo B",
+       "texto": "Se opera alrededor de la mitad, sobre todo con lesión medial."
+      },
+      {
+       "etiqueta": "Tipo C e inestables",
+       "texto": "Reducción y osteosíntesis."
+      },
+      {
+       "etiqueta": "Niños",
+       "texto": "Salter-Harris I y II: incruento; III y IV pueden requerir cirugía."
+      }
+     ]
+    }
+   ],
+   "banderas": [
+    "Luxación con piel a tensión.",
+    "Fractura expuesta.",
+    "Pulso ausente."
+   ],
+   "algoritmo": {
+    "titulo": "Fractura de tobillo",
+    "nodos": [
+     {
+      "t": "inicio",
+      "txt": "Traumatismo de tobillo"
+     },
+     {
+      "t": "decision",
+      "txt": "¿Está luxado?",
+      "si": [
+       {
+        "t": "accion",
+        "txt": "Reducción inmediata"
+       }
+      ],
+      "no": [
+       {
+        "t": "accion",
+        "txt": "Radiografías"
+       }
+      ]
+     },
+     {
+      "t": "decision",
+      "txt": "¿Es inestable o compromete la sindesmosis?",
+      "si": [
+       {
+        "t": "fin",
+        "txt": "Reducción y osteosíntesis"
+       }
+      ],
+      "no": [
+       {
+        "t": "fin",
+        "txt": "Yeso y control radiográfico"
+       }
+      ]
+     }
+    ]
+   },
+   "fuente": {
+    "guia": "Silberman y Varaona, Ortopedia y Traumatología, 3.ª ed.: cap. 64, fracturas del tobillo",
+    "sociedad": "F. Silberman y O. Varaona · Editorial Médica Panamericana",
+    "anio": "",
+    "archivo": "Silberman y Varaona 3.ª ed.",
+    "tipo": "libro"
+   }
+  },
+  {
+   "id": "cx-esguince-tobillo-aquiles",
+   "area": "cirugia",
+   "titulo": "Esguince de tobillo y rotura del tendón de Aquiles",
+   "alias": [
+    "ottawa",
+    "peroneoastragalino",
+    "thompson",
+    "rice",
+    "bostezo"
+   ],
+   "up": [
+    "cx8"
+   ],
+   "unidad": "UP8 · Ortopedia y traumatología de miembros inferiores",
+   "estado": "guia",
+   "definicion": "El esguince de tobillo, por inversión forzada, es la lesión traumática más frecuente en la guardia. Se lesionan en orden el ligamento peroneoastragalino anterior, el peroneocalcáneo y el peroneoastragalino posterior.",
+   "diagnostico": [
+    "Grado I: distensión, sin bostezo. II: rotura parcial, dificultad para caminar. III: rotura completa, inestabilidad y bostezo evidente.",
+    "Pruebas: cajón anterior, bostezo, compresión tibioperonea (sindesmosis).",
+    "Rotura del Aquiles: dolor como una pedrada, chasquido e imposibilidad de flexión plantar; depresión a 6 a 8 cm de la inserción y Thompson positivo."
+   ],
+   "estudios": [
+    "Reglas de Ottawa: radiografía si hay dolor óseo en el borde posterior o la punta de un maléolo, en la base del 5.º metatarsiano o el navicular, o incapacidad de apoyar.",
+    "RM si persiste el dolor tras la rehabilitación."
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Esguince",
+     "pasos": [
+      {
+       "etiqueta": "Primeras 24 a 48 horas",
+       "texto": "Reposo, hielo, compresión y elevación."
+      },
+      {
+       "etiqueta": "Grado I",
+       "texto": "Vendaje o tobillera y apoyo temprano."
+      },
+      {
+       "etiqueta": "Grado II",
+       "texto": "Vendaje compresivo o bota corta y rehabilitación."
+      },
+      {
+       "etiqueta": "Grado III",
+       "texto": "Bota ortopédica 4 a 6 semanas con carga parcial y evaluación por traumatólogo."
+      }
+     ]
+    },
+    {
+     "titulo": "Aquiles",
+     "pasos": [
+      {
+       "etiqueta": "Opciones",
+       "texto": "Yeso en equino o reparación quirúrgica (preferida en jóvenes activos por menor rerrotura)."
+      }
+     ]
+    }
+   ],
+   "banderas": [
+    "Dolor medial sin lesión lateral: descartar Maisonneuve.",
+    "Imposibilidad de apoyar.",
+    "Dolor persistente: lesión osteocondral del astrágalo."
+   ],
+   "algoritmo": {
+    "titulo": "Tobillo traumático",
+    "nodos": [
+     {
+      "t": "inicio",
+      "txt": "Torsión de tobillo"
+     },
+     {
+      "t": "decision",
+      "txt": "¿Cumple criterios de Ottawa?",
+      "si": [
+       {
+        "t": "accion",
+        "txt": "Radiografía"
+       },
+       {
+        "t": "decision",
+        "txt": "¿Hay fractura?",
+        "si": [
+         {
+          "t": "fin",
+          "txt": "Manejo de la fractura"
+         }
+        ],
+        "no": [
+         {
+          "t": "fin",
+          "txt": "Tratar como esguince según grado"
+         }
+        ]
+       }
+      ],
+      "no": [
+       {
+        "t": "fin",
+        "txt": "Tratar como esguince según grado"
+       }
+      ]
+     }
+    ]
+   },
+   "fuente": {
+    "guia": "Orrego y Morán, Ortopedia y Traumatología Básica: cap. 15, patología del tobillo y pie; Aquiles según Manual CTO 11.ª ed.",
+    "sociedad": "M. Orrego y N. Morán",
+    "anio": "2014",
+    "archivo": "Orrego y Morán (2014)",
+    "tipo": "libro"
+   }
+  },
+  {
+   "id": "cx-fractura-astragalo",
+   "area": "cirugia",
+   "titulo": "Fracturas del astrágalo",
+   "alias": [
+    "hawkins",
+    "necrosis avascular del astragalo",
+    "cuello del astragalo"
+   ],
+   "up": [
+    "cx8"
+   ],
+   "unidad": "UP8 · Ortopedia y traumatología de miembros inferiores",
+   "estado": "guia",
+   "definicion": "El astrágalo está cubierto en gran parte por cartílago, sin inserciones musculares y con irrigación pobre; el cuello es el sitio crítico y la complicación temida es la necrosis avascular.",
+   "diagnostico": [
+    "La del cuello es alrededor de la mitad: caída de altura o accidente con el pie en flexión dorsal forzada.",
+    "Hawkins I: sin desplazamiento. II: con luxación subastragalina. III: con luxación subastragalina y tibioastragalina.",
+    "Cuerpo y lesiones osteocondrales del domo: las restantes."
+   ],
+   "estudios": [
+    "Radiografías de tobillo y pie.",
+    "TC para definir el trazo; RM para la necrosis y las lesiones osteocondrales."
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Según Hawkins",
+     "pasos": [
+      {
+       "etiqueta": "I",
+       "texto": "Bota de yeso; necrosis cercana al 15 %."
+      },
+      {
+       "etiqueta": "II",
+       "texto": "Reducción urgente o quirúrgica; necrosis 20 a 40 %."
+      },
+      {
+       "etiqueta": "III",
+       "texto": "Urgencia quirúrgica; necrosis 80 a 100 %."
+      }
+     ]
+    },
+    {
+     "titulo": "Otras",
+     "pasos": [
+      {
+       "etiqueta": "Cuerpo y osteocondrales",
+       "texto": "No desplazadas: tratamiento incruento; el resto, cirugía o artroscopia."
+      }
+     ]
+    }
+   ],
+   "banderas": [
+    "Luxación asociada con sufrimiento de la piel.",
+    "Dolor persistente con colapso: necrosis."
+   ],
+   "algoritmo": {
+    "titulo": "Fractura del cuello",
+    "nodos": [
+     {
+      "t": "inicio",
+      "txt": "Fractura del astrágalo"
+     },
+     {
+      "t": "decision",
+      "txt": "¿Está desplazada o luxada?",
+      "si": [
+       {
+        "t": "fin",
+        "txt": "Reducción urgente y fijación"
+       }
+      ],
+      "no": [
+       {
+        "t": "fin",
+        "txt": "Inmovilización sin apoyo y control"
+       }
+      ]
+     }
+    ]
+   },
+   "fuente": {
+    "guia": "Silberman y Varaona, Ortopedia y Traumatología, 3.ª ed.: cap. 65, lesiones traumáticas del pie",
+    "sociedad": "F. Silberman y O. Varaona · Editorial Médica Panamericana",
+    "anio": "",
+    "archivo": "Silberman y Varaona 3.ª ed.",
+    "tipo": "libro"
+   },
+   "seguimiento": [
+    "Controles radiográficos buscando necrosis avascular y artrosis."
+   ]
+  },
+  {
+   "id": "cx-fracturas-platillos-tibiales",
+   "area": "cirugia",
+   "titulo": "Fracturas de los platillos tibiales",
+   "alias": [
+    "meseta tibial",
+    "platillo tibial",
+    "valgo forzado"
+   ],
+   "up": [
+    "cx8"
+   ],
+   "unidad": "UP8 · Ortopedia y traumatología de miembros inferiores",
+   "estado": "guia",
+   "definicion": "Fracturas articulares del extremo proximal de la tibia. El mecanismo más frecuente es el valgo forzado y el platillo externo es el más afectado.",
+   "diagnostico": [
+    "Dolor, impotencia funcional, deformidad en valgo o varo y hemartros.",
+    "Suele combinar trazo marginal y hundimiento central.",
+    "Puede asociarse a rotura del ligamento lateral interno y del cruzado anterior.",
+    "Controlar pulsos, temperatura, sensibilidad y el nervio peroneo."
+   ],
+   "estudios": [
+    "Radiografías de frente y perfil.",
+    "TC para medir hundimiento y planificar."
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Tratamiento",
+     "pasos": [
+      {
+       "etiqueta": "Objetivo",
+       "texto": "Reducción anatómica estable y movilidad temprana."
+      },
+      {
+       "etiqueta": "Trazo simple",
+       "texto": "Tornillos de esponjosa con arandela."
+      },
+      {
+       "etiqueta": "Con hundimiento",
+       "texto": "Elevación, injerto de esponjosa y a veces placa."
+      },
+      {
+       "etiqueta": "Multifragmentarias",
+       "texto": "Tracción esquelética o fijación según partes blandas."
+      },
+      {
+       "etiqueta": "Lesiones asociadas",
+       "texto": "Conservar meniscos y reparar ligamentos."
+      }
+     ]
+    }
+   ],
+   "banderas": [
+    "Síndrome compartimental.",
+    "Pulso ausente.",
+    "Déficit del peroneo."
+   ],
+   "algoritmo": {
+    "titulo": "Platillo tibial",
+    "nodos": [
+     {
+      "t": "inicio",
+      "txt": "Valgo forzado con rodilla dolorosa"
+     },
+     {
+      "t": "accion",
+      "txt": "Examen neurovascular y radiografías"
+     },
+     {
+      "t": "decision",
+      "txt": "¿Hay hundimiento o desplazamiento?",
+      "si": [
+       {
+        "t": "accion",
+        "txt": "TC"
+       },
+       {
+        "t": "fin",
+        "txt": "Reducción abierta, injerto y osteosíntesis"
+       }
+      ],
+      "no": [
+       {
+        "t": "fin",
+        "txt": "Inmovilización y descarga"
+       }
+      ]
+     }
+    ]
+   },
+   "fuente": {
+    "guia": "Silberman y Varaona, Ortopedia y Traumatología, 3.ª ed.: cap. 61, fracturas de la diáfisis femoral y lesiones de la rodilla",
+    "sociedad": "F. Silberman y O. Varaona · Editorial Médica Panamericana",
+    "anio": "",
+    "archivo": "Silberman y Varaona 3.ª ed.",
+    "tipo": "libro"
+   }
+  },
+  {
+   "id": "cx-luxaciones-rodilla-pie",
+   "area": "cirugia",
+   "titulo": "Luxaciones de rodilla, rótula y mediopié",
+   "alias": [
+    "luxacion de rotula",
+    "luxacion de rodilla",
+    "lisfranc",
+    "chopart",
+    "arteria poplitea"
+   ],
+   "up": [
+    "cx8"
+   ],
+   "unidad": "UP8 · Ortopedia y traumatología de miembros inferiores",
+   "estado": "guia",
+   "definicion": "Toda luxación es una urgencia. La de rodilla es de alta energía y puede llegar reducida escondiendo una lesión de la arteria poplítea.",
+   "diagnostico": [
+    "Rótula: hacia lateral, típica en mujeres en la segunda década, con rótula alta o displasia.",
+    "Rodilla: inestabilidad multidireccional; lesión de arteria poplítea y nervio peroneo.",
+    "Lisfranc (tarsometatarsiana): puede pasar inadvertida; mirar la alineación del 2.º y 4.º metatarsiano.",
+    "Chopart: astrágalo-escafoides y calcáneo-cuboides, con deformidad evidente."
+   ],
+   "estudios": [
+    "Radiografía antes y después de reducir.",
+    "Estudio arterial (angio TC o arteriografía) en la luxación de rodilla."
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Tratamiento",
+     "pasos": [
+      {
+       "etiqueta": "Rótula, primer episodio",
+       "texto": "Reducir con la rodilla en extensión e inmovilizar; cirugía si hay fragmento osteocondral."
+      },
+      {
+       "etiqueta": "Rótula recidivante",
+       "texto": "Rehabilitación del vasto medial y, si falla, realineación del aparato extensor."
+      },
+      {
+       "etiqueta": "Rodilla",
+       "texto": "Reducción urgente, inmovilización, internación y control vascular; ligamentos en forma diferida."
+      },
+      {
+       "etiqueta": "Lisfranc inestable",
+       "texto": "Fijación con agujas o tornillos."
+      },
+      {
+       "etiqueta": "Chopart",
+       "texto": "Reducción y yeso."
+      }
+     ]
+    }
+   ],
+   "banderas": [
+    "Pulsos asimétricos o isquemia: urgencia vascular.",
+    "Rodilla muy inestable tras alta energía: pensar en luxación reducida."
+   ],
+   "algoritmo": {
+    "titulo": "Luxación de rodilla",
+    "nodos": [
+     {
+      "t": "inicio",
+      "txt": "Rodilla de alta energía inestable"
+     },
+     {
+      "t": "accion",
+      "txt": "Reducir y examinar pulsos"
+     },
+     {
+      "t": "decision",
+      "txt": "¿Pulsos alterados?",
+      "si": [
+       {
+        "t": "fin",
+        "txt": "Cirugía vascular urgente"
+       }
+      ],
+      "no": [
+       {
+        "t": "fin",
+        "txt": "Estudio arterial y observación seriada"
+       }
+      ]
+     }
+    ]
+   },
+   "fuente": {
+    "guia": "Manual CTO de Medicina y Cirugía, 11.ª ed.: luxaciones; Ramos Vértiz, cap. 8",
+    "sociedad": "Grupo CTO",
+    "anio": "2019",
+    "archivo": "Manual CTO 11.ª ed., Traumatología",
+    "tipo": "libro"
+   }
+  },
+  {
+   "id": "cx-gonartrosis-dolor-anterior-rodilla",
+   "area": "cirugia",
+   "titulo": "Artrosis de rodilla y dolor anterior de rodilla",
+   "alias": [
+    "gonartrosis",
+    "artrosis",
+    "kellgren",
+    "ahlback",
+    "patelofemoral",
+    "protesis de rodilla"
+   ],
+   "up": [
+    "cx8"
+   ],
+   "unidad": "UP8 · Ortopedia y traumatología de miembros inferiores",
+   "estado": "guia",
+   "definicion": "La artrosis aparece cuando la carga supera la capacidad del cartílago (avascular y aneural): se pierde cartílago, el hueso subcondral se esclerosa y forma osteofitos y quistes. Afecta a la mayoría de los mayores de 65 en algún grado.",
+   "diagnostico": [
+    "Dolor mecánico, rigidez, pérdida de función y brotes de derrame; examinar cadera y columna por dolor referido.",
+    "Causas: postraumática, mal eje (varo: compartimento medial; valgo: lateral), sobrepeso, inestabilidad, meniscopatía, inflamatoria o idiopática.",
+    "Dolor patelofemoral: mujeres, bilateral, empeora en escaleras y al levantarse."
+   ],
+   "estudios": [
+    "Radiografía con carga: pinzamiento, osteofitos, esclerosis y quistes; clasificaciones de Ahlbäck y Kellgren-Lawrence.",
+    "Axial de rótula; TC para alineación; RM solo ante dudas."
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Artrosis",
+     "pasos": [
+      {
+       "etiqueta": "Inicial",
+       "texto": "Descenso de peso, ejercicio, kinesiología y analgesia."
+      },
+      {
+       "etiqueta": "Un compartimento con mal eje",
+       "texto": "Osteotomía correctora."
+      },
+      {
+       "etiqueta": "Avanzada",
+       "texto": "Prótesis total (mayores de 65) o unicompartimental en casos seleccionados."
+      }
+     ]
+    },
+    {
+     "titulo": "Dolor anterior",
+     "pasos": [
+      {
+       "etiqueta": "Conservador",
+       "texto": "Resuelve alrededor del 80 %: antiinflamatorios breves y kinesiología durante 3 a 6 meses."
+      },
+      {
+       "etiqueta": "Cirugía",
+       "texto": "Liberación del retináculo lateral u osteotomía de la tuberosidad tibial."
+      }
+     ]
+    }
+   ],
+   "banderas": [
+    "Rodilla roja, caliente y con fiebre: descartar artritis séptica.",
+    "Dolor en reposo progresivo o masa: descartar tumor.",
+    "Tras la prótesis: infección o trombosis venosa."
+   ],
+   "algoritmo": {
+    "titulo": "Gonartrosis",
+    "nodos": [
+     {
+      "t": "inicio",
+      "txt": "Dolor de rodilla crónico"
+     },
+     {
+      "t": "accion",
+      "txt": "Examen y radiografía con carga"
+     },
+     {
+      "t": "decision",
+      "txt": "¿Artrosis con limitación que persiste pese al tratamiento?",
+      "si": [
+       {
+        "t": "fin",
+        "txt": "Osteotomía o prótesis según edad y compartimento"
+       }
+      ],
+      "no": [
+       {
+        "t": "fin",
+        "txt": "Peso, ejercicio, kinesiología y analgesia"
+       }
+      ]
+     }
+    ]
+   },
+   "fuente": {
+    "guia": "Orrego y Morán, Ortopedia y Traumatología Básica: cap. 14, patología de rodilla",
+    "sociedad": "M. Orrego y N. Morán",
+    "anio": "2014",
+    "archivo": "Orrego y Morán (2014)",
+    "tipo": "libro"
+   }
+  },
+  {
+   "id": "cx-osteoporosis-osteopatias",
+   "area": "cirugia",
+   "titulo": "Osteoporosis y otras osteopatías",
+   "alias": [
+    "osteoporosis",
+    "osteopenia",
+    "osteomalacia",
+    "raquitismo",
+    "paget",
+    "fractura por fragilidad"
+   ],
+   "up": [
+    "cx8"
+   ],
+   "unidad": "UP8 · Ortopedia y traumatología de miembros inferiores",
+   "estado": "guia",
+   "definicion": "Osteoporosis: poco hueso, bien mineralizado. Osteomalacia o raquitismo: hueso sin mineralizar por déficit de vitamina D. La osteoporosis explica las fracturas por traumatismo mínimo del adulto mayor.",
+   "diagnostico": [
+    "Fracturas típicas: columna, cuello del fémur y radio distal.",
+    "Osteoporosis: densitometría con T-score de −2,5 o menor (criterio de uso habitual).",
+    "Osteomalacia: dolor, deformidades y zonas de Looser (síndrome de Milkman).",
+    "Paget: hueso voluminoso, deformable y frágil, con fosfatasa alcalina muy alta y riesgo de malignización."
+   ],
+   "estudios": [
+    "Radiografía y densitometría.",
+    "Calcemia, fosfatemia, fosfatasa alcalina, vitamina D y PTH; descartar mieloma y metástasis."
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Conducta",
+     "pasos": [
+      {
+       "etiqueta": "Fractura de cadera",
+       "texto": "Operar precozmente y después tratar la osteoporosis."
+      },
+      {
+       "etiqueta": "Osteoporosis",
+       "texto": "Calcio, vitamina D, ejercicio, prevención de caídas y antirresortivos según riesgo."
+      },
+      {
+       "etiqueta": "Osteomalacia",
+       "texto": "Reponer vitamina D y corregir la causa."
+      },
+      {
+       "etiqueta": "Paget sintomático",
+       "texto": "Antirresortivos y seguimiento."
+      }
+     ]
+    }
+   ],
+   "banderas": [
+    "Fractura con traumatismo mínimo.",
+    "Dolor nuevo y rápido en un Paget: sarcoma.",
+    "Hipercalcemia o anemia: pensar en neoplasia."
+   ],
+   "algoritmo": {
+    "titulo": "Fractura por fragilidad",
+    "nodos": [
+     {
+      "t": "inicio",
+      "txt": "Fractura por traumatismo mínimo"
+     },
+     {
+      "t": "accion",
+      "txt": "Tratar la fractura"
+     },
+     {
+      "t": "accion",
+      "txt": "Estudiar el metabolismo óseo"
+     },
+     {
+      "t": "fin",
+      "txt": "Tratamiento antiosteoporótico y prevención de caídas"
+     }
+    ]
+   },
+   "fuente": {
+    "guia": "Ramos Vértiz, Traumatología y Ortopedia, 2.ª ed.: cap. 9, osteopatías; diagnóstico densitométrico según criterio habitual",
+    "sociedad": "J. R. Ramos Vértiz",
+    "anio": "2012",
+    "archivo": "Ramos Vértiz 2.ª ed.",
+    "tipo": "libro"
+   }
+  },
+  {
+   "id": "cx-osteomielitis",
+   "area": "cirugia",
+   "titulo": "Osteomielitis aguda y crónica",
+   "alias": [
+    "osteomielitis",
+    "secuestro",
+    "absceso de brodie",
+    "infeccion osea",
+    "pie diabetico"
+   ],
+   "up": [
+    "cx8"
+   ],
+   "unidad": "UP8 · Ortopedia y traumatología de miembros inferiores",
+   "estado": "guia",
+   "definicion": "Infección del hueso, hematógena o por inoculación directa. En el niño asienta en las metáfisis, sobre todo alrededor de la rodilla, por la circulación venosa lenta. El germen más frecuente es Staphylococcus aureus.",
+   "diagnostico": [
+    "Aguda en el niño: fiebre brusca, dolor exquisito metafisario, impotencia funcional; el edema y la supuración son tardíos.",
+    "En el recién nacido y el adulto el cuadro es más larvado.",
+    "Crónica: secuestro, involucro, cloaca y fístula.",
+    "Formas: absceso de Brodie, esclerosante de Garré, vertebral (espondilodiscitis)."
+   ],
+   "estudios": [
+    "Hemograma, VSG, PCR y hemocultivos antes del antibiótico.",
+    "RM de elección; centellograma si es multifocal. La radiografía muestra lesión ósea recién a las 2 a 3 semanas.",
+    "Cultivo de hueso o pus."
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Aguda",
+     "pasos": [
+      {
+       "etiqueta": "Urgencia",
+       "texto": "Internar, cultivar y empezar antiestafilocócico empírico (ajustar a edad, riesgo y antibiograma)."
+      },
+      {
+       "etiqueta": "Duración",
+       "texto": "Endovenoso mientras haya signos inflamatorios y completar al menos 4 a 6 semanas."
+      },
+      {
+       "etiqueta": "Inmovilización",
+       "texto": "Proteger del apoyo por el riesgo de fractura."
+      },
+      {
+       "etiqueta": "Cirugía",
+       "texto": "Absceso subperióstico o intraóseo, o falta de respuesta a las 48 a 72 horas."
+      }
+     ]
+    },
+    {
+     "titulo": "Crónica",
+     "pasos": [
+      {
+       "etiqueta": "Principio",
+       "texto": "Resecar secuestros y tejido necrótico, buena cobertura y antibiótico; retirar el implante infectado cuando corresponde."
+      }
+     ]
+    }
+   ],
+   "banderas": [
+    "Sepsis.",
+    "Articulación vecina comprometida.",
+    "Sin mejoría a las 48 a 72 horas.",
+    "Fístula crónica que cambia de aspecto: carcinoma."
+   ],
+   "algoritmo": {
+    "titulo": "Osteomielitis aguda",
+    "nodos": [
+     {
+      "t": "inicio",
+      "txt": "Niño con fiebre y dolor metafisario"
+     },
+     {
+      "t": "accion",
+      "txt": "PCR, hemocultivos e imágenes"
+     },
+     {
+      "t": "accion",
+      "txt": "Antibiótico empírico"
+     },
+     {
+      "t": "decision",
+      "txt": "¿Mejora en 48 a 72 horas y no hay absceso?",
+      "si": [
+       {
+        "t": "fin",
+        "txt": "Completar tratamiento"
+       }
+      ],
+      "no": [
+       {
+        "t": "fin",
+        "txt": "Drenaje quirúrgico"
+       }
+      ]
+     }
+    ]
+   },
+   "fuente": {
+    "guia": "Orrego y Morán, Ortopedia y Traumatología Básica: cap. 5, infecciones osteoarticulares; Guzmán cap. 18 y Ramos Vértiz cap. 9",
+    "sociedad": "M. Orrego y N. Morán",
+    "anio": "2014",
+    "archivo": "Orrego y Morán (2014)",
+    "tipo": "libro"
+   }
+  },
+  {
+   "id": "cx-artritis-septica-tbc",
+   "area": "cirugia",
+   "titulo": "Artritis séptica y tuberculosis osteoarticular",
+   "alias": [
+    "artritis septica",
+    "mal de pott",
+    "coxalgia",
+    "artrocentesis",
+    "gonococo"
+   ],
+   "up": [
+    "cx8"
+   ],
+   "unidad": "UP8 · Ortopedia y traumatología de miembros inferiores",
+   "estado": "guia",
+   "definicion": "Infección articular. Es una urgencia: las enzimas de bacterias y neutrófilos destruyen el cartílago en pocos días. Rodilla y cadera son las más afectadas; predomina Staphylococcus aureus y en el adulto joven hay que pensar en gonococo.",
+   "diagnostico": [
+    "Dolor a la movilización activa y pasiva, derrame, calor, actitud antálgica y fiebre.",
+    "Vías: hematógena, por continuidad desde una osteomielitis, o directa (herida, cirugía, infiltración, prótesis).",
+    "Tuberculosis: evolución lenta, abscesos fríos, síntomas generales; en la columna (mal de Pott) rigidez; en la cadera (coxalgia) limitación de la flexoextensión."
+   ],
+   "estudios": [
+    "Artrocentesis antes del antibiótico: recuento, Gram, cultivo, glucosa y cristales.",
+    "PCR, VSG y hemocultivos.",
+    "Ecografía para el derrame de cadera; la radiografía es normal al principio."
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Séptica",
+     "pasos": [
+      {
+       "etiqueta": "Drenaje",
+       "texto": "Lavado por artroscopia o artrotomía, o punciones repetidas según articulación."
+      },
+      {
+       "etiqueta": "Antibiótico",
+       "texto": "Antiestafilocócico empírico y ajuste por cultivo; gonococo: ceftriaxona."
+      },
+      {
+       "etiqueta": "Prótesis infectada",
+       "texto": "Equipo especializado; muchas veces hay que retirarla."
+      }
+     ]
+    },
+    {
+     "titulo": "Tuberculosis",
+     "pasos": [
+      {
+       "etiqueta": "Base",
+       "texto": "Esquema antituberculoso prolongado, protección articular y cirugía en abscesos, inestabilidad o déficit."
+      }
+     ]
+    }
+   ],
+   "banderas": [
+    "Niño que no mueve el miembro.",
+    "Inmunosupresión o prótesis.",
+    "Déficit neurológico en un mal de Pott."
+   ],
+   "algoritmo": {
+    "titulo": "Monoartritis aguda",
+    "nodos": [
+     {
+      "t": "inicio",
+      "txt": "Monoartritis aguda"
+     },
+     {
+      "t": "accion",
+      "txt": "Artrocentesis"
+     },
+     {
+      "t": "decision",
+      "txt": "¿Líquido compatible con infección?",
+      "si": [
+       {
+        "t": "fin",
+        "txt": "Drenaje y antibiótico urgentes"
+       }
+      ],
+      "no": [
+       {
+        "t": "fin",
+        "txt": "Estudiar cristales y causas inflamatorias"
+       }
+      ]
+     }
+    ]
+   },
+   "fuente": {
+    "guia": "Orrego y Morán, Ortopedia y Traumatología Básica: cap. 5, infecciones osteoarticulares; Ramos Vértiz cap. 9",
+    "sociedad": "M. Orrego y N. Morán",
+    "anio": "2014",
+    "archivo": "Orrego y Morán (2014)",
+    "tipo": "libro"
+   }
+  },
+  {
+   "id": "cx-escoliosis-deformidades",
+   "area": "cirugia",
+   "titulo": "Escoliosis, Scheuermann y espondilolistesis",
+   "alias": [
+    "escoliosis",
+    "cobb",
+    "risser",
+    "scheuermann",
+    "espondilolistesis",
+    "meyerding"
+   ],
+   "up": [
+    "cx8"
+   ],
+   "unidad": "UP8 · Ortopedia y traumatología de miembros inferiores",
+   "estado": "guia",
+   "definicion": "Deformidades de la columna. La escoliosis estructurada tiene rotación vertebral; la más frecuente es la idiopática del adolescente, en niñas y con curva torácica derecha.",
+   "diagnostico": [
+    "Test de Adams: giba costal al flexionar el tronco.",
+    "Escoliosis con dolor, curva dorsal izquierda o déficit: buscar causa secundaria.",
+    "Scheuermann: cifosis rígida del adolescente con acuñamiento de tres o más vértebras.",
+    "Espondilolistesis: ístmica en jóvenes (L5-S1), degenerativa en mujeres mayores (L4-L5); grados de Meyerding I a V."
+   ],
+   "estudios": [
+    "Telerradiografía de pie: ángulo de Cobb (menor de 10° es normal) y signo de Risser.",
+    "RM si hay dolor, curva atípica o déficit."
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Escoliosis",
+     "pasos": [
+      {
+       "etiqueta": "Observación",
+       "texto": "Curvas leves con control periódico durante el crecimiento."
+      },
+      {
+       "etiqueta": "Corsé",
+       "texto": "Desde unos 30° con crecimiento pendiente."
+      },
+      {
+       "etiqueta": "Cirugía",
+       "texto": "Desde unos 45° sin maduración ósea completa."
+      }
+     ]
+    },
+    {
+     "titulo": "Otras",
+     "pasos": [
+      {
+       "etiqueta": "Scheuermann",
+       "texto": "Corsé; cirugía en curvas mayores de 75°, dolor refractario o progresión."
+      },
+      {
+       "etiqueta": "Espondilolistesis",
+       "texto": "Grados I y II: conservador; mayores, progresivas o con déficit: artrodesis."
+      }
+     ]
+    }
+   ],
+   "banderas": [
+    "Dolor intenso o nocturno en un niño con escoliosis.",
+    "Progresión rápida.",
+    "Déficit neurológico."
+   ],
+   "algoritmo": {
+    "titulo": "Escoliosis",
+    "nodos": [
+     {
+      "t": "inicio",
+      "txt": "Asimetría de la espalda"
+     },
+     {
+      "t": "accion",
+      "txt": "Test de Adams y telerradiografía"
+     },
+     {
+      "t": "decision",
+      "txt": "¿Cobb mayor de 10° con crecimiento pendiente?",
+      "si": [
+       {
+        "t": "fin",
+        "txt": "Control, corsé o cirugía según los grados"
+       }
+      ],
+      "no": [
+       {
+        "t": "fin",
+        "txt": "Control clínico"
+       }
+      ]
+     }
+    ]
+   },
+   "fuente": {
+    "guia": "Manual CTO de Medicina y Cirugía, 11.ª ed.: patología de la columna vertebral",
+    "sociedad": "Grupo CTO",
+    "anio": "2019",
+    "archivo": "Manual CTO 11.ª ed., Traumatología",
+    "tipo": "libro"
+   }
+  },
+  {
+   "id": "cx-amputaciones-munon",
+   "area": "cirugia",
+   "titulo": "Amputaciones y muñón",
+   "alias": [
+    "amputacion",
+    "munon",
+    "miembro fantasma",
+    "protesis",
+    "neuroma"
+   ],
+   "up": [
+    "cx8"
+   ],
+   "unidad": "UP8 · Ortopedia y traumatología de miembros inferiores",
+   "estado": "guia",
+   "definicion": "La amputación puede ser primaria (salvar la vida o isquemia irreparable), intermedia (infección grave, mal estado general) o tardía (resultado funcional pobre, tumores, malformaciones).",
+   "diagnostico": [
+    "Buen muñón: indoloro, cónico, bien almohadillado, de longitud útil, sin retracciones y con la articulación proximal móvil.",
+    "Dolor del muñón: bursitis, inflamación, mala circulación, ulceración, neuroma, exostosis o adherencias.",
+    "Dolor del miembro fantasma: por reorganización del sistema nervioso."
+   ],
+   "estudios": [
+    "Examen de piel, cicatriz, trofismo, ejes y estado neurovascular.",
+    "Radiografía ante dolor óseo; bloqueo diagnóstico ante sospecha de neuroma."
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Conducta",
+     "pasos": [
+      {
+       "etiqueta": "En urgencia",
+       "texto": "Amputar lo más distal posible dentro de tejido viable, dejando la herida abierta cuando está contaminada."
+      },
+      {
+       "etiqueta": "Posoperatorio",
+       "texto": "Vendaje, posición correcta y movilización temprana para evitar el flexo de cadera o rodilla."
+      },
+      {
+       "etiqueta": "Rehabilitación",
+       "texto": "Equipamiento protésico, kinesiología y apoyo psicológico."
+      },
+      {
+       "etiqueta": "Acortamiento",
+       "texto": "Hasta 3 cm se tolera; de 3 a 6 cm se compensa con realce."
+      }
+     ]
+    }
+   ],
+   "banderas": [
+    "Isquemia o necrosis del colgajo.",
+    "Infección o gangrena.",
+    "Úlceras por la prótesis.",
+    "Síntomas depresivos."
+   ],
+   "algoritmo": {
+    "titulo": "Dolor del muñón",
+    "nodos": [
+     {
+      "t": "inicio",
+      "txt": "Muñón doloroso"
+     },
+     {
+      "t": "decision",
+      "txt": "¿Hay causa local?",
+      "si": [
+       {
+        "t": "fin",
+        "txt": "Tratar la causa o ajustar la prótesis"
+       }
+      ],
+      "no": [
+       {
+        "t": "fin",
+        "txt": "Abordar dolor neuropático y miembro fantasma"
+       }
+      ]
+     }
+    ]
+   },
+   "fuente": {
+    "guia": "Ramos Vértiz, Traumatología y Ortopedia, 2.ª ed.: secuelas y muñones defectuosos",
+    "sociedad": "J. R. Ramos Vértiz",
+    "anio": "2012",
+    "archivo": "Ramos Vértiz 2.ª ed.",
+    "tipo": "libro"
+   }
+  },
+  {
+   "id": "cx-tumores-partes-blandas",
+   "area": "cirugia",
+   "titulo": "Tumores de partes blandas",
+   "alias": [
+    "sarcoma",
+    "lipoma",
+    "liposarcoma",
+    "masa de partes blandas"
+   ],
+   "up": [
+    "cx8"
+   ],
+   "unidad": "UP8 · Ortopedia y traumatología de miembros inferiores",
+   "estado": "guia",
+   "definicion": "Tumores del tejido celular subcutáneo, fascias, músculos, tendones y sinovial de los miembros y el retroperitoneo. Pueden ser benignos, intermedios (infiltran sin metastatizar) o malignos.",
+   "diagnostico": [
+    "Benignos frecuentes: lipoma, dermatofibroma, neurinoma. Malignos más frecuentes: liposarcoma y fibrosarcoma.",
+    "Predominan en los miembros, sobre todo inferiores.",
+    "Sospechar malignidad: masa mayor de 5 cm, profunda, que crece o recidiva."
+   ],
+   "estudios": [
+    "Ecografía como orientación; RM del segmento.",
+    "Biopsia planificada con el cirujano que va a operar.",
+    "TC de tórax si es maligno."
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Tratamiento",
+     "pasos": [
+      {
+       "etiqueta": "Benignos",
+       "texto": "Observación o resección marginal."
+      },
+      {
+       "etiqueta": "Sarcomas",
+       "texto": "Resección con márgenes amplios en centro de referencia, con radioterapia según tamaño y grado."
+      },
+      {
+       "etiqueta": "Metástasis",
+       "texto": "Tratamiento sistémico y cirugía de metástasis pulmonares seleccionadas."
+      }
+     ]
+    }
+   ],
+   "banderas": [
+    "Masa profunda mayor de 5 cm.",
+    "Crecimiento rápido.",
+    "Dolor o recidiva.",
+    "No resecar sin estudiar una masa sospechosa."
+   ],
+   "algoritmo": {
+    "titulo": "Masa de partes blandas",
+    "nodos": [
+     {
+      "t": "inicio",
+      "txt": "Masa de partes blandas"
+     },
+     {
+      "t": "decision",
+      "txt": "¿Mayor de 5 cm, profunda o en crecimiento?",
+      "si": [
+       {
+        "t": "accion",
+        "txt": "RM"
+       },
+       {
+        "t": "fin",
+        "txt": "Biopsia planificada y derivación"
+       }
+      ],
+      "no": [
+       {
+        "t": "fin",
+        "txt": "Ecografía y control o resección"
+       }
+      ]
+     }
+    ]
+   },
+   "fuente": {
+    "guia": "Silberman y Varaona, Ortopedia y Traumatología, 3.ª ed.: cap. 35, tumores de partes blandas",
+    "sociedad": "F. Silberman y O. Varaona · Editorial Médica Panamericana",
+    "anio": "",
+    "archivo": "Silberman y Varaona 3.ª ed.",
+    "tipo": "libro"
+   }
+  },
+  {
+   "id": "cx-cadera-infantil-congenitas",
+   "area": "cirugia",
+   "titulo": "Cadera infantil y lesiones congénitas del miembro inferior",
+   "alias": [
+    "displasia de cadera",
+    "ortolani",
+    "barlow",
+    "pavlik",
+    "perthes",
+    "epifisiolisis",
+    "pie bot",
+    "pie zambo",
+    "sinovitis transitoria"
+   ],
+   "up": [
+    "cx8"
+   ],
+   "unidad": "UP8 · Ortopedia y traumatología de miembros inferiores",
+   "estado": "guia",
+   "definicion": "Principales cuadros según la edad: displasia del desarrollo de la cadera (recién nacido y lactante), sinovitis transitoria (3 a 8 años), enfermedad de Legg-Calvé-Perthes (sobre todo 4 a 8 años) y epifisiólisis femoral proximal (adolescente). El pie zambo es la deformidad congénita del pie más frecuente.",
+   "diagnostico": [
+    "Displasia: más en niñas y cadera izquierda; riesgo por presentación de nalgas, antecedente familiar, primogénito y oligohidramnios. Ortolani reduce una cadera luxada; Barlow luxa una inestable; abducción limitada.",
+    "Sinovitis transitoria: dolor y cojera de comienzo brusco tras una infección viral; autolimitada. Es de exclusión.",
+    "Perthes: osteonecrosis de la cabeza femoral en crecimiento; varones, cojera insidiosa y limitación de la abducción y la rotación interna.",
+    "Epifisiólisis: adolescente varón, con obesidad o trastorno endocrino; dolor que puede irradiarse a la rodilla y limitación de la rotación interna.",
+    "Pie zambo: equino, varo y aducto; diagnóstico clínico, bilateral en la mitad."
+   ],
+   "estudios": [
+    "Ecografía de caderas en el lactante pequeño; radiografía desde alrededor de los 4 meses.",
+    "Radiografías de ambas caderas de frente y axial; RM para el Perthes inicial.",
+    "PCR y artrocentesis si no se puede descartar artritis séptica."
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Displasia",
+     "pasos": [
+      {
+       "etiqueta": "Menor de 6 meses",
+       "texto": "Arnés de Pavlik."
+      },
+      {
+       "etiqueta": "6 a 24 meses",
+       "texto": "Reducción cerrada y yeso; si fracasa, abierta."
+      },
+      {
+       "etiqueta": "Mayor de 24 meses",
+       "texto": "Reducción abierta y osteotomías."
+      }
+     ]
+    },
+    {
+     "titulo": "Otras",
+     "pasos": [
+      {
+       "etiqueta": "Sinovitis transitoria",
+       "texto": "Reposo y analgesia."
+      },
+      {
+       "etiqueta": "Perthes",
+       "texto": "Observación en los de buen pronóstico; ortesis u osteotomía para centrar la cabeza en los de mal pronóstico."
+      },
+      {
+       "etiqueta": "Epifisiólisis",
+       "texto": "Sin apoyo y fijación in situ."
+      },
+      {
+       "etiqueta": "Pie zambo",
+       "texto": "Corrección progresiva precoz con yesos y, si hace falta, cirugía."
+      }
+     ]
+    }
+   ],
+   "banderas": [
+    "Niño con fiebre que no apoya: artritis séptica.",
+    "Adolescente con dolor de rodilla: examinar siempre la cadera."
+   ],
+   "algoritmo": {
+    "titulo": "Cojera en la infancia",
+    "nodos": [
+     {
+      "t": "inicio",
+      "txt": "Niño con cojera"
+     },
+     {
+      "t": "decision",
+      "txt": "¿Fiebre o aspecto séptico?",
+      "si": [
+       {
+        "t": "fin",
+        "txt": "Descartar artritis séptica con urgencia"
+       }
+      ],
+      "no": [
+       {
+        "t": "decision",
+        "txt": "¿Adolescente con rotación interna limitada?",
+        "si": [
+         {
+          "t": "fin",
+          "txt": "Radiografías: epifisiólisis, sin apoyo"
+         }
+        ],
+        "no": [
+         {
+          "t": "fin",
+          "txt": "Considerar sinovitis transitoria o Perthes"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "fuente": {
+    "guia": "Manual CTO de Medicina y Cirugía, 11.ª ed.: ortopedia infantil y del adolescente",
+    "sociedad": "Grupo CTO",
+    "anio": "2019",
+    "archivo": "Manual CTO 11.ª ed., Traumatología",
+    "tipo": "libro"
+   }
+  },
+  {
+   "id": "cx-artrosis-necrosis-cadera",
+   "area": "cirugia",
+   "titulo": "Artrosis de cadera y necrosis avascular de la cabeza femoral",
+   "alias": [
+    "coxartrosis",
+    "necrosis avascular",
+    "osteonecrosis",
+    "protesis de cadera"
+   ],
+   "up": [
+    "cx8"
+   ],
+   "unidad": "UP8 · Ortopedia y traumatología de miembros inferiores",
+   "estado": "guia",
+   "definicion": "Coxartrosis: desgaste articular de la cadera. Necrosis avascular: muerte ósea de la cabeza femoral por traumatismo (fractura intracapsular, luxación) o por enfermedades que alteran su irrigación; el alcohol y los corticoides son los factores más frecuentes.",
+   "diagnostico": [
+    "Artrosis: dolor inguinal que puede irradiarse a la rodilla, mecánico; se pierde primero la rotación interna, luego la abducción y la flexión.",
+    "Necrosis: varón de edad media, dolor sordo en ingle, nalga o rodilla, con rotación interna dolorosa; bilateral en la mitad o más."
+   ],
+   "estudios": [
+    "Radiografía de pelvis y cadera: pinzamiento, osteofitos, esclerosis y geodas (Kellgren-Lawrence 0 a 4).",
+    "Necrosis: radiografía de ambas caderas (línea subcondral, colapso); la RM es el estudio precoz (signo de la doble línea)."
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Artrosis",
+     "pasos": [
+      {
+       "etiqueta": "Sin cirugía",
+       "texto": "Educación, ejercicio, descenso de peso, ayuda para la marcha y analgesia."
+      },
+      {
+       "etiqueta": "Avanzada",
+       "texto": "Artroplastia total de cadera ante dolor y limitación que persisten."
+      }
+     ]
+    },
+    {
+     "titulo": "Necrosis avascular",
+     "pasos": [
+      {
+       "etiqueta": "Sin colapso",
+       "texto": "Tratar el factor de riesgo y considerar preservación de la cabeza (descompresión)."
+      },
+      {
+       "etiqueta": "Con colapso",
+       "texto": "Artroplastia."
+      }
+     ]
+    }
+   ],
+   "banderas": [
+    "Dolor de cadera con corticoides o alcohol y radiografía normal: pedir RM.",
+    "Prótesis dolorosa o con fiebre: infección."
+   ],
+   "algoritmo": {
+    "titulo": "Cadera dolorosa del adulto",
+    "nodos": [
+     {
+      "t": "inicio",
+      "txt": "Dolor inguinal crónico"
+     },
+     {
+      "t": "accion",
+      "txt": "Examen y radiografías de ambas caderas"
+     },
+     {
+      "t": "decision",
+      "txt": "¿Radiografía normal con factores de riesgo?",
+      "si": [
+       {
+        "t": "fin",
+        "txt": "RM por posible necrosis"
+       }
+      ],
+      "no": [
+       {
+        "t": "fin",
+        "txt": "Tratar la artrosis según la limitación"
+       }
+      ]
+     }
+    ]
+   },
+   "fuente": {
+    "guia": "Orrego y Morán, Ortopedia y Traumatología Básica: cap. 13, patología de pelvis y cadera; necrosis avascular según Manual CTO 11.ª ed.",
+    "sociedad": "M. Orrego y N. Morán",
+    "anio": "2014",
+    "archivo": "Orrego y Morán (2014)",
+    "tipo": "libro"
+   }
   }
  ],
  "cobertura": {
@@ -21440,7 +23122,24 @@
     "Discapacidad: comunicación del diagnóstico y acompañamiento de la familia",
     "Cervicobraquialgia y radiculopatía cervical",
     "TNM: sarcoma de partes blandas",
-    "Estadificación de los tumores óseos malignos (Enneking)"
+    "Estadificación de los tumores óseos malignos (Enneking)",
+    "Anatomía aplicada del miembro inferior",
+    "Nomenclatura traumatológica y respuesta de los tejidos a la injuria",
+    "Diagnóstico por imágenes y semiología musculoesquelética",
+    "Fracturas y luxofracturas de tobillo",
+    "Esguince de tobillo y rotura del tendón de Aquiles",
+    "Fracturas del astrágalo",
+    "Fracturas de los platillos tibiales",
+    "Luxaciones de rodilla, rótula y mediopié",
+    "Artrosis de rodilla y dolor anterior de rodilla",
+    "Osteoporosis y otras osteopatías",
+    "Osteomielitis aguda y crónica",
+    "Artritis séptica y tuberculosis osteoarticular",
+    "Escoliosis, Scheuermann y espondilolistesis",
+    "Amputaciones y muñón",
+    "Tumores de partes blandas",
+    "Cadera infantil y lesiones congénitas del miembro inferior",
+    "Artrosis de cadera y necrosis avascular de la cabeza femoral"
    ],
    "cx9": [
     "Politraumatizado: evaluación primaria (ATLS)",

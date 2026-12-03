@@ -679,7 +679,8 @@
     seccionesDe(c).forEach((sec) => {
       if (sec.id === 'tx' || sec.id === 'tnm') ((sec.id === 'tnm' ? p.tnm : p.tratamiento) || []).forEach((b) => (b.pasos || []).forEach((st) => out.push({ rot: st.etiqueta, txt: st.texto, sec: b.titulo })));
       else if (sec.id === 'dx') { if (p.definicion) out.push({ rot: 'Definición', txt: p.definicion, sec: sec.nom }); (p.diagnostico || []).forEach((x) => out.push({ rot: '', txt: x, sec: sec.nom })); }
-      else { const l = sec.id === 'est' ? p.estudios : sec.id === 'seg' ? p.seguimiento : p.banderas; (l || []).forEach((x) => out.push({ rot: '', txt: x, sec: sec.nom })); }
+      // El resto sale de las filas de su propia sección; los títulos sueltos cuentan solo si son el contenido (algoritmo, fármaco)
+      else sec.filas(p).forEach((f) => { const txt = f.t || (sec.id === 'alg' || sec.id === 'far' ? f.h : ''); if (txt) out.push({ rot: f.e || '', txt, sec: sec.nom }); });
     });
     return out;
   };
