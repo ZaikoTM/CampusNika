@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
-"""Íconos de libro diseñados (no hay portada que copiar): «Guías NikaMed» en el color y con el símbolo de cada área, y el apunte del Hospital de Clínicas.
-Salida: assets/libros/guia_<área>.webp, apunte_hc.webp y los .ico/.png en «Iconos de libros». Uso: python -I diseno.py"""
+"""Íconos de libro diseñados (no hay portada que copiar): el apunte del Hospital de Clínicas («Guías NikaMed» usa icons/icon-512.png).
+Salida: assets/libros/apunte_hc.webp y los .ico/.png en «Iconos de libros». Uso: python -I diseno.py"""
 import os, sys, io
 import numpy as np
 import pymupdf
@@ -92,5 +92,4 @@ def guardar(clave, im, nombre_ico):
 
 
 if __name__ == '__main__':
-    for k in AREAS: guardar('guia_' + k, guia(k), 'Guias NikaMed - ' + AREAS[k][0].replace('·', '-').replace('.', ''))
     guardar('apunte_hc', apunte_hc(), 'Apunte de Obstetricia 2024 - Hospital de Clinicas')
