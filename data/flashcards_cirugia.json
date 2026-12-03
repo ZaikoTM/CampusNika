@@ -2,7 +2,7 @@
  "meta": {
   "version": "0.2.0",
   "area": "cirugia",
-  "actualizado": "2026-10-28",
+  "actualizado": "2026-12-03",
   "unidades": {
    "cx1": "UP1 · Trauma de miembro superior y generalidades quirúrgicas",
    "cx2": "UP2 · Abdomen agudo",
@@ -18401,6 +18401,2893 @@
     "El estrés laboral sigue el ciclo del estrés, con tres componentes: los factores estresantes que activan el ciclo, los filtros psicológicos que los procesan y las respuestas al afrontarlos y sus efectos. Sea físico, intelectual o psicológico el estresor, el cuerpo responde con una reacción física del sistema nervioso autónomo a través del eje hipotálamo-hipofisario-suprarrenal (Calabrese, 2006).",
     "Es un proceso dinámico y acumulativo: la activación frecuente del ciclo desgasta de forma paulatina y permanente los sistemas biológicos. Cuando se mantiene en el tiempo se habla de estrés crónico; el burnout aparece cuando fallan las estrategias de afrontamiento ante el estrés laboral crónico (Calabrese, 2006; Gatto)."
    ]
+  },
+  {
+   "id": "cx-tnm-apendice-neuroendocrino",
+   "area": "cirugia",
+   "titulo": "TNM: tumor neuroendocrino del apéndice",
+   "alias": [
+    "tumor carcinoide apendicular",
+    "tnm apendice",
+    "tnm",
+    "estadificacion"
+   ],
+   "up": [
+    "cx2"
+   ],
+   "unidad": "UP2 · Abdomen agudo",
+   "estado": "guia",
+   "definicion": "Estadificación AJCC 8.ª del tumor neuroendocrino bien diferenciado del apéndice, casi siempre un hallazgo en la pieza de apendicectomía. No sirve para el adenocarcinoma apendicular.",
+   "diagnostico": [
+    "T: tamaño e invasión de la subserosa o del mesoapéndice en la anatomía patológica.",
+    "N y M: imágenes (TC o resonancia) cuando el tamaño o la histología lo justifican."
+   ],
+   "tnm": [
+    {
+     "titulo": "T · tumor primario",
+     "pasos": [
+      {
+       "etiqueta": "T1",
+       "texto": "Tumor de 2 cm o menos."
+      },
+      {
+       "etiqueta": "T2",
+       "texto": "Más de 2 y hasta 4 cm."
+      },
+      {
+       "etiqueta": "T3",
+       "texto": "Más de 4 cm, o invade la subserosa o el mesoapéndice."
+      },
+      {
+       "etiqueta": "T4",
+       "texto": "Perfora el peritoneo o invade órganos vecinos."
+      }
+     ]
+    },
+    {
+     "titulo": "N · ganglios regionales",
+     "pasos": [
+      {
+       "etiqueta": "N0",
+       "texto": "Sin ganglios regionales."
+      },
+      {
+       "etiqueta": "N1",
+       "texto": "Con metástasis ganglionar regional."
+      }
+     ]
+    },
+    {
+     "titulo": "M · metástasis",
+     "pasos": [
+      {
+       "etiqueta": "M0",
+       "texto": "Sin metástasis a distancia."
+      },
+      {
+       "etiqueta": "M1",
+       "texto": "Con metástasis a distancia."
+      }
+     ]
+    },
+    {
+     "titulo": "Estadios",
+     "pasos": [
+      {
+       "etiqueta": "I",
+       "texto": "T1 N0 M0."
+      },
+      {
+       "etiqueta": "II",
+       "texto": "T2 o T3 N0 M0."
+      },
+      {
+       "etiqueta": "III",
+       "texto": "T4 N0 M0, o cualquier T con N1."
+      },
+      {
+       "etiqueta": "IV",
+       "texto": "Cualquier T, cualquier N, M1."
+      }
+     ]
+    }
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Para qué sirve en la conducta",
+     "pasos": [
+      {
+       "etiqueta": "Tamaño",
+       "texto": "Los tumores pequeños y confinados suelen resolverse con la apendicectomía; por encima de 2 cm se indica hemicolectomía derecha."
+      }
+     ]
+    }
+   ],
+   "fuente": {
+    "guia": "AJCC Cancer Staging Manual, 8.ª ed. (2017): tumores neuroendocrinos del apéndice",
+    "sociedad": "AJCC / PDQ, National Cancer Institute",
+    "anio": "2017",
+    "archivo": "https://www.cancer.gov/types/gi-neuroendocrine-tumors/hp/gi-neuroendocrine-treatment-pdq",
+    "url": "https://www.cancer.gov/types/gi-neuroendocrine-tumors/hp/gi-neuroendocrine-treatment-pdq",
+    "tipo": "guia",
+    "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
+   }
+  },
+  {
+   "id": "cx-tnm-esofago",
+   "area": "cirugia",
+   "titulo": "TNM: cáncer de esófago",
+   "alias": [
+    "tnm esofago",
+    "estadio cancer de esofago",
+    "tnm",
+    "estadificacion"
+   ],
+   "up": [
+    "cx3"
+   ],
+   "unidad": "UP3 · Disfagia y patología esofagogástrica",
+   "estado": "guia",
+   "definicion": "Estadificación AJCC 8.ª del carcinoma de esófago y de la unión esofagogástrica que se estadifica como esófago.",
+   "diagnostico": [
+    "T: ecoendoscopia (profundidad) y TC para descartar invasión de estructuras vecinas.",
+    "N: ecoendoscopia con punción, TC y PET-TC.",
+    "M: TC y PET-TC; laparoscopia en tumores de la unión localmente avanzados."
+   ],
+   "tnm": [
+    {
+     "titulo": "T · tumor primario",
+     "pasos": [
+      {
+       "etiqueta": "Tis",
+       "texto": "Displasia de alto grado."
+      },
+      {
+       "etiqueta": "T1",
+       "texto": "T1a: lámina propia o muscular de la mucosa. T1b: submucosa."
+      },
+      {
+       "etiqueta": "T2",
+       "texto": "Muscular propia."
+      },
+      {
+       "etiqueta": "T3",
+       "texto": "Adventicia."
+      },
+      {
+       "etiqueta": "T4a",
+       "texto": "Pleura, pericardio, vena ácigos, diafragma o peritoneo (resecables)."
+      },
+      {
+       "etiqueta": "T4b",
+       "texto": "Aorta, cuerpo vertebral o vía aérea (irresecable)."
+      }
+     ]
+    },
+    {
+     "titulo": "N · ganglios regionales",
+     "pasos": [
+      {
+       "etiqueta": "N0",
+       "texto": "Sin ganglios."
+      },
+      {
+       "etiqueta": "N1",
+       "texto": "1 a 2 ganglios regionales."
+      },
+      {
+       "etiqueta": "N2",
+       "texto": "3 a 6."
+      },
+      {
+       "etiqueta": "N3",
+       "texto": "7 o más."
+      }
+     ]
+    },
+    {
+     "titulo": "M · metástasis",
+     "pasos": [
+      {
+       "etiqueta": "M0",
+       "texto": "Sin metástasis a distancia."
+      },
+      {
+       "etiqueta": "M1",
+       "texto": "Con metástasis a distancia."
+      }
+     ]
+    },
+    {
+     "titulo": "Estadios",
+     "pasos": [
+      {
+       "etiqueta": "0 a II",
+       "texto": "En los estadios iniciales además pesan la histología (escamoso o adenocarcinoma), el grado y, en el escamoso, la localización."
+      },
+      {
+       "etiqueta": "IIIA",
+       "texto": "T1 N2, o T2 N1."
+      },
+      {
+       "etiqueta": "IIIB",
+       "texto": "T2 N2, T3 N1-N2, o T4a N0-N1."
+      },
+      {
+       "etiqueta": "IVA",
+       "texto": "T4a N2, T4b N0-N2, o cualquier T con N3."
+      },
+      {
+       "etiqueta": "IVB",
+       "texto": "M1."
+      }
+     ]
+    }
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Para qué sirve en la conducta",
+     "pasos": [
+      {
+       "etiqueta": "Local",
+       "texto": "Tis y T1a: resección endoscópica; T1b a T2 N0: esofagectomía en general."
+      },
+      {
+       "etiqueta": "Localmente avanzado",
+       "texto": "T3 o N+: tratamiento multimodal (neoadyuvancia y cirugía)."
+      },
+      {
+       "etiqueta": "Irresecable o M1",
+       "texto": "T4b o metástasis: quimiorradioterapia, tratamiento sistémico y paliación."
+      }
+     ]
+    }
+   ],
+   "fuente": {
+    "guia": "AJCC Cancer Staging Manual, 8.ª ed. (2017): esófago y unión esofagogástrica",
+    "sociedad": "AJCC / PDQ, National Cancer Institute",
+    "anio": "2017",
+    "archivo": "https://www.cancer.gov/types/esophageal/hp/esophageal-treatment-pdq",
+    "url": "https://www.cancer.gov/types/esophageal/hp/esophageal-treatment-pdq",
+    "tipo": "guia",
+    "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
+   }
+  },
+  {
+   "id": "cx-tnm-estomago",
+   "area": "cirugia",
+   "titulo": "TNM: cáncer gástrico",
+   "alias": [
+    "tnm estomago",
+    "estadio cancer gastrico",
+    "tnm",
+    "estadificacion"
+   ],
+   "up": [
+    "cx3"
+   ],
+   "unidad": "UP3 · Disfagia y patología esofagogástrica",
+   "estado": "guia",
+   "definicion": "Estadificación AJCC 8.ª del adenocarcinoma gástrico (estadio patológico).",
+   "diagnostico": [
+    "T: ecoendoscopia y TC.",
+    "N: TC; el estadio patológico exige examinar al menos 16 ganglios.",
+    "M: TC de tórax, abdomen y pelvis; laparoscopia con citología peritoneal en tumores avanzados."
+   ],
+   "tnm": [
+    {
+     "titulo": "T · tumor primario",
+     "pasos": [
+      {
+       "etiqueta": "Tis",
+       "texto": "Intraepitelial sin invadir la lámina propia (displasia de alto grado)."
+      },
+      {
+       "etiqueta": "T1",
+       "texto": "T1a: lámina propia o muscular de la mucosa. T1b: submucosa."
+      },
+      {
+       "etiqueta": "T2",
+       "texto": "Muscular propia."
+      },
+      {
+       "etiqueta": "T3",
+       "texto": "Subserosa, sin perforar el peritoneo visceral."
+      },
+      {
+       "etiqueta": "T4a",
+       "texto": "Perfora la serosa."
+      },
+      {
+       "etiqueta": "T4b",
+       "texto": "Invade órganos vecinos."
+      }
+     ]
+    },
+    {
+     "titulo": "N · ganglios regionales",
+     "pasos": [
+      {
+       "etiqueta": "N0",
+       "texto": "Sin ganglios."
+      },
+      {
+       "etiqueta": "N1",
+       "texto": "1 a 2."
+      },
+      {
+       "etiqueta": "N2",
+       "texto": "3 a 6."
+      },
+      {
+       "etiqueta": "N3a",
+       "texto": "7 a 15."
+      },
+      {
+       "etiqueta": "N3b",
+       "texto": "16 o más."
+      }
+     ]
+    },
+    {
+     "titulo": "M · metástasis",
+     "pasos": [
+      {
+       "etiqueta": "M0",
+       "texto": "Sin metástasis a distancia."
+      },
+      {
+       "etiqueta": "M1",
+       "texto": "Con metástasis a distancia."
+      }
+     ]
+    },
+    {
+     "titulo": "Estadios",
+     "pasos": [
+      {
+       "etiqueta": "0",
+       "texto": "Tis N0."
+      },
+      {
+       "etiqueta": "IA",
+       "texto": "T1 N0."
+      },
+      {
+       "etiqueta": "IB",
+       "texto": "T1 N1, o T2 N0."
+      },
+      {
+       "etiqueta": "IIA",
+       "texto": "T1 N2, T2 N1, o T3 N0."
+      },
+      {
+       "etiqueta": "IIB",
+       "texto": "T1 N3a, T2 N2, T3 N1, o T4a N0."
+      },
+      {
+       "etiqueta": "IIIA",
+       "texto": "T2 N3a, T3 N2, T4a N1-N2, o T4b N0."
+      },
+      {
+       "etiqueta": "IIIB",
+       "texto": "T1-T2 N3b, T3-T4a N3a, o T4b N1-N2."
+      },
+      {
+       "etiqueta": "IIIC",
+       "texto": "T3-T4a N3b, o T4b N3a-N3b."
+      },
+      {
+       "etiqueta": "IV",
+       "texto": "M1 (la citología peritoneal positiva cuenta como M1)."
+      }
+     ]
+    }
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Para qué sirve en la conducta",
+     "pasos": [
+      {
+       "etiqueta": "Temprano",
+       "texto": "T1 (cualquier N): en T1a sin riesgo ganglionar, resección endoscópica; el resto, gastrectomía."
+      },
+      {
+       "etiqueta": "Avanzado resecable",
+       "texto": "T2 o más, o N+: cirugía radical R0 con linfadenectomía y quimioterapia perioperatoria."
+      },
+      {
+       "etiqueta": "M1",
+       "texto": "Tratamiento sistémico y paliación."
+      }
+     ]
+    }
+   ],
+   "fuente": {
+    "guia": "AJCC Cancer Staging Manual, 8.ª ed. (2017): estómago",
+    "sociedad": "AJCC / PDQ, National Cancer Institute",
+    "anio": "2017",
+    "archivo": "https://www.cancer.gov/types/stomach/hp/stomach-treatment-pdq",
+    "url": "https://www.cancer.gov/types/stomach/hp/stomach-treatment-pdq",
+    "tipo": "guia",
+    "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
+   }
+  },
+  {
+   "id": "cx-tnm-colorrectal",
+   "area": "cirugia",
+   "titulo": "TNM: cáncer de colon y recto",
+   "alias": [
+    "tnm colon",
+    "tnm recto",
+    "estadio cancer colorrectal",
+    "dukes",
+    "tnm",
+    "estadificacion"
+   ],
+   "up": [
+    "cx4"
+   ],
+   "unidad": "UP4 · Enfermedad colorrectal y anorrectal",
+   "estado": "guia",
+   "definicion": "Estadificación AJCC 8.ª, común a colon y recto.",
+   "diagnostico": [
+    "T: anatomía patológica; en recto, resonancia de pelvis y ecografía endoanal.",
+    "N: TC o resonancia; el estadio patológico exige al menos 12 ganglios.",
+    "M: TC de tórax, abdomen y pelvis; CEA basal."
+   ],
+   "tnm": [
+    {
+     "titulo": "T · tumor primario",
+     "pasos": [
+      {
+       "etiqueta": "Tis",
+       "texto": "Intramucoso: lámina propia, sin atravesar la muscular de la mucosa."
+      },
+      {
+       "etiqueta": "T1",
+       "texto": "Submucosa."
+      },
+      {
+       "etiqueta": "T2",
+       "texto": "Muscular propia."
+      },
+      {
+       "etiqueta": "T3",
+       "texto": "Atraviesa la muscular propia hasta los tejidos pericolorrectales."
+      },
+      {
+       "etiqueta": "T4a",
+       "texto": "Atraviesa el peritoneo visceral."
+      },
+      {
+       "etiqueta": "T4b",
+       "texto": "Invade o se adhiere a órganos o estructuras vecinas."
+      }
+     ]
+    },
+    {
+     "titulo": "N · ganglios regionales",
+     "pasos": [
+      {
+       "etiqueta": "N1",
+       "texto": "N1a: 1 ganglio. N1b: 2 a 3. N1c: depósitos tumorales sin ganglios positivos."
+      },
+      {
+       "etiqueta": "N2",
+       "texto": "N2a: 4 a 6. N2b: 7 o más."
+      }
+     ]
+    },
+    {
+     "titulo": "M · metástasis",
+     "pasos": [
+      {
+       "etiqueta": "M1a",
+       "texto": "Un solo órgano o sitio, sin peritoneo."
+      },
+      {
+       "etiqueta": "M1b",
+       "texto": "Dos o más órganos o sitios, sin peritoneo."
+      },
+      {
+       "etiqueta": "M1c",
+       "texto": "Metástasis peritoneal, sola o con otras."
+      }
+     ]
+    },
+    {
+     "titulo": "Estadios",
+     "pasos": [
+      {
+       "etiqueta": "0 y I",
+       "texto": "0: Tis N0. I: T1-T2 N0."
+      },
+      {
+       "etiqueta": "II",
+       "texto": "IIA: T3 N0. IIB: T4a N0. IIC: T4b N0."
+      },
+      {
+       "etiqueta": "IIIA",
+       "texto": "T1-T2 N1/N1c, o T1 N2a."
+      },
+      {
+       "etiqueta": "IIIB",
+       "texto": "T3-T4a N1/N1c, T2-T3 N2a, o T1-T2 N2b."
+      },
+      {
+       "etiqueta": "IIIC",
+       "texto": "T4a N2a, T3-T4a N2b, o T4b N1-N2."
+      },
+      {
+       "etiqueta": "IV",
+       "texto": "IVA: M1a. IVB: M1b. IVC: M1c."
+      }
+     ]
+    }
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Para qué sirve en la conducta",
+     "pasos": [
+      {
+       "etiqueta": "Colon",
+       "texto": "Estadio III: adyuvancia; estadio II de alto riesgo (como T4): considerarla."
+      },
+      {
+       "etiqueta": "Recto",
+       "texto": "T3-T4 o N+: neoadyuvancia según el riesgo y escisión total del mesorrecto."
+      },
+      {
+       "etiqueta": "Estadio IV",
+       "texto": "Resección de metástasis en casos seleccionados y tratamiento sistémico."
+      }
+     ]
+    }
+   ],
+   "fuente": {
+    "guia": "AJCC Cancer Staging Manual, 8.ª ed. (2017): colon y recto",
+    "sociedad": "AJCC / PDQ, National Cancer Institute",
+    "anio": "2017",
+    "archivo": "https://www.cancer.gov/types/colorectal/hp/colon-treatment-pdq",
+    "url": "https://www.cancer.gov/types/colorectal/hp/colon-treatment-pdq",
+    "tipo": "guia",
+    "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
+   }
+  },
+  {
+   "id": "cx-tnm-ano",
+   "area": "cirugia",
+   "titulo": "TNM: cáncer del conducto anal",
+   "alias": [
+    "tnm ano",
+    "estadio cancer de ano",
+    "tnm",
+    "estadificacion"
+   ],
+   "up": [
+    "cx4"
+   ],
+   "unidad": "UP4 · Enfermedad colorrectal y anorrectal",
+   "estado": "guia",
+   "definicion": "Estadificación AJCC 8.ª del carcinoma anal. En el T manda el tamaño, no la profundidad.",
+   "diagnostico": [
+    "T: tacto rectal, anoscopia y resonancia de pelvis (tamaño en centímetros).",
+    "N: resonancia, PET-TC y punción de adenopatías inguinales sospechosas.",
+    "M: TC de tórax y abdomen o PET-TC."
+   ],
+   "tnm": [
+    {
+     "titulo": "T · tumor primario",
+     "pasos": [
+      {
+       "etiqueta": "Tis",
+       "texto": "Lesión intraepitelial de alto grado."
+      },
+      {
+       "etiqueta": "T1",
+       "texto": "2 cm o menos."
+      },
+      {
+       "etiqueta": "T2",
+       "texto": "Más de 2 y hasta 5 cm."
+      },
+      {
+       "etiqueta": "T3",
+       "texto": "Más de 5 cm."
+      },
+      {
+       "etiqueta": "T4",
+       "texto": "Cualquier tamaño que invade vagina, uretra o vejiga."
+      }
+     ]
+    },
+    {
+     "titulo": "N · ganglios regionales",
+     "pasos": [
+      {
+       "etiqueta": "N1a",
+       "texto": "Ganglios inguinales, mesorrectales o ilíacos internos."
+      },
+      {
+       "etiqueta": "N1b",
+       "texto": "Ilíacos externos."
+      },
+      {
+       "etiqueta": "N1c",
+       "texto": "Ilíacos externos más los de N1a."
+      }
+     ]
+    },
+    {
+     "titulo": "M · metástasis",
+     "pasos": [
+      {
+       "etiqueta": "M0",
+       "texto": "Sin metástasis a distancia."
+      },
+      {
+       "etiqueta": "M1",
+       "texto": "Con metástasis a distancia."
+      }
+     ]
+    },
+    {
+     "titulo": "Estadios",
+     "pasos": [
+      {
+       "etiqueta": "0 y I",
+       "texto": "0: Tis. I: T1 N0."
+      },
+      {
+       "etiqueta": "II",
+       "texto": "IIA: T2 N0. IIB: T3 N0."
+      },
+      {
+       "etiqueta": "IIIA",
+       "texto": "T1-T2 N1."
+      },
+      {
+       "etiqueta": "IIIB",
+       "texto": "T4 N0."
+      },
+      {
+       "etiqueta": "IIIC",
+       "texto": "T3-T4 N1."
+      },
+      {
+       "etiqueta": "IV",
+       "texto": "M1."
+      }
+     ]
+    }
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Para qué sirve en la conducta",
+     "pasos": [
+      {
+       "etiqueta": "I a III",
+       "texto": "Quimiorradioterapia (esquema tipo Nigro) con intención curativa; la amputación abdominoperineal queda para el rescate."
+      },
+      {
+       "etiqueta": "IV",
+       "texto": "Tratamiento sistémico."
+      }
+     ]
+    }
+   ],
+   "fuente": {
+    "guia": "AJCC Cancer Staging Manual, 8.ª ed. (2017): ano",
+    "sociedad": "AJCC / PDQ, National Cancer Institute",
+    "anio": "2017",
+    "archivo": "https://www.cancer.gov/types/anal/hp/anal-treatment-pdq",
+    "url": "https://www.cancer.gov/types/anal/hp/anal-treatment-pdq",
+    "tipo": "guia",
+    "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
+   }
+  },
+  {
+   "id": "cx-tnm-hepatocarcinoma",
+   "area": "cirugia",
+   "titulo": "TNM: hepatocarcinoma",
+   "alias": [
+    "tnm higado",
+    "estadio hepatocarcinoma",
+    "bclc",
+    "tnm",
+    "estadificacion"
+   ],
+   "up": [
+    "cx5"
+   ],
+   "unidad": "UP5 · Patología hepatobiliar y pancreática",
+   "estado": "guia",
+   "definicion": "Estadificación AJCC 8.ª del carcinoma hepatocelular. Para decidir el tratamiento se usa el BCLC, que suma función hepática y estado general.",
+   "diagnostico": [
+    "T: TC o resonancia dinámica (número, tamaño e invasión vascular).",
+    "N y M: TC de tórax, abdomen y pelvis; centellograma óseo si hay síntomas."
+   ],
+   "tnm": [
+    {
+     "titulo": "T · tumor primario",
+     "pasos": [
+      {
+       "etiqueta": "T1a",
+       "texto": "Único de 2 cm o menos."
+      },
+      {
+       "etiqueta": "T1b",
+       "texto": "Único mayor de 2 cm sin invasión vascular."
+      },
+      {
+       "etiqueta": "T2",
+       "texto": "Único mayor de 2 cm con invasión vascular, o múltiples ninguno mayor de 5 cm."
+      },
+      {
+       "etiqueta": "T3",
+       "texto": "Múltiples y al menos uno mayor de 5 cm."
+      },
+      {
+       "etiqueta": "T4",
+       "texto": "Invade una rama principal de la porta o de las venas hepáticas, invade órganos vecinos (salvo vesícula) o perfora el peritoneo visceral."
+      }
+     ]
+    },
+    {
+     "titulo": "N · ganglios regionales",
+     "pasos": [
+      {
+       "etiqueta": "N0",
+       "texto": "Sin ganglios."
+      },
+      {
+       "etiqueta": "N1",
+       "texto": "Ganglios regionales."
+      }
+     ]
+    },
+    {
+     "titulo": "M · metástasis",
+     "pasos": [
+      {
+       "etiqueta": "M0",
+       "texto": "Sin metástasis a distancia."
+      },
+      {
+       "etiqueta": "M1",
+       "texto": "Con metástasis a distancia."
+      }
+     ]
+    },
+    {
+     "titulo": "Estadios",
+     "pasos": [
+      {
+       "etiqueta": "IA y IB",
+       "texto": "IA: T1a N0. IB: T1b N0."
+      },
+      {
+       "etiqueta": "II",
+       "texto": "T2 N0."
+      },
+      {
+       "etiqueta": "III",
+       "texto": "IIIA: T3 N0. IIIB: T4 N0."
+      },
+      {
+       "etiqueta": "IV",
+       "texto": "IVA: cualquier T con N1. IVB: M1."
+      }
+     ]
+    }
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Para qué sirve en la conducta",
+     "pasos": [
+      {
+       "etiqueta": "BCLC",
+       "texto": "El TNM describe el pronóstico anatómico; la conducta (resección, trasplante, ablación, TACE o sistémico) sale del BCLC y del Child-Pugh."
+      }
+     ]
+    }
+   ],
+   "fuente": {
+    "guia": "AJCC Cancer Staging Manual, 8.ª ed. (2017): hígado",
+    "sociedad": "AJCC / PDQ, National Cancer Institute",
+    "anio": "2017",
+    "archivo": "https://www.cancer.gov/types/liver/hp/adult-liver-treatment-pdq",
+    "url": "https://www.cancer.gov/types/liver/hp/adult-liver-treatment-pdq",
+    "tipo": "guia",
+    "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
+   }
+  },
+  {
+   "id": "cx-tnm-vesicula",
+   "area": "cirugia",
+   "titulo": "TNM: cáncer de vesícula biliar",
+   "alias": [
+    "tnm vesicula",
+    "estadio cancer de vesicula",
+    "tnm",
+    "estadificacion"
+   ],
+   "up": [
+    "cx5"
+   ],
+   "unidad": "UP5 · Patología hepatobiliar y pancreática",
+   "estado": "guia",
+   "definicion": "Estadificación AJCC 8.ª del carcinoma de vesícula. Muchas veces el T se conoce en la pieza de una colecistectomía hecha por litiasis.",
+   "diagnostico": [
+    "T: anatomía patológica de la pieza; TC o resonancia si el tumor se ve antes de operar.",
+    "N y M: TC de tórax, abdomen y pelvis; laparoscopia de estadificación."
+   ],
+   "tnm": [
+    {
+     "titulo": "T · tumor primario",
+     "pasos": [
+      {
+       "etiqueta": "Tis",
+       "texto": "In situ."
+      },
+      {
+       "etiqueta": "T1",
+       "texto": "T1a: lámina propia. T1b: capa muscular."
+      },
+      {
+       "etiqueta": "T2a",
+       "texto": "Tejido perimuscular del lado peritoneal, sin atravesar la serosa."
+      },
+      {
+       "etiqueta": "T2b",
+       "texto": "Tejido perimuscular del lado hepático, sin extenderse al hígado."
+      },
+      {
+       "etiqueta": "T3",
+       "texto": "Perfora la serosa y/o invade el hígado y/o un órgano vecino."
+      },
+      {
+       "etiqueta": "T4",
+       "texto": "Invade la porta principal, la arteria hepática o dos o más órganos extrahepáticos."
+      }
+     ]
+    },
+    {
+     "titulo": "N · ganglios regionales",
+     "pasos": [
+      {
+       "etiqueta": "N0",
+       "texto": "Sin ganglios."
+      },
+      {
+       "etiqueta": "N1",
+       "texto": "1 a 3 ganglios."
+      },
+      {
+       "etiqueta": "N2",
+       "texto": "4 o más."
+      }
+     ]
+    },
+    {
+     "titulo": "M · metástasis",
+     "pasos": [
+      {
+       "etiqueta": "M0",
+       "texto": "Sin metástasis a distancia."
+      },
+      {
+       "etiqueta": "M1",
+       "texto": "Con metástasis a distancia."
+      }
+     ]
+    },
+    {
+     "titulo": "Estadios",
+     "pasos": [
+      {
+       "etiqueta": "0 y I",
+       "texto": "0: Tis N0. I: T1 N0."
+      },
+      {
+       "etiqueta": "II",
+       "texto": "IIA: T2a N0. IIB: T2b N0."
+      },
+      {
+       "etiqueta": "III",
+       "texto": "IIIA: T3 N0. IIIB: T1-T3 N1."
+      },
+      {
+       "etiqueta": "IV",
+       "texto": "IVA: T4 N0-N1. IVB: cualquier T con N2, o M1."
+      }
+     ]
+    }
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Para qué sirve en la conducta",
+     "pasos": [
+      {
+       "etiqueta": "T1a",
+       "texto": "La colecistectomía con márgenes libres suele bastar."
+      },
+      {
+       "etiqueta": "T1b a T3",
+       "texto": "Reoperación oncológica: resección hepática del lecho y linfadenectomía."
+      },
+      {
+       "etiqueta": "Estadio IV",
+       "texto": "Tratamiento sistémico y drenaje biliar paliativo."
+      }
+     ]
+    }
+   ],
+   "fuente": {
+    "guia": "AJCC Cancer Staging Manual, 8.ª ed. (2017): vesícula biliar",
+    "sociedad": "AJCC / PDQ, National Cancer Institute",
+    "anio": "2017",
+    "archivo": "https://www.cancer.gov/types/gallbladder/hp/gallbladder-treatment-pdq",
+    "url": "https://www.cancer.gov/types/gallbladder/hp/gallbladder-treatment-pdq",
+    "tipo": "guia",
+    "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
+   }
+  },
+  {
+   "id": "cx-tnm-colangio-intrahepatico",
+   "area": "cirugia",
+   "titulo": "TNM: colangiocarcinoma intrahepático",
+   "alias": [
+    "tnm via biliar",
+    "colangiocarcinoma periferico",
+    "tnm",
+    "estadificacion"
+   ],
+   "up": [
+    "cx5"
+   ],
+   "unidad": "UP5 · Patología hepatobiliar y pancreática",
+   "estado": "guia",
+   "definicion": "Estadificación AJCC 8.ª del colangiocarcinoma intrahepático.",
+   "diagnostico": [
+    "T: TC y resonancia con colangiorresonancia (tamaño, número, invasión vascular).",
+    "N y M: TC de tórax, abdomen y pelvis; laparoscopia de estadificación."
+   ],
+   "tnm": [
+    {
+     "titulo": "T · tumor primario",
+     "pasos": [
+      {
+       "etiqueta": "Tis",
+       "texto": "Tumor intraductal."
+      },
+      {
+       "etiqueta": "T1a",
+       "texto": "Único de 5 cm o menos sin invasión vascular."
+      },
+      {
+       "etiqueta": "T1b",
+       "texto": "Único mayor de 5 cm sin invasión vascular."
+      },
+      {
+       "etiqueta": "T2",
+       "texto": "Único con invasión vascular intrahepática, o múltiples."
+      },
+      {
+       "etiqueta": "T3",
+       "texto": "Perfora el peritoneo visceral."
+      },
+      {
+       "etiqueta": "T4",
+       "texto": "Invade estructuras extrahepáticas locales."
+      }
+     ]
+    },
+    {
+     "titulo": "N · ganglios regionales",
+     "pasos": [
+      {
+       "etiqueta": "N0",
+       "texto": "Sin ganglios."
+      },
+      {
+       "etiqueta": "N1",
+       "texto": "Ganglios regionales."
+      }
+     ]
+    },
+    {
+     "titulo": "M · metástasis",
+     "pasos": [
+      {
+       "etiqueta": "M0",
+       "texto": "Sin metástasis a distancia."
+      },
+      {
+       "etiqueta": "M1",
+       "texto": "Con metástasis a distancia."
+      }
+     ]
+    },
+    {
+     "titulo": "Estadios",
+     "pasos": [
+      {
+       "etiqueta": "0",
+       "texto": "Tis N0."
+      },
+      {
+       "etiqueta": "I y II",
+       "texto": "IA: T1a N0. IB: T1b N0. II: T2 N0."
+      },
+      {
+       "etiqueta": "III",
+       "texto": "IIIA: T3 N0. IIIB: T4 N0, o cualquier T con N1."
+      },
+      {
+       "etiqueta": "IV",
+       "texto": "M1."
+      }
+     ]
+    }
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Para qué sirve en la conducta",
+     "pasos": [
+      {
+       "etiqueta": "Resecable",
+       "texto": "Hepatectomía con márgenes libres y linfadenectomía."
+      },
+      {
+       "etiqueta": "Irresecable o M1",
+       "texto": "Tratamiento sistémico."
+      }
+     ]
+    }
+   ],
+   "fuente": {
+    "guia": "AJCC Cancer Staging Manual, 8.ª ed. (2017): vía biliar intrahepática",
+    "sociedad": "AJCC / PDQ, National Cancer Institute",
+    "anio": "2017",
+    "archivo": "https://www.cancer.gov/types/liver/hp/bile-duct-treatment-pdq",
+    "url": "https://www.cancer.gov/types/liver/hp/bile-duct-treatment-pdq",
+    "tipo": "guia",
+    "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
+   }
+  },
+  {
+   "id": "cx-tnm-colangio-perihiliar",
+   "area": "cirugia",
+   "titulo": "TNM: colangiocarcinoma perihiliar (Klatskin)",
+   "alias": [
+    "tnm klatskin",
+    "tnm via biliar",
+    "colangiocarcinoma hiliar",
+    "tnm",
+    "estadificacion"
+   ],
+   "up": [
+    "cx5"
+   ],
+   "unidad": "UP5 · Patología hepatobiliar y pancreática",
+   "estado": "guia",
+   "definicion": "Estadificación AJCC 8.ª del colangiocarcinoma perihiliar. Bismuth-Corlette describe la extensión por los conductos; el TNM, la invasión y la diseminación.",
+   "diagnostico": [
+    "T: colangiorresonancia y TC trifásica (conductos, porta y arteria hepática).",
+    "N y M: TC de tórax, abdomen y pelvis; laparoscopia de estadificación."
+   ],
+   "tnm": [
+    {
+     "titulo": "T · tumor primario",
+     "pasos": [
+      {
+       "etiqueta": "T1",
+       "texto": "Confinado al conducto, hasta la capa muscular o fibrosa."
+      },
+      {
+       "etiqueta": "T2a",
+       "texto": "Atraviesa la pared e invade la grasa."
+      },
+      {
+       "etiqueta": "T2b",
+       "texto": "Invade el parénquima hepático."
+      },
+      {
+       "etiqueta": "T3",
+       "texto": "Invade una rama unilateral de la porta o de la arteria hepática."
+      },
+      {
+       "etiqueta": "T4",
+       "texto": "Porta principal o sus dos ramas, arteria hepática común, o radicales biliares de segundo orden de un lado con compromiso vascular del otro."
+      }
+     ]
+    },
+    {
+     "titulo": "N · ganglios regionales",
+     "pasos": [
+      {
+       "etiqueta": "N0",
+       "texto": "Sin ganglios."
+      },
+      {
+       "etiqueta": "N1",
+       "texto": "1 a 3 ganglios."
+      },
+      {
+       "etiqueta": "N2",
+       "texto": "4 o más."
+      }
+     ]
+    },
+    {
+     "titulo": "M · metástasis",
+     "pasos": [
+      {
+       "etiqueta": "M0",
+       "texto": "Sin metástasis a distancia."
+      },
+      {
+       "etiqueta": "M1",
+       "texto": "Con metástasis a distancia."
+      }
+     ]
+    },
+    {
+     "titulo": "Estadios",
+     "pasos": [
+      {
+       "etiqueta": "I y II",
+       "texto": "I: T1 N0. II: T2a-T2b N0."
+      },
+      {
+       "etiqueta": "III",
+       "texto": "IIIA: T3 N0. IIIB: T4 N0. IIIC: cualquier T con N1."
+      },
+      {
+       "etiqueta": "IV",
+       "texto": "IVA: cualquier T con N2. IVB: M1."
+      }
+     ]
+    }
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Para qué sirve en la conducta",
+     "pasos": [
+      {
+       "etiqueta": "Resecable",
+       "texto": "Resección de la vía biliar con hepatectomía y linfadenectomía."
+      },
+      {
+       "etiqueta": "Irresecable",
+       "texto": "Drenaje biliar y tratamiento sistémico; trasplante en casos seleccionados."
+      }
+     ]
+    }
+   ],
+   "fuente": {
+    "guia": "AJCC Cancer Staging Manual, 8.ª ed. (2017): vía biliar perihiliar",
+    "sociedad": "AJCC / PDQ, National Cancer Institute",
+    "anio": "2017",
+    "archivo": "https://www.cancer.gov/types/liver/hp/bile-duct-treatment-pdq",
+    "url": "https://www.cancer.gov/types/liver/hp/bile-duct-treatment-pdq",
+    "tipo": "guia",
+    "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
+   }
+  },
+  {
+   "id": "cx-tnm-colangio-distal",
+   "area": "cirugia",
+   "titulo": "TNM: colangiocarcinoma distal",
+   "alias": [
+    "tnm via biliar",
+    "coledoco distal",
+    "tnm",
+    "estadificacion"
+   ],
+   "up": [
+    "cx5"
+   ],
+   "unidad": "UP5 · Patología hepatobiliar y pancreática",
+   "estado": "guia",
+   "definicion": "Estadificación AJCC 8.ª del carcinoma de la vía biliar distal. El T se define por la profundidad de invasión medida en milímetros.",
+   "diagnostico": [
+    "T: anatomía patológica; antes de operar, TC, resonancia y ecoendoscopia.",
+    "N y M: TC de tórax, abdomen y pelvis."
+   ],
+   "tnm": [
+    {
+     "titulo": "T · tumor primario",
+     "pasos": [
+      {
+       "etiqueta": "T1",
+       "texto": "Profundidad menor de 5 mm."
+      },
+      {
+       "etiqueta": "T2",
+       "texto": "De 5 a 12 mm."
+      },
+      {
+       "etiqueta": "T3",
+       "texto": "Más de 12 mm."
+      },
+      {
+       "etiqueta": "T4",
+       "texto": "Invade el tronco celíaco, la arteria mesentérica superior o la hepática común."
+      }
+     ]
+    },
+    {
+     "titulo": "N · ganglios regionales",
+     "pasos": [
+      {
+       "etiqueta": "N0",
+       "texto": "Sin ganglios."
+      },
+      {
+       "etiqueta": "N1",
+       "texto": "1 a 3 ganglios."
+      },
+      {
+       "etiqueta": "N2",
+       "texto": "4 o más."
+      }
+     ]
+    },
+    {
+     "titulo": "M · metástasis",
+     "pasos": [
+      {
+       "etiqueta": "M0",
+       "texto": "Sin metástasis a distancia."
+      },
+      {
+       "etiqueta": "M1",
+       "texto": "Con metástasis a distancia."
+      }
+     ]
+    },
+    {
+     "titulo": "Estadios",
+     "pasos": [
+      {
+       "etiqueta": "I",
+       "texto": "T1 N0."
+      },
+      {
+       "etiqueta": "II",
+       "texto": "IIA: T1 N1, o T2 N0. IIB: T2 N1, o T3 N0-N1."
+      },
+      {
+       "etiqueta": "III",
+       "texto": "IIIA: T1-T3 N2. IIIB: T4 con cualquier N."
+      },
+      {
+       "etiqueta": "IV",
+       "texto": "M1."
+      }
+     ]
+    }
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Para qué sirve en la conducta",
+     "pasos": [
+      {
+       "etiqueta": "Resecable",
+       "texto": "Duodenopancreatectomía cefálica."
+      },
+      {
+       "etiqueta": "Irresecable",
+       "texto": "Drenaje biliar endoscópico y tratamiento sistémico."
+      }
+     ]
+    }
+   ],
+   "fuente": {
+    "guia": "AJCC Cancer Staging Manual, 8.ª ed. (2017): vía biliar distal",
+    "sociedad": "AJCC / PDQ, National Cancer Institute",
+    "anio": "2017",
+    "archivo": "https://www.cancer.gov/types/liver/hp/bile-duct-treatment-pdq",
+    "url": "https://www.cancer.gov/types/liver/hp/bile-duct-treatment-pdq",
+    "tipo": "guia",
+    "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
+   }
+  },
+  {
+   "id": "cx-tnm-pancreas",
+   "area": "cirugia",
+   "titulo": "TNM: cáncer de páncreas exocrino",
+   "alias": [
+    "tnm pancreas",
+    "estadio cancer de pancreas",
+    "tnm",
+    "estadificacion"
+   ],
+   "up": [
+    "cx5"
+   ],
+   "unidad": "UP5 · Patología hepatobiliar y pancreática",
+   "estado": "guia",
+   "definicion": "Estadificación AJCC 8.ª del adenocarcinoma de páncreas. La resecabilidad (contacto con vasos) se informa además del TNM.",
+   "diagnostico": [
+    "T: TC con protocolo de páncreas (tamaño y relación con tronco celíaco, mesentérica superior y hepática común); ecoendoscopia.",
+    "N y M: TC de tórax, abdomen y pelvis; resonancia hepática y laparoscopia en casos dudosos."
+   ],
+   "tnm": [
+    {
+     "titulo": "T · tumor primario",
+     "pasos": [
+      {
+       "etiqueta": "Tis",
+       "texto": "In situ (PanIN-3, NMPI con displasia de alto grado)."
+      },
+      {
+       "etiqueta": "T1",
+       "texto": "Hasta 2 cm. T1a: 0,5 cm o menos. T1b: más de 0,5 y menos de 1 cm. T1c: 1 a 2 cm."
+      },
+      {
+       "etiqueta": "T2",
+       "texto": "Más de 2 y hasta 4 cm."
+      },
+      {
+       "etiqueta": "T3",
+       "texto": "Más de 4 cm."
+      },
+      {
+       "etiqueta": "T4",
+       "texto": "Compromete el tronco celíaco, la mesentérica superior y/o la arteria hepática común."
+      }
+     ]
+    },
+    {
+     "titulo": "N · ganglios regionales",
+     "pasos": [
+      {
+       "etiqueta": "N0",
+       "texto": "Sin ganglios."
+      },
+      {
+       "etiqueta": "N1",
+       "texto": "1 a 3 ganglios."
+      },
+      {
+       "etiqueta": "N2",
+       "texto": "4 o más."
+      }
+     ]
+    },
+    {
+     "titulo": "M · metástasis",
+     "pasos": [
+      {
+       "etiqueta": "M0",
+       "texto": "Sin metástasis a distancia."
+      },
+      {
+       "etiqueta": "M1",
+       "texto": "Con metástasis a distancia."
+      }
+     ]
+    },
+    {
+     "titulo": "Estadios",
+     "pasos": [
+      {
+       "etiqueta": "0",
+       "texto": "Tis N0."
+      },
+      {
+       "etiqueta": "I",
+       "texto": "IA: T1 N0. IB: T2 N0."
+      },
+      {
+       "etiqueta": "II",
+       "texto": "IIA: T3 N0. IIB: T1-T3 N1."
+      },
+      {
+       "etiqueta": "III",
+       "texto": "T1-T3 N2, o T4 con cualquier N."
+      },
+      {
+       "etiqueta": "IV",
+       "texto": "M1."
+      }
+     ]
+    }
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Para qué sirve en la conducta",
+     "pasos": [
+      {
+       "etiqueta": "Resecable",
+       "texto": "Cirugía (Whipple o pancreatectomía distal) y quimioterapia adyuvante."
+      },
+      {
+       "etiqueta": "Borderline o T4",
+       "texto": "Neoadyuvancia y reevaluación."
+      },
+      {
+       "etiqueta": "M1",
+       "texto": "Tratamiento sistémico y paliación."
+      }
+     ]
+    }
+   ],
+   "fuente": {
+    "guia": "AJCC Cancer Staging Manual, 8.ª ed. (2017): páncreas exocrino",
+    "sociedad": "AJCC / PDQ, National Cancer Institute",
+    "anio": "2017",
+    "archivo": "https://www.cancer.gov/types/pancreatic/hp/pancreatic-treatment-pdq",
+    "url": "https://www.cancer.gov/types/pancreatic/hp/pancreatic-treatment-pdq",
+    "tipo": "guia",
+    "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
+   }
+  },
+  {
+   "id": "cx-tnm-tiroides-diferenciado",
+   "area": "cirugia",
+   "titulo": "TNM: cáncer diferenciado de tiroides",
+   "alias": [
+    "tnm tiroides",
+    "carcinoma papilar",
+    "carcinoma folicular",
+    "tnm",
+    "estadificacion"
+   ],
+   "up": [
+    "cx7"
+   ],
+   "unidad": "UP7 · Tumoración cervical",
+   "estado": "guia",
+   "definicion": "Estadificación AJCC 8.ª del carcinoma papilar y folicular. La edad, con corte en 55 años, cambia por completo el estadio.",
+   "diagnostico": [
+    "T y N: ecografía cervical con punción de ganglios sospechosos; anatomía patológica.",
+    "M: según el riesgo, TC de tórax y centellograma con radioyodo."
+   ],
+   "tnm": [
+    {
+     "titulo": "T · tumor primario",
+     "pasos": [
+      {
+       "etiqueta": "T1",
+       "texto": "T1a: 1 cm o menos. T1b: más de 1 y hasta 2 cm."
+      },
+      {
+       "etiqueta": "T2",
+       "texto": "Más de 2 y hasta 4 cm."
+      },
+      {
+       "etiqueta": "T3",
+       "texto": "T3a: más de 4 cm limitado a la tiroides. T3b: extensión macroscópica a los músculos pretiroideos."
+      },
+      {
+       "etiqueta": "T4a",
+       "texto": "Tejido subcutáneo, laringe, tráquea, esófago o nervio recurrente."
+      },
+      {
+       "etiqueta": "T4b",
+       "texto": "Fascia prevertebral, o rodea la carótida o los vasos mediastínicos."
+      }
+     ]
+    },
+    {
+     "titulo": "N · ganglios regionales",
+     "pasos": [
+      {
+       "etiqueta": "N1a",
+       "texto": "Niveles VI o VII (compartimento central)."
+      },
+      {
+       "etiqueta": "N1b",
+       "texto": "Niveles I a V o retrofaríngeos."
+      }
+     ]
+    },
+    {
+     "titulo": "M · metástasis",
+     "pasos": [
+      {
+       "etiqueta": "M0",
+       "texto": "Sin metástasis a distancia."
+      },
+      {
+       "etiqueta": "M1",
+       "texto": "Con metástasis a distancia."
+      }
+     ]
+    },
+    {
+     "titulo": "Estadios",
+     "pasos": [
+      {
+       "etiqueta": "Menores de 55 años",
+       "texto": "I: cualquier T y N, M0. II: M1. No existen estadios III ni IV."
+      },
+      {
+       "etiqueta": "55 años o más: I y II",
+       "texto": "I: T1-T2 N0 o NX. II: T1-T2 N1, o T3a-T3b con cualquier N."
+      },
+      {
+       "etiqueta": "55 años o más: III y IV",
+       "texto": "III: T4a. IVA: T4b. IVB: M1."
+      }
+     ]
+    }
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Para qué sirve en la conducta",
+     "pasos": [
+      {
+       "etiqueta": "Mortalidad y recurrencia",
+       "texto": "El TNM predice la mortalidad; la cantidad de cirugía y el radioyodo se deciden además con el riesgo de recurrencia (ATA)."
+      }
+     ]
+    }
+   ],
+   "fuente": {
+    "guia": "AJCC Cancer Staging Manual, 8.ª ed. (2017): tiroides diferenciado",
+    "sociedad": "AJCC / PDQ, National Cancer Institute",
+    "anio": "2017",
+    "archivo": "https://www.cancer.gov/types/thyroid/hp/thyroid-treatment-pdq",
+    "url": "https://www.cancer.gov/types/thyroid/hp/thyroid-treatment-pdq",
+    "tipo": "guia",
+    "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
+   }
+  },
+  {
+   "id": "cx-tnm-tiroides-medular-anaplasico",
+   "area": "cirugia",
+   "titulo": "TNM: cáncer medular y anaplásico de tiroides",
+   "alias": [
+    "tnm tiroides",
+    "carcinoma medular",
+    "carcinoma anaplasico",
+    "tnm",
+    "estadificacion"
+   ],
+   "up": [
+    "cx7"
+   ],
+   "unidad": "UP7 · Tumoración cervical",
+   "estado": "guia",
+   "definicion": "Estadificación AJCC 8.ª del carcinoma medular y del anaplásico. Usan las mismas categorías T y N que el diferenciado, pero otros estadios y sin corte de edad.",
+   "diagnostico": [
+    "T y N: ecografía y TC de cuello; en el medular, calcitonina y CEA.",
+    "M: TC de tórax y abdomen; en el anaplásico, estadificación rápida con TC o PET-TC."
+   ],
+   "tnm": [
+    {
+     "titulo": "T · tumor primario",
+     "pasos": [
+      {
+       "etiqueta": "T1",
+       "texto": "T1a: 1 cm o menos. T1b: más de 1 y hasta 2 cm."
+      },
+      {
+       "etiqueta": "T2",
+       "texto": "Más de 2 y hasta 4 cm."
+      },
+      {
+       "etiqueta": "T3",
+       "texto": "T3a: más de 4 cm limitado a la tiroides. T3b: extensión macroscópica a los músculos pretiroideos."
+      },
+      {
+       "etiqueta": "T4a",
+       "texto": "Tejido subcutáneo, laringe, tráquea, esófago o nervio recurrente."
+      },
+      {
+       "etiqueta": "T4b",
+       "texto": "Fascia prevertebral, o rodea la carótida o los vasos mediastínicos."
+      }
+     ]
+    },
+    {
+     "titulo": "N · ganglios regionales",
+     "pasos": [
+      {
+       "etiqueta": "N1a",
+       "texto": "Niveles VI o VII (compartimento central)."
+      },
+      {
+       "etiqueta": "N1b",
+       "texto": "Niveles I a V o retrofaríngeos."
+      }
+     ]
+    },
+    {
+     "titulo": "M · metástasis",
+     "pasos": [
+      {
+       "etiqueta": "M0",
+       "texto": "Sin metástasis a distancia."
+      },
+      {
+       "etiqueta": "M1",
+       "texto": "Con metástasis a distancia."
+      }
+     ]
+    },
+    {
+     "titulo": "Estadios",
+     "pasos": [
+      {
+       "etiqueta": "Medular I a III",
+       "texto": "I: T1 N0. II: T2-T3 N0. III: T1-T3 N1a."
+      },
+      {
+       "etiqueta": "Medular IV",
+       "texto": "IVA: T4a con cualquier N, o T1-T3 N1b. IVB: T4b. IVC: M1."
+      },
+      {
+       "etiqueta": "Anaplásico: siempre IV",
+       "texto": "IVA: T1-T3a N0 o NX. IVB: T1-T3a N1, o T3b-T4 con cualquier N. IVC: M1."
+      }
+     ]
+    }
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Para qué sirve en la conducta",
+     "pasos": [
+      {
+       "etiqueta": "Medular",
+       "texto": "Tiroidectomía total con vaciamiento central, y lateral según compromiso; descartar antes feocromocitoma (MEN 2)."
+      },
+      {
+       "etiqueta": "Anaplásico",
+       "texto": "Equipo multidisciplinario urgente; asegurar la vía aérea y definir el objetivo del tratamiento."
+      }
+     ]
+    }
+   ],
+   "fuente": {
+    "guia": "AJCC Cancer Staging Manual, 8.ª ed. (2017): tiroides medular y anaplásico",
+    "sociedad": "AJCC / PDQ, National Cancer Institute",
+    "anio": "2017",
+    "archivo": "https://www.cancer.gov/types/thyroid/hp/thyroid-treatment-pdq",
+    "url": "https://www.cancer.gov/types/thyroid/hp/thyroid-treatment-pdq",
+    "tipo": "guia",
+    "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
+   }
+  },
+  {
+   "id": "cx-tnm-glandulas-salivales",
+   "area": "cirugia",
+   "titulo": "TNM: cáncer de glándulas salivales mayores",
+   "alias": [
+    "tnm parotida",
+    "tnm submaxilar",
+    "cancer de parotida",
+    "tnm",
+    "estadificacion"
+   ],
+   "up": [
+    "cx7"
+   ],
+   "unidad": "UP7 · Tumoración cervical",
+   "estado": "guia",
+   "definicion": "Estadificación AJCC 8.ª de los carcinomas de parótida, submaxilar y sublingual.",
+   "diagnostico": [
+    "T y N: resonancia y TC de cuello; ecografía con punción.",
+    "M: TC de tórax o PET-TC.",
+    "ENE: extensión extraganglionar."
+   ],
+   "tnm": [
+    {
+     "titulo": "T · tumor primario",
+     "pasos": [
+      {
+       "etiqueta": "T1",
+       "texto": "2 cm o menos, sin extensión extraparenquimatosa."
+      },
+      {
+       "etiqueta": "T2",
+       "texto": "Más de 2 y hasta 4 cm, sin extensión extraparenquimatosa."
+      },
+      {
+       "etiqueta": "T3",
+       "texto": "Más de 4 cm y/o con extensión extraparenquimatosa."
+      },
+      {
+       "etiqueta": "T4a",
+       "texto": "Piel, mandíbula, conducto auditivo o nervio facial."
+      },
+      {
+       "etiqueta": "T4b",
+       "texto": "Base de cráneo, apófisis pterigoides o rodea la carótida."
+      }
+     ]
+    },
+    {
+     "titulo": "N · ganglios regionales",
+     "pasos": [
+      {
+       "etiqueta": "N1",
+       "texto": "Un ganglio homolateral de 3 cm o menos, ENE negativo."
+      },
+      {
+       "etiqueta": "N2",
+       "texto": "N2a: único homolateral de más de 3 a 6 cm. N2b: múltiples homolaterales hasta 6 cm. N2c: bilaterales o contralaterales hasta 6 cm. Todos ENE negativo."
+      },
+      {
+       "etiqueta": "N3",
+       "texto": "N3a: más de 6 cm, ENE negativo. N3b: ENE clínico positivo."
+      }
+     ]
+    },
+    {
+     "titulo": "M · metástasis",
+     "pasos": [
+      {
+       "etiqueta": "M0",
+       "texto": "Sin metástasis a distancia."
+      },
+      {
+       "etiqueta": "M1",
+       "texto": "Con metástasis a distancia."
+      }
+     ]
+    },
+    {
+     "titulo": "Estadios",
+     "pasos": [
+      {
+       "etiqueta": "0 a II",
+       "texto": "0: Tis N0. I: T1 N0. II: T2 N0."
+      },
+      {
+       "etiqueta": "III",
+       "texto": "T3 N0, o T0-T3 N1."
+      },
+      {
+       "etiqueta": "IV",
+       "texto": "IVA: T4a N0-N1, o T0-T4a N2. IVB: N3 o T4b. IVC: M1."
+      }
+     ]
+    }
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Para qué sirve en la conducta",
+     "pasos": [
+      {
+       "etiqueta": "Resecable",
+       "texto": "Parotidectomía o resección de la glándula con márgenes, vaciamiento según N y riesgo, y radioterapia adyuvante en alto riesgo."
+      },
+      {
+       "etiqueta": "Nervio facial",
+       "texto": "Se conserva si funciona y no está invadido."
+      }
+     ]
+    }
+   ],
+   "fuente": {
+    "guia": "AJCC Cancer Staging Manual, 8.ª ed. (2017): glándulas salivales mayores",
+    "sociedad": "AJCC / PDQ, National Cancer Institute",
+    "anio": "2017",
+    "archivo": "https://www.cancer.gov/types/head-and-neck/hp/adult/salivary-gland-treatment-pdq",
+    "url": "https://www.cancer.gov/types/head-and-neck/hp/adult/salivary-gland-treatment-pdq",
+    "tipo": "guia",
+    "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
+   }
+  },
+  {
+   "id": "cx-tnm-sarcoma-partes-blandas",
+   "area": "cirugia",
+   "titulo": "TNM: sarcoma de partes blandas",
+   "alias": [
+    "tnm sarcoma",
+    "sarcoma de miembros",
+    "sarcoma retroperitoneal",
+    "tnm",
+    "estadificacion"
+   ],
+   "up": [
+    "cx8"
+   ],
+   "unidad": "UP8 · Ortopedia y traumatología de miembros inferiores",
+   "estado": "guia",
+   "definicion": "Estadificación AJCC 8.ª de los sarcomas de partes blandas de tronco, extremidades y retroperitoneo. Suma el grado histológico (G) al TNM.",
+   "diagnostico": [
+    "T y relación con vasos y nervios: resonancia; luego biopsia con aguja gruesa que informe el grado.",
+    "M: TC de tórax (el pulmón es el sitio más frecuente)."
+   ],
+   "tnm": [
+    {
+     "titulo": "T · tumor primario",
+     "pasos": [
+      {
+       "etiqueta": "T1",
+       "texto": "5 cm o menos."
+      },
+      {
+       "etiqueta": "T2",
+       "texto": "Más de 5 y hasta 10 cm."
+      },
+      {
+       "etiqueta": "T3",
+       "texto": "Más de 10 y hasta 15 cm."
+      },
+      {
+       "etiqueta": "T4",
+       "texto": "Más de 15 cm."
+      }
+     ]
+    },
+    {
+     "titulo": "N · ganglios regionales",
+     "pasos": [
+      {
+       "etiqueta": "N0",
+       "texto": "Sin ganglios."
+      },
+      {
+       "etiqueta": "N1",
+       "texto": "Ganglios regionales."
+      }
+     ]
+    },
+    {
+     "titulo": "M · metástasis",
+     "pasos": [
+      {
+       "etiqueta": "M",
+       "texto": "M0 sin metástasis; M1 con metástasis."
+      },
+      {
+       "etiqueta": "Grado",
+       "texto": "G1, G2 y G3 (de menor a mayor agresividad); GX si no se puede evaluar."
+      }
+     ]
+    },
+    {
+     "titulo": "Estadios",
+     "pasos": [
+      {
+       "etiqueta": "I",
+       "texto": "IA: T1 N0, G1 o GX. IB: T2-T4 N0, G1 o GX."
+      },
+      {
+       "etiqueta": "II y IIIA",
+       "texto": "II: T1 N0, G2-G3. IIIA: T2 N0, G2-G3."
+      },
+      {
+       "etiqueta": "IIIB",
+       "texto": "T3-T4 N0, G2-G3; en retroperitoneo también N1."
+      },
+      {
+       "etiqueta": "IV",
+       "texto": "M1; en tronco y extremidades también N1."
+      }
+     ]
+    }
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Para qué sirve en la conducta",
+     "pasos": [
+      {
+       "etiqueta": "Local",
+       "texto": "Resección con márgenes amplios en centro de referencia, con radioterapia en tumores grandes o de alto grado."
+      },
+      {
+       "etiqueta": "Metástasis",
+       "texto": "Tratamiento sistémico; resección de metástasis pulmonares en casos seleccionados."
+      }
+     ]
+    }
+   ],
+   "fuente": {
+    "guia": "AJCC Cancer Staging Manual, 8.ª ed. (2017): sarcoma de partes blandas",
+    "sociedad": "AJCC / PDQ, National Cancer Institute",
+    "anio": "2017",
+    "archivo": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/adult-soft-tissue-treatment-pdq",
+    "url": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/adult-soft-tissue-treatment-pdq",
+    "tipo": "guia",
+    "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
+   }
+  },
+  {
+   "id": "cx-tnm-hueso-enneking",
+   "area": "cirugia",
+   "titulo": "Estadificación de los tumores óseos malignos (Enneking)",
+   "alias": [
+    "tnm hueso",
+    "enneking",
+    "musculoskeletal tumor society",
+    "osteosarcoma",
+    "tnm",
+    "estadificacion"
+   ],
+   "up": [
+    "cx8"
+   ],
+   "unidad": "UP8 · Ortopedia y traumatología de miembros inferiores",
+   "estado": "guia",
+   "definicion": "En traumatología los sarcomas óseos se estadifican con el sistema de Enneking (Musculoskeletal Tumor Society), que combina grado (G), compartimento (T) y metástasis (M) en lugar del TNM clásico.",
+   "diagnostico": [
+    "Grado: biopsia, planificada por el equipo que va a operar.",
+    "Compartimento: resonancia de todo el hueso.",
+    "Metástasis: TC de tórax y centellograma óseo."
+   ],
+   "tnm": [
+    {
+     "titulo": "Variables",
+     "pasos": [
+      {
+       "etiqueta": "G · grado",
+       "texto": "G1 bajo grado; G2 alto grado."
+      },
+      {
+       "etiqueta": "T · compartimento",
+       "texto": "T1 intracompartimental; T2 extracompartimental."
+      },
+      {
+       "etiqueta": "M · metástasis",
+       "texto": "M0 no; M1 sí. Los ganglios no se cuentan aparte."
+      }
+     ]
+    },
+    {
+     "titulo": "Estadios",
+     "pasos": [
+      {
+       "etiqueta": "IA",
+       "texto": "Bajo grado, intracompartimental, M0."
+      },
+      {
+       "etiqueta": "IB",
+       "texto": "Bajo grado, extracompartimental, M0."
+      },
+      {
+       "etiqueta": "IIA",
+       "texto": "Alto grado, intracompartimental, M0."
+      },
+      {
+       "etiqueta": "IIB",
+       "texto": "Alto grado, extracompartimental, M0."
+      },
+      {
+       "etiqueta": "III",
+       "texto": "Con metástasis, cualquier grado y compartimento."
+      }
+     ]
+    }
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Para qué sirve en la conducta",
+     "pasos": [
+      {
+       "etiqueta": "IA y IB",
+       "texto": "Resección con márgenes amplios."
+      },
+      {
+       "etiqueta": "II",
+       "texto": "En osteosarcoma y Ewing, quimioterapia, cirugía (en lo posible con conservación del miembro) y tratamiento adyuvante."
+      },
+      {
+       "etiqueta": "III",
+       "texto": "Tratamiento sistémico y cirugía de las lesiones resecables."
+      }
+     ]
+    }
+   ],
+   "fuente": {
+    "guia": "Manual CTO de Medicina y Cirugía, 11.ª ed.: Traumatología, tumores óseos (sistema de Enneking, 1980)",
+    "sociedad": "Grupo CTO; Musculoskeletal Tumor Society",
+    "anio": "2019",
+    "archivo": "Manual CTO 11.ª ed., Traumatología",
+    "tipo": "libro",
+    "nota": "La AJCC tiene además un TNM propio para hueso, que esta ficha no incluye."
+   }
+  },
+  {
+   "id": "cx-tnm-prostata",
+   "area": "cirugia",
+   "titulo": "TNM: cáncer de próstata",
+   "alias": [
+    "tnm prostata",
+    "estadio cancer de prostata",
+    "gleason",
+    "grupo de grado",
+    "tnm",
+    "estadificacion"
+   ],
+   "up": [
+    "cx11"
+   ],
+   "unidad": "UP11 · Obstrucción urinaria baja y urología",
+   "estado": "guia",
+   "definicion": "Estadificación AJCC 8.ª del adenocarcinoma de próstata. El estadio combina TNM, PSA y grupo de grado (GG 1 a 5, derivado del Gleason).",
+   "diagnostico": [
+    "cT: tacto rectal; la resonancia ayuda a planificar.",
+    "N y M: TC o resonancia y centellograma óseo, o PET con PSMA, según el riesgo.",
+    "Grupo de grado: biopsia prostática."
+   ],
+   "tnm": [
+    {
+     "titulo": "T · tumor primario",
+     "pasos": [
+      {
+       "etiqueta": "cT1",
+       "texto": "No palpable. T1a: 5 % o menos de lo resecado. T1b: más del 5 %. T1c: hallado por biopsia."
+      },
+      {
+       "etiqueta": "cT2",
+       "texto": "Confinado, palpable. T2a: hasta la mitad de un lóbulo. T2b: más de la mitad de uno. T2c: ambos lóbulos."
+      },
+      {
+       "etiqueta": "T3",
+       "texto": "T3a: extensión extraprostática. T3b: vesículas seminales."
+      },
+      {
+       "etiqueta": "T4",
+       "texto": "Fijo o invade cuello vesical, esfínter externo, recto, elevadores o pared pelviana."
+      },
+      {
+       "etiqueta": "pT",
+       "texto": "pT2: confinado al órgano. pT3a: extensión extraprostática o invasión microscópica del cuello vesical."
+      }
+     ]
+    },
+    {
+     "titulo": "N · ganglios regionales",
+     "pasos": [
+      {
+       "etiqueta": "N0",
+       "texto": "Sin ganglios."
+      },
+      {
+       "etiqueta": "N1",
+       "texto": "Ganglios regionales."
+      }
+     ]
+    },
+    {
+     "titulo": "M · metástasis",
+     "pasos": [
+      {
+       "etiqueta": "M1a",
+       "texto": "Ganglios no regionales."
+      },
+      {
+       "etiqueta": "M1b",
+       "texto": "Hueso."
+      },
+      {
+       "etiqueta": "M1c",
+       "texto": "Otros sitios."
+      }
+     ]
+    },
+    {
+     "titulo": "Estadios",
+     "pasos": [
+      {
+       "etiqueta": "I",
+       "texto": "cT1-T2a o pT2, PSA menor de 10 y GG1."
+      },
+      {
+       "etiqueta": "IIA",
+       "texto": "cT1-T2a con PSA de 10 a menos de 20 y GG1, o cT2b-c con PSA menor de 20 y GG1."
+      },
+      {
+       "etiqueta": "IIB y IIC",
+       "texto": "T1-T2 con PSA menor de 20: IIB si GG2; IIC si GG3-GG4."
+      },
+      {
+       "etiqueta": "III",
+       "texto": "IIIA: T1-T2, PSA 20 o más, GG1-GG4. IIIB: T3-T4, GG1-GG4. IIIC: cualquier T con GG5."
+      },
+      {
+       "etiqueta": "IV",
+       "texto": "IVA: N1. IVB: M1."
+      }
+     ]
+    }
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Para qué sirve en la conducta",
+     "pasos": [
+      {
+       "etiqueta": "Localizado",
+       "texto": "Vigilancia activa, prostatectomía radical o radioterapia según riesgo y expectativa de vida."
+      },
+      {
+       "etiqueta": "Localmente avanzado",
+       "texto": "Tratamiento combinado (radioterapia con hormonoterapia, o cirugía en casos seleccionados)."
+      },
+      {
+       "etiqueta": "M1",
+       "texto": "Deprivación androgénica con tratamientos sistémicos asociados."
+      }
+     ]
+    }
+   ],
+   "fuente": {
+    "guia": "AJCC Cancer Staging Manual, 8.ª ed. (2017): próstata",
+    "sociedad": "AJCC / PDQ, National Cancer Institute",
+    "anio": "2017",
+    "archivo": "https://www.cancer.gov/types/prostate/hp/prostate-treatment-pdq",
+    "url": "https://www.cancer.gov/types/prostate/hp/prostate-treatment-pdq",
+    "tipo": "guia",
+    "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
+   }
+  },
+  {
+   "id": "cx-tnm-vejiga",
+   "area": "cirugia",
+   "titulo": "TNM: cáncer de vejiga",
+   "alias": [
+    "tnm vejiga",
+    "estadio cancer de vejiga",
+    "musculo invasor",
+    "tnm",
+    "estadificacion"
+   ],
+   "up": [
+    "cx11"
+   ],
+   "unidad": "UP11 · Obstrucción urinaria baja y urología",
+   "estado": "guia",
+   "definicion": "Estadificación AJCC 8.ª del carcinoma urotelial de vejiga. El corte clave es la invasión del músculo (T2).",
+   "diagnostico": [
+    "T: resección transuretral con músculo en la muestra, examen bimanual y resonancia o TC.",
+    "N y M: TC de tórax, abdomen y pelvis; urografía por TC."
+   ],
+   "tnm": [
+    {
+     "titulo": "T · tumor primario",
+     "pasos": [
+      {
+       "etiqueta": "Ta y Tis",
+       "texto": "Ta: papilar no invasor. Tis: carcinoma in situ (plano)."
+      },
+      {
+       "etiqueta": "T1",
+       "texto": "Lámina propia."
+      },
+      {
+       "etiqueta": "T2",
+       "texto": "Muscular: T2a mitad interna; T2b mitad externa."
+      },
+      {
+       "etiqueta": "T3",
+       "texto": "Grasa perivesical: T3a microscópica; T3b macroscópica."
+      },
+      {
+       "etiqueta": "T4",
+       "texto": "T4a: estroma prostático, vesículas seminales, útero o vagina. T4b: pared pelviana o abdominal."
+      }
+     ]
+    },
+    {
+     "titulo": "N · ganglios regionales",
+     "pasos": [
+      {
+       "etiqueta": "N1",
+       "texto": "Un ganglio en la pelvis verdadera."
+      },
+      {
+       "etiqueta": "N2",
+       "texto": "Múltiples en la pelvis verdadera."
+      },
+      {
+       "etiqueta": "N3",
+       "texto": "Ilíacos comunes."
+      }
+     ]
+    },
+    {
+     "titulo": "M · metástasis",
+     "pasos": [
+      {
+       "etiqueta": "M1a",
+       "texto": "Ganglios por encima de los ilíacos comunes."
+      },
+      {
+       "etiqueta": "M1b",
+       "texto": "Otras metástasis."
+      }
+     ]
+    },
+    {
+     "titulo": "Estadios",
+     "pasos": [
+      {
+       "etiqueta": "0 a II",
+       "texto": "0a: Ta N0. 0is: Tis N0. I: T1 N0. II: T2 N0."
+      },
+      {
+       "etiqueta": "IIIA",
+       "texto": "T3a-T4a N0, o T1-T4a N1."
+      },
+      {
+       "etiqueta": "IIIB",
+       "texto": "T1-T4a N2-N3."
+      },
+      {
+       "etiqueta": "IV",
+       "texto": "IVA: T4b o M1a. IVB: M1b."
+      }
+     ]
+    }
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Para qué sirve en la conducta",
+     "pasos": [
+      {
+       "etiqueta": "No músculo invasor",
+       "texto": "Ta, Tis, T1: resección transuretral e instilaciones (quimioterapia o BCG) según riesgo."
+      },
+      {
+       "etiqueta": "Músculo invasor",
+       "texto": "T2-T4a N0: quimioterapia neoadyuvante y cistectomía radical, o tratamiento trimodal."
+      },
+      {
+       "etiqueta": "Avanzado",
+       "texto": "T4b, N+ voluminoso o M1: tratamiento sistémico."
+      }
+     ]
+    }
+   ],
+   "fuente": {
+    "guia": "AJCC Cancer Staging Manual, 8.ª ed. (2017): vejiga",
+    "sociedad": "AJCC / PDQ, National Cancer Institute",
+    "anio": "2017",
+    "archivo": "https://www.cancer.gov/types/bladder/hp/bladder-treatment-pdq",
+    "url": "https://www.cancer.gov/types/bladder/hp/bladder-treatment-pdq",
+    "tipo": "guia",
+    "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
+   }
+  },
+  {
+   "id": "cx-tnm-via-urinaria-alta",
+   "area": "cirugia",
+   "titulo": "TNM: carcinoma de pelvis renal y uréter",
+   "alias": [
+    "tnm ureter",
+    "tnm pelvis renal",
+    "via urinaria alta",
+    "tnm",
+    "estadificacion"
+   ],
+   "up": [
+    "cx11"
+   ],
+   "unidad": "UP11 · Obstrucción urinaria baja y urología",
+   "estado": "guia",
+   "definicion": "Estadificación AJCC 8.ª del carcinoma urotelial de la vía urinaria superior.",
+   "diagnostico": [
+    "T: urografía por TC y ureterorrenoscopia con biopsia y citología.",
+    "N y M: TC de tórax, abdomen y pelvis; cistoscopia para descartar tumor vesical."
+   ],
+   "tnm": [
+    {
+     "titulo": "T · tumor primario",
+     "pasos": [
+      {
+       "etiqueta": "Ta y Tis",
+       "texto": "Papilar no invasor; carcinoma in situ."
+      },
+      {
+       "etiqueta": "T1",
+       "texto": "Tejido conectivo subepitelial."
+      },
+      {
+       "etiqueta": "T2",
+       "texto": "Muscular."
+      },
+      {
+       "etiqueta": "T3",
+       "texto": "Pelvis: grasa peripélvica o parénquima renal. Uréter: grasa periureteral."
+      },
+      {
+       "etiqueta": "T4",
+       "texto": "Órganos vecinos, o atraviesa el riñón hasta la grasa perirrenal."
+      }
+     ]
+    },
+    {
+     "titulo": "N · ganglios regionales",
+     "pasos": [
+      {
+       "etiqueta": "N1",
+       "texto": "Un ganglio de 2 cm o menos."
+      },
+      {
+       "etiqueta": "N2",
+       "texto": "Un ganglio mayor de 2 cm, o múltiples."
+      }
+     ]
+    },
+    {
+     "titulo": "M · metástasis",
+     "pasos": [
+      {
+       "etiqueta": "M0",
+       "texto": "Sin metástasis a distancia."
+      },
+      {
+       "etiqueta": "M1",
+       "texto": "Con metástasis a distancia."
+      }
+     ]
+    },
+    {
+     "titulo": "Estadios",
+     "pasos": [
+      {
+       "etiqueta": "0 a II",
+       "texto": "0a o 0is: Ta o Tis N0. I: T1 N0. II: T2 N0."
+      },
+      {
+       "etiqueta": "III",
+       "texto": "T3 N0."
+      },
+      {
+       "etiqueta": "IV",
+       "texto": "T4, N1-N2 o M1."
+      }
+     ]
+    }
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Para qué sirve en la conducta",
+     "pasos": [
+      {
+       "etiqueta": "Bajo riesgo",
+       "texto": "Tratamiento endoscópico conservador o resección segmentaria."
+      },
+      {
+       "etiqueta": "Alto riesgo",
+       "texto": "Nefroureterectomía con manguito vesical y tratamiento sistémico asociado según estadio."
+      }
+     ]
+    }
+   ],
+   "fuente": {
+    "guia": "AJCC Cancer Staging Manual, 8.ª ed. (2017): pelvis renal y uréter",
+    "sociedad": "AJCC / PDQ, National Cancer Institute",
+    "anio": "2017",
+    "archivo": "https://www.cancer.gov/types/kidney/hp/transitional-cell-treatment-pdq",
+    "url": "https://www.cancer.gov/types/kidney/hp/transitional-cell-treatment-pdq",
+    "tipo": "guia",
+    "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
+   }
+  },
+  {
+   "id": "cx-tnm-rinon",
+   "area": "cirugia",
+   "titulo": "TNM: carcinoma de células renales",
+   "alias": [
+    "tnm rinon",
+    "estadio cancer renal",
+    "tnm",
+    "estadificacion"
+   ],
+   "up": [
+    "cx11"
+   ],
+   "unidad": "UP11 · Obstrucción urinaria baja y urología",
+   "estado": "guia",
+   "definicion": "Estadificación AJCC 8.ª del cáncer renal.",
+   "diagnostico": [
+    "T: TC de abdomen con contraste; resonancia para el trombo en la cava.",
+    "N y M: TC de tórax; centellograma óseo o imágenes cerebrales si hay síntomas."
+   ],
+   "tnm": [
+    {
+     "titulo": "T · tumor primario",
+     "pasos": [
+      {
+       "etiqueta": "T1",
+       "texto": "Limitado al riñón, hasta 7 cm. T1a: 4 cm o menos. T1b: más de 4 a 7 cm."
+      },
+      {
+       "etiqueta": "T2",
+       "texto": "Limitado al riñón, más de 7 cm. T2a: hasta 10 cm. T2b: más de 10 cm."
+      },
+      {
+       "etiqueta": "T3a",
+       "texto": "Vena renal o sus ramas, sistema pielocalicial, o grasa perirrenal o del seno, sin pasar la fascia de Gerota."
+      },
+      {
+       "etiqueta": "T3b y T3c",
+       "texto": "T3b: vena cava por debajo del diafragma. T3c: cava por encima del diafragma o invasión de su pared."
+      },
+      {
+       "etiqueta": "T4",
+       "texto": "Atraviesa la fascia de Gerota (incluye la suprarrenal homolateral por contigüidad)."
+      }
+     ]
+    },
+    {
+     "titulo": "N · ganglios regionales",
+     "pasos": [
+      {
+       "etiqueta": "N0",
+       "texto": "Sin ganglios."
+      },
+      {
+       "etiqueta": "N1",
+       "texto": "Ganglios regionales."
+      }
+     ]
+    },
+    {
+     "titulo": "M · metástasis",
+     "pasos": [
+      {
+       "etiqueta": "M0",
+       "texto": "Sin metástasis a distancia."
+      },
+      {
+       "etiqueta": "M1",
+       "texto": "Con metástasis a distancia."
+      }
+     ]
+    },
+    {
+     "titulo": "Estadios",
+     "pasos": [
+      {
+       "etiqueta": "I",
+       "texto": "T1 N0."
+      },
+      {
+       "etiqueta": "II",
+       "texto": "T2 N0."
+      },
+      {
+       "etiqueta": "III",
+       "texto": "T1-T2 N1, o T3 con N0-N1."
+      },
+      {
+       "etiqueta": "IV",
+       "texto": "T4, o M1."
+      }
+     ]
+    }
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Para qué sirve en la conducta",
+     "pasos": [
+      {
+       "etiqueta": "T1",
+       "texto": "Nefrectomía parcial cuando es factible (de elección en T1a)."
+      },
+      {
+       "etiqueta": "T2 a T3",
+       "texto": "Nefrectomía radical, con trombectomía si hay trombo venoso."
+      },
+      {
+       "etiqueta": "M1",
+       "texto": "Terapia sistémica (inmunoterapia y fármacos dirigidos); nefrectomía en casos seleccionados."
+      }
+     ]
+    }
+   ],
+   "fuente": {
+    "guia": "AJCC Cancer Staging Manual, 8.ª ed. (2017): riñón",
+    "sociedad": "AJCC / PDQ, National Cancer Institute",
+    "anio": "2017",
+    "archivo": "https://www.cancer.gov/types/kidney/hp/kidney-treatment-pdq",
+    "url": "https://www.cancer.gov/types/kidney/hp/kidney-treatment-pdq",
+    "tipo": "guia",
+    "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
+   }
+  },
+  {
+   "id": "cx-tnm-testiculo",
+   "area": "cirugia",
+   "titulo": "TNM: tumores germinales de testículo",
+   "alias": [
+    "tnm testiculo",
+    "estadio seminoma",
+    "marcadores tumorales",
+    "tnm",
+    "estadificacion"
+   ],
+   "up": [
+    "cx11"
+   ],
+   "unidad": "UP11 · Obstrucción urinaria baja y urología",
+   "estado": "guia",
+   "definicion": "Estadificación AJCC 8.ª del cáncer de testículo. Es TNMS: agrega los marcadores séricos (S) medidos después de la orquiectomía.",
+   "diagnostico": [
+    "pT: pieza de orquiectomía radical inguinal.",
+    "N y M: TC de tórax, abdomen y pelvis.",
+    "S: LDH, hCG y AFP."
+   ],
+   "tnm": [
+    {
+     "titulo": "T · tumor primario",
+     "pasos": [
+      {
+       "etiqueta": "pTis",
+       "texto": "Neoplasia germinal in situ."
+      },
+      {
+       "etiqueta": "pT1",
+       "texto": "Testículo (incluida la rete testis) sin invasión linfovascular. En seminoma: pT1a menor de 3 cm; pT1b de 3 cm o más."
+      },
+      {
+       "etiqueta": "pT2",
+       "texto": "Con invasión linfovascular, o invade tejido blando hiliar, epidídimo o la túnica vaginal."
+      },
+      {
+       "etiqueta": "pT3",
+       "texto": "Cordón espermático."
+      },
+      {
+       "etiqueta": "pT4",
+       "texto": "Escroto."
+      }
+     ]
+    },
+    {
+     "titulo": "N · ganglios regionales",
+     "pasos": [
+      {
+       "etiqueta": "N1",
+       "texto": "Ganglios de 2 cm o menos."
+      },
+      {
+       "etiqueta": "N2",
+       "texto": "Más de 2 y hasta 5 cm."
+      },
+      {
+       "etiqueta": "N3",
+       "texto": "Más de 5 cm."
+      }
+     ]
+    },
+    {
+     "titulo": "M · metástasis",
+     "pasos": [
+      {
+       "etiqueta": "M1a",
+       "texto": "Ganglios no regionales o pulmón."
+      },
+      {
+       "etiqueta": "M1b",
+       "texto": "Otras metástasis a distancia."
+      }
+     ]
+    },
+    {
+     "titulo": "Estadios",
+     "pasos": [
+      {
+       "etiqueta": "0 y I",
+       "texto": "0: pTis. IA: pT1 N0 S0. IB: pT2-pT4 N0 S0. IS: cualquier pT N0 con S1-S3."
+      },
+      {
+       "etiqueta": "II",
+       "texto": "IIA: N1 con S0-S1. IIB: N2 con S0-S1. IIC: N3 con S0-S1."
+      },
+      {
+       "etiqueta": "IIIA",
+       "texto": "M1a con S0-S1."
+      },
+      {
+       "etiqueta": "IIIB",
+       "texto": "N1-N3 con S2, o M1a con S2."
+      },
+      {
+       "etiqueta": "IIIC",
+       "texto": "N1-N3 con S3, M1a con S3, o M1b."
+      }
+     ]
+    },
+    {
+     "titulo": "S · marcadores séricos",
+     "pasos": [
+      {
+       "etiqueta": "S0",
+       "texto": "Normales."
+      },
+      {
+       "etiqueta": "S1",
+       "texto": "LDH menor de 1,5 veces el normal, y hCG menor de 5.000, y AFP menor de 1.000."
+      },
+      {
+       "etiqueta": "S2",
+       "texto": "LDH de 1,5 a 10 veces, o hCG de 5.000 a 50.000, o AFP de 1.000 a 10.000."
+      },
+      {
+       "etiqueta": "S3",
+       "texto": "LDH mayor de 10 veces, o hCG mayor de 50.000, o AFP mayor de 10.000."
+      }
+     ]
+    }
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Para qué sirve en la conducta",
+     "pasos": [
+      {
+       "etiqueta": "Todos",
+       "texto": "Orquiectomía radical por vía inguinal."
+      },
+      {
+       "etiqueta": "Estadio I",
+       "texto": "Vigilancia o adyuvancia según histología y factores de riesgo."
+      },
+      {
+       "etiqueta": "II y III",
+       "texto": "Quimioterapia basada en platino o radioterapia (seminoma II de bajo volumen), y cirugía de masas residuales."
+      }
+     ]
+    }
+   ],
+   "fuente": {
+    "guia": "AJCC Cancer Staging Manual, 8.ª ed. (2017): testículo",
+    "sociedad": "AJCC / PDQ, National Cancer Institute",
+    "anio": "2017",
+    "archivo": "https://www.cancer.gov/types/testicular/hp/testicular-treatment-pdq",
+    "url": "https://www.cancer.gov/types/testicular/hp/testicular-treatment-pdq",
+    "tipo": "guia",
+    "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
+   }
+  },
+  {
+   "id": "cx-tnm-pene",
+   "area": "cirugia",
+   "titulo": "TNM: cáncer de pene",
+   "alias": [
+    "tnm pene",
+    "estadio cancer de pene",
+    "tnm",
+    "estadificacion"
+   ],
+   "up": [
+    "cx11"
+   ],
+   "unidad": "UP11 · Obstrucción urinaria baja y urología",
+   "estado": "guia",
+   "definicion": "Estadificación AJCC 8.ª del carcinoma de pene. El pronóstico depende sobre todo de los ganglios inguinales.",
+   "diagnostico": [
+    "T: examen físico, biopsia y ecografía o resonancia.",
+    "N: palpación inguinal (cN) y anatomía patológica (pN).",
+    "M: TC de tórax, abdomen y pelvis en los casos con ganglios."
+   ],
+   "tnm": [
+    {
+     "titulo": "T · tumor primario",
+     "pasos": [
+      {
+       "etiqueta": "Tis y Ta",
+       "texto": "Tis: neoplasia intraepitelial. Ta: carcinoma escamoso no invasor."
+      },
+      {
+       "etiqueta": "T1",
+       "texto": "Invade lámina propia, dartos o tejido conectivo según el sitio. T1a: sin invasión linfovascular ni perineural y sin alto grado. T1b: con alguna de ellas, o grado 3 o sarcomatoide."
+      },
+      {
+       "etiqueta": "T2",
+       "texto": "Cuerpo esponjoso, con o sin uretra."
+      },
+      {
+       "etiqueta": "T3",
+       "texto": "Cuerpo cavernoso (incluida la albugínea), con o sin uretra."
+      },
+      {
+       "etiqueta": "T4",
+       "texto": "Escroto, próstata o hueso pubiano."
+      }
+     ]
+    },
+    {
+     "titulo": "N · ganglios regionales",
+     "pasos": [
+      {
+       "etiqueta": "cN1",
+       "texto": "Ganglio inguinal palpable, móvil y unilateral."
+      },
+      {
+       "etiqueta": "cN2",
+       "texto": "Múltiples unilaterales o bilaterales, móviles."
+      },
+      {
+       "etiqueta": "cN3",
+       "texto": "Masa inguinal fija o ganglios pelvianos."
+      },
+      {
+       "etiqueta": "pN",
+       "texto": "pN1: hasta 2 unilaterales sin extensión extraganglionar. pN2: 3 o más, o bilaterales. pN3: extensión extraganglionar o ganglios pelvianos."
+      }
+     ]
+    },
+    {
+     "titulo": "M · metástasis",
+     "pasos": [
+      {
+       "etiqueta": "M0",
+       "texto": "Sin metástasis a distancia."
+      },
+      {
+       "etiqueta": "M1",
+       "texto": "Con metástasis a distancia."
+      }
+     ]
+    },
+    {
+     "titulo": "Estadios",
+     "pasos": [
+      {
+       "etiqueta": "0 y I",
+       "texto": "0is o 0a: Tis o Ta N0. I: T1a N0."
+      },
+      {
+       "etiqueta": "II",
+       "texto": "IIA: T1b-T2 N0. IIB: T3 N0."
+      },
+      {
+       "etiqueta": "III",
+       "texto": "IIIA: T1-T3 N1. IIIB: T1-T3 N2."
+      },
+      {
+       "etiqueta": "IV",
+       "texto": "T4, N3 o M1."
+      }
+     ]
+    }
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Para qué sirve en la conducta",
+     "pasos": [
+      {
+       "etiqueta": "Primario",
+       "texto": "Tis y Ta: tratamiento conservador; invasor: resección conservadora o penectomía parcial o total."
+      },
+      {
+       "etiqueta": "Ingle",
+       "texto": "Desde T1b, aun sin ganglios palpables, estadificación quirúrgica inguinal."
+      },
+      {
+       "etiqueta": "N voluminoso o M1",
+       "texto": "Tratamiento sistémico y cirugía en respondedores."
+      }
+     ]
+    }
+   ],
+   "fuente": {
+    "guia": "AJCC Cancer Staging Manual, 8.ª ed. (2017): pene",
+    "sociedad": "AJCC / PDQ, National Cancer Institute",
+    "anio": "2017",
+    "archivo": "https://www.cancer.gov/types/penile/hp/penile-treatment-pdq",
+    "url": "https://www.cancer.gov/types/penile/hp/penile-treatment-pdq",
+    "tipo": "guia",
+    "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
+   }
+  },
+  {
+   "id": "cx-tnm-uretra",
+   "area": "cirugia",
+   "titulo": "TNM: cáncer de uretra",
+   "alias": [
+    "tnm uretra",
+    "carcinoma uretral",
+    "tnm",
+    "estadificacion"
+   ],
+   "up": [
+    "cx11"
+   ],
+   "unidad": "UP11 · Obstrucción urinaria baja y urología",
+   "estado": "guia",
+   "definicion": "Estadificación AJCC 8.ª del carcinoma de uretra en el varón y la mujer.",
+   "diagnostico": [
+    "T: uretrocistoscopia con biopsia, examen bimanual y resonancia.",
+    "N y M: TC de tórax, abdomen y pelvis; palpación inguinal."
+   ],
+   "tnm": [
+    {
+     "titulo": "T · tumor primario",
+     "pasos": [
+      {
+       "etiqueta": "Ta y Tis",
+       "texto": "Papilar no invasor; carcinoma in situ."
+      },
+      {
+       "etiqueta": "T1",
+       "texto": "Tejido conectivo subepitelial."
+      },
+      {
+       "etiqueta": "T2",
+       "texto": "Cuerpo esponjoso o músculo periuretral."
+      },
+      {
+       "etiqueta": "T3",
+       "texto": "Cuerpo cavernoso o pared vaginal anterior."
+      },
+      {
+       "etiqueta": "T4",
+       "texto": "Otros órganos vecinos (vejiga)."
+      }
+     ]
+    },
+    {
+     "titulo": "N · ganglios regionales",
+     "pasos": [
+      {
+       "etiqueta": "N1",
+       "texto": "Un ganglio regional (inguinal, pelvis verdadera o presacro)."
+      },
+      {
+       "etiqueta": "N2",
+       "texto": "Múltiples."
+      }
+     ]
+    },
+    {
+     "titulo": "M · metástasis",
+     "pasos": [
+      {
+       "etiqueta": "M0",
+       "texto": "Sin metástasis a distancia."
+      },
+      {
+       "etiqueta": "M1",
+       "texto": "Con metástasis a distancia."
+      }
+     ]
+    },
+    {
+     "titulo": "Estadios",
+     "pasos": [
+      {
+       "etiqueta": "0 a II",
+       "texto": "0a o 0is: Ta o Tis N0. I: T1 N0. II: T2 N0."
+      },
+      {
+       "etiqueta": "III",
+       "texto": "T1-T2 N1, o T3 con N0-N1."
+      },
+      {
+       "etiqueta": "IV",
+       "texto": "T4 N0-N1, N2 o M1."
+      }
+     ]
+    }
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Para qué sirve en la conducta",
+     "pasos": [
+      {
+       "etiqueta": "Localizado",
+       "texto": "Tratamiento conservador del órgano en tumores superficiales o distales."
+      },
+      {
+       "etiqueta": "Avanzado",
+       "texto": "Tratamiento multimodal: quimioterapia, radioterapia y cirugía."
+      }
+     ]
+    }
+   ],
+   "fuente": {
+    "guia": "AJCC Cancer Staging Manual, 8.ª ed. (2017): uretra",
+    "sociedad": "AJCC / PDQ, National Cancer Institute",
+    "anio": "2017",
+    "archivo": "https://www.cancer.gov/types/urethral/hp/urethral-treatment-pdq",
+    "url": "https://www.cancer.gov/types/urethral/hp/urethral-treatment-pdq",
+    "tipo": "guia",
+    "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
+   }
   }
  ],
  "cobertura": {
@@ -18437,7 +21324,8 @@
     "Colecciones y abscesos abdominales: drenaje percutáneo",
     "Consentimiento informado y bioética quirúrgica",
     "Estrés preoperatorio y adaptación psicológica a la cirugía",
-    "Estrés quirúrgico y respuesta del organismo a la lesión"
+    "Estrés quirúrgico y respuesta del organismo a la lesión",
+    "TNM: tumor neuroendocrino del apéndice"
    ],
    "cx3": [
     "Disfagia: enfoque y causas",
@@ -18456,7 +21344,9 @@
     "Gastritis: clasificación y gastritis crónicas",
     "Complicaciones de las gastrectomías: dumping, gastritis por reflujo alcalino y asa aferente",
     "Pólipos gástricos: hiperplásicos, adenomatosos y de las poliposis",
-    "Bezoares y cuerpos extraños del estómago"
+    "Bezoares y cuerpos extraños del estómago",
+    "TNM: cáncer de esófago",
+    "TNM: cáncer gástrico"
    ],
    "cx4": [
     "Enfermedad diverticular y diverticulitis aguda",
@@ -18475,7 +21365,9 @@
     "Traumatismos de colon y recto",
     "Cáncer de ano y neoplasia intraepitelial anal",
     "Prolapso rectal",
-    "Quiste dermoideo sacrocoxígeo (enfermedad pilonidal)"
+    "Quiste dermoideo sacrocoxígeo (enfermedad pilonidal)",
+    "TNM: cáncer de colon y recto",
+    "TNM: cáncer del conducto anal"
    ],
    "cx5": [
     "Litiasis biliar y cólico biliar",
@@ -18497,7 +21389,13 @@
     "Colangitis esclerosante primaria",
     "Quiste del colédoco (quistes biliares)",
     "Atresia de vías biliares",
-    "Traumatismo duodenopancreático"
+    "Traumatismo duodenopancreático",
+    "TNM: hepatocarcinoma",
+    "TNM: cáncer de vesícula biliar",
+    "TNM: colangiocarcinoma intrahepático",
+    "TNM: colangiocarcinoma perihiliar (Klatskin)",
+    "TNM: colangiocarcinoma distal",
+    "TNM: cáncer de páncreas exocrino"
    ],
    "cx6": [
     "Hernia inguinal",
@@ -18508,7 +21406,8 @@
     "Dolor inguinal: diagnóstico diferencial",
     "Litiasis urinaria y cólico renal",
     "Torsión testicular y escroto agudo",
-    "Hernias infrecuentes de la pared: Spiegel, lumbar, obturatriz e isquiática"
+    "Hernias infrecuentes de la pared: Spiegel, lumbar, obturatriz e isquiática",
+    "Varicocele, hidrocele e infertilidad masculina"
    ],
    "cx7": [
     "Nódulo tiroideo: evaluación",
@@ -18519,7 +21418,10 @@
     "Traqueostomía",
     "Patología de las glándulas salivales",
     "Hiperparatiroidismo primario y secundario",
-    "Estrés laboral y síndrome de burnout en el equipo de salud"
+    "Estrés laboral y síndrome de burnout en el equipo de salud",
+    "TNM: cáncer diferenciado de tiroides",
+    "TNM: cáncer medular y anaplásico de tiroides",
+    "TNM: cáncer de glándulas salivales mayores"
    ],
    "cx8": [
     "Fractura de cadera",
@@ -18536,7 +21438,9 @@
     "Fracturas vertebrales y lesión medular",
     "Fracturas del pie: calcáneo, quinto metatarsiano y fracturas por estrés",
     "Discapacidad: comunicación del diagnóstico y acompañamiento de la familia",
-    "Cervicobraquialgia y radiculopatía cervical"
+    "Cervicobraquialgia y radiculopatía cervical",
+    "TNM: sarcoma de partes blandas",
+    "Estadificación de los tumores óseos malignos (Enneking)"
    ],
    "cx9": [
     "Politraumatizado: evaluación primaria (ATLS)",
@@ -18586,7 +21490,14 @@
     "Trauma vesical y uretral",
     "Cáncer de próstata: grupos de riesgo y tratamiento del localizado",
     "Cáncer de la vía urinaria alta (pelvis renal y uréter)",
-    "Accesos vasculares para hemodiálisis"
+    "Accesos vasculares para hemodiálisis",
+    "TNM: cáncer de próstata",
+    "TNM: cáncer de vejiga",
+    "TNM: carcinoma de pelvis renal y uréter",
+    "TNM: carcinoma de células renales",
+    "TNM: tumores germinales de testículo",
+    "TNM: cáncer de pene",
+    "TNM: cáncer de uretra"
    ]
   }
  }

@@ -163,6 +163,7 @@
   const SECS = [
     { id: 'dx', ico: '🩺', nom: 'Diagnóstico y definición', html: (p) => (p.definicion ? '<p class="fc-def">' + fmt(p.definicion) + '</p>' : '') + lista(p.diagnostico),
       txt: (p) => (p.definicion ? p.definicion + '\n' : '') + (p.diagnostico || []).map((x) => '• ' + x).join('\n'), filas: (p) => (p.definicion ? [{ t: p.definicion }] : []).concat(punt(p.diagnostico)) },
+    { id: 'tnm', ico: '🔢', nom: 'TNM y estadios', html: (p) => bloquesDe(p.tnm), txt: (p) => bloquesTxt(p.tnm), filas: (p) => bloquesFilas(p.tnm) },
     { id: 'fis', ico: '🧬', nom: 'Fisiopatología', html: (p) => lista(p.fisiopatologia), txt: (p) => viñ(p.fisiopatologia), filas: (p) => punt(p.fisiopatologia) },
     { id: 'scr', ico: '🔍', nom: 'Screening y prevención', html: (p) => lista(p.tamizaje), txt: (p) => viñ(p.tamizaje), filas: (p) => punt(p.tamizaje) },
     { id: 'est', ico: '🧪', nom: 'Estudios', html: (p) => lista(p.estudios), txt: (p) => viñ(p.estudios), filas: (p) => punt(p.estudios) },
@@ -250,7 +251,7 @@
   }
 
   // ---- imagen de la tarjeta (canvas propio) ----
-  const COL_SEC = { tx: '#db2777', dx: '#2563eb', est: '#059669', seg: '#d97706', rojo: '#dc2626', con: '#7c3aed', fis: '#9333ea', scr: '#0d9488', alg: '#ea580c', far: '#be185d', ind: '#2563eb', mec: '#9333ea', dos: '#db2777', con2: '#dc2626', efe: '#d97706', pk: '#059669', pre: '#7c3aed' };
+  const COL_SEC = { tnm: '#7c3aed', tx: '#db2777', dx: '#2563eb', est: '#059669', seg: '#d97706', rojo: '#dc2626', con: '#7c3aed', fis: '#9333ea', scr: '#0d9488', alg: '#ea580c', far: '#be185d', ind: '#2563eb', mec: '#9333ea', dos: '#db2777', con2: '#dc2626', efe: '#d97706', pk: '#059669', pre: '#7c3aed' };
   function envolver(ctx, texto, maxW) {
     const out = [];
     String(texto || '').split('\n').forEach((par) => {
@@ -497,7 +498,7 @@
     cargar().then((d) => {
       const p = d && d.byId[id]; if (!p) return;
       const disp = secsDe(p).filter((s) => tieneSec(p, s));
-      const abiertas = new Set((p.tipo === 'farmaco' ? ['ind', 'dos'] : ['tx', 'dx']).filter((x) => disp.some((s) => s.id === x)));
+      const abiertas = new Set((p.tipo === 'farmaco' ? ['ind', 'dos'] : p.tnm ? ['tnm'] : ['tx', 'dx']).filter((x) => disp.some((s) => s.id === x)));
       const papel = colorDe(p);
       const f = p.fuente || {};
       const pintar = () => {
@@ -676,7 +677,7 @@
   const puntosDe = (p, c) => {
     const out = [];
     seccionesDe(c).forEach((sec) => {
-      if (sec.id === 'tx') (p.tratamiento || []).forEach((b) => (b.pasos || []).forEach((st) => out.push({ rot: st.etiqueta, txt: st.texto, sec: b.titulo })));
+      if (sec.id === 'tx' || sec.id === 'tnm') ((sec.id === 'tnm' ? p.tnm : p.tratamiento) || []).forEach((b) => (b.pasos || []).forEach((st) => out.push({ rot: st.etiqueta, txt: st.texto, sec: b.titulo })));
       else if (sec.id === 'dx') { if (p.definicion) out.push({ rot: 'Definición', txt: p.definicion, sec: sec.nom }); (p.diagnostico || []).forEach((x) => out.push({ rot: '', txt: x, sec: sec.nom })); }
       else { const l = sec.id === 'est' ? p.estudios : sec.id === 'seg' ? p.seguimiento : p.banderas; (l || []).forEach((x) => out.push({ rot: '', txt: x, sec: sec.nom })); }
     });
@@ -709,18 +710,19 @@
   ];
   const CONTENIDOS = [
     { id: 'tx', ico: '💊', nom: 'Solo tratamiento', desc: 'Esquemas y conducta terapéutica', secs: ['tx'], q: '¿Cuál es el tratamiento?', c: '#ec4899' },
+    { id: 'tnm', solo: 'cirugia', ico: '🔢', nom: 'TNM y estadios', desc: 'Categorías T, N, M y agrupación en estadios', secs: ['tnm'], q: '¿Cómo es el TNM y cómo se agrupan los estadios?', c: '#7c3aed' },
     { id: 'dx', ico: '🩺', nom: 'Diagnóstico y estudios', desc: 'Criterios, definición y estudios', secs: ['dx', 'est'], q: '¿Cómo se diagnostica y qué se pide?', c: '#0ea5e9' },
     { id: 'alarma', ico: '🚩', nom: 'Seguimiento y alarmas', desc: 'Controles y banderas rojas', secs: ['seg', 'rojo'], q: '¿Qué controlar y qué alertas hay?', c: '#ef4444' },
     { id: 'prev', ico: '🔍', nom: 'Screening y fisiopatología', desc: 'Tamizaje, prevención y mecanismos', secs: ['scr', 'fis'], q: '¿Cómo se previene o se tamiza y cuál es la fisiopatología?', c: '#0d9488' },
     { id: 'alg', ico: '🗺️', nom: 'Algoritmo de manejo', desc: 'Pasos y decisiones de la conducta', secs: ['alg'], q: '¿Cuál es el algoritmo de manejo?', c: '#ea580c' },
-    { id: 'todo', ico: '📖', nom: 'Tema completo', desc: 'Definición, diagnóstico, tratamiento y más', secs: ['dx', 'fis', 'scr', 'est', 'rojo', 'alg', 'tx', 'far', 'seg'], q: 'Contá el tema completo', c: '#8b5cf6' },
+    { id: 'todo', ico: '📖', nom: 'Tema completo', desc: 'Definición, diagnóstico, tratamiento y más', secs: ['dx', 'tnm', 'fis', 'scr', 'est', 'rojo', 'alg', 'tx', 'far', 'seg'], q: 'Contá el tema completo', c: '#8b5cf6' },
     { id: 'f-ind', area: 'far', ico: '🎯', nom: 'Indicaciones y mecanismo', desc: 'Para qué se usa y cómo actúa', secs: ['ind', 'mec'], q: '¿Para qué se indica y cuál es su mecanismo de acción?', c: '#2563eb' },
     { id: 'f-dos', area: 'far', ico: '💉', nom: 'Dosis y dosis máxima', desc: 'Esquemas, vías y límites', secs: ['dos'], q: '¿Cuál es la dosis, la vía y la dosis máxima?', c: '#db2777' },
     { id: 'f-seg', area: 'far', ico: '⚠️', nom: 'Contraindicaciones y efectos adversos', desc: 'Cuándo no usarlo y qué vigilar', secs: ['con2', 'efe', 'pre'], q: '¿Cuándo está contraindicado y qué efectos adversos tiene?', c: '#dc2626' },
     { id: 'f-pk', area: 'far', ico: '⏱️', nom: 'Tiempos y vida media', desc: 'Inicio, duración y eliminación', secs: ['pk'], q: '¿Cuáles son sus tiempos y su vida media?', c: '#059669' },
     { id: 'f-todo', area: 'far', ico: '📖', nom: 'Fármaco completo', desc: 'Todas las secciones del fármaco', secs: ['ind', 'mec', 'dos', 'con2', 'efe', 'pk', 'pre'], q: 'Contá el fármaco completo', c: '#8b5cf6' }
   ];
-  const contenidosDe = (ar) => CONTENIDOS.filter((c) => (c.area === 'far') === (ar === 'farmacos'));
+  const contenidosDe = (ar) => CONTENIDOS.filter((c) => (c.area === 'far') === (ar === 'farmacos') && (!c.solo || c.solo === ar));
   const ALCANCES = [
     { id: 'unidad', ico: '🎯', nom: 'Una unidad problema', desc: 'UP1, UP2, secciones de UP3 o UP4', c: '#6366f1' },
     { id: 'parcial', ico: '📄', nom: 'Parcial', desc: 'UP1 a UP3, todas las secciones', c: '#0ea5e9' },
@@ -826,7 +828,7 @@
           '<div class="fcs-uni"><button type="button" class="fcs-pill' + (st.alcance === 'final' ? ' on' : '') + '" data-alc="final">Toda la materia</button><button type="button" class="fcs-pill' + (st.alcance === 'parcial' ? ' on' : '') + '" data-alc="parcial">' + (st.area === 'cirugia' ? 'Parcial (UP1–UP6)' : 'Parcial (UP1–UP3)') + '</button></div>' +
           '<div class="fcs-uni"><button type="button" class="fcs-pill' + (st.area === 'ginecologia' ? ' on' : '') + '" data-parea="ginecologia">🌸 Ginecología y Obstetricia</button><button type="button" class="fcs-pill' + (st.area === 'cirugia' ? ' on' : '') + '" data-parea="cirugia">🔪 Cirugía</button><button type="button" class="fcs-pill' + (st.area === 'criterios' ? ' on' : '') + '" data-parea="criterios">📊 Criterios y escalas</button><button type="button" class="fcs-pill' + (st.area === 'anticoncepcion' ? ' on' : '') + '" data-parea="anticoncepcion">🛡️ Métodos anticonceptivos</button></div>' +
           selUnidad(d, st.alcance === 'unidad' ? st : Object.assign({}, st, { unidad: '' })) + '</section>' +
-          '<section class="fcs-sec"><h3><span>2</span> ¿Qué querés ver al dar vuelta la tarjeta?</h3>' + tiles('cont', CONTENIDOS, st) + '</section>' +
+          '<section class="fcs-sec"><h3><span>2</span> ¿Qué querés ver al dar vuelta la tarjeta?</h3>' + tiles('cont', CONTENIDOS.filter((c) => !c.solo || c.solo === st.area), st) + '</section>' +
           '<div class="fcs-go"><label class="fcs-chk"><input type="checkbox" data-chk="pend"' + (st.soloPend ? ' checked' : '') + '><span>Solo las que todavía no domino</span></label>' +
           '<button type="button" class="fcs-start" data-go="1"' + (total ? '' : ' disabled') + '><span>🏃 Practicar</span><small>' + total + ' tarjetas</small></button></div></div>';
       };
@@ -846,7 +848,7 @@
       const ir = (k) => { i = Math.max(0, Math.min(mazo.length - 1, i + k)); vista = false; miResp = ''; res = null; mostrar(); };
       host.onclick = (e) => {
         const t = e.target;
-        const pa = t.closest('[data-parea]'); if (pa) { st.area = pa.dataset.parea; st.unidad = unidadInicial(st.area); st.alcance = 'unidad'; return setup(); }
+        const pa = t.closest('[data-parea]'); if (pa) { st.area = pa.dataset.parea; if (st.cont === 'tnm' && st.area !== 'cirugia') st.cont = 'tx'; st.unidad = unidadInicial(st.area); st.alcance = 'unidad'; return setup(); }
         const al = t.closest('[data-alc]'); if (al) { st.alcance = al.dataset.alc; return setup(); }
         const u = t.closest('[data-unidad]'); if (u) { st.alcance = 'unidad'; st.unidad = u.dataset.unidad; return setup(); }
         const s = t.closest('[data-set]'); if (s) { st[s.dataset.set] = s.dataset.v; return setup(); }
