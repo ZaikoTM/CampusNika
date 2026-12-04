@@ -226,6 +226,15 @@
         "fx-letrozol",
         "fx-clomifeno",
         "fx-metformina"
+      ],
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/04-sop.svg",
+          "ancho": 560,
+          "alto": 178,
+          "pie": "Criterios diagnósticos del síndrome de ovario poliquístico",
+          "credito": "Esquema propio de NikaMed"
+        }
       ]
     },
     {
@@ -391,6 +400,22 @@
       },
       "farmacos": [
         "fx-acido-tranexamico"
+      ],
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/04-palm.svg",
+          "ancho": 560,
+          "alto": 202,
+          "pie": "Clasificación PALM-COEIN del sangrado uterino anormal",
+          "credito": "Esquema propio de NikaMed"
+        },
+        {
+          "src": "assets/flashcards/esq-gin/04-sua.svg",
+          "ancho": 560,
+          "alto": 240,
+          "pie": "Algoritmo de evaluación del SUA: de la sospecha al tratamiento dirigido",
+          "credito": "Esquema propio de NikaMed"
+        }
       ]
     },
     {
@@ -606,7 +631,16 @@
         "fx-metildopa",
         "fx-hidralazina"
       ],
-      "calculadora": "pe-aspirina"
+      "calculadora": "pe-aspirina",
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/05-preeclampsia.svg",
+          "ancho": 560,
+          "alto": 235,
+          "pie": "Preeclampsia: del diagnóstico a la finalización",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
     },
     {
       "id": "gin-ectopico",
@@ -766,6 +800,25 @@
       },
       "farmacos": [
         "fx-metotrexato"
+      ],
+      "imagenes": [
+        {
+          "src": "assets/flashcards/rx-gin/ectopico.webp",
+          "ancho": 448,
+          "alto": 431,
+          "pie": "Ecografía transvaginal: embarazo ectópico (G.E.U.) por fuera del útero",
+          "credito": "X.Compagnion · Wikimedia Commons (redimensionada)",
+          "url": "https://commons.wikimedia.org/wiki/File:Ectopic_pregnancy.JPG",
+          "licencia": "Public domain",
+          "licencia_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+        },
+        {
+          "src": "assets/flashcards/esq-gin/05-ee.svg",
+          "ancho": 560,
+          "alto": 246,
+          "pie": "Algoritmo de la mujer con sospecha de embarazo ectópico en la guardia",
+          "credito": "Esquema propio de NikaMed"
+        }
       ]
     },
     {
@@ -935,6 +988,15 @@
       "farmacos": [
         "fx-insulina",
         "fx-metformina"
+      ],
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/06-dg.svg",
+          "ancho": 560,
+          "alto": 210,
+          "pie": "Diabetes gestacional: del tamizaje al control fetal",
+          "credito": "Esquema propio de NikaMed"
+        }
       ]
     },
     {
@@ -1083,7 +1145,16 @@
             ]
           }
         ]
-      }
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/02-pp.svg",
+          "ancho": 560,
+          "alto": 256,
+          "pie": "Algoritmo de evaluación y manejo de la pubertad precoz",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
     },
     {
       "id": "gin-retraso-puberal",
@@ -1355,7 +1426,19 @@
             ]
           }
         ]
-      }
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/rx-gin/endometrioma.webp",
+          "ancho": 645,
+          "alto": 524,
+          "pie": "Ecografía transvaginal: endometrioma de ovario de 67 x 40 mm",
+          "credito": "Mikael Häggström · Wikimedia Commons (redimensionada)",
+          "url": "https://commons.wikimedia.org/wiki/File:Endometrioma.jpg",
+          "licencia": "CC0",
+          "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        }
+      ]
     },
     {
       "id": "gin-epi",
@@ -1710,6 +1793,15 @@
         "fx-carboprost",
         "fx-misoprostol",
         "fx-acido-tranexamico"
+      ],
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/07-hpp.svg",
+          "ancho": 560,
+          "alto": 156,
+          "pie": "Escalera de tratamiento de la hemorragia posparto (de lo simple a lo quirúrgico)",
+          "credito": "Esquema propio de NikaMed"
+        }
       ]
     },
     {
@@ -1875,6 +1967,25 @@
         "fx-metronidazol",
         "fx-clindamicina",
         "fx-fluconazol"
+      ],
+      "imagenes": [
+        {
+          "src": "assets/flashcards/rx-gin/clue.webp",
+          "ancho": 1100,
+          "alto": 823,
+          "pie": "Microscopia: célula clave cubierta de bacterias (vaginosis bacteriana), junto a una célula normal",
+          "credito": "Mikael Häggström, M.D. · Wikimedia Commons (redimensionada)",
+          "url": "https://commons.wikimedia.org/wiki/File:Micrograph_of_a_clue_cell.jpg",
+          "licencia": "CC0",
+          "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        },
+        {
+          "src": "assets/flashcards/esq-gin/03-flujo-diag.svg",
+          "ancho": 560,
+          "alto": 232,
+          "pie": "Algoritmo de orientación diagnóstica del flujo vaginal en el consultorio",
+          "credito": "Esquema propio de NikaMed"
+        }
       ]
     },
     {
@@ -2205,6 +2316,15 @@
         "fx-sulfato-magnesio",
         "fx-progesterona",
         "fx-penicilina"
+      ],
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/06-pp-manejo.svg",
+          "ancho": 560,
+          "alto": 235,
+          "pie": "Amenaza de parto pretérmino: secuencia de manejo",
+          "credito": "Esquema propio de NikaMed"
+        }
       ]
     },
     {
@@ -2400,6 +2520,15 @@
         "fx-clindamicina",
         "fx-gentamicina",
         "fx-penicilina"
+      ],
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/06-rpm.svg",
+          "ancho": 560,
+          "alto": 223,
+          "pie": "Rotura prematura de membranas: conducta según la edad gestacional",
+          "credito": "Esquema propio de NikaMed"
+        }
       ]
     },
     {
@@ -2701,7 +2830,16 @@
             ]
           }
         ]
-      }
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/01-ciclo.svg",
+          "ancho": 560,
+          "alto": 280,
+          "pie": "Ciclo menstrual normal: hormonas, fases ováricas y fases endometriales",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
     },
     {
       "id": "gin-hiperprolactinemia",
@@ -3071,7 +3209,19 @@
             ]
           }
         ]
-      }
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/rx-gin/mioma.webp",
+          "ancho": 500,
+          "alto": 306,
+          "pie": "Ecografía transvaginal: mioma subseroso de 5 cm (fibroid: mioma; urinary bladder: vejiga)",
+          "credito": "Mikael Häggström · Wikimedia Commons (redimensionada)",
+          "url": "https://commons.wikimedia.org/wiki/File:Subserosal_uterine_fibroid.png",
+          "licencia": "CC0",
+          "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        }
+      ]
     },
     {
       "id": "gin-adenomiosis",
@@ -3801,7 +3951,16 @@
             ]
           }
         ]
-      }
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/06-colestasis.svg",
+          "ancho": 560,
+          "alto": 223,
+          "pie": "Colestasis intrahepática: diagnóstico y conducta",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
     },
     {
       "id": "obs-rciu",
@@ -3998,7 +4157,16 @@
         "fx-betametasona",
         "fx-sulfato-magnesio"
       ],
-      "calculadora": "rciu-isuog"
+      "calculadora": "rciu-isuog",
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/06-rciu.svg",
+          "ancho": 560,
+          "alto": 190,
+          "pie": "Estadios del RCIU precoz y momento del nacimiento",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
     },
     {
       "id": "obs-gemelar",
@@ -4221,7 +4389,23 @@
             "txt": "Vía de parto: el embarazo doble no es indicación de cesárea por sí mismo; cesárea si hay primer feto en podálica o transversa, monoamniótico, 3 o más fetos o complicaciones"
           }
         ]
-      }
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/06-multiple.svg",
+          "ancho": 560,
+          "alto": 223,
+          "pie": "Embarazo múltiple: la corionicidad ordena el seguimiento",
+          "credito": "Esquema propio de NikaMed"
+        },
+        {
+          "src": "assets/flashcards/esq-gin/07-gemelar.svg",
+          "ancho": 560,
+          "alto": 235,
+          "pie": "Parto gemelar: de la presentación al alumbramiento",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
     },
     {
       "id": "obs-placenta-previa",
@@ -4595,7 +4779,16 @@
             ]
           }
         ]
-      }
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/06-anemia.svg",
+          "ancho": 560,
+          "alto": 210,
+          "pie": "Anemia en el embarazo: del hemograma al tratamiento",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
     },
     {
       "id": "obs-ehp",
@@ -4746,7 +4939,23 @@
             ]
           }
         ]
-      }
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/06-rh-prev.svg",
+          "ancho": 560,
+          "alto": 223,
+          "pie": "Prevención de la aloinmunización Rh: qué se hace y cuándo",
+          "credito": "Esquema propio de NikaMed"
+        },
+        {
+          "src": "assets/flashcards/esq-gin/06-rh-anemia.svg",
+          "ancho": 560,
+          "alto": 223,
+          "pie": "Vigilancia y tratamiento de la anemia fetal por aloinmunización",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
     },
     {
       "id": "obs-vih",
@@ -4934,7 +5143,16 @@
             "txt": "Posparto: lactancia contraindicada (inhibirla) y profilaxis antirretroviral en el recién nacido"
           }
         ]
-      }
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/06-perinatales.svg",
+          "ancho": 560,
+          "alto": 235,
+          "pie": "Tamizaje de infecciones perinatales (ETMI-Plus)",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
     },
     {
       "id": "obs-sifilis",
@@ -5063,6 +5281,15 @@
       },
       "farmacos": [
         "fx-penicilina"
+      ],
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/06-perinatales.svg",
+          "ancho": 560,
+          "alto": 235,
+          "pie": "Tamizaje de infecciones perinatales (ETMI-Plus)",
+          "credito": "Esquema propio de NikaMed"
+        }
       ]
     },
     {
@@ -5249,7 +5476,23 @@
             ]
           }
         ]
-      }
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/06-perinatales.svg",
+          "ancho": 560,
+          "alto": 235,
+          "pie": "Tamizaje de infecciones perinatales (ETMI-Plus)",
+          "credito": "Esquema propio de NikaMed"
+        },
+        {
+          "src": "assets/flashcards/esq-gin/06-congenitas.svg",
+          "ancho": 560,
+          "alto": 198,
+          "pie": "Infecciones congénitas: de la serología al seguimiento fetal",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
     },
     {
       "id": "obs-covid",
@@ -5516,7 +5759,40 @@
             "txt": "Finalizar a los 65 años con VPH o a los 70 con citología, con pruebas previas negativas"
           }
         ]
-      }
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/rx-gin/hsil.webp",
+          "ancho": 731,
+          "alto": 1100,
+          "pie": "Citología: lesión intraepitelial de alto grado (células pequeñas de núcleo grande) junto a una célula superficial normal",
+          "credito": "Ed Uthman from Houston, TX, USA · Wikimedia Commons (redimensionada)",
+          "url": "https://commons.wikimedia.org/wiki/File:High-Grade_SIL,_ThinPrep_(4306966632).jpg",
+          "licencia": "CC BY 2.0",
+          "licencia_url": "https://creativecommons.org/licenses/by/2.0"
+        },
+        {
+          "src": "assets/flashcards/esq-gin/01-bethesda.svg",
+          "ancho": 560,
+          "alto": 232,
+          "pie": "Informe de la citología cervical según el sistema Bethesda 2014",
+          "credito": "Esquema propio de NikaMed"
+        },
+        {
+          "src": "assets/flashcards/esq-gin/03-hpv-historia.svg",
+          "ancho": 560,
+          "alto": 184,
+          "pie": "Historia natural de la infección por HPV y niveles de prevención",
+          "credito": "Esquema propio de NikaMed"
+        },
+        {
+          "src": "assets/flashcards/esq-gin/03-tamizaje.svg",
+          "ancho": 560,
+          "alto": 180,
+          "pie": "Tamizaje del cáncer de cuello: citología en menores de 30 años y prueba de HPV desde los 30",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
     },
     {
       "id": "gin-infertilidad",
@@ -5623,7 +5899,26 @@
             "txt": "Con los resultados, definir el tratamiento específico o derivar a reproducción asistida (consensos FASGO)"
           }
         ]
-      }
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/rx-gin/hsg.webp",
+          "ancho": 1100,
+          "alto": 949,
+          "pie": "Histerosalpingografía normal: cavidad uterina y paso de contraste por las trompas",
+          "credito": "Jmarchn · Wikimedia Commons (redimensionada)",
+          "url": "https://commons.wikimedia.org/wiki/File:Hysterosalpingography_Normal.png",
+          "licencia": "CC BY-SA 3.0",
+          "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        },
+        {
+          "src": "assets/flashcards/esq-gin/04-infertilidad.svg",
+          "ancho": 560,
+          "alto": 235,
+          "pie": "Estudio de la pareja infértil: orden de los estudios",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
     },
     {
       "id": "gin-masa-anexial",
@@ -5754,7 +6049,36 @@
             ]
           }
         ]
-      }
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/rx-gin/endometrioma.webp",
+          "ancho": 645,
+          "alto": 524,
+          "pie": "Ecografía transvaginal: endometrioma de ovario de 67 x 40 mm",
+          "credito": "Mikael Häggström · Wikimedia Commons (redimensionada)",
+          "url": "https://commons.wikimedia.org/wiki/File:Endometrioma.jpg",
+          "licencia": "CC0",
+          "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        },
+        {
+          "src": "assets/flashcards/rx-gin/dermoide.webp",
+          "ancho": 937,
+          "alto": 813,
+          "pie": "Tomografía: quiste dermoide, con contenido graso",
+          "credito": "James Heilman, MD · Wikimedia Commons (redimensionada)",
+          "url": "https://commons.wikimedia.org/wiki/File:DermoidCyst(CT).png",
+          "licencia": "CC BY-SA 4.0",
+          "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        },
+        {
+          "src": "assets/flashcards/esq-gin/04-masa-anexial.svg",
+          "ancho": 560,
+          "alto": 235,
+          "pie": "Masa anexial: de la evaluación inicial a la conducta",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
     },
     {
       "id": "gin-hiperplasia-endometrio",
@@ -6199,7 +6523,16 @@
             ]
           }
         ]
-      }
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/08-endo.svg",
+          "ancho": 560,
+          "alto": 131,
+          "pie": "Cáncer de endometrio: estadios en esquema",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
     },
     {
       "id": "gin-cancer-cuello",
@@ -6354,7 +6687,23 @@
             "txt": "Recurrencia central posradioterapia: Piver V o exenteración pelviana"
           }
         ]
-      }
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/03-hpv-historia.svg",
+          "ancho": 560,
+          "alto": 184,
+          "pie": "Historia natural de la infección por HPV y niveles de prevención",
+          "credito": "Esquema propio de NikaMed"
+        },
+        {
+          "src": "assets/flashcards/esq-gin/08-cuello.svg",
+          "ancho": 560,
+          "alto": 144,
+          "pie": "Cáncer de cuello: estadios FIGO 2018 en esquema",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
     },
     {
       "id": "gin-mama-benigna",
@@ -6486,7 +6835,33 @@
             ]
           }
         ]
-      }
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/rx-gin/fibroadenoma.webp",
+          "ancho": 600,
+          "alto": 550,
+          "pie": "Ecografía mamaria: fibroadenoma (nódulo ovalado hipoecoico)",
+          "credito": "Nevit Dilmen · Wikimedia Commons (redimensionada)",
+          "url": "https://commons.wikimedia.org/wiki/File:Breast_US_Fibroadenoma_0531092046875_Nevit.jpg",
+          "licencia": "CC BY-SA 3.0",
+          "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        },
+        {
+          "src": "assets/flashcards/esq-gin/08-birads.svg",
+          "ancho": 560,
+          "alto": 172,
+          "pie": "Categorías BI-RADS y conducta",
+          "credito": "Esquema propio de NikaMed"
+        },
+        {
+          "src": "assets/flashcards/esq-gin/08-mama-inc.svg",
+          "ancho": 560,
+          "alto": 223,
+          "pie": "Síntomas mamarios: triage y triple diagnóstico (INC)",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
     },
     {
       "id": "gin-cancer-mama",
@@ -6652,7 +7027,33 @@
             "txt": "Si hay mutación BRCA: consejería, estudio genético de familiares y riesgo de cáncer de ovario"
           }
         ]
-      }
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/rx-gin/mamografia.webp",
+          "ancho": 879,
+          "alto": 1100,
+          "pie": "Mamografía: opacidad correspondiente a un carcinoma coloide",
+          "credito": "National Cancer Institute (autor no identificado) · Wikimedia Commons (redimensionada)",
+          "url": "https://commons.wikimedia.org/wiki/File:Mammogram_showing_cancer.jpg",
+          "licencia": "Public domain",
+          "licencia_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+        },
+        {
+          "src": "assets/flashcards/esq-gin/08-birads.svg",
+          "ancho": 560,
+          "alto": 172,
+          "pie": "Categorías BI-RADS y conducta",
+          "credito": "Esquema propio de NikaMed"
+        },
+        {
+          "src": "assets/flashcards/esq-gin/08-mama-inc.svg",
+          "ancho": 560,
+          "alto": 223,
+          "pie": "Síntomas mamarios: triage y triple diagnóstico (INC)",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
     },
     {
       "id": "gin-incontinencia",
@@ -6932,7 +7333,16 @@
             ]
           }
         ]
-      }
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/08-popq.svg",
+          "ancho": 560,
+          "alto": 210,
+          "pie": "Estadios del prolapso según POP-Q",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
     },
     {
       "id": "obs-control-prenatal",
@@ -7055,7 +7465,23 @@
           }
         ]
       },
-      "calculadora": "eg-fum"
+      "calculadora": "eg-fum",
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/06-preconc.svg",
+          "ancho": 560,
+          "alto": 223,
+          "pie": "Consulta preconcepcional: qué se revisa y qué se indica",
+          "credito": "Esquema propio de NikaMed"
+        },
+        {
+          "src": "assets/flashcards/esq-gin/06-prenatal.svg",
+          "ancho": 560,
+          "alto": 265,
+          "pie": "Cronograma del control prenatal: qué se hace en cada momento",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
     },
     {
       "id": "obs-puerperio-patologico",
@@ -7750,6 +8176,15 @@
         "Se verificaron en el texto de 2025 y coinciden con 2015 y con la guía argentina: tabaquismo, hipertensión, TVP/TEP, migraña con aura, y lactancia o posparto con combinados.",
         "DIU: el MEC 2025 define el SIU-LNG como el de 20 µg/24 horas. La revista AMAdA atribuye a la actualización 2025 una vida útil de 12 años para el DIU de cobre y de 8 para el SIU-LNG; esa cifra no figura en el texto del MEC. En Argentina rige lo aprobado por la ANMAT (10 y 5 años según la guía MSAL 2023).",
         "Importante para el estudio: la guía del Ministerio de Salud (2023) y el programa de la materia citan los CME de 2015. Para el examen usá las categorías de la guía argentina; esta sección sirve para saber qué cambió."
+      ],
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/03-eficacia.svg",
+          "ancho": 560,
+          "alto": 284,
+          "pie": "Eficacia de los métodos anticonceptivos: embarazos por 100 mujeres en el primer año de uso habitual",
+          "credito": "Esquema propio de NikaMed"
+        }
       ]
     },
     {
@@ -8302,6 +8737,22 @@
       "oms2025": [
         "Sin cambios de categoría para el ACO en 2025 en lo verificado (ver la ficha de criterios de elegibilidad de los combinados). Antirretrovirales: efavirenz categoría 2; abacavir, tenofovir, zidovudina, lamivudina, nevirapina, rilpivirina, etravirina, inhibidores de la proteasa e integrasa, categoría 1 (ver la ficha de VIH).",
         "El MEC 2025 mantiene que las recomendaciones son las mismas para todas las formulaciones de ACO de dosis bajas (hasta 35 µg de etinilestradiol), sea cual fuere el gestágeno; la evidencia sugiere que levonorgestrel, noretisterona y norgestimato tienen el menor riesgo de TEV (las diferencias absolutas son muy pequeñas)."
+      ],
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/03-aco-mecanismo.svg",
+          "ancho": 560,
+          "alto": 184,
+          "pie": "Mecanismo de acción de los anticonceptivos hormonales combinados",
+          "credito": "Esquema propio de NikaMed"
+        },
+        {
+          "src": "assets/flashcards/esq-gin/03-olvido.svg",
+          "ancho": 560,
+          "alto": 180,
+          "pie": "Conducta ante el olvido de 2 o más comprimidos activos de ACO según la semana de la toma",
+          "credito": "Esquema propio de NikaMed"
+        }
       ]
     },
     {
@@ -9409,6 +9860,18 @@
         "Posparto (BF o no, incluida la cesárea), revisado en 2025: menos de 48 horas (incluida la inserción en el posalumbramiento), categoría 1; de 48 horas a menos de 4 semanas, categoría 3; desde las 4 semanas, categoría 1; sepsis puerperal, categoría 4. La inserción posplacenta tiene menos expulsiones que la posparto diferida, y menos aún si es en la cesárea.",
         "Edad: menores de 20 años categoría 2; desde los 20, categoría 1. Nuligestas: categoría 2. Embarazo: categoría 4.",
         "Con VIH: al iniciar, categoría 2 (estadios 1 o 2) o 3 (estadios 3 o 4); continuación, categoría 2."
+      ],
+      "imagenes": [
+        {
+          "src": "assets/flashcards/rx-gin/diu.webp",
+          "ancho": 918,
+          "alto": 1100,
+          "pie": "Radiografía de pelvis en un DIU perforado (la ecografía lo mostró a 3 cm del útero; la placa sola no confirma la perforación)",
+          "credito": "Mikael Häggström · Wikimedia Commons (redimensionada)",
+          "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_abdomen_with_perforated_IUD.jpg",
+          "licencia": "CC0",
+          "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        }
       ]
     },
     {
@@ -11393,6 +11856,3097 @@
           }
         ]
       }
+    },
+    {
+      "id": "gin-eje-hho",
+      "up": [
+        "up1"
+      ],
+      "titulo": "Eje hipotálamo-hipófiso-ovárico",
+      "alias": [
+        "gnrh",
+        "fsh",
+        "lh",
+        "retroalimentacion",
+        "dos celulas"
+      ],
+      "definicion": "Sistema que regula el ciclo: el hipotálamo libera GnRH en pulsos, la hipófisis anterior secreta FSH y LH y el ovario responde con estradiol, progesterona e inhibinas.",
+      "diagnostico": [
+        "GnRH pulsátil cada 60 a 90 minutos; la secreción continua desensibiliza al gonadotropo.",
+        "FSH actúa en la granulosa (aromatasa) y LH en la teca (andrógenos): teoría de las dos células.",
+        "Estradiol e inhibina B frenan; con estradiol de 200 pg/mL o más sostenido 36 a 48 horas la retroalimentación se vuelve positiva y hay pico de LH.",
+        "En la fase lútea, progesterona e inhibina A frenan el eje."
+      ],
+      "estudios": [
+        "FSH, LH, estradiol, prolactina y TSH según la sospecha; interpretar según el día del ciclo."
+      ],
+      "tratamiento": [
+        {
+          "titulo": "Aplicación clínica",
+          "pasos": [
+            {
+              "etiqueta": "Análogos de GnRH",
+              "texto": "En forma continua suprimen el eje."
+            },
+            {
+              "etiqueta": "Anticoncepción hormonal",
+              "texto": "Impide el pico de LH."
+            }
+          ]
+        }
+      ],
+      "banderas": [
+        "Amenorrea con FSH alta: falla ovárica.",
+        "Amenorrea con gonadotrofinas bajas: causa hipotálamo-hipofisaria."
+      ],
+      "algoritmo": {
+        "titulo": "Pico ovulatorio",
+        "nodos": [
+          {
+            "t": "inicio",
+            "txt": "Estradiol en ascenso"
+          },
+          {
+            "t": "decision",
+            "txt": "¿Alto y sostenido 36 a 48 horas?",
+            "si": [
+              {
+                "t": "accion",
+                "txt": "Retroalimentación positiva"
+              },
+              {
+                "t": "fin",
+                "txt": "Pico de LH y ovulación"
+              }
+            ],
+            "no": [
+              {
+                "t": "fin",
+                "txt": "Retroalimentación negativa"
+              }
+            ]
+          }
+        ]
+      },
+      "area": "ginecologia",
+      "unidad": "UP1 · Generalidades",
+      "estado": "guia",
+      "fuente": {
+        "guia": "Gori, Ginecología, 3.ª ed. (2016), cap. 4, y UNLP, Salud de la mujer (2022), «Eje hipotálamo-hipófisis-ovario»",
+        "sociedad": "Gori",
+        "anio": "2022",
+        "archivo": "Guía de Ginecología (esquemas y fuentes)",
+        "tipo": "libro"
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/01-hho.svg",
+          "ancho": 560,
+          "alto": 250,
+          "pie": "Eje hipotálamo-hipófiso-ovárico: retroalimentación negativa y pico ovulatorio por retroalimentación positiva",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
+    },
+    {
+      "id": "gin-ciclo-menstrual",
+      "up": [
+        "up1"
+      ],
+      "titulo": "Ciclo menstrual normal",
+      "alias": [
+        "ovulacion",
+        "fase folicular",
+        "fase lutea",
+        "endometrio proliferativo",
+        "secretor"
+      ],
+      "definicion": "Serie de cambios del ovario y del endometrio que prepara un posible embarazo. La ovulación ocurre hacia el día 14 de un ciclo de 28, 10 a 12 horas después del pico de LH.",
+      "diagnostico": [
+        "Fase folicular (proliferativa): predomina el estrógeno; reclutamiento y selección del folículo dominante.",
+        "Fase lútea (secretora): predomina la progesterona y dura unos 14 días fijos; la variación del ciclo depende de la fase folicular.",
+        "Sin embarazo el cuerpo lúteo involuciona hacia el día 24 a 26 y cae la progesterona: menstruación."
+      ],
+      "estudios": [
+        "Progesterona en fase lútea media para confirmar ovulación.",
+        "Ecografía transvaginal para seguir folículo y endometrio."
+      ],
+      "tratamiento": [
+        {
+          "titulo": "Para el oral",
+          "pasos": [
+            {
+              "etiqueta": "Ovario",
+              "texto": "Folicular, ovulación y lútea."
+            },
+            {
+              "etiqueta": "Endometrio",
+              "texto": "Menstrual, proliferativo y secretor."
+            }
+          ]
+        }
+      ],
+      "banderas": [
+        "Ciclos fuera de los rangos normales o sangrado intermenstrual: estudiar como sangrado uterino anormal."
+      ],
+      "algoritmo": {
+        "titulo": "Secuencia del ciclo",
+        "nodos": [
+          {
+            "t": "inicio",
+            "txt": "Día 1: menstruación"
+          },
+          {
+            "t": "accion",
+            "txt": "Fase folicular: sube el estradiol"
+          },
+          {
+            "t": "accion",
+            "txt": "Pico de LH y ovulación"
+          },
+          {
+            "t": "accion",
+            "txt": "Fase lútea: progesterona"
+          },
+          {
+            "t": "fin",
+            "txt": "Sin embarazo: caída hormonal y menstruación"
+          }
+        ]
+      },
+      "area": "ginecologia",
+      "unidad": "UP1 · Generalidades",
+      "estado": "guia",
+      "fuente": {
+        "guia": "Gori, Ginecología, 3.ª ed. (2016), cap. 4, y UNLP, Salud de la mujer (2022), «Eje hipotálamo-hipófisis-ovario»",
+        "sociedad": "Gori",
+        "anio": "2022",
+        "archivo": "Guía de Ginecología (esquemas y fuentes)",
+        "tipo": "libro"
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/01-ciclo.svg",
+          "ancho": 560,
+          "alto": 280,
+          "pie": "Ciclo menstrual normal: hormonas, fases ováricas y fases endometriales",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
+    },
+    {
+      "id": "gin-diferenciacion-sexual",
+      "up": [
+        "up2"
+      ],
+      "titulo": "Diferenciación sexual",
+      "alias": [
+        "sry",
+        "sox9",
+        "amh",
+        "wolff",
+        "muller",
+        "dht",
+        "embriologia genital"
+      ],
+      "definicion": "La gónada es indiferenciada hasta la 6.ª semana. El sexo cromosómico determina el gonadal y este, por las hormonas, el de los conductos y los genitales externos.",
+      "diagnostico": [
+        "Con SRY (que activa SOX9): testículo hacia la semana 7 a 8. Sin SRY: ovario hacia la 10 a 12.",
+        "Sertoli produce AMH: regresa Müller. Leydig produce testosterona: se desarrolla Wolff (epidídimo, deferentes y vesículas).",
+        "La DHT (5 alfa reductasa) forma pene, escroto y próstata (semanas 9 a 14).",
+        "Sin AMH ni testosterona: trompas, útero, dos tercios superiores de vagina y genitales externos femeninos."
+      ],
+      "estudios": [
+        "Cariotipo, hormonas (AMH, testosterona, DHT) y ecografía según el caso."
+      ],
+      "tratamiento": [
+        {
+          "titulo": "Aplicación",
+          "pasos": [
+            {
+              "etiqueta": "Falta de AMH",
+              "texto": "Persisten derivados müllerianos en un 46,XY."
+            },
+            {
+              "etiqueta": "Déficit de 5 alfa reductasa",
+              "texto": "Genitales externos poco virilizados con conductos wolffianos."
+            },
+            {
+              "etiqueta": "Exceso de andrógenos en 46,XX",
+              "texto": "Virilización con útero presente."
+            }
+          ]
+        }
+      ],
+      "banderas": [
+        "Genitales ambiguos al nacer: urgencia."
+      ],
+      "algoritmo": {
+        "titulo": "Determinación sexual",
+        "nodos": [
+          {
+            "t": "inicio",
+            "txt": "Gónada indiferenciada"
+          },
+          {
+            "t": "decision",
+            "txt": "¿Hay SRY funcionante?",
+            "si": [
+              {
+                "t": "accion",
+                "txt": "Testículo: AMH y testosterona"
+              },
+              {
+                "t": "fin",
+                "txt": "Fenotipo masculino (con DHT)"
+              }
+            ],
+            "no": [
+              {
+                "t": "accion",
+                "txt": "Ovario"
+              },
+              {
+                "t": "fin",
+                "txt": "Fenotipo femenino"
+              }
+            ]
+          }
+        ]
+      },
+      "area": "ginecologia",
+      "unidad": "UP2 · Niñeces e infancias",
+      "estado": "guia",
+      "fuente": {
+        "guia": "Gori, Ginecología, 3.ª ed. (2016), caps. 2 y 3, y Williams, Obstetricia, 26.ª ed. (2022), cap. 3",
+        "sociedad": "Gori",
+        "anio": "2022",
+        "archivo": "Guía de Ginecología (esquemas y fuentes)",
+        "tipo": "libro"
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/02-diferenciacion.svg",
+          "ancho": 560,
+          "alto": 234,
+          "pie": "Diferenciación sexual: el sexo cromosómico determina el gonadal y este, el fenotipo",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
+    },
+    {
+      "id": "gin-genitales-ambiguos",
+      "up": [
+        "up2"
+      ],
+      "titulo": "Recién nacido con genitales ambiguos",
+      "alias": [
+        "hiperplasia suprarrenal congenita",
+        "21 hidroxilasa",
+        "17 oh progesterona",
+        "dsd"
+      ],
+      "definicion": "Genitales externos que no permiten asignar sexo. Es una urgencia porque puede ser una hiperplasia suprarrenal congénita perdedora de sal. No se asigna sexo sin estudio.",
+      "diagnostico": [
+        "Buscar gónadas palpables: si no se palpan, probable 46,XX virilizada (hiperplasia suprarrenal por déficit de 21 hidroxilasa).",
+        "Si se palpan en región inguinal o labioescrotal: probable 46,XY o diferenciación ovotesticular."
+      ],
+      "estudios": [
+        "17-OH-progesterona a partir de las 48 horas, ionograma y glucemia.",
+        "Cariotipo y ecografía pelviana.",
+        "Testosterona, DHT, AMH, LH y FSH si hay gónadas."
+      ],
+      "tratamiento": [
+        {
+          "titulo": "Conducta",
+          "pasos": [
+            {
+              "etiqueta": "Equipo",
+              "texto": "Endocrinología, genética, cirugía y salud mental."
+            },
+            {
+              "etiqueta": "Urgencia",
+              "texto": "Si hay pérdida de sal: reposición hidroelectrolítica y corticoides."
+            },
+            {
+              "etiqueta": "Familia",
+              "texto": "Decisión compartida y sin asignar sexo apresuradamente."
+            }
+          ]
+        }
+      ],
+      "banderas": [
+        "Hiponatremia, hiperpotasemia o hipoglucemia.",
+        "Deshidratación o shock en la primera o segunda semana."
+      ],
+      "algoritmo": {
+        "titulo": "Abordaje inicial",
+        "nodos": [
+          {
+            "t": "inicio",
+            "txt": "Genitales ambiguos"
+          },
+          {
+            "t": "accion",
+            "txt": "Ionograma, glucemia, 17-OH-progesterona y cariotipo"
+          },
+          {
+            "t": "decision",
+            "txt": "¿Gónadas palpables?",
+            "si": [
+              {
+                "t": "fin",
+                "txt": "Estudiar como probable 46,XY"
+              }
+            ],
+            "no": [
+              {
+                "t": "fin",
+                "txt": "Descartar hiperplasia suprarrenal en 46,XX"
+              }
+            ]
+          }
+        ]
+      },
+      "area": "ginecologia",
+      "unidad": "UP2 · Niñeces e infancias",
+      "estado": "guia",
+      "fuente": {
+        "guia": "UNLP «Motivos de consulta frecuentes en ginecología infanto juvenil» y Gori, Ginecología, 3.ª ed. (2016), cap. 3",
+        "sociedad": "UNLP «Motivos de consulta frecuentes en ginecología infanto juvenil» y Gori",
+        "anio": "2016",
+        "archivo": "Guía de Ginecología (esquemas y fuentes)",
+        "tipo": "libro"
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/02-ambiguos.svg",
+          "ancho": 560,
+          "alto": 276,
+          "pie": "Abordaje inicial del recién nacido con genitales ambiguos",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
+    },
+    {
+      "id": "gin-dolor-pelvico-agudo",
+      "up": [
+        "up3-sec3"
+      ],
+      "titulo": "Dolor abdominopélvico agudo en la mujer en edad fértil",
+      "alias": [
+        "torsion anexial",
+        "quiste roto",
+        "abdomen agudo ginecologico",
+        "mittelschmerz"
+      ],
+      "definicion": "Dolor pelviano de instalación reciente. La primera pregunta es si está embarazada y si está estable.",
+      "diagnostico": [
+        "hCG positiva: embarazo ectópico en primer lugar; aborto incompleto o infectado, embarazo heterotópico, mioma degenerado.",
+        "hCG negativa: EPI o absceso tuboovárico, torsión anexial, quiste roto o hemorrágico, mioma, apendicitis, litiasis, dolor ovulatorio."
+      ],
+      "estudios": [
+        "Estabilidad hemodinámica, β-hCG y ecografía transvaginal.",
+        "Hemograma, coagulograma, orina, ionograma; TC o RM según la sospecha."
+      ],
+      "tratamiento": [
+        {
+          "titulo": "Conducta",
+          "pasos": [
+            {
+              "etiqueta": "Inestable o duda persistente",
+              "texto": "Laparoscopia diagnóstica y terapéutica; laparotomía si no hay recursos o hay inestabilidad."
+            },
+            {
+              "etiqueta": "Estable",
+              "texto": "Tratar según la causa."
+            }
+          ]
+        }
+      ],
+      "banderas": [
+        "Shock o abdomen en tabla.",
+        "Dolor brusco con vómitos y masa anexial: torsión.",
+        "Fiebre alta con masa: absceso."
+      ],
+      "algoritmo": {
+        "titulo": "Dolor pelviano agudo",
+        "nodos": [
+          {
+            "t": "inicio",
+            "txt": "Dolor pelviano agudo"
+          },
+          {
+            "t": "accion",
+            "txt": "Signos vitales, β-hCG y ecografía transvaginal"
+          },
+          {
+            "t": "decision",
+            "txt": "¿Inestable?",
+            "si": [
+              {
+                "t": "fin",
+                "txt": "Reanimar y cirugía"
+              }
+            ],
+            "no": [
+              {
+                "t": "decision",
+                "txt": "¿hCG positiva?",
+                "si": [
+                  {
+                    "t": "fin",
+                    "txt": "Descartar ectópico"
+                  }
+                ],
+                "no": [
+                  {
+                    "t": "fin",
+                    "txt": "Buscar causa anexial, infecciosa, digestiva o urinaria"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "area": "ginecologia",
+      "unidad": "UP3 · Urgencias",
+      "estado": "guia",
+      "fuente": {
+        "guia": "UNLP, Salud de la mujer (2022) (Benavides Osorio)",
+        "sociedad": "UNLP",
+        "anio": "2022",
+        "archivo": "Guía de Ginecología (esquemas y fuentes)",
+        "tipo": "libro"
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/05-aa.svg",
+          "ancho": 560,
+          "alto": 236,
+          "pie": "Abordaje del dolor abdominopélvico agudo en la mujer en edad fértil",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
+    },
+    {
+      "id": "obs-inversion-uterina",
+      "up": [
+        "up3-sec5"
+      ],
+      "titulo": "Inversión uterina",
+      "alias": [
+        "inversion puerperal",
+        "tocolisis",
+        "nitroglicerina",
+        "terbutalina"
+      ],
+      "definicion": "El fondo uterino se invagina hacia la cavidad o la vagina durante el alumbramiento. Es una emergencia con hemorragia y shock.",
+      "diagnostico": [
+        "Hemorragia, dolor y shock desproporcionado; no se palpa el fondo o aparece una masa en vagina."
+      ],
+      "estudios": [
+        "El diagnóstico es clínico; ecografía solo si no demora."
+      ],
+      "tratamiento": [
+        {
+          "titulo": "Pasos simultáneos",
+          "pasos": [
+            {
+              "etiqueta": "Pedir ayuda",
+              "texto": "Sangre, dos vías gruesas y anestesia."
+            },
+            {
+              "etiqueta": "Placenta separada",
+              "texto": "Reducir empujando el fondo en el eje de la vagina."
+            },
+            {
+              "etiqueta": "Placenta adherida",
+              "texto": "Reducir con la placenta colocada y relajar el útero (terbutalina, nitroglicerina, magnesio o halogenado)."
+            },
+            {
+              "etiqueta": "Después de reducir",
+              "texto": "Alumbramiento manual, suspender la tocólisis, oxitocina y compresión bimanual."
+            },
+            {
+              "etiqueta": "Falla manual",
+              "texto": "Laparotomía."
+            }
+          ]
+        }
+      ],
+      "banderas": [
+        "Shock.",
+        "Reinversión.",
+        "Hemorragia que no cede."
+      ],
+      "algoritmo": {
+        "titulo": "Inversión uterina",
+        "nodos": [
+          {
+            "t": "inicio",
+            "txt": "Inversión reconocida"
+          },
+          {
+            "t": "accion",
+            "txt": "Pedir ayuda, vías y anestesia"
+          },
+          {
+            "t": "decision",
+            "txt": "¿Se reduce manualmente (con relajación si hace falta)?",
+            "si": [
+              {
+                "t": "fin",
+                "txt": "Oxitocina y control del fondo"
+              }
+            ],
+            "no": [
+              {
+                "t": "fin",
+                "txt": "Laparotomía"
+              }
+            ]
+          }
+        ]
+      },
+      "area": "ginecologia",
+      "unidad": "UP3 · Parto y puerperio",
+      "estado": "guia",
+      "fuente": {
+        "guia": "Williams, Obstetricia, 26.ª ed. (2022), cap. 42",
+        "sociedad": "Williams",
+        "anio": "2022",
+        "archivo": "Guía de Ginecología (esquemas y fuentes)",
+        "tipo": "libro"
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/05-inversion.svg",
+          "ancho": 560,
+          "alto": 223,
+          "pie": "Inversión uterina: pasos simultáneos y urgentes",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
+    },
+    {
+      "id": "obs-embriologia",
+      "up": [
+        "up3-sec4"
+      ],
+      "titulo": "Desarrollo embrionario: hitos",
+      "alias": [
+        "implantacion",
+        "periodo embrionario",
+        "tubo neural",
+        "crl"
+      ],
+      "definicion": "Cronología desde la fecundación hasta el inicio del período fetal (semanas posovulatorias).",
+      "diagnostico": [
+        "Semanas 1 y 2: cigoto y blastocisto; implanta a los 6 a 7 días.",
+        "Semana 3: vellosidades primitivas; la hCG ya es positiva.",
+        "Semana 4: sistema cardiovascular y tubo neural.",
+        "Fin de la 5.ª: embrión de unos 3 mm visible por ecografía y esbozos de miembros.",
+        "Fin de la 6.ª: unos 9 mm, tubo neural cerrado y actividad cardíaca visible.",
+        "Fin de la 8.ª: LCN de unos 22 mm; empieza el período fetal."
+      ],
+      "estudios": [
+        "Ecografía transvaginal: saco, embrión, latidos y longitud cráneo-nalga."
+      ],
+      "tratamiento": [
+        {
+          "titulo": "Aplicación",
+          "pasos": [
+            {
+              "etiqueta": "Ácido fólico",
+              "texto": "Debe estar antes del cierre del tubo neural: desde la preconcepción."
+            },
+            {
+              "etiqueta": "Teratógenos",
+              "texto": "El período embrionario es el de mayor riesgo de malformaciones."
+            }
+          ]
+        }
+      ],
+      "banderas": [
+        "Exposición a teratógenos en el período embrionario."
+      ],
+      "algoritmo": {
+        "titulo": "Datación y riesgo",
+        "nodos": [
+          {
+            "t": "inicio",
+            "txt": "Exposición o ecografía temprana"
+          },
+          {
+            "t": "accion",
+            "txt": "Datar la edad gestacional"
+          },
+          {
+            "t": "fin",
+            "txt": "Relacionar con el órgano en formación"
+          }
+        ]
+      },
+      "area": "ginecologia",
+      "unidad": "UP3 · Embarazo",
+      "estado": "guia",
+      "fuente": {
+        "guia": "Williams, Obstetricia, 26.ª ed. (2022), cap. 7",
+        "sociedad": "Williams",
+        "anio": "2022",
+        "archivo": "Guía de Ginecología (esquemas y fuentes)",
+        "tipo": "libro"
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/06-embrio.svg",
+          "ancho": 560,
+          "alto": 223,
+          "pie": "Hitos del desarrollo embrionario (semanas posovulatorias hasta la 5.ª; luego, desde la FUM)",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
+    },
+    {
+      "id": "obs-teratogenos",
+      "up": [
+        "up3-sec4"
+      ],
+      "titulo": "Teratología: consulta por exposición en el embarazo",
+      "alias": [
+        "teratogeno",
+        "shepard",
+        "farmacos en embarazo",
+        "malformaciones"
+      ],
+      "definicion": "Asesoramiento ante la pregunta de si un fármaco o exposición puede dañar al hijo.",
+      "diagnostico": [
+        "Identificar agente, dosis y semana de exposición.",
+        "Riesgo de base: alrededor de 3 % de anomalías mayores en todos los embarazos.",
+        "Verificar si el agente es teratógeno con listas y criterios de Shepard."
+      ],
+      "estudios": [
+        "Datación por ecografía; ecografía detallada si hubo exposición a un teratógeno mayor."
+      ],
+      "tratamiento": [
+        {
+          "titulo": "Conducta",
+          "pasos": [
+            {
+              "etiqueta": "Balance",
+              "texto": "Comparar con el riesgo de no tratar la enfermedad."
+            },
+            {
+              "etiqueta": "Alternativa",
+              "texto": "Cambiar a la opción más segura cuando existe."
+            },
+            {
+              "etiqueta": "Decisión",
+              "texto": "Compartida con la paciente y registrada."
+            }
+          ]
+        }
+      ],
+      "banderas": [
+        "Valproato, isotretinoína, metotrexato, micofenolato u otro teratógeno mayor."
+      ],
+      "algoritmo": {
+        "titulo": "Asesoramiento",
+        "nodos": [
+          {
+            "t": "inicio",
+            "txt": "Consulta por exposición"
+          },
+          {
+            "t": "accion",
+            "txt": "Agente, dosis y semana"
+          },
+          {
+            "t": "decision",
+            "txt": "¿Teratógeno mayor en período embrionario?",
+            "si": [
+              {
+                "t": "fin",
+                "txt": "Ecografía detallada y decisión compartida"
+              }
+            ],
+            "no": [
+              {
+                "t": "fin",
+                "txt": "Informar riesgo de base y tranquilizar con fundamento"
+              }
+            ]
+          }
+        ]
+      },
+      "area": "ginecologia",
+      "unidad": "UP3 · Embarazo",
+      "estado": "guia",
+      "fuente": {
+        "guia": "Williams, Obstetricia, 26.ª ed. (2022), cap. 8",
+        "sociedad": "Williams",
+        "anio": "2022",
+        "archivo": "Guía de Ginecología (esquemas y fuentes)",
+        "tipo": "libro"
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/06-terat-asesoria.svg",
+          "ancho": 560,
+          "alto": 223,
+          "pie": "Teratología: cómo responder una consulta por exposición",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
+    },
+    {
+      "id": "obs-leopold",
+      "up": [
+        "up3-sec4"
+      ],
+      "titulo": "Maniobras de Leopold",
+      "alias": [
+        "semiologia obstetrica",
+        "presentacion",
+        "situacion",
+        "encajamiento"
+      ],
+      "definicion": "Cuatro maniobras de palpación abdominal para conocer la estática fetal.",
+      "diagnostico": [
+        "Primera (fondo): qué polo ocupa el fondo; cefálico es redondo, duro y pelotea; pelviano es grande y blando.",
+        "Segunda (laterales): de qué lado está el dorso (liso y resistente) y los miembros.",
+        "Tercera (polo inferior, una mano): qué presenta sobre el pubis y si está móvil.",
+        "Cuarta (de espaldas a la cara materna): si la presentación está encajada."
+      ],
+      "estudios": [
+        "Ecografía ante duda sobre la presentación.",
+        "Altura uterina y auscultación de latidos en el foco del dorso."
+      ],
+      "tratamiento": [
+        {
+          "titulo": "Para el oral",
+          "pasos": [
+            {
+              "etiqueta": "Orden",
+              "texto": "Fondo, dorso, presentación y encajamiento."
+            },
+            {
+              "etiqueta": "Antes",
+              "texto": "Vejiga vacía, decúbito dorsal y explicar la maniobra."
+            }
+          ]
+        }
+      ],
+      "banderas": [
+        "Presentación no cefálica a término.",
+        "Altura uterina discordante con la edad gestacional."
+      ],
+      "algoritmo": {
+        "titulo": "Estática fetal",
+        "nodos": [
+          {
+            "t": "inicio",
+            "txt": "Embarazo del tercer trimestre"
+          },
+          {
+            "t": "accion",
+            "txt": "Cuatro maniobras"
+          },
+          {
+            "t": "decision",
+            "txt": "¿Cefálica?",
+            "si": [
+              {
+                "t": "fin",
+                "txt": "Seguir el control"
+              }
+            ],
+            "no": [
+              {
+                "t": "fin",
+                "txt": "Confirmar por ecografía y planificar"
+              }
+            ]
+          }
+        ]
+      },
+      "area": "ginecologia",
+      "unidad": "UP3 · Embarazo",
+      "estado": "guia",
+      "fuente": {
+        "guia": "UNLP, Salud de la mujer (2022) (Semiología de la mujer gravídica) y Schwarcz, cap. 5",
+        "sociedad": "UNLP",
+        "anio": "2022",
+        "archivo": "Guía de Ginecología (esquemas y fuentes)",
+        "tipo": "libro"
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/06-leopold.svg",
+          "ancho": 560,
+          "alto": 168,
+          "pie": "Las cuatro maniobras de Leopold: qué se busca en cada una",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
+    },
+    {
+      "id": "obs-tamizaje-prenatal",
+      "up": [
+        "up3-sec4"
+      ],
+      "titulo": "Tamizaje prenatal de anomalías",
+      "alias": [
+        "translucencia nucal",
+        "papp-a",
+        "adn fetal libre",
+        "amniocentesis",
+        "biopsia de vellosidades",
+        "scan morfologico"
+      ],
+      "definicion": "Estimación del riesgo de aneuploidías y anomalías estructurales. El tamizaje no hace diagnóstico.",
+      "diagnostico": [
+        "11 a 13+6 semanas: translucencia nucal, PAPP-A, β-hCG libre y factores maternos.",
+        "Down: translucencia y β-hCG aumentadas, PAPP-A disminuida.",
+        "Ecografía morfológica a las 20 a 22 semanas."
+      ],
+      "estudios": [
+        "ADN fetal libre si el riesgo es alto.",
+        "Diagnóstico invasivo: biopsia de vellosidades o amniocentesis para cariotipo o microarray.",
+        "Ante hallazgo estructural: ecografía detallada y ecocardiografía fetal."
+      ],
+      "tratamiento": [
+        {
+          "titulo": "Conducta",
+          "pasos": [
+            {
+              "etiqueta": "Riesgo bajo",
+              "texto": "Seguir el control y la ecografía morfológica."
+            },
+            {
+              "etiqueta": "Riesgo alto",
+              "texto": "Asesoramiento y ofrecer ADN fetal o prueba invasiva."
+            },
+            {
+              "etiqueta": "Anomalía",
+              "texto": "Medicina fetal y planificación del nacimiento."
+            }
+          ]
+        }
+      ],
+      "banderas": [
+        "Translucencia nucal aumentada.",
+        "Anomalía mayor o varios marcadores."
+      ],
+      "algoritmo": {
+        "titulo": "Tamizaje",
+        "nodos": [
+          {
+            "t": "inicio",
+            "txt": "Ecografía de 11 a 13+6 semanas"
+          },
+          {
+            "t": "decision",
+            "txt": "¿Riesgo alto?",
+            "si": [
+              {
+                "t": "fin",
+                "txt": "Asesorar y ofrecer ADN fetal o prueba invasiva"
+              }
+            ],
+            "no": [
+              {
+                "t": "fin",
+                "txt": "Ecografía morfológica a las 20 a 22 semanas"
+              }
+            ]
+          }
+        ]
+      },
+      "area": "ginecologia",
+      "unidad": "UP3 · Embarazo",
+      "estado": "guia",
+      "fuente": {
+        "guia": "UNLP, Salud de la mujer (2022)",
+        "sociedad": "UNLP",
+        "anio": "2022",
+        "archivo": "Guía de Ginecología (esquemas y fuentes)",
+        "tipo": "libro"
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/rx-gin/translucencia.webp",
+          "ancho": 976,
+          "alto": 735,
+          "pie": "Ecografía de 13 semanas: medición de translucencia nucal (2,1 mm), hueso nasal y ángulo facial",
+          "credito": "Wolfgang Moroder · Wikimedia Commons (redimensionada)",
+          "url": "https://commons.wikimedia.org/wiki/File:Nuchal_translucency_Dr._Wolfgang_Moroder.jpg",
+          "licencia": "CC BY-SA 3.0",
+          "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        },
+        {
+          "src": "assets/flashcards/esq-gin/06-anat-hallazgo.svg",
+          "ancho": 560,
+          "alto": 223,
+          "pie": "Hallazgo anormal en la ecografía morfológica: pasos a seguir",
+          "credito": "Esquema propio de NikaMed"
+        },
+        {
+          "src": "assets/flashcards/esq-gin/06-screening.svg",
+          "ancho": 560,
+          "alto": 235,
+          "pie": "Tamizaje prenatal: de la ecografía del primer trimestre al diagnóstico",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
+    },
+    {
+      "id": "obs-salud-fetal",
+      "up": [
+        "up3-sec4"
+      ],
+      "titulo": "Vigilancia de la salud fetal anteparto",
+      "alias": [
+        "movimientos fetales",
+        "nst",
+        "perfil biofisico",
+        "doppler",
+        "monitoreo"
+      ],
+      "definicion": "Conjunto de pruebas para detectar compromiso fetal y decidir el momento del nacimiento.",
+      "diagnostico": [
+        "Movimientos fetales: acostada del lado izquierdo, 10 o más en 2 horas es tranquilizador.",
+        "NST reactivo: aceleraciones con los movimientos.",
+        "NST no reactivo: ampliar con perfil biofísico y Doppler.",
+        "Doppler de arteria umbilical, cerebral media y ductus venoso: restricción, gravedad y pronóstico."
+      ],
+      "estudios": [
+        "NST, perfil biofísico, líquido amniótico y Doppler."
+      ],
+      "tratamiento": [
+        {
+          "titulo": "Decisión",
+          "pasos": [
+            {
+              "etiqueta": "Tranquilizador",
+              "texto": "Repetir según el riesgo."
+            },
+            {
+              "etiqueta": "Compromiso",
+              "texto": "Finalizar o vigilar de cerca según la hemodinamia y la edad gestacional."
+            }
+          ]
+        }
+      ],
+      "banderas": [
+        "Disminución de movimientos.",
+        "Flujo diastólico ausente o reverso.",
+        "Oligoamnios."
+      ],
+      "algoritmo": {
+        "titulo": "Vigilancia fetal",
+        "nodos": [
+          {
+            "t": "inicio",
+            "txt": "Menos movimientos fetales"
+          },
+          {
+            "t": "accion",
+            "txt": "NST"
+          },
+          {
+            "t": "decision",
+            "txt": "¿Reactivo?",
+            "si": [
+              {
+                "t": "fin",
+                "txt": "Control según riesgo"
+              }
+            ],
+            "no": [
+              {
+                "t": "fin",
+                "txt": "Perfil biofísico y Doppler; decidir nacimiento"
+              }
+            ]
+          }
+        ]
+      },
+      "area": "ginecologia",
+      "unidad": "UP3 · Embarazo",
+      "estado": "guia",
+      "fuente": {
+        "guia": "UNLP, Salud de la mujer (2022)",
+        "sociedad": "UNLP",
+        "anio": "2022",
+        "archivo": "Guía de Ginecología (esquemas y fuentes)",
+        "tipo": "libro"
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/06-salud-fetal.svg",
+          "ancho": 560,
+          "alto": 223,
+          "pie": "Vigilancia fetal anteparto: de los movimientos al Doppler",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
+    },
+    {
+      "id": "obs-hiperemesis",
+      "up": [
+        "up3-sec4"
+      ],
+      "titulo": "Náuseas, vómitos e hiperemesis del embarazo",
+      "alias": [
+        "hiperemesis gravidica",
+        "doxilamina",
+        "piridoxina",
+        "tiamina",
+        "ondansetron"
+      ],
+      "definicion": "Las náuseas y los vómitos son frecuentes al inicio del embarazo; la hiperemesis es la forma grave, con deshidratación y pérdida de peso.",
+      "diagnostico": [
+        "Evaluar tolerancia oral, peso, hidratación y cetonuria.",
+        "Descartar embarazo múltiple, mola, causa tiroidea, digestiva o urinaria."
+      ],
+      "estudios": [
+        "Ionograma, función renal y hepática, TSH, orina y ecografía."
+      ],
+      "tratamiento": [
+        {
+          "titulo": "Escalera",
+          "pasos": [
+            {
+              "etiqueta": "Leve a moderado",
+              "texto": "Comidas fraccionadas y jengibre; piridoxina con doxilamina."
+            },
+            {
+              "etiqueta": "Si no alcanza",
+              "texto": "Prometazina, proclorperazina, metoclopramida u ondansetrón (preferible después de las 8 semanas)."
+            },
+            {
+              "etiqueta": "Deshidratación",
+              "texto": "Internar, cristaloides y tiamina 100 mg."
+            },
+            {
+              "etiqueta": "Refractaria",
+              "texto": "Clorpromazina o metilprednisolona; nutrición enteral o parenteral en el extremo."
+            }
+          ]
+        }
+      ],
+      "banderas": [
+        "Pérdida de peso marcada, alteraciones electrolíticas.",
+        "Confusión o ataxia: encefalopatía de Wernicke."
+      ],
+      "algoritmo": {
+        "titulo": "Manejo escalonado",
+        "nodos": [
+          {
+            "t": "inicio",
+            "txt": "Vómitos del embarazo"
+          },
+          {
+            "t": "decision",
+            "txt": "¿Tolera la vía oral y está hidratada?",
+            "si": [
+              {
+                "t": "fin",
+                "txt": "Dieta y piridoxina con doxilamina; escalar"
+              }
+            ],
+            "no": [
+              {
+                "t": "fin",
+                "txt": "Internar: hidratación, tiamina y antieméticos parenterales"
+              }
+            ]
+          }
+        ]
+      },
+      "area": "ginecologia",
+      "unidad": "UP3 · Embarazo",
+      "estado": "guia",
+      "fuente": {
+        "guia": "Williams, Obstetricia, 26.ª ed. (2022), cap. 57 (figura 57-1)",
+        "sociedad": "Williams",
+        "anio": "2022",
+        "archivo": "Guía de Ginecología (esquemas y fuentes)",
+        "tipo": "libro"
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/06-hiperemesis.svg",
+          "ancho": 560,
+          "alto": 223,
+          "pie": "Tratamiento escalonado de las náuseas y el vómito del embarazo y de la hiperemesis",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
+    },
+    {
+      "id": "obs-itu-embarazo",
+      "up": [
+        "up3-sec4"
+      ],
+      "titulo": "Infección urinaria en el embarazo",
+      "alias": [
+        "bacteriuria asintomatica",
+        "cistitis",
+        "pielonefritis",
+        "urocultivo"
+      ],
+      "definicion": "Incluye bacteriuria asintomática, cistitis y pielonefritis. En el embarazo la bacteriuria asintomática se trata siempre.",
+      "diagnostico": [
+        "Urocultivo en la primera consulta (idealmente semana 12).",
+        "Bacteriuria asintomática: 100.000 UFC/mL o más sin síntomas.",
+        "Pielonefritis: fiebre y dolor lumbar."
+      ],
+      "estudios": [
+        "Urocultivo y de control; hemocultivos en pielonefritis.",
+        "Ecografía renal si la fiebre persiste 48 a 72 horas."
+      ],
+      "tratamiento": [
+        {
+          "titulo": "Tratamiento",
+          "pasos": [
+            {
+              "etiqueta": "Bacteriuria y cistitis",
+              "texto": "Nitrofurantoína, amoxicilina, cefalosporina o TMP-SMX 3 a 7 días según trimestre y sensibilidad; cultivo de control."
+            },
+            {
+              "etiqueta": "Pielonefritis",
+              "texto": "Internar, hidratar y antibiótico endovenoso (ceftriaxona, cefazolina o ampicilina con gentamicina); oral tras 24 horas sin fiebre hasta 10 a 14 días."
+            },
+            {
+              "etiqueta": "Recurrencia",
+              "texto": "Profilaxis con nitrofurantoína nocturna."
+            }
+          ]
+        }
+      ],
+      "banderas": [
+        "Sepsis, dificultad respiratoria o amenaza de parto pretérmino."
+      ],
+      "algoritmo": {
+        "titulo": "ITU en el embarazo",
+        "nodos": [
+          {
+            "t": "inicio",
+            "txt": "Urocultivo positivo"
+          },
+          {
+            "t": "decision",
+            "txt": "¿Fiebre o dolor lumbar?",
+            "si": [
+              {
+                "t": "fin",
+                "txt": "Internar y antibiótico endovenoso"
+              }
+            ],
+            "no": [
+              {
+                "t": "fin",
+                "txt": "Antibiótico oral y cultivo de control"
+              }
+            ]
+          }
+        ]
+      },
+      "area": "ginecologia",
+      "unidad": "UP3 · Embarazo",
+      "estado": "guia",
+      "fuente": {
+        "guia": "Williams, Obstetricia, 26.ª ed. (2022), cap. 56",
+        "sociedad": "Williams",
+        "anio": "2022",
+        "archivo": "Guía de Ginecología (esquemas y fuentes)",
+        "tipo": "libro"
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/06-itu-emb.svg",
+          "ancho": 560,
+          "alto": 235,
+          "pie": "Infección urinaria en el embarazo: de la detección al seguimiento",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
+    },
+    {
+      "id": "obs-hta-cronica",
+      "up": [
+        "up3-sec4"
+      ],
+      "titulo": "Hipertensión crónica y embarazo",
+      "alias": [
+        "labetalol",
+        "nifedipina",
+        "alfametildopa",
+        "aspirina",
+        "preeclampsia sobreagregada"
+      ],
+      "definicion": "Hipertensión presente antes del embarazo o antes de las 20 semanas.",
+      "diagnostico": [
+        "Confirmar con MAPA o automedición: crónica, de guardapolvo blanco o enmascarada.",
+        "Vigilar preeclampsia sobreagregada y restricción del crecimiento."
+      ],
+      "estudios": [
+        "Proteinuria, función renal y hepática, hemograma; ecografías de crecimiento y Doppler."
+      ],
+      "tratamiento": [
+        {
+          "titulo": "Conducta",
+          "pasos": [
+            {
+              "etiqueta": "Aspirina",
+              "texto": "150 mg por la noche desde las 12 hasta las 36 semanas si hay alto riesgo."
+            },
+            {
+              "etiqueta": "Meta",
+              "texto": "135/85 mmHg o menos, con diastólica no menor de 70."
+            },
+            {
+              "etiqueta": "Fármacos",
+              "texto": "Labetalol, nifedipina prolongada o alfametildopa. No usar IECA ni ARA II."
+            },
+            {
+              "etiqueta": "Nacimiento",
+              "texto": "Sin complicaciones: 38 a 39 semanas, de preferencia vaginal."
+            }
+          ]
+        }
+      ],
+      "banderas": [
+        "Presión de 160/110 o más.",
+        "Síntomas neurológicos, dolor epigástrico o proteinuria nueva."
+      ],
+      "algoritmo": {
+        "titulo": "Seguimiento",
+        "nodos": [
+          {
+            "t": "inicio",
+            "txt": "Embarazada hipertensa antes de las 20 semanas"
+          },
+          {
+            "t": "accion",
+            "txt": "Confirmar y ajustar fármacos seguros"
+          },
+          {
+            "t": "decision",
+            "txt": "¿Preeclampsia sobreagregada o compromiso fetal?",
+            "si": [
+              {
+                "t": "fin",
+                "txt": "Manejo como preeclampsia"
+              }
+            ],
+            "no": [
+              {
+                "t": "fin",
+                "txt": "Control y finalización a las 38 a 39 semanas"
+              }
+            ]
+          }
+        ]
+      },
+      "area": "ginecologia",
+      "unidad": "UP3 · Embarazo",
+      "estado": "guia",
+      "fuente": {
+        "guia": "Consenso FASGO de Trastornos hipertensivos (2025)",
+        "sociedad": "Consenso FASGO de Trastornos hipertensivos",
+        "anio": "2025",
+        "archivo": "Guía de Ginecología (esquemas y fuentes)",
+        "tipo": "guia"
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/06-hta-cronica.svg",
+          "ancho": 560,
+          "alto": 198,
+          "pie": "Hipertensión crónica: del diagnóstico al momento del parto",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
+    },
+    {
+      "id": "obs-tiroides",
+      "up": [
+        "up3-sec4"
+      ],
+      "titulo": "Tiroides y embarazo",
+      "alias": [
+        "hipotiroidismo",
+        "levotiroxina",
+        "graves",
+        "tsh",
+        "anti tpo"
+      ],
+      "definicion": "Alteraciones tiroideas que deben interpretarse con rangos propios del embarazo: la hCG baja la TSH entre las semanas 8 y 16.",
+      "diagnostico": [
+        "TSH, anti-TPO y T4 libre en mujeres con factores de riesgo.",
+        "TSH alta con T4 libre baja: hipotiroidismo.",
+        "Distinguir hipertiroidismo transitorio por hCG de la enfermedad de Graves."
+      ],
+      "estudios": [
+        "TSH cada 4 a 6 semanas en tratamiento."
+      ],
+      "tratamiento": [
+        {
+          "titulo": "Conducta",
+          "pasos": [
+            {
+              "etiqueta": "Hipotiroidismo",
+              "texto": "Levotiroxina oral lejos de las comidas."
+            },
+            {
+              "etiqueta": "Hipotiroxinemia aislada",
+              "texto": "No requiere levotiroxina."
+            },
+            {
+              "etiqueta": "Posparto",
+              "texto": "Reevaluar la dosis."
+            }
+          ]
+        }
+      ],
+      "banderas": [
+        "Tirotoxicosis grave o crisis tiroidea.",
+        "Bocio compresivo."
+      ],
+      "algoritmo": {
+        "titulo": "Interpretación",
+        "nodos": [
+          {
+            "t": "inicio",
+            "txt": "TSH alterada"
+          },
+          {
+            "t": "decision",
+            "txt": "¿TSH alta con T4 libre baja?",
+            "si": [
+              {
+                "t": "fin",
+                "txt": "Levotiroxina y control"
+              }
+            ],
+            "no": [
+              {
+                "t": "fin",
+                "txt": "Diferenciar efecto de la hCG, Graves o hipotiroxinemia aislada"
+              }
+            ]
+          }
+        ]
+      },
+      "area": "ginecologia",
+      "unidad": "UP3 · Embarazo",
+      "estado": "guia",
+      "fuente": {
+        "guia": "Consenso SOGIBA de Tiroides y embarazo (2021)",
+        "sociedad": "Consenso SOGIBA de Tiroides y embarazo",
+        "anio": "2021",
+        "archivo": "Guía de Ginecología (esquemas y fuentes)",
+        "tipo": "guia"
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/06-tiroides.svg",
+          "ancho": 560,
+          "alto": 210,
+          "pie": "Tiroides en el embarazo: del laboratorio a la conducta",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
+    },
+    {
+      "id": "obs-epilepsia",
+      "up": [
+        "up3-sec4"
+      ],
+      "titulo": "Epilepsia y embarazo",
+      "alias": [
+        "valproato",
+        "antiepilepticos",
+        "acido folico",
+        "crisis"
+      ],
+      "definicion": "La planificación permite controlar las crisis con el menor riesgo fetal.",
+      "diagnostico": [
+        "Consulta preconcepcional con neurología.",
+        "Diferenciar crisis de eclampsia en el último trimestre."
+      ],
+      "estudios": [
+        "Niveles del fármaco, ecografía detallada y ecocardiografía fetal."
+      ],
+      "tratamiento": [
+        {
+          "titulo": "Conducta",
+          "pasos": [
+            {
+              "etiqueta": "Fármaco",
+              "texto": "El más seguro a la menor dosis eficaz; evitar valproato."
+            },
+            {
+              "etiqueta": "Ácido fólico",
+              "texto": "Antes de la concepción; no suspender la medicación por cuenta propia."
+            },
+            {
+              "etiqueta": "En el parto",
+              "texto": "Crisis: benzodiacepina; si es preeclampsia, magnesio."
+            },
+            {
+              "etiqueta": "Puerperio",
+              "texto": "Ajustar dosis y aconsejar sobre lactancia y cuidados."
+            }
+          ]
+        }
+      ],
+      "banderas": [
+        "Estado epiléptico.",
+        "Primera convulsión en la segunda mitad: pensar eclampsia."
+      ],
+      "algoritmo": {
+        "titulo": "Plan",
+        "nodos": [
+          {
+            "t": "inicio",
+            "txt": "Epiléptica que desea embarazo"
+          },
+          {
+            "t": "accion",
+            "txt": "Ajustar fármaco y ácido fólico"
+          },
+          {
+            "t": "accion",
+            "txt": "Controlar crisis y niveles"
+          },
+          {
+            "t": "fin",
+            "txt": "Ecografía detallada y plan de parto"
+          }
+        ]
+      },
+      "area": "ginecologia",
+      "unidad": "UP3 · Embarazo",
+      "estado": "guia",
+      "fuente": {
+        "guia": "Consenso FASGO de Epilepsia y embarazo (2023)",
+        "sociedad": "Consenso FASGO de Epilepsia y embarazo",
+        "anio": "2023",
+        "archivo": "Guía de Ginecología (esquemas y fuentes)",
+        "tipo": "guia"
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/06-epilepsia.svg",
+          "ancho": 560,
+          "alto": 235,
+          "pie": "Epilepsia: planificar, elegir bien el fármaco y vigilar",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
+    },
+    {
+      "id": "obs-obesidad",
+      "up": [
+        "up3-sec4"
+      ],
+      "titulo": "Obesidad y embarazo",
+      "alias": [
+        "imc 30",
+        "tromboprofilaxis",
+        "macrosomia"
+      ],
+      "definicion": "IMC de 30 o más al inicio: embarazo de alto riesgo materno y fetal.",
+      "diagnostico": [
+        "Mayor riesgo de diabetes, hipertensión, anomalías, macrosomía, cesárea, infección y trombosis."
+      ],
+      "estudios": [
+        "Tamizaje temprano de diabetes; ecografía (técnicamente más difícil) y seguimiento del crecimiento."
+      ],
+      "tratamiento": [
+        {
+          "titulo": "Conducta",
+          "pasos": [
+            {
+              "etiqueta": "Control",
+              "texto": "Ganancia de peso acotada, alimentación y actividad física."
+            },
+            {
+              "etiqueta": "Nacimiento",
+              "texto": "Planificar a más tardar en la semana 40; la obesidad sola no indica cesárea."
+            },
+            {
+              "etiqueta": "Cesárea",
+              "texto": "Ácido tranexámico 1 g y cefazolina 3 g según el consenso."
+            },
+            {
+              "etiqueta": "Puerperio",
+              "texto": "Tromboprofilaxis según riesgo, lactancia y plan de peso."
+            }
+          ]
+        }
+      ],
+      "banderas": [
+        "Disnea o dolor de miembro: tromboembolismo.",
+        "Hipertensión nueva."
+      ],
+      "algoritmo": {
+        "titulo": "Seguimiento",
+        "nodos": [
+          {
+            "t": "inicio",
+            "txt": "IMC 30 o más"
+          },
+          {
+            "t": "accion",
+            "txt": "Tamizaje temprano de diabetes y aspirina según riesgo"
+          },
+          {
+            "t": "accion",
+            "txt": "Seguimiento del crecimiento"
+          },
+          {
+            "t": "fin",
+            "txt": "Planificar nacimiento y tromboprofilaxis"
+          }
+        ]
+      },
+      "area": "ginecologia",
+      "unidad": "UP3 · Embarazo",
+      "estado": "guia",
+      "fuente": {
+        "guia": "Consenso FASGO de Obesidad y embarazo (2024)",
+        "sociedad": "Consenso FASGO de Obesidad y embarazo",
+        "anio": "2024",
+        "archivo": "Guía de Ginecología (esquemas y fuentes)",
+        "tipo": "guia"
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/06-obesidad.svg",
+          "ancho": 560,
+          "alto": 223,
+          "pie": "Obesidad y embarazo: del control prenatal al nacimiento",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
+    },
+    {
+      "id": "obs-trombofilia-saf",
+      "up": [
+        "up3-sec4"
+      ],
+      "titulo": "Síndrome antifosfolípido obstétrico",
+      "alias": [
+        "saf",
+        "anticuerpos antifosfolipidos",
+        "heparina",
+        "perdida recurrente",
+        "trombofilia"
+      ],
+      "definicion": "Complicaciones del embarazo o trombosis asociadas a anticuerpos antifosfolípidos persistentes.",
+      "diagnostico": [
+        "Estudiar anticuerpos ante pérdidas recurrentes tempranas; no pedir trombofilia hereditaria de rutina.",
+        "Diagnóstico por criterios clínicos y de laboratorio persistentes."
+      ],
+      "estudios": [
+        "Anticoagulante lúpico, anticardiolipinas y anti beta 2 glicoproteína I, repetidos."
+      ],
+      "tratamiento": [
+        {
+          "titulo": "Tratamiento",
+          "pasos": [
+            {
+              "etiqueta": "Preconcepción",
+              "texto": "Aspirina al menos un mes antes."
+            },
+            {
+              "etiqueta": "SAF obstétrico",
+              "texto": "Heparina profiláctica desde la β-hCG positiva más aspirina en dosis baja."
+            },
+            {
+              "etiqueta": "Duración",
+              "texto": "Aspirina hasta las 36 semanas y heparina todo el embarazo."
+            },
+            {
+              "etiqueta": "Portadoras sin SAF",
+              "texto": "Aspirina, o heparina y aspirina si hay triple positividad."
+            }
+          ]
+        }
+      ],
+      "banderas": [
+        "Trombosis.",
+        "Preeclampsia precoz o restricción grave."
+      ],
+      "algoritmo": {
+        "titulo": "SAF",
+        "nodos": [
+          {
+            "t": "inicio",
+            "txt": "Pérdidas recurrentes o evento obstétrico"
+          },
+          {
+            "t": "accion",
+            "txt": "Anticuerpos antifosfolípidos"
+          },
+          {
+            "t": "decision",
+            "txt": "¿Criterios de SAF?",
+            "si": [
+              {
+                "t": "fin",
+                "txt": "Aspirina y heparina"
+              }
+            ],
+            "no": [
+              {
+                "t": "fin",
+                "txt": "Individualizar según los anticuerpos"
+              }
+            ]
+          }
+        ]
+      },
+      "area": "ginecologia",
+      "unidad": "UP3 · Embarazo",
+      "estado": "guia",
+      "fuente": {
+        "guia": "Consenso FASGO de Trombofilia y embarazo (2021)",
+        "sociedad": "Consenso FASGO de Trombofilia y embarazo",
+        "anio": "2021",
+        "archivo": "Guía de Ginecología (esquemas y fuentes)",
+        "tipo": "guia"
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/06-saf.svg",
+          "ancho": 560,
+          "alto": 235,
+          "pie": "Síndrome antifosfolípido obstétrico: estudio y tratamiento",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
+    },
+    {
+      "id": "obs-lupus",
+      "up": [
+        "up3-sec4"
+      ],
+      "titulo": "Lupus y embarazo",
+      "alias": [
+        "les",
+        "hidroxicloroquina",
+        "anti ro",
+        "bloqueo cardiaco fetal",
+        "nefritis lupica"
+      ],
+      "definicion": "El mejor pronóstico se logra planificando el embarazo con la enfermedad inactiva por al menos 6 meses.",
+      "diagnostico": [
+        "Distinguir brote de nefritis de preeclampsia: complemento, sedimento y anticuerpos."
+      ],
+      "estudios": [
+        "Anticuerpos antifosfolípidos y anti-Ro; función renal, proteinuria y complemento."
+      ],
+      "tratamiento": [
+        {
+          "titulo": "Conducta",
+          "pasos": [
+            {
+              "etiqueta": "Fármacos",
+              "texto": "Evitar micofenolato, metotrexato y ciclofosfamida; mantener hidroxicloroquina."
+            },
+            {
+              "etiqueta": "Aspirina",
+              "texto": "Dosis baja para prevenir preeclampsia."
+            },
+            {
+              "etiqueta": "Anti-Ro positivo",
+              "texto": "Vigilar bloqueo cardíaco fetal."
+            },
+            {
+              "etiqueta": "Puerperio",
+              "texto": "Vigilar brotes y ajustar según lactancia."
+            }
+          ]
+        }
+      ],
+      "banderas": [
+        "Nefritis activa.",
+        "Bradicardia fetal.",
+        "Trombosis."
+      ],
+      "algoritmo": {
+        "titulo": "Planificación",
+        "nodos": [
+          {
+            "t": "inicio",
+            "txt": "Paciente con lupus"
+          },
+          {
+            "t": "decision",
+            "txt": "¿Inactivo 6 meses?",
+            "si": [
+              {
+                "t": "accion",
+                "txt": "Ajustar fármacos y planificar"
+              },
+              {
+                "t": "fin",
+                "txt": "Control conjunto"
+              }
+            ],
+            "no": [
+              {
+                "t": "fin",
+                "txt": "Diferir el embarazo y controlar la actividad"
+              }
+            ]
+          }
+        ]
+      },
+      "area": "ginecologia",
+      "unidad": "UP3 · Embarazo",
+      "estado": "guia",
+      "fuente": {
+        "guia": "Williams, Obstetricia, 26.ª ed. (2022), cap. 62",
+        "sociedad": "Williams",
+        "anio": "2022",
+        "archivo": "Guía de Ginecología (esquemas y fuentes)",
+        "tipo": "libro"
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/06-lupus.svg",
+          "ancho": 560,
+          "alto": 235,
+          "pie": "Lupus y embarazo: planificar, vigilar y distinguir",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
+    },
+    {
+      "id": "obs-cardiopatia",
+      "up": [
+        "up3-sec4"
+      ],
+      "titulo": "Cardiopatía y embarazo",
+      "alias": [
+        "estenosis mitral",
+        "miocardiopatia periparto",
+        "riesgo cardiovascular"
+      ],
+      "definicion": "El aumento del volumen y del gasto cardíaco puede descompensar una cardiopatía.",
+      "diagnostico": [
+        "Estratificar el riesgo antes del embarazo.",
+        "Miocardiopatía periparto: insuficiencia cardíaca en el último mes y hasta 5 meses posparto."
+      ],
+      "estudios": [
+        "Ecocardiograma, ECG y péptidos natriuréticos según el caso."
+      ],
+      "tratamiento": [
+        {
+          "titulo": "Conducta",
+          "pasos": [
+            {
+              "etiqueta": "Equipo",
+              "texto": "Obstetricia, cardiología y anestesia en un centro con recursos."
+            },
+            {
+              "etiqueta": "Estenosis mitral",
+              "texto": "Evitar taquicardia y sobrecarga; betabloqueantes si hace falta."
+            },
+            {
+              "etiqueta": "Miocardiopatía periparto",
+              "texto": "Anticoagular si la fracción de eyección es de 30 a 35 % o menor."
+            },
+            {
+              "etiqueta": "Parto",
+              "texto": "Vaginal salvo indicación obstétrica o cardíaca; buena analgesia."
+            },
+            {
+              "etiqueta": "Puerperio inmediato",
+              "texto": "Vigilancia estrecha."
+            }
+          ]
+        }
+      ],
+      "banderas": [
+        "Disnea de reposo, ortopnea, síncope o dolor torácico."
+      ],
+      "algoritmo": {
+        "titulo": "Control",
+        "nodos": [
+          {
+            "t": "inicio",
+            "txt": "Embarazada con cardiopatía"
+          },
+          {
+            "t": "accion",
+            "txt": "Estratificar y control conjunto"
+          },
+          {
+            "t": "decision",
+            "txt": "¿Descompensación?",
+            "si": [
+              {
+                "t": "fin",
+                "txt": "Internar y tratar; decidir nacimiento"
+              }
+            ],
+            "no": [
+              {
+                "t": "fin",
+                "txt": "Parto planificado y vigilancia puerperal"
+              }
+            ]
+          }
+        ]
+      },
+      "area": "ginecologia",
+      "unidad": "UP3 · Embarazo",
+      "estado": "guia",
+      "fuente": {
+        "guia": "Williams, Obstetricia, 26.ª ed. (2022), cap. 52",
+        "sociedad": "Williams",
+        "anio": "2022",
+        "archivo": "Guía de Ginecología (esquemas y fuentes)",
+        "tipo": "libro"
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/06-cardiopatia.svg",
+          "ancho": 560,
+          "alto": 210,
+          "pie": "Cardiopatía y embarazo: del riesgo al parto",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
+    },
+    {
+      "id": "obs-zika",
+      "up": [
+        "up3-sec4"
+      ],
+      "titulo": "Zika en el embarazo",
+      "alias": [
+        "microcefalia",
+        "dengue",
+        "sindrome congenito por zika"
+      ],
+      "definicion": "Infección por flavivirus con riesgo de síndrome congénito, aun con madre poco sintomática.",
+      "diagnostico": [
+        "Fiebre, erupción y conjuntivitis en quien vive o viajó a zona con transmisión.",
+        "Descartar dengue."
+      ],
+      "estudios": [
+        "PCR en suero y orina para zika y dengue (hasta 12 semanas desde los síntomas) e IgM si hace falta.",
+        "Ecografía seriada: microcefalia, calcificaciones y ventriculomegalia."
+      ],
+      "tratamiento": [
+        {
+          "titulo": "Conducta",
+          "pasos": [
+            {
+              "etiqueta": "Soporte",
+              "texto": "Evitar AINE y aspirina hasta descartar dengue."
+            },
+            {
+              "etiqueta": "Síndrome congénito sospechado",
+              "texto": "PCR e IgM y medicina fetal."
+            },
+            {
+              "etiqueta": "Prevención",
+              "texto": "Repelente, redes y preservativo con parejas expuestas."
+            }
+          ]
+        }
+      ],
+      "banderas": [
+        "Signos de alarma de dengue.",
+        "Hallazgos fetales en la ecografía."
+      ],
+      "algoritmo": {
+        "titulo": "Estudio",
+        "nodos": [
+          {
+            "t": "inicio",
+            "txt": "Embarazada con sospecha"
+          },
+          {
+            "t": "accion",
+            "txt": "PCR para zika y dengue"
+          },
+          {
+            "t": "decision",
+            "txt": "¿Zika probable o confirmado?",
+            "si": [
+              {
+                "t": "fin",
+                "txt": "Ecografía seriada y medicina fetal"
+              }
+            ],
+            "no": [
+              {
+                "t": "fin",
+                "txt": "Seguir control y prevención"
+              }
+            ]
+          }
+        ]
+      },
+      "area": "ginecologia",
+      "unidad": "UP3 · Embarazo",
+      "estado": "guia",
+      "fuente": {
+        "guia": "Williams, Obstetricia, 26.ª ed. (2022), cap. 67",
+        "sociedad": "Williams",
+        "anio": "2022",
+        "archivo": "Guía de Ginecología (esquemas y fuentes)",
+        "tipo": "libro"
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/06-zika.svg",
+          "ancho": 560,
+          "alto": 223,
+          "pie": "Embarazada con sospecha de zika: del estudio al seguimiento",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
+    },
+    {
+      "id": "obs-feocromocitoma",
+      "up": [
+        "up3-sec4"
+      ],
+      "titulo": "Feocromocitoma en el embarazo",
+      "alias": [
+        "hipertension paroxistica",
+        "metanefrinas",
+        "fenoxibenzamina",
+        "bloqueo alfa"
+      ],
+      "definicion": "Tumor productor de catecolaminas, raro en el embarazo y de alta mortalidad si no se diagnostica.",
+      "diagnostico": [
+        "Hipertensión paroxística con cefalea, sudoración y palpitaciones, sin proteinuria."
+      ],
+      "estudios": [
+        "Metanefrinas y catecolaminas en orina de 24 horas o metanefrinas plasmáticas; resonancia."
+      ],
+      "tratamiento": [
+        {
+          "titulo": "Conducta",
+          "pasos": [
+            {
+              "etiqueta": "Primero",
+              "texto": "Bloqueo alfa (fenoxibenzamina); recién después beta."
+            },
+            {
+              "etiqueta": "Cirugía",
+              "texto": "Resección laparoscópica, de preferencia en el segundo trimestre."
+            },
+            {
+              "etiqueta": "Diagnóstico tardío",
+              "texto": "Cesárea con resección."
+            }
+          ]
+        }
+      ],
+      "banderas": [
+        "Crisis hipertensiva.",
+        "Betabloqueante antes del bloqueo alfa."
+      ],
+      "algoritmo": {
+        "titulo": "Sospecha",
+        "nodos": [
+          {
+            "t": "inicio",
+            "txt": "Hipertensión paroxística"
+          },
+          {
+            "t": "accion",
+            "txt": "Metanefrinas y resonancia"
+          },
+          {
+            "t": "decision",
+            "txt": "¿Confirmado?",
+            "si": [
+              {
+                "t": "fin",
+                "txt": "Bloqueo alfa, luego beta y cirugía"
+              }
+            ],
+            "no": [
+              {
+                "t": "fin",
+                "txt": "Buscar otra causa"
+              }
+            ]
+          }
+        ]
+      },
+      "area": "ginecologia",
+      "unidad": "UP3 · Embarazo",
+      "estado": "guia",
+      "fuente": {
+        "guia": "Williams, Obstetricia, 26.ª ed. (2022), cap. 61",
+        "sociedad": "Williams",
+        "anio": "2022",
+        "archivo": "Guía de Ginecología (esquemas y fuentes)",
+        "tipo": "libro"
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/06-feo.svg",
+          "ancho": 560,
+          "alto": 210,
+          "pie": "Sospecha de feocromocitoma en el embarazo",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
+    },
+    {
+      "id": "obs-prolongado",
+      "up": [
+        "up3-sec4"
+      ],
+      "titulo": "Embarazo prolongado",
+      "alias": [
+        "postermino",
+        "41 semanas",
+        "induccion",
+        "bishop"
+      ],
+      "definicion": "Término tardío: 41+0 a 41+6. Posmaduro: 42 semanas o más.",
+      "diagnostico": [
+        "Confirmar la edad gestacional con la ecografía más precoz."
+      ],
+      "estudios": [
+        "Monitoreo, líquido amniótico y movimientos fetales si se espera."
+      ],
+      "tratamiento": [
+        {
+          "titulo": "Conducta",
+          "pasos": [
+            {
+              "etiqueta": "41 semanas",
+              "texto": "Ofrecer inducción."
+            },
+            {
+              "etiqueta": "Si se espera",
+              "texto": "Vigilancia fetal."
+            },
+            {
+              "etiqueta": "42 semanas",
+              "texto": "No seguir esperando: sube el riesgo de muerte fetal."
+            },
+            {
+              "etiqueta": "Cuello",
+              "texto": "Evaluar Bishop y madurar si es desfavorable."
+            }
+          ]
+        }
+      ],
+      "banderas": [
+        "Oligoamnios.",
+        "Menos movimientos.",
+        "Meconio o registro alterado."
+      ],
+      "algoritmo": {
+        "titulo": "Conducta",
+        "nodos": [
+          {
+            "t": "inicio",
+            "txt": "Embarazo de 41 semanas"
+          },
+          {
+            "t": "accion",
+            "txt": "Confirmar fecha y evaluar cuello"
+          },
+          {
+            "t": "decision",
+            "txt": "¿Acepta inducción?",
+            "si": [
+              {
+                "t": "fin",
+                "txt": "Inducir (madurar si hace falta)"
+              }
+            ],
+            "no": [
+              {
+                "t": "fin",
+                "txt": "Vigilancia fetal estrecha y no pasar las 42"
+              }
+            ]
+          }
+        ]
+      },
+      "area": "ginecologia",
+      "unidad": "UP3 · Embarazo",
+      "estado": "guia",
+      "fuente": {
+        "guia": "Williams, Obstetricia, 26.ª ed. (2022), cap. 46",
+        "sociedad": "Williams",
+        "anio": "2022",
+        "archivo": "Guía de Ginecología (esquemas y fuentes)",
+        "tipo": "libro"
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/06-prolongado.svg",
+          "ancho": 560,
+          "alto": 235,
+          "pie": "Embarazo prolongado: del cálculo de la fecha a la inducción",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
+    },
+    {
+      "id": "obs-canal-mecanismo",
+      "up": [
+        "up3-sec5"
+      ],
+      "titulo": "Canal del parto y movimientos cardinales",
+      "alias": [
+        "pelvis obstetrica",
+        "diametros",
+        "encajamiento",
+        "rotacion interna",
+        "occipucio"
+      ],
+      "definicion": "Recorrido del feto por la pelvis ósea y el canal blando en la presentación de occipucio.",
+      "diagnostico": [
+        "Estrecho superior: anteroposterior 11 cm (obstétrico 10,5), transverso útil 13 y oblicuos 12.",
+        "Estrecho medio: biciático 11 cm.",
+        "Estrecho inferior: biisquiático 11 cm; subcoccisubpubiano 9 cm que llega a 11 con la retropulsión del cóccix.",
+        "Movimientos: encajamiento, descenso, flexión, rotación interna, extensión, rotación externa y expulsión."
+      ],
+      "estudios": [
+        "Tacto vaginal: dilatación, borramiento, plano y variedad de posición."
+      ],
+      "tratamiento": [
+        {
+          "titulo": "Para el oral",
+          "pasos": [
+            {
+              "etiqueta": "Encajamiento",
+              "texto": "El biparietal pasa el estrecho superior."
+            },
+            {
+              "etiqueta": "Flexión",
+              "texto": "Ofrece el diámetro menor."
+            },
+            {
+              "etiqueta": "Extensión",
+              "texto": "La cabeza nace bajo la sínfisis."
+            }
+          ]
+        }
+      ],
+      "banderas": [
+        "Falta de descenso o de rotación: distocia."
+      ],
+      "algoritmo": {
+        "titulo": "Mecanismo del parto",
+        "nodos": [
+          {
+            "t": "inicio",
+            "txt": "Cabeza en el estrecho superior"
+          },
+          {
+            "t": "accion",
+            "txt": "Encajamiento, descenso y flexión"
+          },
+          {
+            "t": "accion",
+            "txt": "Rotación interna"
+          },
+          {
+            "t": "accion",
+            "txt": "Extensión"
+          },
+          {
+            "t": "fin",
+            "txt": "Rotación externa y expulsión"
+          }
+        ]
+      },
+      "area": "ginecologia",
+      "unidad": "UP3 · Parto y puerperio",
+      "estado": "guia",
+      "fuente": {
+        "guia": "Williams, Obstetricia, 26.ª ed. (2022), caps. 22-23",
+        "sociedad": "Williams",
+        "anio": "2022",
+        "archivo": "Guía de Ginecología (esquemas y fuentes)",
+        "tipo": "libro"
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/07-canal.svg",
+          "ancho": 560,
+          "alto": 235,
+          "pie": "Recorrido del feto por el canal del parto: de la entrada al desprendimiento",
+          "credito": "Esquema propio de NikaMed"
+        },
+        {
+          "src": "assets/flashcards/esq-gin/07-cardinales.svg",
+          "ancho": 560,
+          "alto": 223,
+          "pie": "Los siete movimientos cardinales del parto en presentación de occipucio",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
+    },
+    {
+      "id": "obs-fases-parto",
+      "up": [
+        "up3-sec5"
+      ],
+      "titulo": "Fases del parto",
+      "alias": [
+        "quiescencia",
+        "activacion",
+        "trabajo de parto",
+        "puerperio",
+        "periodos del parto"
+      ],
+      "definicion": "Cuatro fases fisiológicas: quiescencia, preparación, trabajo de parto y puerperio.",
+      "diagnostico": [
+        "Fase 1: miometrio quieto (la mayor parte del embarazo); el cuello se reblandece.",
+        "Fase 2: activación uterina, maduración cervical y formación del segmento.",
+        "Fase 3: dilatación, expulsión y alumbramiento.",
+        "Fase 4: contracción persistente, involución, reparación y lactogénesis."
+      ],
+      "estudios": [
+        "Dinámica uterina, tacto vaginal y control fetal."
+      ],
+      "tratamiento": [
+        {
+          "titulo": "Para el oral",
+          "pasos": [
+            {
+              "etiqueta": "Fase 3",
+              "texto": "Corresponde a los tres períodos clínicos del parto."
+            },
+            {
+              "etiqueta": "Fase 4",
+              "texto": "La retracción uterina cohíbe la hemorragia."
+            }
+          ]
+        }
+      ],
+      "banderas": [
+        "Útero blando después del alumbramiento: atonía."
+      ],
+      "algoritmo": {
+        "titulo": "Secuencia",
+        "nodos": [
+          {
+            "t": "inicio",
+            "txt": "Fin del embarazo"
+          },
+          {
+            "t": "accion",
+            "txt": "Activación y maduración"
+          },
+          {
+            "t": "accion",
+            "txt": "Trabajo de parto"
+          },
+          {
+            "t": "fin",
+            "txt": "Puerperio"
+          }
+        ]
+      },
+      "area": "ginecologia",
+      "unidad": "UP3 · Parto y puerperio",
+      "estado": "guia",
+      "fuente": {
+        "guia": "Williams, Obstetricia, 26.ª ed. (2022), cap. 21 (figura 21-3)",
+        "sociedad": "Williams",
+        "anio": "2022",
+        "archivo": "Guía de Ginecología (esquemas y fuentes)",
+        "tipo": "libro"
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/07-fases-parto.svg",
+          "ancho": 560,
+          "alto": 152,
+          "pie": "Las cuatro fases del parto: de la quietud a la recuperación",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
+    },
+    {
+      "id": "obs-monitoreo-fcf",
+      "up": [
+        "up3-sec5"
+      ],
+      "titulo": "Registro de la frecuencia cardíaca fetal: categorías",
+      "alias": [
+        "monitoreo intraparto",
+        "desaceleraciones",
+        "variabilidad",
+        "categoria iii"
+      ],
+      "definicion": "Interpretación por línea de base, variabilidad, aceleraciones y desaceleraciones.",
+      "diagnostico": [
+        "Categoría I: base 110 a 160, variabilidad moderada, sin desaceleraciones tardías ni variables.",
+        "Categoría II: todo lo que no es I ni III.",
+        "Categoría III: variabilidad ausente con tardías o variables recurrentes, bradicardia, o patrón sinusoidal."
+      ],
+      "estudios": [
+        "Cardiotocografía continua según el riesgo."
+      ],
+      "tratamiento": [
+        {
+          "titulo": "Conducta",
+          "pasos": [
+            {
+              "etiqueta": "I",
+              "texto": "Control de rutina."
+            },
+            {
+              "etiqueta": "II",
+              "texto": "Evaluar, reanimar intraútero y vigilar."
+            },
+            {
+              "etiqueta": "III",
+              "texto": "Reanimación y nacimiento rápido si no se corrige."
+            }
+          ]
+        }
+      ],
+      "banderas": [
+        "Categoría III.",
+        "Bradicardia sostenida."
+      ],
+      "algoritmo": {
+        "titulo": "Categorías",
+        "nodos": [
+          {
+            "t": "inicio",
+            "txt": "Registro intraparto"
+          },
+          {
+            "t": "decision",
+            "txt": "¿Categoría III?",
+            "si": [
+              {
+                "t": "fin",
+                "txt": "Reanimar y nacimiento rápido si no corrige"
+              }
+            ],
+            "no": [
+              {
+                "t": "fin",
+                "txt": "Continuar vigilancia según categoría"
+              }
+            ]
+          }
+        ]
+      },
+      "area": "ginecologia",
+      "unidad": "UP3 · Parto y puerperio",
+      "estado": "guia",
+      "fuente": {
+        "guia": "Williams, Obstetricia, 26.ª ed. (2022), cap. 24 (NICHD/ACOG)",
+        "sociedad": "Williams",
+        "anio": "2022",
+        "archivo": "Guía de Ginecología (esquemas y fuentes)",
+        "tipo": "libro"
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/07-cat-fcf.svg",
+          "ancho": 560,
+          "alto": 200,
+          "pie": "Sistema de tres categorías para interpretar el registro de la frecuencia cardíaca fetal",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
+    },
+    {
+      "id": "obs-distocia-hombros",
+      "up": [
+        "up3-sec5"
+      ],
+      "titulo": "Distocia de hombros",
+      "alias": [
+        "mcroberts",
+        "signo de la tortuga",
+        "rubin",
+        "woods",
+        "presion suprapubica"
+      ],
+      "definicion": "Falta de salida de los hombros tras la cabeza. Emergencia obstétrica.",
+      "diagnostico": [
+        "Cabeza que se retrae contra el periné (signo de la tortuga) y hombros que no descienden."
+      ],
+      "estudios": [
+        "Diagnóstico clínico."
+      ],
+      "tratamiento": [
+        {
+          "titulo": "Maniobras en orden",
+          "pasos": [
+            {
+              "etiqueta": "Primero",
+              "texto": "Pedir ayuda, anotar la hora; no traccionar fuerte ni presionar el fondo."
+            },
+            {
+              "etiqueta": "McRoberts",
+              "texto": "Hiperflexión de muslos con presión suprapúbica."
+            },
+            {
+              "etiqueta": "Internas",
+              "texto": "Rubin, Woods o extracción del brazo posterior."
+            },
+            {
+              "etiqueta": "Otras",
+              "texto": "Posición en cuatro apoyos y maniobras de rescate."
+            },
+            {
+              "etiqueta": "Después",
+              "texto": "Registrar, reanimar al recién nacido y buscar hemorragia y desgarros."
+            }
+          ]
+        }
+      ],
+      "banderas": [
+        "Lesión del plexo braquial, asfixia, hemorragia materna."
+      ],
+      "algoritmo": {
+        "titulo": "Maniobras",
+        "nodos": [
+          {
+            "t": "inicio",
+            "txt": "Hombros retenidos"
+          },
+          {
+            "t": "accion",
+            "txt": "Pedir ayuda y McRoberts con presión suprapúbica"
+          },
+          {
+            "t": "decision",
+            "txt": "¿Sale?",
+            "si": [
+              {
+                "t": "fin",
+                "txt": "Reanimación y registro"
+              }
+            ],
+            "no": [
+              {
+                "t": "fin",
+                "txt": "Maniobras internas y brazo posterior"
+              }
+            ]
+          }
+        ]
+      },
+      "area": "ginecologia",
+      "unidad": "UP3 · Parto y puerperio",
+      "estado": "guia",
+      "fuente": {
+        "guia": "Consenso FASGO de Distocia de hombros y Williams, Obstetricia, 26.ª ed. (2022)",
+        "sociedad": "Consenso FASGO de Distocia de hombros y Williams",
+        "anio": "2022",
+        "archivo": "Guía de Ginecología (esquemas y fuentes)",
+        "tipo": "guia"
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/07-dh.svg",
+          "ancho": 560,
+          "alto": 223,
+          "pie": "Distocia de hombros: maniobras en orden",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
+    },
+    {
+      "id": "obs-parto-instrumental",
+      "up": [
+        "up3-sec5"
+      ],
+      "titulo": "Parto instrumental",
+      "alias": [
+        "forceps",
+        "vacuum",
+        "ventosa",
+        "expulsivo prolongado"
+      ],
+      "definicion": "Asistencia del expulsivo con fórceps o ventosa.",
+      "diagnostico": [
+        "Indicaciones: expulsivo prolongado, compromiso fetal o motivo materno."
+      ],
+      "estudios": [
+        "Condiciones: dilatación completa, membranas rotas, cabeza encajada, posición conocida y vejiga vacía."
+      ],
+      "tratamiento": [
+        {
+          "titulo": "Pasos",
+          "pasos": [
+            {
+              "etiqueta": "Antes",
+              "texto": "Consentimiento, analgesia, operador entrenado y cesárea disponible."
+            },
+            {
+              "etiqueta": "Aplicación",
+              "texto": "Tracción coordinada con las contracciones."
+            },
+            {
+              "etiqueta": "Límite",
+              "texto": "Si no hay descenso con tracciones razonables, suspender."
+            },
+            {
+              "etiqueta": "Después",
+              "texto": "Revisar canal y periné, evaluar al recién nacido y registrar."
+            }
+          ]
+        }
+      ],
+      "banderas": [
+        "Falla de la instrumentación.",
+        "Desgarro grave o cefalohematoma."
+      ],
+      "algoritmo": {
+        "titulo": "Decisión",
+        "nodos": [
+          {
+            "t": "inicio",
+            "txt": "Indicación de instrumentar"
+          },
+          {
+            "t": "decision",
+            "txt": "¿Se cumplen las condiciones?",
+            "si": [
+              {
+                "t": "accion",
+                "txt": "Tracción con las contracciones"
+              },
+              {
+                "t": "fin",
+                "txt": "Revisar y registrar"
+              }
+            ],
+            "no": [
+              {
+                "t": "fin",
+                "txt": "No instrumentar; considerar cesárea"
+              }
+            ]
+          }
+        ]
+      },
+      "area": "ginecologia",
+      "unidad": "UP3 · Parto y puerperio",
+      "estado": "guia",
+      "fuente": {
+        "guia": "Williams, Obstetricia, 26.ª ed. (2022)",
+        "sociedad": "Williams",
+        "anio": "2022",
+        "archivo": "Guía de Ginecología (esquemas y fuentes)",
+        "tipo": "libro"
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/07-instrumental.svg",
+          "ancho": 560,
+          "alto": 210,
+          "pie": "Parto instrumental: condiciones y pasos",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
+    },
+    {
+      "id": "obs-desgarros-perineales",
+      "up": [
+        "up3-sec5"
+      ],
+      "titulo": "Desgarros perineales",
+      "alias": [
+        "oasis",
+        "episiotomia",
+        "esfinter anal"
+      ],
+      "definicion": "Lesiones del periné durante el parto, clasificadas en cuatro grados.",
+      "diagnostico": [
+        "Grado 1: piel y mucosa vaginal. Grado 2: músculos del periné sin esfínter.",
+        "Grado 3: esfínter anal (3a menos de 50 % del externo; 3b más de 50 %; 3c también el interno).",
+        "Grado 4: esfínter y mucosa rectal."
+      ],
+      "estudios": [
+        "Examen sistemático con tacto rectal después del parto."
+      ],
+      "tratamiento": [
+        {
+          "titulo": "Conducta",
+          "pasos": [
+            {
+              "etiqueta": "1 y 2",
+              "texto": "Sutura según técnica."
+            },
+            {
+              "etiqueta": "3 y 4",
+              "texto": "Reparación en quirófano por operador entrenado, antibióticos y seguimiento."
+            },
+            {
+              "etiqueta": "Prevención",
+              "texto": "Episiotomía selectiva, protección del periné y control de la cabeza."
+            }
+          ]
+        }
+      ],
+      "banderas": [
+        "Incontinencia de gases o heces.",
+        "Hematoma o infección."
+      ],
+      "algoritmo": {
+        "titulo": "Clasificación y reparación",
+        "nodos": [
+          {
+            "t": "inicio",
+            "txt": "Desgarro tras el parto"
+          },
+          {
+            "t": "accion",
+            "txt": "Tacto rectal"
+          },
+          {
+            "t": "decision",
+            "txt": "¿Compromete el esfínter?",
+            "si": [
+              {
+                "t": "fin",
+                "txt": "Reparar en quirófano con antibiótico"
+              }
+            ],
+            "no": [
+              {
+                "t": "fin",
+                "txt": "Suturar y controlar"
+              }
+            ]
+          }
+        ]
+      },
+      "area": "ginecologia",
+      "unidad": "UP3 · Parto y puerperio",
+      "estado": "guia",
+      "fuente": {
+        "guia": "Williams, Obstetricia, 26.ª ed. (2022)",
+        "sociedad": "Williams",
+        "anio": "2022",
+        "archivo": "Guía de Ginecología (esquemas y fuentes)",
+        "tipo": "libro"
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/07-desgarros.svg",
+          "ancho": 560,
+          "alto": 223,
+          "pie": "Desgarros perineales: clasificación y conducta",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
+    },
+    {
+      "id": "obs-reanimacion-neonatal",
+      "up": [
+        "up3-sec5"
+      ],
+      "titulo": "Reanimación del recién nacido",
+      "alias": [
+        "ventilacion a presion positiva",
+        "mr sopa",
+        "compresiones 3:1",
+        "adrenalina neonatal"
+      ],
+      "definicion": "Secuencia guiada por el tono, el esfuerzo respiratorio y la frecuencia cardíaca. La ventilación es la medida clave.",
+      "diagnostico": [
+        "Vigoroso: piel con piel, secar y abrigar.",
+        "Apnea, jadeo o frecuencia menor de 100: ventilar en los primeros 60 segundos (aire ambiente, 40 a 60 por minuto)."
+      ],
+      "estudios": [
+        "Oximetría preductal y monitor cardíaco."
+      ],
+      "tratamiento": [
+        {
+          "titulo": "Escalera",
+          "pasos": [
+            {
+              "etiqueta": "Frecuencia menor de 100",
+              "texto": "Corregir la ventilación (MR. SOPA)."
+            },
+            {
+              "etiqueta": "Menor de 60",
+              "texto": "Intubar, compresiones 3:1 y oxígeno al 100 %."
+            },
+            {
+              "etiqueta": "Persiste menor de 60",
+              "texto": "Adrenalina 0,01 a 0,03 mg/kg endovenosa."
+            },
+            {
+              "etiqueta": "Sin latido tras 20 minutos",
+              "texto": "Considerar suspender, decisión individualizada."
+            }
+          ]
+        }
+      ],
+      "banderas": [
+        "Bradicardia que no responde.",
+        "Líquido meconial en un recién nacido no vigoroso."
+      ],
+      "algoritmo": {
+        "titulo": "Reanimación",
+        "nodos": [
+          {
+            "t": "inicio",
+            "txt": "Nacimiento"
+          },
+          {
+            "t": "decision",
+            "txt": "¿Vigoroso?",
+            "si": [
+              {
+                "t": "fin",
+                "txt": "Piel con piel"
+              }
+            ],
+            "no": [
+              {
+                "t": "accion",
+                "txt": "Ventilar"
+              },
+              {
+                "t": "decision",
+                "txt": "¿Frecuencia menor de 60?",
+                "si": [
+                  {
+                    "t": "fin",
+                    "txt": "Intubar, compresiones y adrenalina"
+                  }
+                ],
+                "no": [
+                  {
+                    "t": "fin",
+                    "txt": "Mantener ventilación y reevaluar"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "area": "ginecologia",
+      "unidad": "UP3 · Parto y puerperio",
+      "estado": "guia",
+      "fuente": {
+        "guia": "Williams, Obstetricia, 26.ª ed. (2022), cap. 32 (ILCOR/AAP/AHA 2020)",
+        "sociedad": "Williams",
+        "anio": "2020",
+        "archivo": "Guía de Ginecología (esquemas y fuentes)",
+        "tipo": "libro"
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/07-reanim.svg",
+          "ancho": 560,
+          "alto": 235,
+          "pie": "Reanimación del recién nacido: pasos según la frecuencia cardíaca",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
+    },
+    {
+      "id": "gin-cancer-ovario",
+      "up": [
+        "up4"
+      ],
+      "titulo": "Cáncer de ovario epitelial",
+      "alias": [
+        "ca 125",
+        "citorreduccion",
+        "ascitis",
+        "carcinomatosis"
+      ],
+      "definicion": "Neoplasia maligna de diagnóstico habitualmente tardío por síntomas inespecíficos.",
+      "diagnostico": [
+        "Masa pelviana sospechosa, ascitis y CA-125 elevado."
+      ],
+      "estudios": [
+        "Ecografía, TC de extensión y valoración de operabilidad; anatomía patológica."
+      ],
+      "tratamiento": [
+        {
+          "titulo": "Tratamiento",
+          "pasos": [
+            {
+              "etiqueta": "Cirugía",
+              "texto": "Incisión xifopubiana: histerectomía, anexectomía bilateral, omentectomía y estadificación."
+            },
+            {
+              "etiqueta": "Objetivo",
+              "texto": "Sin residuo macroscópico; si no, óptima (1 cm o menos)."
+            },
+            {
+              "etiqueta": "Complementario",
+              "texto": "Quimioterapia con platino según estadio e histología."
+            },
+            {
+              "etiqueta": "Seguimiento",
+              "texto": "Consejo genético y cuidados paliativos si corresponde."
+            }
+          ]
+        }
+      ],
+      "banderas": [
+        "Oclusión intestinal.",
+        "Derrame pleural.",
+        "Masa que crece en la posmenopausia."
+      ],
+      "algoritmo": {
+        "titulo": "Conducta",
+        "nodos": [
+          {
+            "t": "inicio",
+            "txt": "Masa sospechosa"
+          },
+          {
+            "t": "accion",
+            "txt": "Marcadores y estudios de extensión"
+          },
+          {
+            "t": "decision",
+            "txt": "¿Operable con citorreducción óptima?",
+            "si": [
+              {
+                "t": "fin",
+                "txt": "Cirugía y quimioterapia"
+              }
+            ],
+            "no": [
+              {
+                "t": "fin",
+                "txt": "Quimioterapia neoadyuvante y reevaluar"
+              }
+            ]
+          }
+        ]
+      },
+      "area": "ginecologia",
+      "unidad": "UP4 · Adulta mayor",
+      "estado": "guia",
+      "fuente": {
+        "guia": "Gori, Ginecología, 3.ª ed. (2016), cap. 28",
+        "sociedad": "Gori",
+        "anio": "2016",
+        "archivo": "Guía de Ginecología (esquemas y fuentes)",
+        "tipo": "libro"
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/08-ovario.svg",
+          "ancho": 560,
+          "alto": 223,
+          "pie": "Cáncer de ovario: de la sospecha al tratamiento",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
+    },
+    {
+      "id": "gin-tumores-germinales-ovario",
+      "up": [
+        "up4"
+      ],
+      "titulo": "Tumores no epiteliales de ovario",
+      "alias": [
+        "disgerminoma",
+        "saco vitelino",
+        "teratoma inmaduro",
+        "granulosa",
+        "sertoli leydig",
+        "afp",
+        "bep"
+      ],
+      "definicion": "Tumores germinales y de los cordones sexuales-estroma, típicos de mujeres jóvenes en el caso de los germinales.",
+      "diagnostico": [
+        "Masa pelviana sólida en una mujer joven."
+      ],
+      "estudios": [
+        "hCG, AFP, LDH e inhibina; imágenes."
+      ],
+      "tratamiento": [
+        {
+          "titulo": "Tratamiento",
+          "pasos": [
+            {
+              "etiqueta": "Cirugía",
+              "texto": "Conservadora con estadificación si desea fertilidad."
+            },
+            {
+              "etiqueta": "Germinales malignos",
+              "texto": "Quimioterapia (BEP) salvo estadio I seleccionado."
+            },
+            {
+              "etiqueta": "Fertilidad",
+              "texto": "Hablar de preservación."
+            },
+            {
+              "etiqueta": "Seguimiento",
+              "texto": "Con marcadores."
+            }
+          ]
+        }
+      ],
+      "banderas": [
+        "Torsión o rotura.",
+        "Marcadores que vuelven a subir."
+      ],
+      "algoritmo": {
+        "titulo": "Abordaje",
+        "nodos": [
+          {
+            "t": "inicio",
+            "txt": "Masa sólida en joven"
+          },
+          {
+            "t": "accion",
+            "txt": "Marcadores e imágenes"
+          },
+          {
+            "t": "accion",
+            "txt": "Cirugía conservadora y estadificación"
+          },
+          {
+            "t": "fin",
+            "txt": "Quimioterapia según histología y seguimiento"
+          }
+        ]
+      },
+      "area": "ginecologia",
+      "unidad": "UP4 · Adulta mayor",
+      "estado": "guia",
+      "fuente": {
+        "guia": "Gori, Ginecología, 3.ª ed. (2016), cap. 28",
+        "sociedad": "Gori",
+        "anio": "2016",
+        "archivo": "Guía de Ginecología (esquemas y fuentes)",
+        "tipo": "libro"
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/08-germinales.svg",
+          "ancho": 560,
+          "alto": 223,
+          "pie": "Tumores no epiteliales de ovario: del marcador al seguimiento",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
+    },
+    {
+      "id": "gin-sangrado-posmenopausico",
+      "up": [
+        "up4"
+      ],
+      "titulo": "Sangrado posmenopáusico",
+      "alias": [
+        "metrorragia posmenopausica",
+        "espesor endometrial",
+        "biopsia",
+        "histeroscopia"
+      ],
+      "definicion": "Sangrado genital después de la menopausia. Obliga a descartar cáncer de endometrio.",
+      "diagnostico": [
+        "Espéculo y tacto para descartar origen vulvar, vaginal, cervical o urinario."
+      ],
+      "estudios": [
+        "Ecografía transvaginal: espesor endometrial.",
+        "Biopsia o histeroscopia con biopsia dirigida."
+      ],
+      "tratamiento": [
+        {
+          "titulo": "Conducta",
+          "pasos": [
+            {
+              "etiqueta": "Menos de 5 mm",
+              "texto": "Patología orgánica poco probable; si persiste o repite, estudiar igual."
+            },
+            {
+              "etiqueta": "5 mm o más, o persistente",
+              "texto": "Biopsia o histeroscopia."
+            },
+            {
+              "etiqueta": "Según resultado",
+              "texto": "Atrofia, pólipo, hiperplasia o carcinoma."
+            }
+          ]
+        }
+      ],
+      "banderas": [
+        "Sangrado que reaparece.",
+        "Hemorragia con descompensación."
+      ],
+      "algoritmo": {
+        "titulo": "Estudio",
+        "nodos": [
+          {
+            "t": "inicio",
+            "txt": "Sangrado posmenopáusico"
+          },
+          {
+            "t": "accion",
+            "txt": "Examen y ecografía transvaginal"
+          },
+          {
+            "t": "decision",
+            "txt": "¿Endometrio de 5 mm o más, o persiste?",
+            "si": [
+              {
+                "t": "fin",
+                "txt": "Biopsia o histeroscopia"
+              }
+            ],
+            "no": [
+              {
+                "t": "fin",
+                "txt": "Control; estudiar si reaparece"
+              }
+            ]
+          }
+        ]
+      },
+      "area": "ginecologia",
+      "unidad": "UP4 · Adulta mayor",
+      "estado": "guia",
+      "fuente": {
+        "guia": "UNLP, Salud de la mujer (2022) y el Consenso de cáncer de endometrio",
+        "sociedad": "UNLP",
+        "anio": "2022",
+        "archivo": "Guía de Ginecología (esquemas y fuentes)",
+        "tipo": "guia"
+      },
+      "imagenes": [
+        {
+          "src": "assets/flashcards/esq-gin/08-hua-posmenop.svg",
+          "ancho": 560,
+          "alto": 235,
+          "pie": "Sangrado posmenopáusico: de la ecografía al diagnóstico",
+          "credito": "Esquema propio de NikaMed"
+        }
+      ]
     }
   ],
   "cobertura": {

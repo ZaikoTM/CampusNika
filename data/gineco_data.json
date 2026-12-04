@@ -58,13 +58,20 @@
           "title": "La atención integral de la mujer",
           "url": "https://drive.google.com/file/d/1a5NCMvyLj8dlnz4S6ee8n8AdLkJoh41W/view?usp=drive_link",
           "type": "pdf",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "gin-tamizaje-ccu"
+          ]
         },
         {
           "title": "Semiología ginecológica",
           "url": "https://drive.google.com/file/d/1zJ4fJoYqV6grVBWlai76zon64y4R0Ixx/view?usp=drive_link",
           "type": "pdf",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "gin-masa-anexial",
+            "gin-tamizaje-ccu"
+          ]
         },
         {
           "title": "Unidad 1",
@@ -76,25 +83,43 @@
           "title": "Mamografía",
           "url": "https://docs.google.com/presentation/d/1Gr2K45uK8h3sGFPiwOnvSmcoQNGAzG75/edit?usp=drive_link&ouid=112463194107707929305&rtpof=true&sd=true",
           "type": "pdf",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "gin-mama-benigna",
+            "gin-cancer-mama"
+          ]
         },
         {
           "title": "Indicaciones Mx y Eco mamaria",
           "url": "https://drive.google.com/file/d/1gEwb1dox3tOEqN92vrWkf8EwsioIds0f/view?usp=drive_link",
           "type": "pdf",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "gin-mama-benigna",
+            "gin-cancer-mama"
+          ]
         },
         {
           "title": "Ecografía ginecológica pelviana",
           "url": "https://drive.google.com/file/d/1SxBViQvx-zVyFY2Hq2xHrpCVab4R-AS-/view?usp=drive_link",
           "type": "pdf",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "gin-masa-anexial",
+            "gin-tamizaje-ccu"
+          ]
         },
         {
           "title": "Ecografía ginecológica mamaria - pelviana",
           "url": "https://drive.google.com/file/d/1MQEgeS1Dx64rueX2UcaZEbnfWERH8C0X/view?usp=drive_link",
           "type": "pdf",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "gin-mama-benigna",
+            "gin-cancer-mama",
+            "gin-masa-anexial",
+            "gin-tamizaje-ccu"
+          ]
         },
         {
           "title": "📖 Cap. 4 Anatomía y genitales (pág. 16) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
@@ -104,17 +129,28 @@
         {
           "title": "Lista de cotejo mamografía",
           "url": "https://docs.google.com/document/d/1QiXLv-S8wed3lBCBJDuJ1T1w82m5422h/edit?usp=drive_link&ouid=112463194107707929305&rtpof=true&sd=true",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-mama-benigna",
+            "gin-cancer-mama"
+          ]
         },
         {
           "title": "FASGO 2024 · Consenso de control ginecológico en la mujer sana",
           "url": "https://drive.google.com/file/d/1VJoeDoPmTcxJFvRUNGmAo_B1fwazBK8U/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-tamizaje-ccu"
+          ]
         },
         {
           "title": "SOGIBA 2021 · Consenso de screening en ginecología",
           "url": "https://drive.google.com/file/d/1GWNqfYe3LLGDvT3iXvD6sAehYh9TND3Z/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-tamizaje-ccu",
+            "gin-cancer-cuello"
+          ]
         },
         {
           "title": "FASGO · Consenso de las vacunas en las diferentes etapas de la mujer",
@@ -144,7 +180,11 @@
         {
           "title": "📖 Cap. 1 Anatomía de los órganos femeninos de la reproducción · Schwarcz 7.ª ed.",
           "url": "https://drive.google.com/file/d/1SLzJi86bILempkGOOlLyrNQ4W3JbQmol/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-ciclo-menstrual",
+            "gin-eje-hho"
+          ]
         },
         {
           "title": "📖 Relación médico-paciente · Salud de la Mujer (UNLP)",
@@ -159,42 +199,72 @@
         {
           "title": "📖 Eje hipotálamo-hipófisis-ovario · Salud de la Mujer (UNLP)",
           "url": "https://drive.google.com/file/d/1R1bct_afCba4LXCGSl62lt-THyYon9Zg/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-eje-hho",
+            "gin-ciclo-menstrual"
+          ]
         },
         {
           "title": "📖 Ginecología ambulatoria · Salud de la Mujer (UNLP)",
           "url": "https://drive.google.com/file/d/1qsnkVhW1lcKVMli7kRz61Oq3J3ys1lG6/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-tamizaje-ccu"
+          ]
         },
         {
           "title": "📖 Diagnóstico por imágenes en ginecología · Salud de la Mujer (UNLP)",
           "url": "https://drive.google.com/file/d/1CY-onS5y7oV36uG1TVywmTC_vEN3B0Wh/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-masa-anexial",
+            "gin-tamizaje-ccu"
+          ]
         },
         {
           "title": "📖 Cap. 1 Anatomía del aparato genital femenino y de la mama · Ginecología de Gori 3.ª ed.",
           "url": "https://drive.google.com/file/d/1l49TFQvDqB3LtIypAeGEyC6sSRLoBZOo/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-ciclo-menstrual",
+            "gin-eje-hho"
+          ]
         },
         {
           "title": "📖 Cap. 4 Fisiología sexual femenina · Ginecología de Gori 3.ª ed.",
           "url": "https://drive.google.com/file/d/1ycCZikNxfxOgMp1XQtwmnpQVJhIfB1Yh/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-eje-hho",
+            "gin-ciclo-menstrual"
+          ]
         },
         {
           "title": "📖 Cap. 6 Rol del ginecólogo en la atención primaria · Ginecología de Gori 3.ª ed.",
           "url": "https://drive.google.com/file/d/1YpDoVpJUZ-trYf8c0Ie2zkWpYUwTuHIo/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-tamizaje-ccu"
+          ]
         },
         {
           "title": "📖 Cap. 10 Semiología y estudios complementarios · Ginecología de Gori 3.ª ed.",
           "url": "https://drive.google.com/file/d/1JHgF5YK5MvtjCxuUongET0KMktExubCM/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-masa-anexial",
+            "gin-tamizaje-ccu"
+          ]
         },
         {
           "title": "📖 Cap. 11 Ecografía ginecológica · Ginecología de Gori 3.ª ed.",
           "url": "https://drive.google.com/file/d/1KNDAwG0PtR4W7SDatDyv6TuBCZ2vEz_b/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-masa-anexial",
+            "gin-tamizaje-ccu"
+          ]
         },
         {
           "title": "📖 Cap. 2 Anatomía materna · Williams Obstetricia 26.ª ed.",
@@ -323,13 +393,21 @@
           "title": "Unidad 2",
           "url": "https://drive.google.com/file/d/1JejjcQLOhXfMSgEUAugscYpwoePqOZz2/view?usp=drive_link",
           "type": "pdf",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "gin-pubertad-precoz",
+            "gin-retraso-puberal",
+            "gin-genitales-ambiguos"
+          ]
         },
         {
           "title": "Retraso puberal",
           "url": "https://docs.google.com/presentation/d/1uRLotkluEvFSGKO_sVTdHahR3HAFa4WW/edit?usp=drive_link&ouid=112463194107707929305&rtpof=true&sd=true",
           "type": "pdf",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "gin-retraso-puberal"
+          ]
         },
         {
           "title": "TP examen ginecológico",
@@ -340,13 +418,23 @@
           "title": "Consenso de Ginecología Infanto Juvenil: Trastornos del ciclo menstrual, Prevención del embarazo en la adolescencia, Infección por VPH",
           "url": "https://drive.google.com/file/d/1cC8iBTsCvitKZJNNeRew9uJ_XMdc8c6H/view?usp=drive_link",
           "type": "pdf",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "gin-tamizaje-ccu",
+            "gin-cancer-cuello",
+            "gin-pubertad-precoz",
+            "gin-retraso-puberal"
+          ]
         },
         {
           "title": "Pubertad precoz (material)",
           "url": "https://drive.google.com/file/d/1nRZyoeF-HeF1hjMEJTge-Ryu-BMD4lnQ/edit",
           "type": "pdf",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "gin-pubertad-precoz",
+            "gin-retraso-puberal"
+          ]
         },
         {
           "title": "📖 Cap. 9 Primeros 1000 días (pág. 38) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
@@ -356,37 +444,71 @@
         {
           "title": "FASGO 2016 · Consenso de ginecología infantojuvenil (actualización)",
           "url": "https://drive.google.com/file/d/1HVh1lwHm5gHH1nUKno8GXsTBjHBCZNYb/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-pubertad-precoz",
+            "gin-retraso-puberal",
+            "gin-genitales-ambiguos"
+          ]
         },
         {
           "title": "📖 Abordaje de la consulta en ginecología infanto juvenil · Salud de la Mujer (UNLP)",
           "url": "https://drive.google.com/file/d/1OouSBBQ-R1hmcWyzZFEITD2VpAArqec2/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-pubertad-precoz",
+            "gin-retraso-puberal",
+            "gin-genitales-ambiguos"
+          ]
         },
         {
           "title": "📖 Motivos de consulta frecuentes en ginecología infanto juvenil · Salud de la Mujer (UNLP)",
           "url": "https://drive.google.com/file/d/1-xwib_kGzDhNr3LgQMhGSuec0NFb1Cew/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-pubertad-precoz",
+            "gin-retraso-puberal",
+            "gin-genitales-ambiguos"
+          ]
         },
         {
           "title": "📖 Cap. 2 Embriología urogenital y mamaria · Ginecología de Gori 3.ª ed.",
           "url": "https://drive.google.com/file/d/14WvuRpWajNwonNiCVAEqzRDp6rLsp2NT/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-diferenciacion-sexual",
+            "gin-genitales-ambiguos",
+            "gin-malformaciones-mullerianas"
+          ]
         },
         {
           "title": "📖 Cap. 3 Anomalías del desarrollo y trastornos de la diferenciación sexual · Ginecología de Gori 3.ª ed.",
           "url": "https://drive.google.com/file/d/1SpBYTaNVLGYPaEfgjcSqlDyxC3oQ0t7Q/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-diferenciacion-sexual",
+            "gin-genitales-ambiguos",
+            "gin-malformaciones-mullerianas"
+          ]
         },
         {
           "title": "📖 Cap. 7 Infancia, pubertad y adolescencia · Ginecología de Gori 3.ª ed.",
           "url": "https://drive.google.com/file/d/1C1kU6LzSSXsU79VV-CkVtmtPSHDPSVqL/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-pubertad-precoz",
+            "gin-retraso-puberal"
+          ]
         },
         {
           "title": "📖 Cap. 3 Anomalías genitourinarias congénitas · Williams Obstetricia 26.ª ed.",
           "url": "https://drive.google.com/file/d/1YFpXYSOBD4Ul2kHvwULCuo5DU5ndJfh2/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-diferenciacion-sexual",
+            "gin-genitales-ambiguos",
+            "gin-malformaciones-mullerianas"
+          ]
         },
         {
           "title": "📖 Guía completa: Salud integral de las niñeces e infancias · Guías NikaMed",
@@ -501,7 +623,11 @@
             {
               "title": "Guía examen mamario",
               "url": "https://drive.google.com/file/d/1OhaGb-ypNmhL2dSGDc5DYm2-kljj0FWo/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-mama-benigna",
+                "gin-cancer-mama"
+              ]
             },
             {
               "title": "Enfermedad inflamatoria pélvica",
@@ -511,123 +637,233 @@
             {
               "title": "Consenso endometriosis octubre 2019",
               "url": "https://drive.google.com/file/d/1UJr81WPWKT_N9IDcLpJNCh9n1dDgsbuz/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-endometriosis",
+                "gin-cancer-endometrio",
+                "gin-hiperplasia-endometrio",
+                "gin-polipo-endometrial"
+              ]
             },
             {
               "title": "Vacuna contra el VPH",
               "url": "https://drive.google.com/file/d/15xUf3ELYuUYRoEYgmBjh1IpPTl9MHdhm/view?usp=drive_link",
               "type": "pdf",
-              "obligatorio": true
+              "obligatorio": true,
+              "fichas": [
+                "gin-tamizaje-ccu",
+                "gin-cancer-cuello"
+              ]
             },
             {
               "title": "Implementación Test HPV",
               "url": "https://drive.google.com/file/d/1Fzg7LBkih8JTMqgVeGCmVfkQfvq5slZN/view?usp=drive_link",
               "type": "pdf",
-              "obligatorio": true
+              "obligatorio": true,
+              "fichas": [
+                "gin-tamizaje-ccu",
+                "gin-cancer-cuello"
+              ]
             },
             {
               "title": "Consenso EPI 2017",
               "url": "https://drive.google.com/file/d/1YlFsYBc29J9hi0BeeRV-Osm7l_kx6Mrw/view?usp=drive_link",
               "type": "pdf",
-              "obligatorio": true
+              "obligatorio": true,
+              "fichas": [
+                "gin-epi"
+              ]
             },
             {
               "title": "Consenso anticoncepción libre de estrógenos FASGO 2021",
               "url": "https://drive.google.com/file/d/1xfXUSAaifPzLuEEY4lSvX1vFm8X6ugXj/view?usp=drive_link",
               "type": "pdf",
-              "obligatorio": true
+              "obligatorio": true,
+              "fichas": [
+                "mac-marco",
+                "mac-aco",
+                "mac-diu-cobre",
+                "mac-implante",
+                "mac-ahe",
+                "gin-anticoncepcion-ale"
+              ]
             },
             {
               "title": "Consenso manejo de las lesiones intraepiteliales de cuello uterino FASGO",
               "url": "https://drive.google.com/file/d/1rL0iJXoR07Hs-l9Wzt1wLgu2duvsCBXb/view?usp=drive_link",
               "type": "pdf",
-              "obligatorio": true
+              "obligatorio": true,
+              "fichas": [
+                "gin-tamizaje-ccu",
+                "gin-cancer-cuello"
+              ]
             },
             {
               "title": "Anticonceptivos",
               "url": "https://drive.google.com/file/d/1L9oFYWjIjwGVKph12FSeDVHwKHxJ6AiE/view?usp=drive_link",
               "type": "pdf",
-              "obligatorio": true
+              "obligatorio": true,
+              "fichas": [
+                "mac-marco",
+                "mac-aco",
+                "mac-diu-cobre",
+                "mac-implante",
+                "mac-ahe",
+                "gin-anticoncepcion-ale"
+              ]
             },
             {
               "title": "Guía prevención primaria y secundaria del cáncer cervicouterino",
               "url": "https://drive.google.com/file/d/1RObIPxqi0Lcrd2EStdbKXKnsxWMbX5nJ/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-tamizaje-ccu",
+                "gin-cancer-cuello"
+              ]
             },
             {
               "title": "Guía vacunación contra el VPH en mujeres y hombres mayores de 40 años",
               "url": "https://drive.google.com/file/d/17GFY3jnX8PD_FTmV3mIkt_cVytOt8W3J/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-tamizaje-ccu",
+                "gin-cancer-cuello"
+              ]
             },
             {
               "title": "Reducción en la prevalencia del VPH 16/18",
               "url": "https://drive.google.com/file/d/1_qQ7-w2GYvN68-VDnbaDR_yP7ny0awm2/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-tamizaje-ccu",
+                "gin-cancer-cuello"
+              ]
             },
             {
               "title": "FASGO 2021 · Consenso de anticoncepción libre de estrógenos",
               "url": "https://drive.google.com/file/d/1clWWa-664ukN3QV8JcjhFI5uorqoJ4gt/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "mac-marco",
+                "mac-aco",
+                "mac-diu-cobre",
+                "mac-implante",
+                "mac-ahe",
+                "gin-anticoncepcion-ale"
+              ]
             },
             {
               "title": "SOGIBA 2017 · Consenso de enfermedad pelviana inflamatoria (EPI)",
               "url": "https://drive.google.com/file/d/1c2u9RKxSjDurSxcMO3qgREgNGmZrtESg/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-epi"
+              ]
             },
             {
               "title": "FASGO 2023 · Consenso de microbioma vaginal y flujo genital",
               "url": "https://drive.google.com/file/d/18f7SPno68KSSpsICKhGmCLMj10BHW22p/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-flujo"
+              ]
             },
             {
               "title": "FASGO 2017 · Actualización del consenso de vacunas contra HPV",
               "url": "https://drive.google.com/file/d/1l7q_ABRhyv82QHtOp72YsJ1vDN83GARX/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-tamizaje-ccu",
+                "gin-cancer-cuello"
+              ]
             },
             {
               "title": "SAPTGIyC · SOGIBA · FASGO 2022 · Nueva guía de manejo del tamizaje anormal y de las lesiones histológicas del cuello uterino",
               "url": "https://drive.google.com/file/d/14LndnfYca4GulDW7Do2uOdRi67VKYEzE/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-tamizaje-ccu",
+                "gin-cancer-cuello"
+              ]
             },
             {
               "title": "FASGO 2016 · Consenso de ginecología infantojuvenil (actualización)",
               "url": "https://drive.google.com/file/d/1HVh1lwHm5gHH1nUKno8GXsTBjHBCZNYb/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-pubertad-precoz",
+                "gin-retraso-puberal",
+                "gin-genitales-ambiguos"
+              ]
             },
             {
               "title": "SOGIBA 2019 · Consenso de embarazo adolescente",
               "url": "https://drive.google.com/file/d/1eRU5XQn1SU2vRsoNueh7AXrkUyIIOoHr/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-embarazo-adolescente",
+                "mac-adolescencia"
+              ]
             },
             {
               "title": "📖 Atención de la mujer en edad reproductiva · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/1b128qE3gsygd4F6Akx8nI9No5ZtMDhFN/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-tamizaje-ccu"
+              ]
             },
             {
               "title": "📖 Infección urinaria en la mujer · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/1SDf5w1LzCxXP5Ky2dKDJhyDoUgUyvQ0l/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-itu-embarazo"
+              ]
             },
             {
               "title": "📖 Políticas de planificación familiar · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/13LskZblpDFJ01j8gCgVJ9C6EQxOXjo-R/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "mac-marco",
+                "mac-aco",
+                "mac-diu-cobre",
+                "mac-implante",
+                "mac-ahe",
+                "gin-anticoncepcion-ale"
+              ]
             },
             {
               "title": "📖 Anticoncepción hormonal · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/1hCvrADLweNDTKGtQsxFCjt4-Rqap03Wx/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "mac-marco",
+                "mac-aco",
+                "mac-diu-cobre",
+                "mac-implante",
+                "mac-ahe",
+                "gin-anticoncepcion-ale"
+              ]
             },
             {
               "title": "📖 Manejo de la neoplasia intraepitelial cervical · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/1C5BdvrcxsApJabMa_iy8w98IGH9_OFGK/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-tamizaje-ccu",
+                "gin-cancer-cuello"
+              ]
             },
             {
               "title": "📖 Cap. 7 Infancia, pubertad y adolescencia · Ginecología de Gori 3.ª ed.",
               "url": "https://drive.google.com/file/d/1C1kU6LzSSXsU79VV-CkVtmtPSHDPSVqL/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-pubertad-precoz",
+                "gin-retraso-puberal"
+              ]
             },
             {
               "title": "📖 Cap. 9 Ginecología psicosomática y calidad de vida · Ginecología de Gori 3.ª ed.",
@@ -637,57 +873,105 @@
             {
               "title": "📖 Cap. 18 Infecciones no virales del tracto genital femenino · Ginecología de Gori 3.ª ed.",
               "url": "https://drive.google.com/file/d/1wYNuySBWe5PFcvvQ-8mI5sJX_fQZmRJG/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-flujo"
+              ]
             },
             {
               "title": "📖 Cap. 19 Infecciones virales del tracto genital inferior · Ginecología de Gori 3.ª ed.",
               "url": "https://drive.google.com/file/d/1vpmnimHdZCVkH6Xe6jddQawcYkZRhtz6/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-flujo",
+                "gin-epi",
+                "gin-tamizaje-ccu"
+              ]
             },
             {
               "title": "📖 Cap. 20 Enfermedad pelviana inflamatoria · Ginecología de Gori 3.ª ed.",
               "url": "https://drive.google.com/file/d/1_Zy1BhOrL_zNkzvltMkI32Pu73EZVs97/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-epi"
+              ]
             },
             {
               "title": "📖 Cap. 23 Anticoncepción · Ginecología de Gori 3.ª ed.",
               "url": "https://drive.google.com/file/d/1HWHVq2rxDhol37qUBYJO41X7nW0rFcnF/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "mac-marco",
+                "mac-aco",
+                "mac-diu-cobre",
+                "mac-implante",
+                "mac-ahe",
+                "gin-anticoncepcion-ale"
+              ]
             },
             {
               "title": "📖 Cap. 33 Patología cervical benigna y lesiones intraepiteliales · Ginecología de Gori 3.ª ed.",
               "url": "https://drive.google.com/file/d/1VjVgo5RTZVm6DaAtvkLcH8o0xW4R1Y0L/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-tamizaje-ccu",
+                "gin-cancer-cuello"
+              ]
             },
             {
               "title": "📖 Cap. 35 Patología vulvar · Ginecología de Gori 3.ª ed.",
               "url": "https://drive.google.com/file/d/1DhvcBwNl8qnpaeMumA3bacOQvbHDtE5b/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-flujo"
+              ]
             },
             {
               "title": "📖 Cap. 36 Patología vaginal · Ginecología de Gori 3.ª ed.",
               "url": "https://drive.google.com/file/d/1BUHTHKZ9WsPK8z1ZbA1xdTNkgh6kSKUs/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-flujo"
+              ]
             },
             {
               "title": "📖 Cap. 38 Anticoncepción · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1ETcX6KDSZd5Mi9WHzaCPa31vyZ8NW7cr/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "mac-marco",
+                "mac-aco",
+                "mac-diu-cobre",
+                "mac-implante",
+                "mac-ahe",
+                "gin-anticoncepcion-ale"
+              ]
             },
             {
               "title": "📖 Cap. 39 Esterilización · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1L6PqncUKDIBKy7RarNaXQnfv81fFfNKL/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "mac-quirurgica"
+              ]
             },
             {
               "title": "📖 Cap. 56 Enfermedades renales y de vías urinarias · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1_-JRQnbNukoRG6Q5Fp_s4VwsxDapRyzH/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-itu-embarazo"
+              ]
             },
             {
               "title": "📖 Cap. 68 Infecciones de transmisión sexual · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1_bD7T1ur3jFWU1IezeT5s5MF1_ofZjPV/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-flujo",
+                "gin-epi",
+                "gin-tamizaje-ccu"
+              ]
             },
             {
               "title": "📖 Guía completa: Salud integral de la adolescente · Guías NikaMed",
@@ -816,33 +1100,55 @@
             {
               "title": "TGI 2024",
               "url": "https://docs.google.com/presentation/d/1pq2V-Su6F58Q2mGtpBkRHltsviHUbMb2/edit?usp=drive_link&ouid=112463194107707929305&rtpof=true&sd=true",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-tamizaje-ccu",
+                "gin-cancer-cuello"
+              ]
             },
             {
               "title": "TGI 2 parte",
               "url": "https://docs.google.com/presentation/d/1hSNIK2dBlLIcaptjhjSPiwKkY3j_Vtkr/edit?usp=drive_link&ouid=112463194107707929305&rtpof=true&sd=true",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-tamizaje-ccu",
+                "gin-cancer-cuello"
+              ]
             },
             {
               "title": "Manual evaluación clínica mamaria",
               "url": "https://drive.google.com/file/d/19rZeyr1Ex9f6HY8TDiXJZwUfPpELwlh4/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-mama-benigna",
+                "gin-cancer-mama"
+              ]
             },
             {
               "title": "EPI",
               "url": "https://drive.google.com/file/d/16RD2gWdWmzlNUx5zqPGDE2WZlL9ZEHX-/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-epi"
+              ]
             },
             {
               "title": "Consulta ginecológica de fertilidad",
               "url": "https://docs.google.com/presentation/d/1UZrZjjf_66axG1NrHSd0uKyywbGm4y4h/edit?usp=drive_link&ouid=112463194107707929305&rtpof=true&sd=true",
               "type": "pdf",
-              "obligatorio": true
+              "obligatorio": true,
+              "fichas": [
+                "gin-infertilidad"
+              ]
             },
             {
               "title": "Autoexamen mamario paso a paso",
               "url": "https://drive.google.com/file/d/1L9djGdxtJ3QDgzcPkwwrR3OSWkR9Rlb_/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-mama-benigna",
+                "gin-cancer-mama"
+              ]
             },
             {
               "title": "Guía TP1 Anamnesis",
@@ -852,27 +1158,47 @@
             {
               "title": "Guía TP2 Ex Ginecológico",
               "url": "https://drive.google.com/file/d/19UeApfhP3gSXPVnNclyAWT00WuK8VkrV/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-masa-anexial",
+                "gin-tamizaje-ccu"
+              ]
             },
             {
               "title": "Guía TP3 Ex Mamario",
               "url": "https://drive.google.com/file/d/1_vS2JYPYAWNHtcTazZbla0o8FLZpi0HK/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-mama-benigna",
+                "gin-cancer-mama"
+              ]
             },
             {
               "title": "FASGO 2025 · Consenso de síndrome de ovario poliquístico (SOP)",
               "url": "https://drive.google.com/file/d/1PkNj7FTEmECyVFbZenYo3CUFzDHWMkXc/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-sop"
+              ]
             },
             {
               "title": "FASGO 2022 · Consenso de sangrado uterino anormal",
               "url": "https://drive.google.com/file/d/1inXo-toXtyRlnIG-0VZDJ9S9O2N1WEK9/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-sua"
+              ]
             },
             {
               "title": "FASGO 2019 · Actualización del consenso de endometriosis",
               "url": "https://drive.google.com/file/d/180lBGOgl1QhT2AIRacmAuBdYDtPr7-UH/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-endometriosis",
+                "gin-cancer-endometrio",
+                "gin-hiperplasia-endometrio",
+                "gin-polipo-endometrial"
+              ]
             },
             {
               "title": "FASGO 2013 · Consenso de evaluación de la pareja infértil",
@@ -882,127 +1208,222 @@
             {
               "title": "FASGO · Consenso en reproducción humana",
               "url": "https://drive.google.com/file/d/1oqFlsfPME7gymEc206VxAmvhCcXA5yrY/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-infertilidad"
+              ]
             },
             {
               "title": "📖 Miomatosis uterina · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/1clW5xJ1k-_sXTGEbyD5aNHTv3VN3vPuK/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-miomatosis"
+              ]
             },
             {
               "title": "📖 Sangrado uterino anormal · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/1QE1kRv-OcLpqTGneaIStuigNg-l8Aeu_/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-sua",
+                "gin-sangrado-posmenopausico"
+              ]
             },
             {
               "title": "📖 Endometriosis · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/1gPYDYxCdxUc-Tld2-IuRvvGHVRKpnaAf/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-endometriosis",
+                "gin-cancer-endometrio",
+                "gin-hiperplasia-endometrio",
+                "gin-polipo-endometrial"
+              ]
             },
             {
               "title": "📖 Consenso IDEA: ecografía de endometriosis profunda · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/1XeR-UqhJ8_JO2uGVh_NbSRkkBV1S2cu5/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-endometriosis",
+                "gin-cancer-endometrio",
+                "gin-hiperplasia-endometrio",
+                "gin-polipo-endometrial"
+              ]
             },
             {
               "title": "📖 Endoscopía ginecológica en patología benigna · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/18IxvTHqsvQnH96QTSzkS19RVAnW-ecX7/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-miomatosis",
+                "gin-polipo-endometrial"
+              ]
             },
             {
               "title": "📖 Masas anexiales · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/1k0bYuIfCyie_jEyI9TxKSs1FnAr-P-5K/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-masa-anexial"
+              ]
             },
             {
               "title": "📖 Tejido adiposo y disfunciones endocrino-metabólicas · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/1FnVsfReC8XrBFIhmnpMC3pTAEziimwSE/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-sop"
+              ]
             },
             {
               "title": "📖 Hiperprolactinemia · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/13gydeS-hS9iQiyKBM5cZvMlP1TFl1E7I/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-hiperprolactinemia"
+              ]
             },
             {
               "title": "📖 Medicina reproductiva (infertilidad) · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/1sdeTaMdlNqnFkEHuzwHngT19gs07Uwc-/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-infertilidad"
+              ]
             },
             {
               "title": "📖 Síndrome de ovario poliquístico · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/1pYT6YTztOQfnofeAr1GuH5KBGcHKik0D/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-sop"
+              ]
             },
             {
               "title": "📖 Cap. 12 Endoscopia ginecológica · Ginecología de Gori 3.ª ed.",
               "url": "https://drive.google.com/file/d/1Cyxyun0c3tnoT57pVAL2yj3ezoyEcvsC/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-miomatosis",
+                "gin-polipo-endometrial"
+              ]
             },
             {
               "title": "📖 Cap. 13 Hemorragia uterina anormal · Ginecología de Gori 3.ª ed.",
               "url": "https://drive.google.com/file/d/1ojVpjcTo57q3L-MbNErV0F9bFq8nDgKB/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-sua"
+              ]
             },
             {
               "title": "📖 Cap. 14 Amenorreas · Ginecología de Gori 3.ª ed.",
               "url": "https://drive.google.com/file/d/1-xL-sbOO5SEkxEiVU07hVpR9JL8pV9Lf/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-amenorreas",
+                "gin-fop"
+              ]
             },
             {
               "title": "📖 Cap. 15 Síndromes hiperandrogénicos y poliquistosis ovárica · Ginecología de Gori 3.ª ed.",
               "url": "https://drive.google.com/file/d/1cdEooTsWZ4rMf9CBgpy1YF1mWYa_p767/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-sop"
+              ]
             },
             {
               "title": "📖 Cap. 16 Prolactina e hiperprolactinemia · Ginecología de Gori 3.ª ed.",
               "url": "https://drive.google.com/file/d/13uvHKbs5bsifIkmYMAefkGskIl87B0lx/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-hiperprolactinemia"
+              ]
             },
             {
               "title": "📖 Cap. 17 Síndrome metabólico e insulinorresistencia · Ginecología de Gori 3.ª ed.",
               "url": "https://drive.google.com/file/d/1anKtL_G39X9fkBQ4Ct7cupndIDr9cWmP/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-sop"
+              ]
             },
             {
               "title": "📖 Cap. 22 Reproducción humana · Ginecología de Gori 3.ª ed.",
               "url": "https://drive.google.com/file/d/1MLkHdfRN_G63z2kWcZOBKZqm9E735TWB/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-infertilidad"
+              ]
             },
             {
               "title": "📖 Cap. 27 Endometriosis y adenomiosis · Ginecología de Gori 3.ª ed.",
               "url": "https://drive.google.com/file/d/1GyluLJRGhiGkQGMHIyOHLneVYCQfZ1jX/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-endometriosis",
+                "gin-adenomiosis",
+                "gin-cancer-endometrio",
+                "gin-hiperplasia-endometrio",
+                "gin-polipo-endometrial"
+              ]
             },
             {
               "title": "📖 Cap. 28 Patología del ovario · Ginecología de Gori 3.ª ed.",
               "url": "https://drive.google.com/file/d/1_EEDNEeW-kGxzbaLusDJPAlsddsNJ9oO/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-masa-anexial",
+                "gin-cancer-ovario",
+                "gin-tumores-germinales-ovario"
+              ]
             },
             {
               "title": "📖 Cap. 29 Patología tubaria · Ginecología de Gori 3.ª ed.",
               "url": "https://drive.google.com/file/d/1M2LfJxeXuQ97cHkdlISv1kJ09gwjw7d5/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-masa-anexial"
+              ]
             },
             {
               "title": "📖 Cap. 30 Miomatosis uterina · Ginecología de Gori 3.ª ed.",
               "url": "https://drive.google.com/file/d/1cThvr18AKQoUxLSgiiuQi3vxxcDkCOoI/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-miomatosis"
+              ]
             },
             {
               "title": "📖 Cap. 32 Patología del endometrio · Ginecología de Gori 3.ª ed.",
               "url": "https://drive.google.com/file/d/1QYmytN6xTBfvvpaN-4LHEOD_s-Y1wnNi/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-cancer-endometrio",
+                "gin-hiperplasia-endometrio",
+                "gin-polipo-endometrial"
+              ]
             },
             {
               "title": "📖 Cap. 40 Semiología y métodos de diagnóstico de la mama · Ginecología de Gori 3.ª ed.",
               "url": "https://drive.google.com/file/d/1jPVBk4FhlvrarGfqVqLlpy1PrqI4pVV0/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-mama-benigna",
+                "gin-cancer-mama"
+              ]
             },
             {
               "title": "📖 Cap. 41 Patología mamaria benigna · Ginecología de Gori 3.ª ed.",
               "url": "https://drive.google.com/file/d/1GUxo_E7tdbHzYuKwDeFWlSDqdJ3wj1sM/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-mama-benigna",
+                "gin-cancer-mama"
+              ]
             },
             {
               "title": "📖 Guía completa: Salud integral de la adulta joven · Guías NikaMed",
@@ -1208,113 +1629,192 @@
             {
               "title": "Protocolo SPIKES",
               "url": "https://drive.google.com/file/d/1ifayzRAH0YkWYeq-PNprFF2drUKlhJOt/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-aborto"
+              ]
             },
             {
               "title": "Comunicar malas noticias",
               "url": "https://drive.google.com/file/d/1oqp4KtzelCluzaQ3dvuCDKqEfZLu2evd/view?usp=drive_link",
               "type": "pdf",
-              "obligatorio": true
+              "obligatorio": true,
+              "fichas": [
+                "gin-aborto"
+              ]
             },
             {
               "title": "📖 Cap. 13 Hemorragias de la primera mitad del embarazo (pág. 60) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=60",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-aborto",
+                "gin-ectopico",
+                "gin-etg"
+              ]
             },
             {
               "title": "📖 Cap. 14 Ecografía del primer trimestre (diagnóstico de muerte embrionaria precoz) (pág. 69) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=69",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-tamizaje-prenatal"
+              ]
             },
             {
               "title": "📖 Cap. 16 Duelo perinatal (pág. 76) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=76",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-aborto"
+              ]
             },
             {
               "title": "📖 Cap. 41 Aborto (pág. 199) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=199",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-aborto",
+                "gin-ive-ile"
+              ]
             },
             {
               "title": "FASGO 2022 · Consenso de sangrado uterino anormal",
               "url": "https://drive.google.com/file/d/1inXo-toXtyRlnIG-0VZDJ9S9O2N1WEK9/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-sua"
+              ]
             },
             {
               "title": "SOGIBA 2017 · Consenso de enfermedad pelviana inflamatoria (EPI)",
               "url": "https://drive.google.com/file/d/1c2u9RKxSjDurSxcMO3qgREgNGmZrtESg/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-epi"
+              ]
             },
             {
               "title": "FASGO 2025 · Consenso de embarazo ectópico",
               "url": "https://drive.google.com/file/d/1dndVxiBDWXhxSQ4Sfes52k7uiwTqhZvL/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-ectopico"
+              ]
             },
             {
               "title": "FASGO 2015 · Consenso de enfermedad trofoblástica gestacional",
               "url": "https://drive.google.com/file/d/120DWfU3ilSS-_FWkVAyw2XXeluan1JHE/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-etg"
+              ]
             },
             {
               "title": "FASGO 2018 · Consenso de aborto recurrente",
               "url": "https://drive.google.com/file/d/1tRAqIUWC6TplLr5XDqC1QOsDCjWKKqnb/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-aborto",
+                "gin-ive-ile"
+              ]
             },
             {
               "title": "SOGIBA 2021 · Consenso de manejo de las masas anexiales",
               "url": "https://drive.google.com/file/d/1UyqjsiDRFLjMORGS0yiIKLGG2dLCdgDq/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-masa-anexial"
+              ]
             },
             {
               "title": "📖 Cap. 8 Hemorragias durante el embarazo (aborto, ectópico, mola, placenta previa, DPPNI) · Schwarcz 7.ª ed.",
               "url": "https://drive.google.com/file/d/1BsCDew5MG872MCjpqo1SKi9E63I5LoYo/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-aborto",
+                "gin-ive-ile",
+                "gin-ectopico",
+                "gin-etg",
+                "obs-placenta-previa",
+                "obs-dppni"
+              ]
             },
             {
               "title": "📖 Abdomen agudo en ginecología · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/1a_dEXyvQLYZI1JVLvD-xDunHKl0wcoue/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-dolor-pelvico-agudo",
+                "gin-ectopico"
+              ]
             },
             {
               "title": "📖 Embarazo ectópico · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/1rdEKSz5F4m0p8wcGNcrECicUsU0tE5dF/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-ectopico"
+              ]
             },
             {
               "title": "📖 Aborto espontáneo y recurrente · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/19vSySusalWkXG2OsHbgI-xmmuAJkHfib/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-aborto",
+                "gin-ive-ile"
+              ]
             },
             {
               "title": "📖 Cap. 13 Hemorragia uterina anormal · Ginecología de Gori 3.ª ed.",
               "url": "https://drive.google.com/file/d/1ojVpjcTo57q3L-MbNErV0F9bFq8nDgKB/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-sua"
+              ]
             },
             {
               "title": "📖 Cap. 20 Enfermedad pelviana inflamatoria · Ginecología de Gori 3.ª ed.",
               "url": "https://drive.google.com/file/d/1_Zy1BhOrL_zNkzvltMkI32Pu73EZVs97/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-epi"
+              ]
             },
             {
               "title": "📖 Cap. 24 Aborto · Ginecología de Gori 3.ª ed.",
               "url": "https://drive.google.com/file/d/1BoZnQ-anWWp8wmv0v0pvjHha_rNjx8wz/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-aborto",
+                "gin-ive-ile"
+              ]
             },
             {
               "title": "📖 Cap. 25 Embarazo ectópico · Ginecología de Gori 3.ª ed.",
               "url": "https://drive.google.com/file/d/1PeZhRrsck_rVQr7P9hxC3tdNCOspl0f_/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-ectopico"
+              ]
             },
             {
               "title": "📖 Cap. 26 Enfermedad trofoblástica gestacional · Ginecología de Gori 3.ª ed.",
               "url": "https://drive.google.com/file/d/1F9ypqoykodu1JEzaPT3KcFmn4hJ0ZjKK/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-etg"
+              ]
             },
             {
               "title": "📖 Cap. 6 Anormalidades placentarias · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1Tz7IBQxJHXbA1-poTZyUU6TzIw6RjYJS/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-placenta-previa",
+                "obs-dppni"
+              ]
             },
             {
               "title": "📖 Cap. 11 Pérdida del embarazo en el primer y segundo trimestre · Williams Obstetricia 26.ª ed.",
@@ -1324,37 +1824,61 @@
             {
               "title": "📖 Cap. 12 Embarazo ectópico · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1eAmvg6dGmi-UIohS7Q2CDKtvfOydMN65/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-ectopico"
+              ]
             },
             {
               "title": "📖 Cap. 13 Enfermedad trofoblástica gestacional · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1s9wrxtryueyptg6DY2a9I9OAGdr_45zS/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-etg"
+              ]
             },
             {
               "title": "📖 Cap. 40 Síndrome de preeclampsia · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1NDGRinbVRUF3fXPVtO-0dr-yCVElhS1I/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-hipertension"
+              ]
             },
             {
               "title": "📖 Cap. 41 Tratamiento clínico del síndrome de preeclampsia · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1kpx0RblP9fgp11Y3uxbV3kUd6fcqYLQZ/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-hipertension"
+              ]
             },
             {
               "title": "📖 Cap. 42 Causas de hemorragia obstétrica · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1R8Qnf07YXwFFg_ISyKRL6yRHoyUC0xzB/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-hpp",
+                "obs-inversion-uterina"
+              ]
             },
             {
               "title": "📖 Cap. 43 Trastornos placentarios hemorrágicos · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1wrkIm9dvCFIqlVFK1k3gLMFbzAHl1uvj/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-placenta-previa",
+                "obs-dppni"
+              ]
             },
             {
               "title": "📖 Cap. 44 Tratamiento de la hemorragia obstétrica · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1pjCP15_zzakypBQb9QQ23Wu9dVCrcGDT/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-hpp",
+                "obs-inversion-uterina"
+              ]
             },
             {
               "title": "📖 Cap. 50 Cuidados críticos y traumatismo · Williams Obstetricia 26.ª ed.",
@@ -1458,112 +1982,184 @@
             {
               "title": "SOP español",
               "url": "https://drive.google.com/file/d/1jv4vCqdOi-jex2Pn9iN-i0r28wd8Du13/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-sop"
+              ]
             },
             {
               "title": "Diagnóstico, control y seguimiento del trabajo de parto",
               "url": "https://docs.google.com/presentation/d/1aXZvpbIW0tcvudUzmcVHXzR5UuZ4SAWX/edit?usp=drive_link&ouid=112463194107707929305&rtpof=true&sd=true",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-canal-mecanismo",
+                "obs-fases-parto"
+              ]
             },
             {
               "title": "Guía métodos anticonceptivos para profesionales de la salud",
               "url": "https://drive.google.com/file/d/1rJUAgYst2IqmCIECBFAbFWQHpnPO5CEr/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "mac-marco",
+                "mac-aco",
+                "mac-diu-cobre",
+                "mac-implante",
+                "mac-ahe",
+                "gin-anticoncepcion-ale"
+              ]
             },
             {
               "title": "Maniobras de Leopold",
               "url": "https://drive.google.com/file/d/1HTFR8RjxzWu3R-i8vtSfQOhldNGxKiv9/view?usp=drive_link",
               "type": "pdf",
-              "obligatorio": true
+              "obligatorio": true,
+              "fichas": [
+                "obs-leopold"
+              ]
             },
             {
               "title": "Consenso SOP FASGO 2025",
               "url": "https://drive.google.com/file/d/1scEYBQifvCFgEAA092vWrlymWxIiKzwg/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-sop"
+              ]
             },
             {
               "title": "Ruptura prematura de membrana FASGO",
               "url": "https://drive.google.com/file/d/1gjI0MnZBkmV3i5vhPqCeWavjoiuj7M7c/view?usp=drive_link",
               "type": "pdf",
-              "obligatorio": true
+              "obligatorio": true,
+              "fichas": [
+                "obs-rpm"
+              ]
             },
             {
               "title": "Mortalidad materna",
               "url": "https://drive.google.com/file/d/1wrEgPtEesZsAO9XO6_3fa0e2siqSznr2/view?usp=drive_link",
               "type": "pdf",
-              "obligatorio": true
+              "obligatorio": true,
+              "fichas": [
+                "obs-hpp",
+                "obs-hipertension"
+              ]
             },
             {
               "title": "Manual emergencia obstétrica",
               "url": "https://drive.google.com/file/d/1HAvWH1lLJh_mxrpmUlIHznBD3RJkunpm/view?usp=drive_link",
               "type": "pdf",
-              "obligatorio": true
+              "obligatorio": true,
+              "fichas": [
+                "obs-hpp",
+                "obs-hipertension"
+              ]
             },
             {
               "title": "Ley 26639 - Estreptococo B-hemolítico",
               "url": "https://drive.google.com/file/d/1VYLc0CYV6ldsSgVtQFiNml8k6dTN8X2A/view?usp=drive_link",
               "type": "pdf",
-              "obligatorio": true
+              "obligatorio": true,
+              "fichas": [
+                "obs-rpm",
+                "obs-ppp"
+              ]
             },
             {
               "title": "Hipertensión y embarazo",
               "url": "https://drive.google.com/file/d/10E7BuXbFCdNTNL60KR0lVz08VFvC4Fd1/view?usp=drive_link",
               "type": "pdf",
-              "obligatorio": true
+              "obligatorio": true,
+              "fichas": [
+                "obs-hipertension"
+              ]
             },
             {
               "title": "Guía infecciones perinatales",
               "url": "https://drive.google.com/file/d/1iBVOhLIwX1cbkWdJCpm1kfmx4RQF_2sm/view?usp=drive_link",
               "type": "pdf",
-              "obligatorio": true
+              "obligatorio": true,
+              "fichas": [
+                "obs-torch",
+                "obs-sifilis",
+                "obs-vih"
+              ]
             },
             {
               "title": "Guía hemorragia postparto",
               "url": "https://drive.google.com/file/d/1HYiIKtZJ0GQAGv_as2VHRs8VGytH3IXU/view?usp=drive_link",
               "type": "pdf",
-              "obligatorio": true
+              "obligatorio": true,
+              "fichas": [
+                "obs-hpp",
+                "obs-inversion-uterina"
+              ]
             },
             {
               "title": "Guía diabetes gestacional",
               "url": "https://drive.google.com/file/d/1IkEPlbVVdro5NTjqyqxpuXrXpqC9bpNi/view?usp=drive_link",
               "type": "pdf",
-              "obligatorio": true
+              "obligatorio": true,
+              "fichas": [
+                "obs-dg"
+              ]
             },
             {
               "title": "Eclampsia: algoritmo",
               "url": "https://drive.google.com/file/d/1dXWUmV3CPZ2my7CNBUffv96J--QdGl6G/view?usp=drive_link",
               "type": "pdf",
-              "obligatorio": true
+              "obligatorio": true,
+              "fichas": [
+                "obs-hipertension"
+              ]
             },
             {
               "title": "Consenso FASGO 2018 - Ruptura prematura de membrana",
               "url": "https://drive.google.com/file/d/1SYjHrWDu7oI8sf_wTXd5E37oc0V9OMg3/view?usp=drive_link",
               "type": "pdf",
-              "obligatorio": true
+              "obligatorio": true,
+              "fichas": [
+                "obs-rpm"
+              ]
             },
             {
               "title": "Consenso Estreptococo B-Hemolítico grupo B",
               "url": "https://drive.google.com/file/d/13kwzbU6ZucAmUFgVgK-949ao57bubvGH/view?usp=drive_link",
               "type": "pdf",
-              "obligatorio": true
+              "obligatorio": true,
+              "fichas": [
+                "obs-rpm",
+                "obs-ppp"
+              ]
             },
             {
               "title": "Consenso sobre el uso de corticosteroides para la prevención del Síndrome de Distress Respiratorio",
               "url": "https://drive.google.com/file/d/1Pn_12y7APBbJIE-4XC5S0S-mri_b_f_i/view?usp=drive_link",
               "type": "pdf",
-              "obligatorio": true
+              "obligatorio": true,
+              "fichas": [
+                "obs-ppp"
+              ]
             },
             {
               "title": "Consenso inducción al trabajo de parto FASGO 2019",
               "url": "https://drive.google.com/file/d/1yE4cI5iIRPtvnlDUKU0fOywf7aEIOwxX/view?usp=drive_link",
               "type": "pdf",
-              "obligatorio": true
+              "obligatorio": true,
+              "fichas": [
+                "obs-induccion-parto",
+                "obs-prolongado"
+              ]
             },
             {
               "title": "Guía diagnóstico y tratamiento amenaza de parto pretérmino, atención del parto pretérmino espontáneo y rotura prematura de membranas",
               "url": "https://drive.google.com/file/d/1Wzh01_CyQa0cJq9zvwhJz0k5z70BjryR/view?usp=drive_link",
               "type": "pdf",
-              "obligatorio": true
+              "obligatorio": true,
+              "fichas": [
+                "obs-rpm",
+                "obs-ppp"
+              ]
             },
             {
               "title": "Apunte de Obstetricia - Hospital de Clínicas 2024",
@@ -1574,22 +2170,34 @@
             {
               "title": "📖 Cap. 1 Diagnóstico del embarazo (pág. 3) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=3",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-control-prenatal"
+              ]
             },
             {
               "title": "📖 Cap. 2 Control prenatal (pág. 6) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=6",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-control-prenatal"
+              ]
             },
             {
               "title": "📖 Cap. 5 Desarrollo embriofetal (pág. 21) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=21",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-embriologia"
+              ]
             },
             {
               "title": "📖 Cap. 7 Líquido amniótico (pág. 27) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=27",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-embriologia"
+              ]
             },
             {
               "title": "📖 Cap. 9 Primeros 1000 días (pág. 38) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
@@ -1599,47 +2207,76 @@
             {
               "title": "📖 Cap. 10 Estática fetal (pág. 41) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=41",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-leopold"
+              ]
             },
             {
               "title": "📖 Cap. 11 Modificaciones gravídicas (pág. 48) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=48",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-control-prenatal"
+              ]
             },
             {
               "title": "📖 Cap. 15 Screening del primer trimestre (pág. 72) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=72",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-tamizaje-prenatal"
+              ]
             },
             {
               "title": "📖 Cap. 18 Embarazo prolongado (postérmino) (pág. 82) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=82",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-prolongado"
+              ]
             },
             {
               "title": "📖 Cap. 21 HIV y embarazo (pág. 96) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=96",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-vih"
+              ]
             },
             {
               "title": "📖 Cap. 22 Toxoplasmosis y embarazo (pág. 102) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=102",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-torch",
+                "obs-sifilis",
+                "obs-vih"
+              ]
             },
             {
               "title": "📖 Cap. 23 Sífilis y embarazo (pág. 105) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=105",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-sifilis"
+              ]
             },
             {
               "title": "📖 Cap. 24 Diabetes y embarazo (pág. 108) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=108",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-dg"
+              ]
             },
             {
               "title": "📖 Cap. 26 Hipertensión y embarazo (pág. 117) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=117",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-hipertension"
+              ]
             },
             {
               "title": "📖 Cap. 29 Parálisis cerebral: consenso argentino (pág. 141) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
@@ -1649,237 +2286,389 @@
             {
               "title": "📖 Cap. 30 Infección por estreptococo del grupo B (pág. 142) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=142",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-rpm",
+                "obs-ppp"
+              ]
             },
             {
               "title": "📖 Cap. 31 Anemia y embarazo (pág. 145) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=145",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-anemia"
+              ]
             },
             {
               "title": "📖 Cap. 32 Restricción del crecimiento intrauterino (RCIU) (pág. 147) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=147",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-rciu"
+              ]
             },
             {
               "title": "📖 Cap. 33 Colestasis intrahepática gestacional (pág. 155) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=155",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-colestasis"
+              ]
             },
             {
               "title": "📖 Cap. 34 Infección urinaria y embarazo (pág. 160) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=160",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-itu-embarazo"
+              ]
             },
             {
               "title": "📖 Cap. 35 Rotura prematura de membranas (RPM) (pág. 163) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=163",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-rpm"
+              ]
             },
             {
               "title": "📖 Cap. 36 Amenaza de parto pretérmino (pág. 170) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=170",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-ppp"
+              ]
             },
             {
               "title": "📖 Cap. 37 Aportes del Doppler materno-fetal para la vitalidad fetal (pág. 175) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=175",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-salud-fetal",
+                "obs-monitoreo-fcf"
+              ]
             },
             {
               "title": "📖 Cap. 38 Hemorragias de la segunda mitad del embarazo (pág. 181) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=181",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-placenta-previa",
+                "obs-dppni"
+              ]
             },
             {
               "title": "📖 Cap. 39 Incompatibilidad Rh (enfermedad hemolítica fetoneonatal) (pág. 192) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=192",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-ehp"
+              ]
             },
             {
               "title": "📖 Cap. 40 Trombofilias y síndrome antifosfolípido (pág. 197) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=197",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-trombofilia-saf"
+              ]
             },
             {
               "title": "📖 Cap. 45 Nutrición y perinatología (pág. 220) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=220",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-obesidad"
+              ]
             },
             {
               "title": "📖 Cap. 46 Embarazo gemelar (pág. 227) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=227",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-gemelar"
+              ]
             },
             {
               "title": "📖 Cap. 47 Emesis e hiperémesis (pág. 233) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=233",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-hiperemesis"
+              ]
             },
             {
               "title": "Placenta previa",
               "url": "https://drive.google.com/file/d/1xFM-bJNmxJfCDwOGuLGNIX3X22XeCSYt/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-placenta-previa",
+                "obs-dppni"
+              ]
             },
             {
               "title": "Infecciones TORCH y PVB19",
               "url": "https://drive.google.com/file/d/1wJfy-QQUaWUutDZNwo4_BpXoAYLvD9sT/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-torch",
+                "obs-sifilis",
+                "obs-vih"
+              ]
             },
             {
               "title": "Diabetes gestacional",
               "url": "https://drive.google.com/file/d/1onfclnnxXGexO38dk0T8MnwZowou1DSy/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-dg"
+              ]
             },
             {
               "title": "Corticoides para maduración pulmonar fetal",
               "url": "https://drive.google.com/file/d/1xXqemiSVL0ttBuIlBt83Wd8juYJpijjc/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-ppp"
+              ]
             },
             {
               "title": "Protocolo COVID-19",
               "url": "https://drive.google.com/file/d/10gtxvBKUOYCGaqxhWKBr-uw_JCFzQAxL/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-covid"
+              ]
             },
             {
               "title": "Control del bienestar fetal intraparto",
               "url": "https://drive.google.com/file/d/1IezGvdRck-Bu1porSPYrqmOPQsodpmy7/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-salud-fetal",
+                "obs-monitoreo-fcf"
+              ]
             },
             {
               "title": "SOGIBA 2019 · Consenso de embarazo adolescente",
               "url": "https://drive.google.com/file/d/1eRU5XQn1SU2vRsoNueh7AXrkUyIIOoHr/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-embarazo-adolescente",
+                "mac-adolescencia"
+              ]
             },
             {
               "title": "FASGO 2024 · Consenso de diabetes gestacional",
               "url": "https://drive.google.com/file/d/12nL8aP1_w_dmxqjOGQzgmHYGzF1KWkze/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-dg"
+              ]
             },
             {
               "title": "FASGO 2025 · Consenso de trastornos hipertensivos del embarazo",
               "url": "https://drive.google.com/file/d/1Ue9kOcpzGjUNZwj0cC6tzA4ASl6W_TC9/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-hipertension"
+              ]
             },
             {
               "title": "SOGIBA 2018 · Consenso de prevención del parto prematuro",
               "url": "https://drive.google.com/file/d/15HbeXlHLrfDUmlvrf33JfxE2reZL9T_K/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-ppp"
+              ]
             },
             {
               "title": "FASGO · Predicción y prevención del parto prematuro espontáneo",
               "url": "https://drive.google.com/file/d/16HAMNgJYpXdF-Vc4MehG3VnlW43NAh3v/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-ppp"
+              ]
             },
             {
               "title": "FASGO 2018 · Consenso de rotura prematura de membranas",
               "url": "https://drive.google.com/file/d/1mk5RTyMcLamxhiKEAawdCqsQHY2R3eJP/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-rpm"
+              ]
             },
             {
               "title": "FASGO 2017 · Actualización del consenso de restricción del crecimiento intrauterino (RCIU)",
               "url": "https://drive.google.com/file/d/1AqmxyvVJVs7Iss4zbSUBIWFJFNBQj8VX/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-rciu"
+              ]
             },
             {
               "title": "SOGIBA 2021 · Consenso de colestasis intrahepática del embarazo",
               "url": "https://drive.google.com/file/d/1T1rkEI-L_OPVyjzhfGy2_QNnn8A0RCQx/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-colestasis"
+              ]
             },
             {
               "title": "SOGIBA 2022 · Consenso de embarazo gemelar",
               "url": "https://drive.google.com/file/d/1oQdPJ_PPBN2LBKeJP_BRyZwbTcXZxGku/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-gemelar"
+              ]
             },
             {
               "title": "📖 Cap. 4 Modificaciones maternas del embarazo · Schwarcz 7.ª ed.",
               "url": "https://drive.google.com/file/d/1at7ykZ3XFoU-LKNZiU1F2DJ-X1NSc2QG/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-control-prenatal"
+              ]
             },
             {
               "title": "📖 Cap. 5 Examen de la mujer grávida · Schwarcz 7.ª ed.",
               "url": "https://drive.google.com/file/d/1imu6PvxYr07K-TZUfd15dNr1ZLdu1gUo/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-leopold"
+              ]
             },
             {
               "title": "📖 Cap. 7 El cuidado prenatal · Schwarcz 7.ª ed.",
               "url": "https://drive.google.com/file/d/194kzYIFnHf9Ey7R5LPZIUtFLlHEMhIYt/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-control-prenatal"
+              ]
             },
             {
               "title": "📖 Cap. 8 Embarazo patológico · Schwarcz 7.ª ed.",
               "url": "https://drive.google.com/file/d/1MeGlAi1a8AePmT0JXb9Y06_gv_3yCAML/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-hipertension",
+                "obs-dg",
+                "obs-rciu"
+              ]
             },
             {
               "title": "📖 Cap. 9 Enfermedades maternas inducidas por el embarazo o que lo complican · Schwarcz 7.ª ed.",
               "url": "https://drive.google.com/file/d/1Ff9IMP3Ll_Wee0etA1tBp3YuNfXNZt8Q/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-hipertension"
+              ]
             },
             {
               "title": "📖 Embriogénesis y placentación · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/1v5AdIdGfcQ_hQJwhZkNFRTctFo-6UsVt/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-embriologia"
+              ]
             },
             {
               "title": "📖 Adaptaciones fisiológicas al embarazo · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/1pViQkqoJTkxXHYC6K_yaxLhHx5NN6tNT/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-control-prenatal"
+              ]
             },
             {
               "title": "📖 Semiología de la mujer gravídica · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/1CytOcCOXy_4GHDXjy6RtnQfGQ6rcg7EL/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-leopold"
+              ]
             },
             {
               "title": "📖 Consulta preconcepcional · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/1JXMHq3msBykvhYKoAv10ZMZbxDGmmwDw/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-control-prenatal"
+              ]
             },
             {
               "title": "📖 Screening del primer trimestre · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/1OPVieEqQg6nrxp8fs27C2ui7RnljqcNE/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-tamizaje-prenatal"
+              ]
             },
             {
               "title": "📖 Control prenatal · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/1EoCQXAPgBpPDLqX-z_nBjvLdEc0QmVQf/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-control-prenatal"
+              ]
             },
             {
               "title": "📖 Evaluación de la salud fetal anteparto · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/1H8MfygC7zkfVAeXDQVPdes-qR2GC4BZx/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-salud-fetal",
+                "obs-monitoreo-fcf"
+              ]
             },
             {
               "title": "📖 Fármacos y embarazo · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/1bKimT3BCHBPThMY5NgNWRUhcWcVnsUf9/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-teratogenos"
+              ]
             },
             {
               "title": "📖 Embarazo múltiple · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/1iX64iESmE5O3xM2UjvV4uBZpnyWSdhYz/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-gemelar"
+              ]
             },
             {
               "title": "📖 Rotura prematura de membranas · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/1-mxPjbjUr1rG5qiVNLw-tv2KGAMBFOn_/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-rpm"
+              ]
             },
             {
               "title": "📖 Restricción del crecimiento intrauterino · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/16RGIJftnjOwwh7oMoJAogK_3jf7gBfRb/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-rciu"
+              ]
             },
             {
               "title": "📖 Prevención del parto prematuro · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/1lwsnHNuMxb50Tf69KV9tvqcZ6cEgLI4d/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-ppp"
+              ]
             },
             {
               "title": "📖 Preeclampsia y síndrome HELLP · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/1G3N0q4c5XZhuUlrETqZcy5DqTJZyv8yN/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-hipertension"
+              ]
             },
             {
               "title": "📖 Infecciones de transmisión pre y perinatal · Salud de la Mujer (UNLP)",
@@ -1889,17 +2678,27 @@
             {
               "title": "📖 Colestasis intrahepática del embarazo · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/1vMEHb2KhTago4MgsGMQOt8uoMIKCjXrg/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-colestasis"
+              ]
             },
             {
               "title": "📖 Cap. 21 Ciclo trifásico · Ginecología de Gori 3.ª ed.",
               "url": "https://drive.google.com/file/d/1hVruC27dXvThTo76D-koVtwQcvEycEhT/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-eje-hho",
+                "gin-ciclo-menstrual"
+              ]
             },
             {
               "title": "📖 Cap. 1 Generalidades de la obstetricia · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1YW7R1IdRGffbqQpiIcACqQceovELBMTd/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-control-prenatal"
+              ]
             },
             {
               "title": "📖 Cap. 2 Anatomía materna · Williams Obstetricia 26.ª ed.",
@@ -1909,107 +2708,173 @@
             {
               "title": "📖 Cap. 4 Fisiología materna · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/15NejgpmvnOISY89izUKtxipv6q6ekpeb/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-control-prenatal"
+              ]
             },
             {
               "title": "📖 Cap. 5 Implantación y desarrollo placentario · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/19Ao35DcFUvlDwQwl3p1T_SvmAv6VpZBy/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-embriologia"
+              ]
             },
             {
               "title": "📖 Cap. 6 Anormalidades placentarias · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1Tz7IBQxJHXbA1-poTZyUU6TzIw6RjYJS/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-placenta-previa",
+                "obs-dppni"
+              ]
             },
             {
               "title": "📖 Cap. 7 Embriogénesis y desarrollo fetal · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1VAskHavGY4gGkEf0U3_dowkG9U1xA1al/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-embriologia"
+              ]
             },
             {
               "title": "📖 Cap. 8 Teratología, teratógenos y fetotóxicos · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1DD29Mlush_veuR_-MZNjkxg7m_1gl9fV/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-teratogenos"
+              ]
             },
             {
               "title": "📖 Cap. 9 Atención preconcepcional · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1mQ71vv8P2wZRn4OjWuzrAS2I8hjXR0nl/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-control-prenatal"
+              ]
             },
             {
               "title": "📖 Cap. 10 Atención prenatal · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1EH8QrpR56mxGv1pKeUMzCrmliSK6OqIr/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-control-prenatal"
+              ]
             },
             {
               "title": "📖 Cap. 14 Imágenes obstétricas · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1RgZ-W_R3j2isy914dt8JLMzcy7K7eUIg/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-tamizaje-prenatal"
+              ]
             },
             {
               "title": "📖 Cap. 15 Anatomía fetal normal y anormal · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/15njrhyEmu_Xma5aAHb5HjEsQBJk-XmqG/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-tamizaje-prenatal"
+              ]
             },
             {
               "title": "📖 Cap. 16 Genética · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1NPHDF9A9IzBbUyrqyBZgeOK1spakMmg8/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-tamizaje-prenatal"
+              ]
             },
             {
               "title": "📖 Cap. 17 Diagnóstico prenatal · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/10ZQHD0Iy2SAzLOLtWpNwyJtG_oaohEkb/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-tamizaje-prenatal"
+              ]
             },
             {
               "title": "📖 Cap. 18 Enfermedades fetales · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1n90r9KBxuTtcJneMQIMgO-t1PLN-6veh/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-ehp"
+              ]
             },
             {
               "title": "📖 Cap. 19 Tratamiento fetal · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1N-Z67jtG2MLeGScfdC6PCbg_wEVKV1xg/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-ehp"
+              ]
             },
             {
               "title": "📖 Cap. 20 Valoración fetal prenatal · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1lNj18GtxGczmwz6M8EH_0IQw3HPF4puT/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-salud-fetal",
+                "obs-monitoreo-fcf"
+              ]
             },
             {
               "title": "📖 Cap. 35 Muerte fetal · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1NM9MEA-oky4gpPH7PmEe4lk3S0j9_tVS/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-salud-fetal",
+                "obs-monitoreo-fcf"
+              ]
             },
             {
               "title": "📖 Cap. 40 Síndrome de preeclampsia · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1NDGRinbVRUF3fXPVtO-0dr-yCVElhS1I/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-hipertension"
+              ]
             },
             {
               "title": "📖 Cap. 41 Tratamiento clínico del síndrome de preeclampsia · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1kpx0RblP9fgp11Y3uxbV3kUd6fcqYLQZ/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-hipertension"
+              ]
             },
             {
               "title": "📖 Cap. 45 Parto pretérmino · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1Xi9Y5Kk0QA1ZU2Ltof4LvnUBhGNiKzcc/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-ppp"
+              ]
             },
             {
               "title": "📖 Cap. 46 Embarazo posmaduro · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1Wd_a9o-9VILGbbPKfJeDv3nqvL1P3uY1/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-prolongado"
+              ]
             },
             {
               "title": "📖 Cap. 47 Trastornos del crecimiento fetal · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1Je9PzxdAYmZM-ua5K_WEnQhpsU5gtML3/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-rciu"
+              ]
             },
             {
               "title": "📖 Cap. 48 Embarazo multifetal · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1e2XQtrsJXUoVt-7WeZWCuGHurELymjLx/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-gemelar"
+              ]
             },
             {
               "title": "📖 Cap. 49 Generalidades y valoración materna · Williams Obstetricia 26.ª ed.",
@@ -2024,17 +2889,27 @@
             {
               "title": "📖 Cap. 51 Obesidad · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/11t6ziUrZbhtFnC1j5AYNwrWlc_RpWKYb/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-obesidad"
+              ]
             },
             {
               "title": "📖 Cap. 52 Enfermedades cardiovasculares · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1bhBXaMK0g_FMB_Rnt28G7fuaQGsnZWUN/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-cardiopatia"
+              ]
             },
             {
               "title": "📖 Cap. 53 Hipertensión crónica · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1HjGB8Jly7j1X-nTJ_VORlpc2SlrNOfRz/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-hta-cronica",
+                "obs-hipertension"
+              ]
             },
             {
               "title": "📖 Cap. 54 Enfermedades pulmonares · Williams Obstetricia 26.ª ed.",
@@ -2044,47 +2919,76 @@
             {
               "title": "📖 Cap. 55 Trastornos tromboembólicos · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1hwf7s8UKvpDIWAGbc0_W-81577ycbefe/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-trombofilia-saf"
+              ]
             },
             {
               "title": "📖 Cap. 56 Enfermedades renales y de vías urinarias · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1_-JRQnbNukoRG6Q5Fp_s4VwsxDapRyzH/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-itu-embarazo"
+              ]
             },
             {
               "title": "📖 Cap. 57 Enfermedades gastrointestinales · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1N5D-QHpO30EMvv38EBseyvll2buK1xbd/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-hiperemesis"
+              ]
             },
             {
               "title": "📖 Cap. 58 Trastornos hepáticos, biliares y pancreáticos · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1AdEctX837S38JErbZO5GKyEiX99ywaEy/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-colestasis"
+              ]
             },
             {
               "title": "📖 Cap. 59 Enfermedades hematológicas · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/17-EO1cvDEcCX7BaR2A764TJw_skooU2W/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-anemia"
+              ]
             },
             {
               "title": "📖 Cap. 60 Diabetes mellitus · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1MLpvb3aUAVQB-QgE37vnwOfATg0jFvk2/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-dg"
+              ]
             },
             {
               "title": "📖 Cap. 61 Trastornos endocrinos · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1uic-WlQgO_gpgiqoLQhIkD5LtGubBqHL/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-tiroides",
+                "obs-feocromocitoma"
+              ]
             },
             {
               "title": "📖 Cap. 62 Conjuntivopatías inmunitarias · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1FOf0zvOFh8e7MYuHIEZQ_7ypTJto1m1h/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-lupus",
+                "obs-trombofilia-saf"
+              ]
             },
             {
               "title": "📖 Cap. 63 Trastornos neurológicos · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1MWVm9r0RJBfJ8viAx7kW77z1kK62vbuv/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-epilepsia"
+              ]
             },
             {
               "title": "📖 Cap. 64 Trastornos psiquiátricos · Williams Obstetricia 26.ª ed.",
@@ -2104,12 +3008,23 @@
             {
               "title": "📖 Cap. 67 Enfermedades infecciosas · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1LNydlhcS6nQ9_FubeoM-nFdpf0Ja9tEi/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-torch",
+                "obs-sifilis",
+                "obs-vih",
+                "obs-zika"
+              ]
             },
             {
               "title": "📖 Cap. 68 Infecciones de transmisión sexual · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1_bD7T1ur3jFWU1IezeT5s5MF1_ofZjPV/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-flujo",
+                "gin-epi",
+                "gin-tamizaje-ccu"
+              ]
             },
             {
               "title": "📖 Guía completa: Atención integral de la mujer en el embarazo · Guías NikaMed",
@@ -2290,13 +3205,21 @@
               "title": "Puerperio normal",
               "url": "https://docs.google.com/presentation/d/1D0swW6XOXXylHBL3GAgQm0pfvwftk0RA/edit?usp=drive_link&ouid=112463194107707929305&rtpof=true&sd=true",
               "type": "pdf",
-              "obligatorio": true
+              "obligatorio": true,
+              "fichas": [
+                "obs-puerperio-patologico",
+                "mac-puerperio"
+              ]
             },
             {
               "title": "Alumbramiento patológico 2026",
               "url": "https://docs.google.com/presentation/d/1RrLvumVqYgv_16fZscxDTZ5OofIWGWaP/edit?usp=drive_link&ouid=112463194107707929305&rtpof=true&sd=true",
               "type": "pdf",
-              "obligatorio": true
+              "obligatorio": true,
+              "fichas": [
+                "obs-hpp",
+                "obs-inversion-uterina"
+              ]
             },
             {
               "title": "Apuntes de obstetricia",
@@ -2313,27 +3236,45 @@
             {
               "title": "📖 Cap. 3 Fenómenos activos y pasivos del trabajo de parto (pág. 11) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=11",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-canal-mecanismo",
+                "obs-fases-parto"
+              ]
             },
             {
               "title": "📖 Cap. 6 Trabajo de parto (pág. 22) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=22",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-canal-mecanismo",
+                "obs-fases-parto"
+              ]
             },
             {
               "title": "📖 Cap. 8 Lactancia materna (pág. 33) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=33",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-puerperio-patologico",
+                "mac-puerperio"
+              ]
             },
             {
               "title": "📖 Cap. 12 Atención al trabajo de parto: episiotomía y desgarros (pág. 54) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=54",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-desgarros-perineales"
+              ]
             },
             {
               "title": "📖 Cap. 17 Cesárea (pág. 77) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=77",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-induccion-parto"
+              ]
             },
             {
               "title": "📖 Cap. 19 Presentación pelviana (pág. 85) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
@@ -2343,114 +3284,209 @@
             {
               "title": "📖 Cap. 20 Alumbramiento y puerperio (pág. 89) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=89",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-puerperio-patologico",
+                "mac-puerperio",
+                "obs-hpp",
+                "obs-inversion-uterina"
+              ]
             },
             {
               "title": "📖 Cap. 25 Parto en la vía pública (pág. 116) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=116",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-canal-mecanismo",
+                "obs-fases-parto"
+              ]
             },
             {
               "title": "📖 Cap. 27 Evaluación de la vitalidad fetal: monitoreo fetal (pág. 128) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=128",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-salud-fetal",
+                "obs-monitoreo-fcf"
+              ]
             },
             {
               "title": "📖 Cap. 28 Distocias obstétricas (pág. 132) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=132",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-distocia-hombros",
+                "obs-parto-instrumental"
+              ]
             },
             {
               "title": "📖 Cap. 42 Alumbramiento patológico (pág. 203) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=203",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-hpp",
+                "obs-inversion-uterina"
+              ]
             },
             {
               "title": "📖 Cap. 43 Puerperio patológico (pág. 210) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=210",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-puerperio-patologico",
+                "mac-puerperio"
+              ]
             },
             {
               "title": "📖 Cap. 44 Hemorragia posparto (pág. 213) · Apunte de Obstetricia 2024 (Hospital de Clínicas)",
               "url": "https://drive.google.com/file/d/1yR7fvMe_umJLUP1UIHDdHanLPqHFDdGS/view?usp=sharing#pag=213",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-hpp",
+                "obs-inversion-uterina"
+              ]
             },
             {
               "title": "Trabajo de parto",
               "url": "https://drive.google.com/file/d/1DeAAWWbQVI2mYHqoAq0F1hZemqe95tRw/view",
               "type": "pdf",
-              "obligatorio": true
+              "obligatorio": true,
+              "fichas": [
+                "obs-canal-mecanismo",
+                "obs-fases-parto"
+              ]
             },
             {
               "title": "Monitoreo fetal",
               "url": "https://drive.google.com/file/d/1ZJfsuU7B8pwlNBW7oHFhV_MZ6J8rJ6y5/view",
               "type": "pdf",
-              "obligatorio": true
+              "obligatorio": true,
+              "fichas": [
+                "obs-monitoreo-fcf"
+              ]
             },
             {
               "title": "FASGO 2019 · Actualización del consenso de inducción al trabajo de parto",
               "url": "https://drive.google.com/file/d/1uetiiQASLITUkASaReJOe2wzhJImgnB2/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-canal-mecanismo",
+                "obs-fases-parto",
+                "obs-induccion-parto",
+                "obs-prolongado"
+              ]
             },
             {
               "title": "SOGIBA 2019 · Consenso de parto vaginal después de una cesárea",
               "url": "https://drive.google.com/file/d/10ET-fK6iI1jyh0fovZCfmbItL_vdgiZS/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-induccion-parto"
+              ]
             },
             {
               "title": "FASGO 2019 · Consenso de hemorragia posparto",
               "url": "https://drive.google.com/file/d/1AWxtAuuMX992d9shnLt98sRUhoWUNdoJ/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-hpp",
+                "obs-inversion-uterina"
+              ]
             },
             {
               "title": "📖 Cap. 3 Móvil fetal y canal del parto · Schwarcz 7.ª ed.",
               "url": "https://drive.google.com/file/d/12pbb0hzJjZkU8-tpjhGzevRLXVUm9tey/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-canal-mecanismo",
+                "obs-fases-parto"
+              ]
             },
             {
               "title": "📖 Cap. 11 El parto normal (incluye puerperio normal) · Schwarcz 7.ª ed.",
               "url": "https://drive.google.com/file/d/1g3_Fwlh-tux4J7RNUVHq1c_c3HzIzqzk/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-canal-mecanismo",
+                "obs-fases-parto",
+                "obs-puerperio-patologico",
+                "mac-puerperio"
+              ]
             },
             {
               "title": "📖 Cap. 12 El parto patológico (incluye puerperio patológico) · Schwarcz 7.ª ed.",
               "url": "https://drive.google.com/file/d/1UEzRYG1zduk3Ujk-OceyODdtC6hMQxxv/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-distocia-hombros",
+                "obs-parto-instrumental",
+                "obs-puerperio-patologico",
+                "mac-puerperio"
+              ]
             },
             {
               "title": "📖 Hemorragia posparto · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/1TWO33C4h-NUfZdgA3i5VlXTnFeFtiiG2/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-hpp",
+                "obs-inversion-uterina"
+              ]
             },
             {
               "title": "📖 Cuarto trimestre: seguimiento posparto · Salud de la Mujer (UNLP)",
               "url": "https://drive.google.com/file/d/16fqAlqudtYUY4u0jbMz5VpHs85mqvno-/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-puerperio-patologico",
+                "mac-puerperio"
+              ]
             },
             {
               "title": "📖 Cap. 21 Ciclo trifásico · Ginecología de Gori 3.ª ed.",
               "url": "https://drive.google.com/file/d/1hVruC27dXvThTo76D-koVtwQcvEycEhT/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "gin-eje-hho",
+                "gin-ciclo-menstrual"
+              ]
             },
             {
               "title": "📖 Cap. 21 Fisiología del trabajo de parto · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1uQT1614PZ-NTnCTRh4QAdDj6n6Ja7MSg/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-canal-mecanismo",
+                "obs-fases-parto"
+              ]
             },
             {
               "title": "📖 Cap. 22 Trabajo de parto normal · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1cfCTzZvxXvCEeK4Otuk1Z3SJ4cLq_lq8/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-canal-mecanismo",
+                "obs-fases-parto"
+              ]
             },
             {
               "title": "📖 Cap. 23 Trabajo de parto anormal · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1NK0OCqbE8vfYZmXjIt30njnjQLj9Iy39/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-distocia-hombros",
+                "obs-parto-instrumental"
+              ]
             },
             {
               "title": "📖 Cap. 24 Valoración durante el trabajo de parto · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1x_aqlMhq08YZQWCHZrv57lIVYxEgUVMt/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-monitoreo-fcf",
+                "obs-canal-mecanismo",
+                "obs-fases-parto"
+              ]
             },
             {
               "title": "📖 Cap. 25 Analgesia y anestesia obstétricas · Williams Obstetricia 26.ª ed.",
@@ -2460,12 +3496,22 @@
             {
               "title": "📖 Cap. 26 Inducción y aumento del trabajo de parto · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1GMqwnvPGGGgR5gSqkpCNq6NoNgksrzUH/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-canal-mecanismo",
+                "obs-fases-parto",
+                "obs-induccion-parto",
+                "obs-prolongado"
+              ]
             },
             {
               "title": "📖 Cap. 27 Parto vaginal · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1dQSFUDw-ERGOt9pK9MBJ5bu98sNoGmk5/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-canal-mecanismo",
+                "obs-fases-parto"
+              ]
             },
             {
               "title": "📖 Cap. 28 Parto en presentación pélvica de feto único · Williams Obstetricia 26.ª ed.",
@@ -2475,62 +3521,105 @@
             {
               "title": "📖 Cap. 29 Parto vaginal quirúrgico · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1OccoxYqDnHBhtou7cmeVWUvarozsHOJ3/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-parto-instrumental"
+              ]
             },
             {
               "title": "📖 Cap. 30 Cesárea e histerectomía obstétrica · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1qbfTTsqJDtMKNHuj8earwuxsz3WblIee/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-induccion-parto"
+              ]
             },
             {
               "title": "📖 Cap. 31 Cesárea previa · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1tTFS7tWgG4OmrCikhz3pz5e3OfD5sScV/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-induccion-parto"
+              ]
             },
             {
               "title": "📖 Cap. 32 El recién nacido · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1A3psYTEcVUyXI7x9o9yco1axe3JbNqnn/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-reanimacion-neonatal"
+              ]
             },
             {
               "title": "📖 Cap. 33 Complicaciones del recién nacido a término · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1EecWyPqtlBZhT8UyL_sRSQtGW2EznOkB/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-reanimacion-neonatal"
+              ]
             },
             {
               "title": "📖 Cap. 34 El recién nacido prematuro · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1GnbaHrYCQTCe5QTGf7kXW3X3Zhxi-hjp/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-ppp",
+                "obs-reanimacion-neonatal"
+              ]
             },
             {
               "title": "📖 Cap. 36 El puerperio · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1trqd0qQdLMGPHUUaNtKOWUkgItUzjm4u/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-puerperio-patologico",
+                "mac-puerperio"
+              ]
             },
             {
               "title": "📖 Cap. 37 Infección puerperal · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1iYJJTRWbrezQfEbK9HtLXydpagqtrh6A/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-puerperio-patologico",
+                "mac-puerperio"
+              ]
             },
             {
               "title": "📖 Cap. 42 Causas de hemorragia obstétrica · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1R8Qnf07YXwFFg_ISyKRL6yRHoyUC0xzB/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-hpp",
+                "obs-inversion-uterina"
+              ]
             },
             {
               "title": "📖 Cap. 44 Tratamiento de la hemorragia obstétrica · Williams Obstetricia 26.ª ed.",
               "url": "https://drive.google.com/file/d/1pjCP15_zzakypBQb9QQ23Wu9dVCrcGDT/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-hpp",
+                "obs-inversion-uterina"
+              ]
             },
             {
               "title": "📖 Guía completa: Atención integral del parto y puerperio · Guías NikaMed",
               "url": "https://drive.google.com/file/d/1QhIFvBQ0RyQZki1Pu7McBP4dpRyHX-0w/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-puerperio-patologico",
+                "mac-puerperio"
+              ]
             },
             {
               "title": "📖 Guía rápida: Atención integral del parto y puerperio · Guías NikaMed",
               "url": "https://drive.google.com/file/d/1eVhez2IjBoLEz8U7QRPjUoRL2R-CCa9z/view?usp=drive_link",
-              "type": "pdf"
+              "type": "pdf",
+              "fichas": [
+                "obs-puerperio-patologico",
+                "mac-puerperio"
+              ]
             }
           ],
           "videos": [
@@ -2589,176 +3678,306 @@
           "title": "Guía manejo de citología anormal, neoplasia intraepitelial cervical y adenocarcinoma in situ 2009",
           "url": "https://drive.google.com/file/d/1NTK1KYfg6BTE6gKmsmndOKHonP1FnKGi/view?usp=drive_link",
           "type": "pdf",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "gin-tamizaje-ccu",
+            "gin-cancer-cuello"
+          ]
         },
         {
           "title": "Cáncer de endometrio",
           "url": "https://drive.google.com/file/d/18ifOshzRKSWlVD3D57zu-TNnKwEE_yBq/view?usp=drive_link",
           "type": "pdf",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "gin-cancer-endometrio",
+            "gin-hiperplasia-endometrio",
+            "gin-polipo-endometrial"
+          ]
         },
         {
           "title": "Cáncer de cérvix",
           "url": "https://drive.google.com/file/d/1MvRn82u6wUGiyRYr03ZIIUb55KFEInXM/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-cancer-cuello",
+            "gin-tamizaje-ccu"
+          ]
         },
         {
           "title": "Cáncer de mama - Ministerio de Salud",
           "url": "https://drive.google.com/file/d/1q2eWdTyBj9C1hg-iCsq6niOHMbzDhojd/view?usp=drive_link",
           "type": "pdf",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "gin-cancer-mama"
+          ]
         },
         {
           "title": "Cáncer de mama - Consenso intersociedades",
           "url": "https://drive.google.com/file/d/1-KitWE4d-N4PtfZD3JHIUSca097jzjzV/view?usp=drive_link",
           "type": "pdf",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "gin-cancer-mama"
+          ]
         },
         {
           "title": "SAPTGIyC · SOGIBA · FASGO 2022 · Nueva guía de manejo del tamizaje anormal y de las lesiones histológicas del cuello uterino",
           "url": "https://drive.google.com/file/d/14LndnfYca4GulDW7Do2uOdRi67VKYEzE/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-tamizaje-ccu",
+            "gin-cancer-cuello"
+          ]
         },
         {
           "title": "SOGIBA 2018 · Consenso de terapia hormonal de la menopausia (THM)",
           "url": "https://drive.google.com/file/d/1PeX-jsGaEHIGEB4AJzHJqaW5SU8h0UQF/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-climaterio",
+            "gin-osteoporosis"
+          ]
         },
         {
           "title": "FASGO 2025 · Consenso de osteoporosis",
           "url": "https://drive.google.com/file/d/1bCnyFA-cQt93ts1YKNHaaaMsu9V1YvYe/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-osteoporosis"
+          ]
         },
         {
           "title": "FASGO 2019 · Consenso de cáncer de endometrio",
           "url": "https://drive.google.com/file/d/1H0pzo9affqWjfI0CHFmIqFN7bZM6ZCWD/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-cancer-endometrio",
+            "gin-hiperplasia-endometrio",
+            "gin-polipo-endometrial"
+          ]
         },
         {
           "title": "SOGIBA 2019 · Consenso de cáncer de cuello uterino",
           "url": "https://drive.google.com/file/d/1KCtKKgJSfwTJ3b9w43w4OndXHpitQq5z/view?usp=drive_link",
           "type": "pdf",
-          "obligatorio": true
+          "obligatorio": true,
+          "fichas": [
+            "gin-cancer-cuello",
+            "gin-tamizaje-ccu"
+          ]
         },
         {
           "title": "FASGO · Guía de manejo de las alteraciones del piso pelviano",
           "url": "https://drive.google.com/file/d/1nRQs4JEIWsH-QUszKWgaKCfAFg_ChfuL/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-incontinencia",
+            "gin-prolapso"
+          ]
         },
         {
           "title": "Consenso Intersociedades 2025 · Neoadyuvancia en cáncer de mama",
           "url": "https://drive.google.com/file/d/1VjxVyEuy_9zW5PSPiGPbGoE0UowKww0a/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-cancer-mama"
+          ]
         },
         {
           "title": "📖 Sangrado uterino anormal · Salud de la Mujer (UNLP)",
           "url": "https://drive.google.com/file/d/1QE1kRv-OcLpqTGneaIStuigNg-l8Aeu_/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-sua",
+            "gin-sangrado-posmenopausico"
+          ]
         },
         {
           "title": "📖 Transición a la menopausia · Salud de la Mujer (UNLP)",
           "url": "https://drive.google.com/file/d/1UWmLE4RXMK7T21aDnUx8XPOwJpgS24mT/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-climaterio",
+            "gin-osteoporosis"
+          ]
         },
         {
           "title": "📖 Climaterio: actualización · Salud de la Mujer (UNLP)",
           "url": "https://drive.google.com/file/d/1mWOtHndlwIbE0BHxY_kAnXsq7rGPmeCR/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-climaterio",
+            "gin-osteoporosis"
+          ]
         },
         {
           "title": "📖 Medicina del envejecimiento · Salud de la Mujer (UNLP)",
           "url": "https://drive.google.com/file/d/1uPLNWKPH8CW2g-l4w6oclnaipztQasqN/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-climaterio",
+            "gin-osteoporosis"
+          ]
         },
         {
           "title": "📖 Sexualidad en el envejecimiento · Salud de la Mujer (UNLP)",
           "url": "https://drive.google.com/file/d/1lRGGXgXni5HnaVzGtgmWJvKf2tHYblJ4/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-climaterio",
+            "gin-osteoporosis"
+          ]
         },
         {
           "title": "📖 Uroginecología · Salud de la Mujer (UNLP)",
           "url": "https://drive.google.com/file/d/18ki88a-motyBpCCka18r6b8nBrel3LRN/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-incontinencia",
+            "gin-prolapso"
+          ]
         },
         {
           "title": "📖 Cáncer de cuello uterino · Salud de la Mujer (UNLP)",
           "url": "https://drive.google.com/file/d/1DRFi5S_Su1WcJCNQvHKTpOSSZ7u_XvUV/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-cancer-cuello",
+            "gin-tamizaje-ccu"
+          ]
         },
         {
           "title": "📖 Cáncer de endometrio · Salud de la Mujer (UNLP)",
           "url": "https://drive.google.com/file/d/1kJj92kbYlCfVtRWp-fv5-_tGh-6J3T7N/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-cancer-endometrio",
+            "gin-hiperplasia-endometrio",
+            "gin-polipo-endometrial"
+          ]
         },
         {
           "title": "📖 Cáncer de mama · Salud de la Mujer (UNLP)",
           "url": "https://drive.google.com/file/d/1E5LGkmpLju0gFd2hT7-LavVrYrQ1_3U6/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-cancer-mama"
+          ]
         },
         {
           "title": "📖 Cap. 5 Principios básicos de biología tumoral · Ginecología de Gori 3.ª ed.",
           "url": "https://drive.google.com/file/d/1k38T8G4iFdZ0x-tkRZg1EJ5uEmqiD6Gk/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-cancer-endometrio",
+            "gin-cancer-ovario"
+          ]
         },
         {
           "title": "📖 Cap. 8 Menopausia · Ginecología de Gori 3.ª ed.",
           "url": "https://drive.google.com/file/d/1Ejv-jwPuYA4IEE1NW4OgEyZG6xGRRxrl/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-climaterio",
+            "gin-osteoporosis"
+          ]
         },
         {
           "title": "📖 Cap. 13 Hemorragia uterina anormal · Ginecología de Gori 3.ª ed.",
           "url": "https://drive.google.com/file/d/1ojVpjcTo57q3L-MbNErV0F9bFq8nDgKB/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-sua"
+          ]
         },
         {
           "title": "📖 Cap. 28 Patología del ovario · Ginecología de Gori 3.ª ed.",
           "url": "https://drive.google.com/file/d/1_EEDNEeW-kGxzbaLusDJPAlsddsNJ9oO/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-masa-anexial",
+            "gin-cancer-ovario",
+            "gin-tumores-germinales-ovario"
+          ]
         },
         {
           "title": "📖 Cap. 31 Sarcomas uterinos · Ginecología de Gori 3.ª ed.",
           "url": "https://drive.google.com/file/d/1czIr7QlaQ65fi2BXuwrFPZVvGUAWzVNI/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-miomatosis"
+          ]
         },
         {
           "title": "📖 Cap. 32 Patología del endometrio · Ginecología de Gori 3.ª ed.",
           "url": "https://drive.google.com/file/d/1QYmytN6xTBfvvpaN-4LHEOD_s-Y1wnNi/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-cancer-endometrio",
+            "gin-hiperplasia-endometrio",
+            "gin-polipo-endometrial"
+          ]
         },
         {
           "title": "📖 Cap. 34 Cáncer invasor de cuello uterino · Ginecología de Gori 3.ª ed.",
           "url": "https://drive.google.com/file/d/17UKDw_QpKXNjgSnxh996ANrBmZJjko_z/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-cancer-cuello",
+            "gin-tamizaje-ccu"
+          ]
         },
         {
           "title": "📖 Cap. 35 Patología vulvar · Ginecología de Gori 3.ª ed.",
           "url": "https://drive.google.com/file/d/1DhvcBwNl8qnpaeMumA3bacOQvbHDtE5b/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-flujo"
+          ]
         },
         {
           "title": "📖 Cap. 36 Patología vaginal · Ginecología de Gori 3.ª ed.",
           "url": "https://drive.google.com/file/d/1BUHTHKZ9WsPK8z1ZbA1xdTNkgh6kSKUs/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-flujo"
+          ]
         },
         {
           "title": "📖 Cap. 37 Distopias genitales · Ginecología de Gori 3.ª ed.",
           "url": "https://drive.google.com/file/d/1VdHxhUO3pMkjx-w-AK0dsLVv4fgxEwX3/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-prolapso"
+          ]
         },
         {
           "title": "📖 Cap. 38 Patología urinaria de la mujer · Ginecología de Gori 3.ª ed.",
           "url": "https://drive.google.com/file/d/1_TPaMVDbFlWd9-CpWEm9sCuL3JRk_Z1c/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-incontinencia",
+            "gin-prolapso"
+          ]
         },
         {
           "title": "📖 Cap. 39 Heridas y fístulas genitales · Ginecología de Gori 3.ª ed.",
           "url": "https://drive.google.com/file/d/1tjNyzBKW1M4mqtFFGenb-RnRvuaFcvss/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-incontinencia",
+            "gin-prolapso"
+          ]
         },
         {
           "title": "📖 Cap. 42 Cáncer de mama · Ginecología de Gori 3.ª ed.",
           "url": "https://drive.google.com/file/d/1AnM1t77Evcl5eJGbDupr1yMZRkdW-nbX/view?usp=drive_link",
-          "type": "pdf"
+          "type": "pdf",
+          "fichas": [
+            "gin-cancer-mama"
+          ]
         },
         {
           "title": "📖 Guía completa: Salud integral de la adulta mayor · Guías NikaMed",
