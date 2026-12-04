@@ -163,7 +163,7 @@
 .nkpdf-col.on{border-color:#fff!important;box-shadow:0 0 0 3px rgba(255,255,255,.28)!important;transform:scale(1.12)}
 .nkpdf-bar input{width:46px;text-align:center;border-radius:7px;border:0;padding:5px;font:inherit;font-weight:800;color:#0f172a}
 .nkpdf-pagtxt{display:flex;align-items:center;gap:5px;padding:0 6px}
-.nkpdf-zoom{min-width:44px;text-align:center}
+.nkpdf-zoom{width:58px;min-width:0;text-align:center;font:inherit;font-weight:800;color:inherit;background:rgba(255,255,255,.1);border:1px solid transparent;border-radius:8px;padding:3px 2px}.nkpdf-zoom:hover{border-color:rgba(255,255,255,.3)}.nkpdf-zoom:focus{outline:none;background:#fff;color:#0f172a;border-color:#a855f7}
 .nkpdf-prog{display:flex;align-items:center;gap:8px;min-width:130px}
 .nkpdf-prog i{display:block;height:7px;flex:1;min-width:60px;border-radius:7px;background:rgba(255,255,255,.16);overflow:hidden}
 .nkpdf-prog i b{display:block;height:100%;width:0;background:linear-gradient(90deg,#38bdf8,#a855f7);transition:width .5s;box-shadow:0 0 10px rgba(168,85,247,.8)}
@@ -637,7 +637,7 @@ html.nkpdf-sin-scroll,html.nkpdf-sin-scroll body{overflow:hidden!important}
     $('.nkpdf-prog span', S.root).textContent = `${l}/${n} págs · ${pct}%`;
     const inp = $('.nkpdf-pag', S.root); if (inp && document.activeElement !== inp) inp.value = S.actual;
     const bl = $('.nkpdf-leer', S.root); if (bl) { bl.classList.toggle('on', S.leidas.has(S.actual)); $('.nkpdf-txt', bl).textContent = S.leidas.has(S.actual) ? 'Leída' : 'Marcar leída'; }
-    const z = $('.nkpdf-zoom', S.root); if (z) z.textContent = Math.round(S.escala * 100) + '%';
+    const z = $('.nkpdf-zoom', S.root); if (z && document.activeElement !== z) z.value = Math.round(S.escala * 100) + '%';
     actualizarEta();
     if (S.n && S.leidas.size >= S.n && S.leidas.size > (S.leidas0 || 0) && !S.fcAvisado) { const sx = S; setTimeout(() => { if (S === sx) cartelFlashcards(sx, true, sx.root); }, 1400); }
     const c = $('.nkpdf-cnt', S.root); if (c) { c.textContent = S.marcas.length; c.style.display = S.marcas.length ? '' : 'none'; }
@@ -1901,7 +1901,7 @@ html.nkpdf-sin-scroll,html.nkpdf-sin-scroll body{overflow:hidden!important}
         <div class="nkpdf-grupo nkpdf-favs nkpdf-g-herr" aria-label="Colores favoritos">${htmlFavoritos()}</div>
         <div class="nkpdf-grupo nkpdf-tam nkpdf-g-herr" title="Tamaño del pincel y del borrador ( [ y ] )"><span style="font-size:.7rem">Tamaño</span><input type="range" class="nkpdf-rango" min="4" max="64" value="${mi.tam}" aria-label="Tamaño"><input type="number" class="nkpdf-num" min="2" max="120" step="1" inputmode="numeric" value="${mi.tam}" aria-label="Tamaño en píxeles (podés escribir el valor)"><em>px</em></div>
         <div class="nkpdf-grupo">
-          <button data-accion="zm" title="Alejar (−)">−</button><span class="nkpdf-zoom">100%</span><button data-accion="zp" title="Acercar (+)">＋</button>
+          <button data-accion="zm" title="Alejar (−)">−</button><input class="nkpdf-zoom" type="text" inputmode="numeric" value="100%" maxlength="4" aria-label="Zoom en porcentaje (escribí un número y Enter)" title="Escribí el aumento y apretá Enter"><button data-accion="zp" title="Acercar (+)">＋</button>
           <button data-accion="ajustar" title="Ajustar al ancho">${ICO.ajustar}</button>
           <button data-accion="autoancho" title="Ajuste automático al ancho" aria-pressed="false">${ICO.autoancho}</button>
           <button data-accion="doble" title="Doble página" aria-pressed="false">${ICO.doble}</button>
@@ -2033,6 +2033,17 @@ html.nkpdf-sin-scroll,html.nkpdf-sin-scroll body{overflow:hidden!important}
         case 'recta': mi.recta = !mi.recta; b.classList.toggle('on', mi.recta); if (mi.recta && mi.modo !== 'pincel') modo('pincel'); aviso(mi.recta ? 'Línea recta activada' : 'Línea recta desactivada'); break;
       }
     });
+    { const iz = $('.nkpdf-zoom', root);   // aumento escrito a mano (25 % a 800 %)
+      iz.addEventListener('focus', () => setTimeout(() => iz.select(), 0));
+      iz.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); iz.blur(); } else if (e.key === 'Escape') { e.stopPropagation(); iz.value = Math.round(mi.escala * 100) + '%'; iz.blur(); } });
+      iz.addEventListener('blur', () => {
+        const v = parseInt(String(iz.value).replace(/[^0-9]/g, ''), 10);
+        if (!v || v === Math.round(mi.escala * 100)) { iz.value = Math.round(mi.escala * 100) + '%'; return; }
+        mi.escala = Math.max(25, Math.min(800, v)) / 100;
+        if (mi.autoAncho) { const u = uiPrefs(); u.autoAncho = false; guardarUi(u); aplicarUi(mi); }
+        iz.value = Math.round(mi.escala * 100) + '%'; reconstruir(); actualizarBarra();
+      });
+    }
     $('.nkpdf-pag', root).addEventListener('change', (e) => { if (window.NikaPdfNav) window.NikaPdfNav.alSaltar(mi, +e.target.value); irA(+e.target.value, true); e.target.blur(); });
     mi.teclas = (e) => {
       if (S !== mi) return;

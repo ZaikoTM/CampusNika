@@ -155,6 +155,15 @@ body.dark-mode #nk-notas .nkn-hoja textarea, body.tema-premium #nk-notas .nkn-ho
 .nkm-r { font-weight: 800; font-size: .76rem; color: #0369a1; }
 .nkm-t { opacity: .9; }
 
+/* Modo teatro: botón para sacar la barra de notas y que no tape la lectura */
+.nkn-quitar, .nkn-volver { display: none; }
+:is(#nika-inline-viewer-container.nkpdf-teatro, #nika-inline-viewer-container.nk-teatro-v) #nk-notas .nkn-quitar { display: inline-block; margin-left: 8px; border: 1px solid rgba(148,163,184,.5); background: transparent; color: inherit; border-radius: 999px; padding: 4px 11px; font: inherit; font-size: .74rem; font-weight: 800; cursor: pointer; }
+:is(#nika-inline-viewer-container.nkpdf-teatro, #nika-inline-viewer-container.nk-teatro-v) #nk-notas.nk-quitada { position: absolute; right: 18px; bottom: 14px; width: auto; height: auto; margin: 0; padding: 0; background: none; border: 0; box-shadow: none; z-index: 40; min-height: 0; }
+:is(#nika-inline-viewer-container.nkpdf-teatro, #nika-inline-viewer-container.nk-teatro-v) #nk-notas.nk-quitada > :not(.nkn-volver) { display: none !important; }
+:is(#nika-inline-viewer-container.nkpdf-teatro, #nika-inline-viewer-container.nk-teatro-v) #nk-notas.nk-quitada::before, :is(#nika-inline-viewer-container.nkpdf-teatro, #nika-inline-viewer-container.nk-teatro-v) #nk-notas.nk-quitada::after { display: none; }
+:is(#nika-inline-viewer-container.nkpdf-teatro, #nika-inline-viewer-container.nk-teatro-v) #nk-notas.nk-quitada .nkn-volver { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; border: 0; cursor: pointer; font-size: 1.1rem; background: linear-gradient(135deg,#0ea5e9,#6366f1); box-shadow: 0 8px 20px rgba(2,6,23,.4); opacity: .75; }
+:is(#nika-inline-viewer-container.nkpdf-teatro, #nika-inline-viewer-container.nk-teatro-v) #nk-notas.nk-quitada .nkn-volver:hover { opacity: 1; }
+
 /* Pantalla completa del visor: documento a la izquierda y mis notas a la derecha (sirve para el lector NikaMed y el visor de Drive) */
 #nika-inline-viewer-container:fullscreen, #nika-inline-viewer-container.is-fs { display: grid !important; grid-template-columns: minmax(0, 1fr) 340px; grid-template-rows: auto minmax(0, 1fr); width: 100vw !important; height: 100vh !important; max-height: none !important; margin: 0 !important; border-radius: 0 !important; background: var(--card-bg, #fff); overflow: hidden; }
 #nika-inline-viewer-container.is-fs { position: fixed !important; inset: 0; height: 100dvh !important; z-index: 2147483000 !important; }
@@ -188,7 +197,7 @@ body.dark-mode #nk-notas .nkn-hoja textarea, body.tema-premium #nk-notas .nkn-ho
     let p = document.getElementById('nk-notas');
     if (!p) { p = document.createElement('div'); p.id = 'nk-notas'; cont.appendChild(p); }
     const esVideo = ctx.tipo === 'video';
-    p.innerHTML = '<h5>📝 Mis notas de este ' + (esVideo ? 'video' : 'material') + ' <span class="nkn-n"></span><button type="button" class="nkn-min" aria-expanded="true" title="Ocultar o mostrar las notas: así se lee más cómodo"></button><a href="mis_notas.html">Ver todas mis notas →</a></h5>'
+    p.innerHTML = '<h5>📝 Mis notas de este ' + (esVideo ? 'video' : 'material') + ' <span class="nkn-n"></span><button type="button" class="nkn-min" aria-expanded="true" title="Ocultar o mostrar las notas: así se lee más cómodo"></button><a href="mis_notas.html">Ver todas mis notas →</a><button type="button" class="nkn-quitar" title="Ocultar esta barra en modo teatro y pantalla completa">✕ Ocultar barra</button></h5><button type="button" class="nkn-volver" title="Mostrar la barra de mis notas" aria-label="Mostrar la barra de mis notas">📝</button>'
       + '<div class="nkn-hoja"><textarea maxlength="1200" placeholder="' + (esVideo ? 'Escribí una nota para este minuto…' : 'Escribí una nota (se guarda con la página que estás leyendo)…') + '"></textarea>'
       + '<div class="nkn-barra"><button type="button" class="nkn-pos" aria-pressed="true" title="Activá o desactivá el marcador de posición"></button>'
       + '<span class="nkn-cols" role="group" aria-label="Color de la nota">'
@@ -201,6 +210,11 @@ body.dark-mode #nk-notas .nkn-hoja textarea, body.tema-premium #nk-notas .nkn-ho
     let guardada = null; try { guardada = localStorage.getItem('nika_notas_min'); } catch (_) {}
     poner(guardada === null ? true : guardada === '1', false);
     bMin.addEventListener('click', () => poner(!p.classList.contains('nk-min'), true));
+    // en modo teatro la barra de notas se puede sacar del todo (queda un botoncito 📝 para volver a verla)
+    const quitarBarra = (q, guardar) => { p.classList.toggle('nk-quitada', q); if (guardar) { try { localStorage.setItem('nika_notas_barra_oculta', q ? '1' : '0'); } catch (_) {} } };
+    try { quitarBarra(localStorage.getItem('nika_notas_barra_oculta') === '1', false); } catch (_) {}
+    p.querySelector('.nkn-quitar').addEventListener('click', () => quitarBarra(true, true));
+    p.querySelector('.nkn-volver').addEventListener('click', () => quitarBarra(false, true));
     const ta = p.querySelector('textarea'), pos = p.querySelector('.nkn-pos');
     const actualizarPos = () => {
       let v = null;

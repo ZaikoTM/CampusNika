@@ -85,7 +85,7 @@
     .sala-reto .b{position:relative}.sala-reto.sube .b{animation:salaPop .5s ease}
     @keyframes salaBrillo{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
     .sala-reto small{display:block;margin-top:4px;opacity:.85;font-weight:700}
-    .sala-retos-v{margin:6px 0 0;font-size:.8rem;opacity:.85}
+    .sala-reto .sala-reto-f{display:block;margin-top:4px;font-weight:800;opacity:.95}.sala-retos-v{margin:6px 0 0;font-size:.8rem;opacity:.85}
     .sala-retos-b{margin-top:10px;width:100%}
     .sala-card--reto{padding-top:26px}
     .sala-amigos{display:flex;flex-direction:column;gap:6px;max-height:190px;overflow-y:auto}
@@ -152,9 +152,20 @@
       const total = (p.data || []).filter((x) => x.estado === 'aceptado').reduce((a, x) => a + (Number(x.valor) || 0), 0);
       const U = { minutos: 'min', sesiones: 'sesiones', simulacros: 'simulacros', dias: 'días' };
       const txt = r.tipo === 'minutos' ? (Math.round(total / 6) / 10) + ' de ' + (r.meta / 60) + ' h' : total + ' de ' + r.meta + ' ' + U[r.tipo];
-      retosAct = [{ titulo: r.titulo, pct: Math.min(100, Math.round(total / r.meta * 100)), txt }];
+      const hm = (m) => { m = Math.max(0, Math.round(m)); const h = Math.floor(m / 60); return h ? h + ' h' + (m % 60 ? ' ' + (m % 60) + ' min' : '') : m + ' min'; };
+      const resto = Math.max(0, r.meta - total);
+      const falta = !resto ? '🏆 ¡Reto cumplido!' : r.tipo === 'minutos' ? '⏳ Faltan ' + hm(resto) + ' de estudio' : '⏳ Faltan ' + Math.ceil(resto) + ' ' + U[r.tipo];
+      retosAct = [{ titulo: r.titulo, pct: Math.min(100, Math.round(total / r.meta * 100)), txt, falta, hasta: r.hasta }];
       render(true);
     } catch (_) { retosAct = []; }
+  }
+
+  // cuánto queda de plazo del reto
+  function plazoReto(hasta) {
+    const m = Math.floor((new Date(hasta) - Date.now()) / 60000);
+    if (m <= 0) return 'El plazo terminó';
+    const d = Math.floor(m / 1440), h = Math.floor((m % 1440) / 60), mi = m % 60;
+    return 'Quedan ' + (d ? d + (d === 1 ? ' día ' : ' días ') + h + ' h' : h ? h + ' h ' + mi + ' min' : mi + ' min') + ' de plazo';
   }
 
   async function abrir() {
@@ -301,7 +312,7 @@
 
     const r0 = retosAct && retosAct[0];
     const retosBlk = `<div class="sala-retos"><div class="sala-retos-h"><b>🎯 Reto de estudio</b><a href="retos.html" target="_blank" rel="noopener">Ver retos →</a></div>`
-      + (r0 ? `<div class="sala-reto${r0.pct >= 100 ? ' sube' : ''}"><span class="n">🎯 ${esc(r0.titulo)}</span><div class="b"><i style="width:${r0.pct}%"></i></div><small>${r0.pct}% · ${esc(r0.txt)}</small></div>`
+      + (r0 ? `<div class="sala-reto${r0.pct >= 100 ? ' sube' : ''}"><span class="n">🎯 ${esc(r0.titulo)}</span><div class="b"><i style="width:${r0.pct}%"></i></div><small>${r0.pct}% · ${esc(r0.txt)}</small><small class="sala-reto-f">${esc(r0.falta)}</small><small class="sala-reto-f">🗓️ ${esc(plazoReto(r0.hasta))}</small></div>`
         : `<p class="sala-retos-v">Pónganse una meta entre todos: tiempo, sesiones o simulacros. Suman juntos.</p>`)
       + `<button class="sala-btn sec sala-retos-b" data-reto-nuevo="${esc(joined.join(','))}">＋ Crear reto con la sala</button></div>`;
 
