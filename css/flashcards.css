@@ -456,3 +456,30 @@ body.dark-mode:not(.tema-premium) .fcd-cab .fcd-btn[data-fcd="volver"],body.dark
 .fc-visor-pie{padding:10px 16px 14px;text-align:center;color:#f1f5f9;font-size:.86rem;font-weight:700}
 .fc-visor-pie small{display:block;margin-top:2px;font-weight:500;color:#94a3b8}
 .fc-visor-pie a{color:inherit}
+
+/* ---- cuadros de clasificaciones */
+.fcd-sec[data-sec="cla"]{--sc:#0f766e}.fcd-sec[data-sec="ana"]{--sc:#b91c1c}
+.fc-cla{margin:0 0 16px;border-radius:14px;overflow:hidden;border:1px solid #99c7c0;background:#fff;color:#0f172a;text-align:left}
+.fc-cla-t{padding:9px 13px;background:linear-gradient(135deg,#0f766e,#115e59);color:#fff;font-weight:800;font-size:.9rem}
+.fc-cla-t small{display:block;font-weight:600;font-size:.7rem;opacity:.85}
+.fc-cla-w{overflow-x:auto}
+.fc-cla table{width:100%;border-collapse:collapse;font-size:.82rem;line-height:1.4}
+.fc-cla th,.fc-cla td{padding:8px 11px;border-bottom:1px solid #dbe7e5;border-right:1px solid #dbe7e5;text-align:left;vertical-align:top}
+.fc-cla tr>*:last-child{border-right:0}
+.fc-cla thead th{background:#ccfbf1;color:#134e4a;font-size:.74rem;text-transform:uppercase;letter-spacing:.03em}
+.fc-cla tbody th{background:#f0fdfa;font-weight:800;color:#115e59}
+.fc-cla tbody tr:nth-child(even) td{background:#f8fafc}
+.fc-cla-n{margin:0;padding:9px 13px;background:#fefce8;border-top:1px solid #fde68a;font-size:.78rem;line-height:1.45;color:#713f12}
+@media (max-width:620px){
+  .fc-cla table,.fc-cla tbody,.fc-cla tr,.fc-cla tbody th,.fc-cla td{display:block;width:auto}
+  .fc-cla thead{display:none}
+  .fc-cla tr{border-bottom:2px solid #99c7c0}
+  .fc-cla td{border-right:0}
+  .fc-cla td::before{content:attr(data-col);display:block;font-size:.66rem;font-weight:800;text-transform:uppercase;color:#0f766e;opacity:.85}
+}
+/* ---- anatomía */
+.fc-ana{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.fc-ana .fc-img{margin:0;position:relative}
+.fc-ana .fc-img img{height:290px;object-fit:contain;background:#fff}
+.fc-ana-p{display:inline-block;margin-top:7px;padding:5px 11px;border-radius:999px;background:#fee2e2;color:#991b1b!important;font-size:.72rem;font-weight:800;text-decoration:none}
+.fc-visor .fc-ana-p{background:#fff}

@@ -197,9 +197,17 @@
     const a = e.target.closest && e.target.closest('.fc-img > a'); if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
     e.preventDefault(); e.stopPropagation(); verImagen(a);
   }, true);
+  // Cuadros de clasificaciones y criterios (como en el libro): data/flashcards_cirugia.json → clasificaciones (tools/flashcards_extra)
+  const cuadros = (p) => (p.clasificaciones || []).map((c) => '<div class="fc-cla"><div class="fc-cla-t">' + esc(c.titulo) + '<small>' + esc(c.fuente) + '</small></div><div class="fc-cla-w"><table><thead><tr>' + c.cols.map((h) => '<th scope="col">' + esc(h) + '</th>').join('') + '</tr></thead><tbody>' + c.filas.map((r) => '<tr>' + r.map((x, i) => (i ? '<td data-col="' + esc(c.cols[i]) + '">' : '<th scope="row">') + esc(x) + (i ? '</td>' : '</th>')).join('') + '</tr>').join('') + '</tbody></table></div>' + (c.nota ? '<p class="fc-cla-n">' + esc(c.nota) + '</p>' : '') + '</div>').join('');
+  // Láminas del atlas de anatomía quirúrgica que corresponden a la patología (se ven grandes al tocarlas y se pueden practicar con los nombres tapados)
+  const anatomia = (p) => (p.anatomia || []).length ? '<div class="fc-ana">' + p.anatomia.map((x) => { const src = 'assets/atlas/laminas/' + encodeURIComponent(x.c) + '.webp'; return '<figure class="fc-img"><a href="' + src + '" target="_blank" rel="noopener" title="Ver en pantalla completa"><img src="' + src + '" alt="' + esc(x.t) + '" loading="lazy"><span class="fc-img-mas" aria-hidden="true">⛶ Ampliar</span></a><figcaption>' + esc(x.t) + '<small>Netter, lámina ' + esc(x.c) + '</small><a class="fc-ana-p" href="atlas_laminas.html?lamina=' + encodeURIComponent(x.c) + '" target="_blank" rel="noopener">✍️ Practicar con los nombres tapados</a></figcaption></figure>'; }).join('') + '</div>' : '';
   const SECS = [
-    { id: 'dx', ico: '🩺', nom: 'Diagnóstico y definición', html: (p) => (p.definicion ? '<p class="fc-def">' + fmt(p.definicion) + '</p>' : '') + lista(p.diagnostico),
+    { id: 'dx', ico: '🩺', nom: 'Definición y diagnóstico', html: (p) => (p.definicion ? '<p class="fc-def">' + fmt(p.definicion) + '</p>' : '') + lista(p.diagnostico),
       txt: (p) => (p.definicion ? p.definicion + '\n' : '') + (p.diagnostico || []).map((x) => '• ' + x).join('\n'), filas: (p) => (p.definicion ? [{ t: p.definicion }] : []).concat(punt(p.diagnostico)) },
+    { id: 'cla', ico: '📊', nom: 'Clasificaciones y criterios', html: (p) => cuadros(p),
+      txt: (p) => (p.clasificaciones || []).map((c) => c.titulo + ' (' + c.fuente + ')\n' + c.filas.map((r) => '• ' + r.join(' · ')).join('\n') + (c.nota ? '\n' + c.nota : '')).join('\n\n'),
+      filas: (p) => (p.clasificaciones || []).flatMap((c) => [{ h: c.titulo }].concat(c.filas.map((r) => ({ e: r[0], t: r.slice(1).join(' · ') })), c.nota ? [{ t: c.nota }] : [])) },
+    { id: 'ana', ico: '🫀', nom: 'Anatomía', html: (p) => anatomia(p), txt: (p) => viñ((p.anatomia || []).map((x) => x.t)), filas: (p) => punt((p.anatomia || []).map((x) => x.t)) },
     { id: 'img', ico: '🖼️', nom: 'Imágenes y esquemas', html: (p) => figuras(p), txt: (p) => viñ((p.imagenes || []).map((x) => x.pie)), filas: (p) => punt((p.imagenes || []).map((x) => x.pie)) },
     { id: 'tnm', ico: '🔢', nom: 'TNM y estadios', html: (p) => bloquesDe(p.tnm), txt: (p) => bloquesTxt(p.tnm), filas: (p) => bloquesFilas(p.tnm) },
     { id: 'fis', ico: '🧬', nom: 'Fisiopatología', html: (p) => lista(p.fisiopatologia), txt: (p) => viñ(p.fisiopatologia), filas: (p) => punt(p.fisiopatologia) },
@@ -289,7 +297,7 @@
   }
 
   // ---- imagen de la tarjeta (canvas propio) ----
-  const COL_SEC = { tnm: '#7c3aed', tx: '#db2777', dx: '#2563eb', est: '#059669', seg: '#d97706', rojo: '#dc2626', con: '#7c3aed', fis: '#9333ea', scr: '#0d9488', alg: '#ea580c', far: '#be185d', ind: '#2563eb', mec: '#9333ea', dos: '#db2777', con2: '#dc2626', efe: '#d97706', pk: '#059669', pre: '#7c3aed' };
+  const COL_SEC = { cla: '#0f766e', ana: '#b91c1c', tnm: '#7c3aed', tx: '#db2777', dx: '#2563eb', est: '#059669', seg: '#d97706', rojo: '#dc2626', con: '#7c3aed', fis: '#9333ea', scr: '#0d9488', alg: '#ea580c', far: '#be185d', ind: '#2563eb', mec: '#9333ea', dos: '#db2777', con2: '#dc2626', efe: '#d97706', pk: '#059669', pre: '#7c3aed' };
   function envolver(ctx, texto, maxW) {
     const out = [];
     String(texto || '').split('\n').forEach((par) => {
@@ -536,7 +544,7 @@
     cargar().then((d) => {
       const p = d && d.byId[id]; if (!p) return;
       const disp = secsDe(p).filter((s) => tieneSec(p, s));
-      const abiertas = new Set((p.tipo === 'farmaco' ? ['ind', 'dos'] : p.tnm ? ['tnm'] : p.imagenes ? ['img', 'dx'] : ['tx', 'dx']).filter((x) => disp.some((s) => s.id === x)));
+      const abiertas = new Set((p.tipo === 'farmaco' ? ['ind', 'dos'] : p.tnm ? ['tnm'] : p.clasificaciones ? ['dx', 'cla'] : p.imagenes ? ['img', 'dx'] : ['tx', 'dx']).filter((x) => disp.some((s) => s.id === x)));
       const papel = colorDe(p);
       const f = p.fuente || {};
       const pintar = () => {

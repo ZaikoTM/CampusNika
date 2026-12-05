@@ -302,6 +302,39 @@
    "fisiopatologia": [
     "La contaminación bacteriana de la herida quirúrgica es inevitable: la antisepsia reduce las bacterias del campo pero no las elimina, porque hasta el 20 % está en folículos pilosos y glándulas sebáceas y se distribuye dentro de la herida al incidir (Giménez, cap. 9).",
     "Según el nivel de contaminación las cirugías son limpias, limpias-contaminadas, contaminadas y sucias. En las limpias suelen intervenir especies de Staphylococcus; en las contaminadas, la flora residente de las vísceras. La resistencia bacteriana cambió la microbiología, con más infecciones por microorganismos multirresistentes (Giménez, cap. 9)."
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Clases de herida quirúrgica",
+     "fuente": "CDC",
+     "cols": [
+      "Clase",
+      "Definición",
+      "Antibiótico"
+     ],
+     "filas": [
+      [
+       "I · Limpia",
+       "Sin inflamación ni apertura de vísceras huecas",
+       "Profilaxis si hay implante o alto riesgo"
+      ],
+      [
+       "II · Limpia-contaminada",
+       "Apertura controlada de tubo digestivo, biliar, respiratorio o urinario",
+       "Profilaxis"
+      ],
+      [
+       "III · Contaminada",
+       "Derrame grosero, herida traumática reciente o falla de la técnica",
+       "Profilaxis o tratamiento"
+      ],
+      [
+       "IV · Sucia o infectada",
+       "Infección establecida, víscera perforada o herida antigua",
+       "Tratamiento"
+      ]
+     ]
+    }
    ]
   },
   {
@@ -585,6 +618,12 @@
      "pie": "Clasificación de las heridas",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-4",
+     "t": "Corte transversal de la piel"
+    }
    ]
   },
   {
@@ -716,6 +755,12 @@
      "pie": "Cicatrización por primera, segunda y tercera intención",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-4",
+     "t": "Corte transversal de la piel"
+    }
    ]
   },
   {
@@ -846,6 +891,12 @@
      "pie": "Tiempos quirúrgicos",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-4",
+     "t": "Corte transversal de la piel"
+    }
    ]
   },
   {
@@ -953,6 +1004,50 @@
      "alto": 162,
      "pie": "Urgencia de la indicación quirúrgica",
      "credito": "Esquema propio de NikaMed"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Estado físico ASA",
+     "fuente": "American Society of Anesthesiologists",
+     "cols": [
+      "Clase",
+      "Definición",
+      "Ejemplo"
+     ],
+     "filas": [
+      [
+       "ASA I",
+       "Paciente sano",
+       "No fuma, consumo mínimo de alcohol"
+      ],
+      [
+       "ASA II",
+       "Enfermedad sistémica leve",
+       "HTA o diabetes controladas, embarazo, obesidad IMC 30-40"
+      ],
+      [
+       "ASA III",
+       "Enfermedad sistémica grave",
+       "EPOC, diabetes mal controlada, IMC ≥ 40, diálisis"
+      ],
+      [
+       "ASA IV",
+       "Enfermedad grave que es amenaza constante para la vida",
+       "IAM o ACV recientes (< 3 meses), sepsis"
+      ],
+      [
+       "ASA V",
+       "Moribundo que no sobreviviría sin la operación",
+       "Aneurisma aórtico roto, trauma masivo"
+      ],
+      [
+       "ASA VI",
+       "Muerte encefálica, donante de órganos",
+       "—"
+      ]
+     ],
+     "nota": "Se agrega «E» cuando la cirugía es de emergencia."
     }
    ]
   },
@@ -1166,6 +1261,24 @@
      "licencia": "CC BY-SA 4.0",
      "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-162",
+     "t": "Huesos del antebrazo"
+    },
+    {
+     "c": "S-163",
+     "t": "Huesos del carpo"
+    },
+    {
+     "c": "S-168",
+     "t": "Carpo y mano: radiografías"
+    },
+    {
+     "c": "S-253",
+     "t": "Tendones flexores, arterias y nervios en el carpo"
+    }
    ]
   },
   {
@@ -1285,6 +1398,20 @@
      "licencia": "CC BY 3.0",
      "licencia_url": "https://creativecommons.org/licenses/by/3.0"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-163",
+     "t": "Huesos del carpo"
+    },
+    {
+     "c": "S-168",
+     "t": "Carpo y mano: radiografías"
+    },
+    {
+     "c": "S-257",
+     "t": "Arterias de la mano: visiones palmares"
+    }
    ]
   },
   {
@@ -1374,6 +1501,20 @@
    "fisiopatologia": [
     "Afecta sobre todo a adultos jóvenes, adolescentes y neonatos. En jóvenes el mecanismo más frecuente es la caída de costado sobre el hombro, ligada al deporte (bicicleta, fútbol); en recién nacidos es común por maniobras obstétricas. El tercio medio es el que más se fractura (69 a 82 %), seguido por el tercio externo (15 %) (Orrego y Morán, cap. 8).",
     "Si el traumatismo fue de alta energía hay que descartar lesión pulmonar (neumotórax, hemotórax) y neurovascular distal (Orrego y Morán, cap. 8)."
+   ],
+   "anatomia": [
+    {
+     "c": "S-156",
+     "t": "Clavícula y articulación esternoclavicular"
+    },
+    {
+     "c": "S-157",
+     "t": "Articulaciones del hombro y acromioclavicular"
+    },
+    {
+     "c": "S-106",
+     "t": "Plexo braquial: esquema"
+    }
    ]
   },
   {
@@ -1481,6 +1622,24 @@
      "pie": "Luxación anterior de hombro",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-157",
+     "t": "Articulaciones del hombro y acromioclavicular"
+    },
+    {
+     "c": "S-158",
+     "t": "Hombro: radiografía anteroposterior"
+    },
+    {
+     "c": "S-232",
+     "t": "Músculos del manguito de los rotadores"
+    },
+    {
+     "c": "S-234",
+     "t": "Arteria axilar y anastomosis alrededor de la escápula"
+    }
    ]
   },
   {
@@ -1574,7 +1733,17 @@
     "puntos": [
      "ATLS recomienda férulas bien acolchadas y evaluar el estado neurovascular de la extremidad antes y después de colocarlas; la reducción, la realineación y la inmovilización alivian el dolor, aunque la reducción en sí puede provocar dolor agudo intenso, por lo que hay que dar analgesia adecuada y vigilar la vía aérea, la respiración y la circulación."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-551",
+     "t": "Brazo: cortes transversales seriados"
+    },
+    {
+     "c": "S-552",
+     "t": "Antebrazo: cortes transversales seriados"
+    }
+   ]
   },
   {
    "id": "cx-abdomen-agudo-enfoque",
@@ -1765,6 +1934,20 @@
      "alto": 246,
      "pie": "Regiones del abdomen y sus causas",
      "credito": "Esquema propio de NikaMed"
+    }
+   ],
+   "anatomia": [
+    {
+     "c": "S-418",
+     "t": "Pared y vísceras abdominales: corte paramediano (sagital)"
+    },
+    {
+     "c": "S-419",
+     "t": "Peritoneo de la pared posterior del abdomen"
+    },
+    {
+     "c": "S-102",
+     "t": "Nervios de la pared anterior del abdomen"
     }
    ]
   },
@@ -1969,6 +2152,69 @@
      "pie": "Apendicitis: cuándo pedir imágenes",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-426",
+     "t": "Ciego y orificio ileal"
+    },
+    {
+     "c": "S-425",
+     "t": "Unión ileocecal"
+    },
+    {
+     "c": "S-440",
+     "t": "Arterias del intestino grueso"
+    },
+    {
+     "c": "S-211",
+     "t": "Pared anterior del abdomen: disección superficial"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Score de Alvarado (MANTRELS)",
+     "fuente": "Alvarado, 1986",
+     "cols": [
+      "Variable",
+      "Puntos"
+     ],
+     "filas": [
+      [
+       "Migración del dolor a la fosa ilíaca derecha",
+       "1"
+      ],
+      [
+       "Anorexia",
+       "1"
+      ],
+      [
+       "Náuseas o vómitos",
+       "1"
+      ],
+      [
+       "Dolor en la fosa ilíaca derecha",
+       "2"
+      ],
+      [
+       "Descompresión dolorosa",
+       "1"
+      ],
+      [
+       "Fiebre (≥ 37,3 °C)",
+       "1"
+      ],
+      [
+       "Leucocitosis > 10.000",
+       "2"
+      ],
+      [
+       "Desviación a la izquierda",
+       "1"
+      ]
+     ],
+     "nota": "1-4: improbable · 5-6: posible (observar, imágenes) · 7-8: probable · 9-10: muy probable (cirugía)."
+    }
    ]
   },
   {
@@ -2108,6 +2354,20 @@
      "pie": "Dolor en fosa ilíaca derecha según el paciente",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-426",
+     "t": "Ciego y orificio ileal"
+    },
+    {
+     "c": "S-463",
+     "t": "Uréteres en el abdomen y la pelvis"
+    },
+    {
+     "c": "S-487",
+     "t": "Útero y anexos"
+    }
    ]
   },
   {
@@ -2233,7 +2493,21 @@
      "Harrison distingue la peritonitis secundaria (perforación de víscera hueca o absceso) de la peritonitis bacteriana espontánea de la cirrosis: se sospecha secundaria con glucosa en el líquido ascítico menor de 50 mg/100 mL, LDH del líquido mayor que la del suero y varios patógenos en el cultivo, con aumento de polimorfonucleares; varios patógenos sin aumento de polimorfonucleares sugieren una perforación intestinal por la aguja de paracentesis.",
      "La peritonitis bacteriana espontánea se debe sobre todo a bacilos gramnegativos (E. coli, Klebsiella), estreptococos y enterococos que atraviesan la pared intestinal edematosa; si se sospecha ascitis pancreática, la amilasa del líquido suele superar 1.000 mg/100 mL."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-419",
+     "t": "Peritoneo de la pared posterior del abdomen"
+    },
+    {
+     "c": "S-418",
+     "t": "Pared y vísceras abdominales: corte paramediano (sagital)"
+    },
+    {
+     "c": "S-416",
+     "t": "Bolsa omental (transcavidad de los epiplones)"
+    }
+   ]
   },
   {
    "id": "cx-obstruccion-intestinal",
@@ -2382,6 +2656,24 @@
      "alto": 166,
      "pie": "Obstrucción intestinal",
      "credito": "Esquema propio de NikaMed"
+    }
+   ],
+   "anatomia": [
+    {
+     "c": "S-421",
+     "t": "Mucosa y musculatura del intestino delgado"
+    },
+    {
+     "c": "S-424",
+     "t": "Mesocolon y raíz del mesenterio"
+    },
+    {
+     "c": "S-439",
+     "t": "Arterias del intestino delgado"
+    },
+    {
+     "c": "S-428",
+     "t": "Mucosa y musculatura del intestino grueso"
     }
    ]
   },
@@ -2537,6 +2829,24 @@
      "alto": 256,
      "pie": "Estudio de la disfagia",
      "credito": "Esquema propio de NikaMed"
+    }
+   ],
+   "anatomia": [
+    {
+     "c": "S-411",
+     "t": "Esófago: estrechamientos y relaciones"
+    },
+    {
+     "c": "S-407",
+     "t": "Músculos de la faringe: visión lateral"
+    },
+    {
+     "c": "S-374",
+     "t": "Unión faringoesofágica"
+    },
+    {
+     "c": "S-410",
+     "t": "Esófago in situ"
     }
    ]
   },
@@ -2705,6 +3015,70 @@
      "pie": "Hemorragia digestiva alta",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-435",
+     "t": "Arterias del estómago, el hígado y el bazo (tronco celíaco)"
+    },
+    {
+     "c": "S-438",
+     "t": "Arterias del duodeno y de la cabeza del páncreas"
+    },
+    {
+     "c": "S-415",
+     "t": "Estómago in situ"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Clasificación de Forrest",
+     "fuente": "Forrest, 1974",
+     "cols": [
+      "Grado",
+      "Aspecto endoscópico",
+      "Riesgo de resangrado",
+      "Hemostasia endoscópica"
+     ],
+     "filas": [
+      [
+       "Ia",
+       "Sangrado en chorro",
+       "Alto",
+       "Sí"
+      ],
+      [
+       "Ib",
+       "Sangrado en napa",
+       "Alto",
+       "Sí"
+      ],
+      [
+       "IIa",
+       "Vaso visible no sangrante",
+       "Alto",
+       "Sí"
+      ],
+      [
+       "IIb",
+       "Coágulo adherido",
+       "Intermedio",
+       "Intentar remover y tratar"
+      ],
+      [
+       "IIc",
+       "Mancha pigmentada plana",
+       "Bajo",
+       "No"
+      ],
+      [
+       "III",
+       "Base limpia con fibrina",
+       "Muy bajo",
+       "No"
+      ]
+     ]
+    }
    ]
   },
   {
@@ -2861,6 +3235,20 @@
      "url": "https://commons.wikimedia.org/wiki/File:Pneumoperitoneum_chest_X-ray.jpg",
      "licencia": "CC BY 2.0",
      "licencia_url": "https://creativecommons.org/licenses/by/2.0"
+    }
+   ],
+   "anatomia": [
+    {
+     "c": "S-420",
+     "t": "Duodeno in situ"
+    },
+    {
+     "c": "S-438",
+     "t": "Arterias del duodeno y de la cabeza del páncreas"
+    },
+    {
+     "c": "S-416",
+     "t": "Bolsa omental (transcavidad de los epiplones)"
     }
    ]
   },
@@ -3022,6 +3410,20 @@
      "pie": "Fisiopatología de la acalasia",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-412",
+     "t": "Musculatura del esófago"
+    },
+    {
+     "c": "S-413",
+     "t": "Unión gastroesofágica"
+    },
+    {
+     "c": "S-447",
+     "t": "Nervios del esófago"
+    }
    ]
   },
   {
@@ -3173,7 +3575,49 @@
      "Harrison señala que las modificaciones del estilo de vida tienen evidencia mínima (evitar alimentos que bajan la presión del esfínter inferior, los ácidos irritantes y conductas que reducen el reflujo); la recomendación más general es bajar de peso, y elevar la cabecera de la cama en la pirosis nocturna. El tratamiento farmacológico dominante son los inhibidores de la bomba de protones: no impiden el reflujo pero mejoran los síntomas y permiten curar la esofagitis, con utilidad paralela a su potencia antisecretora.",
      "El esófago de Barrett progresa a cáncer a razón de cerca de 0,4 a 0,5 % por año; el adenocarcinoma esofágico y de la unión gastroesofágica pasó a ser más del 75 % de los cánceres de esta región en Estados Unidos y Europa occidental, y aparecen alteraciones genómicas (TP53, aneuploidía) ya en la displasia."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-413",
+     "t": "Unión gastroesofágica"
+    },
+    {
+     "c": "S-411",
+     "t": "Esófago: estrechamientos y relaciones"
+    },
+    {
+     "c": "S-429",
+     "t": "Diafragma (traccionado)"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Esofagitis: clasificación de Los Ángeles",
+     "fuente": "Lundell y col., 1999",
+     "cols": [
+      "Grado",
+      "Lesión"
+     ],
+     "filas": [
+      [
+       "A",
+       "Una o más erosiones ≤ 5 mm, sin continuidad entre pliegues"
+      ],
+      [
+       "B",
+       "Una o más erosiones > 5 mm, sin continuidad entre pliegues"
+      ],
+      [
+       "C",
+       "Erosiones continuas entre dos o más pliegues, < 75 % de la circunferencia"
+      ],
+      [
+       "D",
+       "Erosiones que comprometen ≥ 75 % de la circunferencia"
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "cx-hernia-hiatal",
@@ -3274,7 +3718,21 @@
     "puntos": [
      "Harrison define la hernia hiatal como la herniación de vísceras, con más frecuencia gástricas, al mediastino a través del hiato esofágico del diafragma; hay cuatro tipos y la tipo I (por deslizamiento) es por lo menos el 95 % de los casos. En la hernia por deslizamiento la unión gastroesofágica y el cardias se desplazan hacia arriba por debilitamiento del ligamento frenoesofágico y dilatación del hiato; aumenta con la edad y se agranda con la presión intraabdominal (obesidad central, embarazo), la deglución y la respiración."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-413",
+     "t": "Unión gastroesofágica"
+    },
+    {
+     "c": "S-429",
+     "t": "Diafragma (traccionado)"
+    },
+    {
+     "c": "S-208",
+     "t": "Diafragma: cara abdominal"
+    }
+   ]
   },
   {
    "id": "cx-diverticulo-zenker",
@@ -3386,7 +3844,17 @@
      "Coincide en el tratamiento quirúrgico: Harrison indica diverticulectomía con miotomía cricofaríngea o marsupialización endoscópica transoral. Explica que los divertículos de Zenker y los epifrénicos son falsos (hernia de mucosa y submucosa a través de la capa muscular) por aumento de la presión intraluminal ante una obstrucción distal: en el Zenker, la estenosis del músculo cricofaríngeo, con salida por el triángulo de Killian.",
      "Los divertículos pequeños suelen ser asintomáticos; los grandes retienen alimentos y saliva y causan disfagia, halitosis y aspiración. Los epifrénicos se asocian con acalasia, trastornos hipercontráctiles o una estenosis esofágica distal."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-374",
+     "t": "Unión faringoesofágica"
+    },
+    {
+     "c": "S-409",
+     "t": "Músculos de la faringe: visión posterior parcialmente abierta"
+    }
+   ]
   },
   {
    "id": "cx-cancer-esofago",
@@ -3525,6 +3993,24 @@
      "pie": "Esófago: segmentos y estrechamientos",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-411",
+     "t": "Esófago: estrechamientos y relaciones"
+    },
+    {
+     "c": "S-339",
+     "t": "Arterias del esófago"
+    },
+    {
+     "c": "S-340",
+     "t": "Venas del esófago"
+    },
+    {
+     "c": "S-390",
+     "t": "Mediastino: visión lateral derecha"
+    }
    ]
   },
   {
@@ -3651,7 +4137,75 @@
      "Harrison agrega que las mutaciones germinales de CDH1 aumentan el riesgo del subtipo difuso (células en anillo de sello) y justifican valorar la gastrectomía profiláctica; también aumentan el riesgo el síndrome de Lynch, la poliposis adenomatosa familiar, la poliposis juvenil y el síndrome de Peutz-Jeghers. Para estadificar pide TC de tórax, abdomen y pelvis, FDG-PET/TC si hace falta, y biopsia de un sitio metastásico ante sospecha de enfermedad en estadio IV.",
      "En el cáncer metastásico deben estudiarse de rutina HER2, PD-L1 e inestabilidad microsatelital o deficiencia de reparación del ADN; en el operable es controvertido, porque agregar trastuzumab a la quimioterapia neoadyuvante aún no demostró cambiar el resultado. El virus de Epstein-Barr (8 a 10 %) no modifica las opciones terapéuticas."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-415",
+     "t": "Estómago in situ"
+    },
+    {
+     "c": "S-435",
+     "t": "Arterias del estómago, el hígado y el bazo (tronco celíaco)"
+    },
+    {
+     "c": "S-442",
+     "t": "Venas del estómago, duodeno, páncreas y bazo"
+    },
+    {
+     "c": "S-416",
+     "t": "Bolsa omental (transcavidad de los epiplones)"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Aspecto macroscópico (avanzado)",
+     "fuente": "Borrmann",
+     "cols": [
+      "Tipo",
+      "Aspecto"
+     ],
+     "filas": [
+      [
+       "I",
+       "Polipoide o vegetante"
+      ],
+      [
+       "II",
+       "Ulcerado de bordes netos"
+      ],
+      [
+       "III",
+       "Ulcerado e infiltrante"
+      ],
+      [
+       "IV",
+       "Infiltrante difuso (linitis plástica)"
+      ]
+     ]
+    },
+    {
+     "titulo": "Histología",
+     "fuente": "Lauren",
+     "cols": [
+      "Tipo",
+      "Rasgos"
+     ],
+     "filas": [
+      [
+       "Intestinal",
+       "Forma glándulas; asociado a H. pylori, atrofia y metaplasia; mayor edad"
+      ],
+      [
+       "Difuso",
+       "Células sueltas, «en anillo de sello»; más joven; peor pronóstico"
+      ],
+      [
+       "Mixto",
+       "Componentes de ambos"
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "cx-tumores-gastricos-benignos-gist",
@@ -3770,6 +4324,16 @@
    "fisiopatologia": [
     "Los GIST son las lesiones subepiteliales malignas más comunes del tubo digestivo y su localización principal es el estómago. Se originan en las células intersticiales de Cajal de la capa muscular (las marcapasos del movimiento intestinal) y se caracterizan por la sobreexpresión y las mutaciones del receptor de tirosina-cinasa C-KIT (Giménez, cap. 41).",
     "Entre el 10 y el 30 % tiene curso maligno; incluso los GIST pequeños con bajo índice mitótico pueden dar metástasis, por lo que se los considera potencialmente malignos, con riesgo según el tamaño y la localización. La recurrencia aparece al menos en la mitad de los casos operados (Giménez, cap. 41)."
+   ],
+   "anatomia": [
+    {
+     "c": "S-415",
+     "t": "Estómago in situ"
+    },
+    {
+     "c": "S-435",
+     "t": "Arterias del estómago, el hígado y el bazo (tronco celíaco)"
+    }
    ]
   },
   {
@@ -3901,6 +4465,53 @@
      "alto": 158,
      "pie": "Clasificación de Hinchey",
      "credito": "Esquema propio de NikaMed"
+    }
+   ],
+   "anatomia": [
+    {
+     "c": "S-428",
+     "t": "Mucosa y musculatura del intestino grueso"
+    },
+    {
+     "c": "S-440",
+     "t": "Arterias del intestino grueso"
+    },
+    {
+     "c": "S-424",
+     "t": "Mesocolon y raíz del mesenterio"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Clasificación de Hinchey",
+     "fuente": "Hinchey, 1978",
+     "cols": [
+      "Estadio",
+      "Hallazgo",
+      "Conducta habitual"
+     ],
+     "filas": [
+      [
+       "I",
+       "Absceso pericólico o mesocólico",
+       "Antibióticos; drenaje si es grande"
+      ],
+      [
+       "II",
+       "Absceso pélvico, intraabdominal a distancia o retroperitoneal",
+       "Drenaje percutáneo y antibióticos"
+      ],
+      [
+       "III",
+       "Peritonitis purulenta generalizada",
+       "Cirugía"
+      ],
+      [
+       "IV",
+       "Peritonitis fecaloidea",
+       "Cirugía (habitualmente Hartmann)"
+      ]
+     ]
     }
    ]
   },
@@ -4055,6 +4666,20 @@
      "pie": "Resecciones según el sitio del tumor",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-440",
+     "t": "Arterias del intestino grueso"
+    },
+    {
+     "c": "S-444",
+     "t": "Venas del intestino grueso"
+    },
+    {
+     "c": "S-353",
+     "t": "Drenaje linfático del abdomen y la pelvis: esquema"
+    }
    ]
   },
   {
@@ -4196,6 +4821,24 @@
      "pie": "Cáncer de recto: secuencia de manejo",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-221",
+     "t": "Recto in situ: mujer y hombre"
+    },
+    {
+     "c": "S-226",
+     "t": "Recto y conducto anal"
+    },
+    {
+     "c": "S-441",
+     "t": "Arterias del recto y el conducto anal en el hombre"
+    },
+    {
+     "c": "S-222",
+     "t": "Espacios extraperitoneales perineales y pélvicos"
+    }
    ]
   },
   {
@@ -4302,6 +4945,16 @@
      "url": "https://commons.wikimedia.org/wiki/File:Sigmoidvolvulus.jpg",
      "licencia": "CC0",
      "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+   ],
+   "anatomia": [
+    {
+     "c": "S-424",
+     "t": "Mesocolon y raíz del mesenterio"
+    },
+    {
+     "c": "S-440",
+     "t": "Arterias del intestino grueso"
     }
    ]
   },
@@ -4412,7 +5065,17 @@
      "Coincide en que el megacolon tóxico y la perforación son indicaciones de colectomía urgente. Harrison define el megacolon tóxico como un colon transverso con diámetro mayor de 6 cm y pérdida de las haustras en una crisis grave de colitis ulcerosa; ocurre en el 5 % de las crisis y puede precipitarse por alteraciones electrolíticas y narcóticos. Cerca de la mitad de las dilataciones agudas se resuelve con tratamiento médico, y la colectomía de urgencia se hace en las que no mejoran.",
      "La perforación es la complicación local más peligrosa, con una mortalidad cercana al 15 % cuando complica un megacolon tóxico, y los signos de peritonitis pueden no ser evidentes con glucocorticoides. Las estenosis (5 a 10 %) son un problema sobre todo en la colitis ulcerosa por la posibilidad de una neoplasia subyacente. Farreras agrega que el megacolon tóxico puede desencadenarse por una colonoscopia, el exceso de opiáceos o anticolinérgicos o la hipopotasemia, y recuerda el mayor riesgo de cáncer colorrectal con más de 8 a 10 años de evolución."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-428",
+     "t": "Mucosa y musculatura del intestino grueso"
+    },
+    {
+     "c": "S-421",
+     "t": "Mucosa y musculatura del intestino delgado"
+    }
+   ]
   },
   {
    "id": "cx-hemorroides",
@@ -4528,7 +5191,50 @@
      "Harrison estadifica la enfermedad hemorroidal en cuatro etapas y asigna el tratamiento: I y II (hipertrofia con sangrado; protrusión con reducción espontánea), complementos de fibra, un curso corto de supositorios de cortisona, escleroterapia o coagulación infrarroja; III (reducción manual), bandas elásticas o hemorroidectomía; IV (irreductible), hemorroidectomía. La ficha ofrece las bandas en los grados II y III.",
      "Las hemorroides internas están por encima de la línea dentada, cubiertas de mucosa, y son la mayoría; las externas nacen por debajo, con epitelio escamoso, y duelen cuando se trombosan. El motivo de consulta es la hemorragia (sangre roja brillante e indolora) y la protrusión; el dolor intenso sugiere trombosis y es menos frecuente que en la fisura."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-226",
+     "t": "Recto y conducto anal"
+    },
+    {
+     "c": "S-445",
+     "t": "Venas del recto y el conducto anal en la mujer"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Grados de hemorroides internas",
+     "fuente": "Goligher",
+     "cols": [
+      "Grado",
+      "Prolapso",
+      "Tratamiento habitual"
+     ],
+     "filas": [
+      [
+       "I",
+       "No prolapsan",
+       "Higiénico-dietético"
+      ],
+      [
+       "II",
+       "Prolapsan al esfuerzo y se reducen solas",
+       "Ligadura con banda"
+      ],
+      [
+       "III",
+       "Requieren reducción manual",
+       "Ligadura o cirugía"
+      ],
+      [
+       "IV",
+       "Irreductibles",
+       "Cirugía"
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "cx-fisura-anal",
@@ -4643,7 +5349,17 @@
      "El 90 % de las fisuras primarias está en la línea media posterior; las laterales o múltiples obligan a descartar Crohn, colitis ulcerosa, tuberculosis, sífilis, VIH o carcinoma, como dice la ficha. Las agudas curan en 4 a 8 semanas con fibra, laxante suave y baños de asiento tibios dos o tres veces al día.",
      "La esfinterotomía lateral interna es el tratamiento quirúrgico más eficaz de la fisura crónica, pero conlleva trastornos de la continencia que pueden alcanzar el 60 %, más en mujeres; por eso Farreras prioriza los fármacos que reducen el tono del esfínter: nitroglicerina al 0,2 a 0,5 %, dinitrato de isosorbida, nifedipino o diltiazem, y toxina botulínica (parálisis de 3 a 4 meses)."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-226",
+     "t": "Recto y conducto anal"
+    },
+    {
+     "c": "S-224",
+     "t": "Músculo esfínter externo del ano: visiones perineales"
+    }
+   ]
   },
   {
    "id": "cx-absceso-fistula-anal",
@@ -4748,7 +5464,49 @@
      "Coincide en que el tratamiento del absceso anorrectal es el drenaje quirúrgico lo antes posible, aunque no haya fluctuación franca, y que los antibióticos solos solo retrasan la cirugía; se agregan en inmunodepresión, diabetes, infección sistémica o celulitis extensa.",
      "Farreras agrega que la mayoría son de origen criptoglandular (infección de una cripta con propagación entre los esfínteres), que la enfermedad de Crohn, los trastornos hematológicos y la inmunodepresión predisponen, y que los abscesos isquioanales y en herradura requieren varias incisiones para drenarse bien."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-223",
+     "t": "Musculatura anorrectal"
+    },
+    {
+     "c": "S-225",
+     "t": "Fosas isquioanales"
+    },
+    {
+     "c": "S-226",
+     "t": "Recto y conducto anal"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Fístulas: clasificación de Parks",
+     "fuente": "Parks, 1976",
+     "cols": [
+      "Tipo",
+      "Trayecto"
+     ],
+     "filas": [
+      [
+       "Interesfintérica",
+       "Entre esfínter interno y externo (la más frecuente)"
+      ],
+      [
+       "Transesfintérica",
+       "Atraviesa el esfínter externo hacia la fosa isquiorrectal"
+      ],
+      [
+       "Supraesfintérica",
+       "Asciende por encima del puborrectal y baja a través del elevador"
+      ],
+      [
+       "Extraesfintérica",
+       "Desde el recto a la piel por fuera de todo el aparato esfinteriano"
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "cx-ostomias",
@@ -4846,7 +5604,21 @@
       ]
      }
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-214",
+     "t": "Vaina del músculo recto del abdomen: cortes transversales"
+    },
+    {
+     "c": "S-211",
+     "t": "Pared anterior del abdomen: disección superficial"
+    },
+    {
+     "c": "S-336",
+     "t": "Arterias de la pared anterior del abdomen"
+    }
+   ]
   },
   {
    "id": "cx-isquemia-colonica",
@@ -4946,7 +5718,21 @@
      "La secuencia típica (dolor abrupto, urgencia defecatoria y diarrea sanguinolenta) ocurre solo en el 50 % de los casos y en el 25 % de las formas gangrenosas; la TC es la exploración inicial (engrosamiento segmentario de la pared mayor de 3 mm, neumatosis o falta de realce indican gravedad) y la colonoscopia precoz (antes de 48 h), sin preparación y con poca insuflación, se contraindica ante peritonitis o gangrena.",
      "Farreras reserva los antibióticos para las formas moderadas a graves y la nutrición parenteral para quienes no mejoran en 48 a 72 h; recomienda una colonoscopia a los 10 a 14 días del ingreso (cerca del 20 % evoluciona a colitis ulcerativa segmentaria crónica). Indica cirugía ante gangrena con peritonitis, neumoperitoneo o deterioro con signos de infarto; la mortalidad global es del 8 al 10 % y llega al 30 % en las formas gangrenosas."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-440",
+     "t": "Arterias del intestino grueso"
+    },
+    {
+     "c": "S-439",
+     "t": "Arterias del intestino delgado"
+    },
+    {
+     "c": "S-444",
+     "t": "Venas del intestino grueso"
+    }
+   ]
   },
   {
    "id": "cx-litiasis-biliar-colico",
@@ -5110,7 +5896,17 @@
      "Coincide con la ficha: la indicación de colecistectomía se apoya en tres factores (síntomas que interfieren con la vida normal, una complicación previa y enfermedades que aumentan el riesgo de complicaciones), y los cálculos mayores de 3 cm o la vesícula con anomalía congénita justifican la colecistectomía profiláctica; no se recomienda la colecistectomía sistemática en jóvenes asintomáticos.",
      "Con más de 4.000 pacientes, la colecistectomía laparoscópica tiene complicaciones en cerca del 4 %, conversión a cirugía abierta en 5 %, mortalidad menor de 0,1 % y lesión de la vía biliar de 0,2 a 0,6 %. La disolución con ácido ursodesoxicólico (10 a 15 mg/kg/día) solo sirve para cálculos radiotransparentes menores de 5 a 10 mm en una vesícula funcional (cerca de 50 % de éxito, 10 % de los pacientes elegibles) y los cálculos recurren en 30 a 50 % a tres a cinco años."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-432",
+     "t": "Vesícula biliar, conductos biliares extrahepáticos y conducto pancreático"
+    },
+    {
+     "c": "S-430",
+     "t": "Hígado in situ: sistemas vascular y de conductos biliares"
+    }
+   ]
   },
   {
    "id": "cx-colecistitis-aguda",
@@ -5230,7 +6026,73 @@
      "Coincide en que la colecistitis aguda suele seguir a la obstrucción del cístico por un cálculo y en que conviene el tratamiento quirúrgico precoz: con tratamiento médico cerca del 75 % remite en 2 a 7 días, pero en el 25 % restante aparece una complicación y se debe operar con rapidez, y el 60 % de los que remiten tiene un nuevo ataque en los siguientes seis años. La inflamación es mecánica, química (lisolecitina) y bacteriana (50 a 85 %, con E. coli, Klebsiella, Streptococcus y Clostridium).",
      "Clínica y estudios según Harrison: fiebre de grado bajo (los escalofríos no son comunes), signo de Murphy, vesícula palpable en 25 a 50 %, leucocitosis de 10.000 a 15.000, bilirrubina por debajo de 5 mg/100 mL en menos de la mitad de los pacientes y ecografía con cálculos en 90 a 95 %; la gammagrafía HIDA confirma si no se visualiza la vesícula. La colecistitis alitiásica (5 a 10 %) se asocia con ayuno prolongado, trauma, quemaduras graves, hiperalimentación parenteral y posoperatorios mayores. El síndrome de Mirizzi, cálculo impactado que comprime el colédoco, exige diagnóstico preoperatorio para no lesionarlo."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-432",
+     "t": "Vesícula biliar, conductos biliares extrahepáticos y conducto pancreático"
+    },
+    {
+     "c": "S-436",
+     "t": "Arterias del hígado, páncreas, duodeno y bazo"
+    },
+    {
+     "c": "S-430",
+     "t": "Hígado in situ: sistemas vascular y de conductos biliares"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Criterios diagnósticos",
+     "fuente": "Guías de Tokio 2018",
+     "cols": [
+      "Grupo",
+      "Hallazgos"
+     ],
+     "filas": [
+      [
+       "A · Signos locales",
+       "Signo de Murphy · masa, dolor o defensa en hipocondrio derecho"
+      ],
+      [
+       "B · Inflamación sistémica",
+       "Fiebre · PCR elevada · leucocitosis"
+      ],
+      [
+       "C · Imágenes",
+       "Hallazgos característicos de colecistitis aguda"
+      ]
+     ],
+     "nota": "Sospecha: un criterio de A + uno de B. Diagnóstico definitivo: uno de A + uno de B + C."
+    },
+    {
+     "titulo": "Gravedad",
+     "fuente": "Guías de Tokio 2018",
+     "cols": [
+      "Grado",
+      "Criterios",
+      "Conducta"
+     ],
+     "filas": [
+      [
+       "I · Leve",
+       "No cumple criterios de grado II ni III",
+       "Colecistectomía laparoscópica temprana"
+      ],
+      [
+       "II · Moderada",
+       "Cualquiera: leucocitos > 18.000 · masa palpable en HD · más de 72 h de evolución · inflamación local marcada (gangrenosa, enfisematosa, absceso pericolecístico o hepático, peritonitis biliar)",
+       "Antibióticos y soporte; colecistectomía en centros con experiencia o colecistostomía si no responde"
+      ],
+      [
+       "III · Grave",
+       "Disfunción de al menos un órgano",
+       "Soporte intensivo; colecistostomía percutánea (cirugía solo en centros avanzados y casos seleccionados)"
+      ]
+     ],
+     "nota": "Cardiovascular: hipotensión que exige dopamina ≥ 5 µg/kg/min o cualquier dosis de noradrenalina · Neurológica: deterioro de la conciencia · Respiratoria: PaO₂/FiO₂ < 300 · Renal: oliguria o creatinina > 2 mg/dL · Hepática: RIN > 1,5 · Hematológica: plaquetas < 100.000/mm³"
+    }
+   ]
   },
   {
    "id": "cx-coledocolitiasis-colangitis",
@@ -5349,7 +6211,69 @@
      "Coincide en que la CPRE con esfinterotomía es el procedimiento de primera elección en la colangitis: es tan eficaz como la cirugía para tratarla. Harrison define la tríada de Charcot (cólico biliar, ictericia y fiebre séptica con escalofríos), con hemocultivos habitualmente positivos y bacterias en el 75 % de los cultivos de bilis.",
      "En la colangitis supurativa (pus a presión en una vía totalmente obstruida) hay confusión, estupor, bacteriemia y shock séptico; con antibióticos solos la respuesta es escasa y la mortalidad se aproxima al 100 % si no se elimina con rapidez la obstrucción y se drena la bilis infectada."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-432",
+     "t": "Vesícula biliar, conductos biliares extrahepáticos y conducto pancreático"
+    },
+    {
+     "c": "S-420",
+     "t": "Duodeno in situ"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Criterios diagnósticos de colangitis aguda",
+     "fuente": "Guías de Tokio 2018",
+     "cols": [
+      "Grupo",
+      "Hallazgos"
+     ],
+     "filas": [
+      [
+       "A · Inflamación sistémica",
+       "Fiebre > 38 °C o escalofríos · leucocitos < 4.000 o > 10.000 · PCR ≥ 1 mg/dL"
+      ],
+      [
+       "B · Colestasis",
+       "Bilirrubina total ≥ 2 mg/dL · FAL, GGT, AST o ALT > 1,5 veces el límite normal"
+      ],
+      [
+       "C · Imágenes",
+       "Dilatación de la vía biliar · evidencia de la causa (cálculo, estenosis, stent)"
+      ]
+     ],
+     "nota": "Sospecha: un criterio de A + uno de B o C. Definitivo: uno de A + uno de B + uno de C."
+    },
+    {
+     "titulo": "Gravedad de la colangitis aguda",
+     "fuente": "Guías de Tokio 2018",
+     "cols": [
+      "Grado",
+      "Criterios",
+      "Drenaje biliar"
+     ],
+     "filas": [
+      [
+       "I · Leve",
+       "No cumple II ni III",
+       "Si no responde a los antibióticos"
+      ],
+      [
+       "II · Moderada",
+       "Dos de: leucocitos > 12.000 o < 4.000 · fiebre ≥ 39 °C · edad ≥ 75 años · bilirrubina ≥ 5 mg/dL · hipoalbuminemia",
+       "Temprano"
+      ],
+      [
+       "III · Grave",
+       "Disfunción de al menos un órgano",
+       "Urgente, tras reanimar"
+      ]
+     ],
+     "nota": "Cardiovascular: hipotensión que exige dopamina ≥ 5 µg/kg/min o cualquier dosis de noradrenalina · Neurológica: deterioro de la conciencia · Respiratoria: PaO₂/FiO₂ < 300 · Renal: oliguria o creatinina > 2 mg/dL · Hepática: RIN > 1,5 · Hematológica: plaquetas < 100.000/mm³"
+    }
+   ]
   },
   {
    "id": "cx-pancreatitis-aguda",
@@ -5553,6 +6477,128 @@
      "pie": "Fisiopatología de la pancreatitis aguda",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-433",
+     "t": "Páncreas in situ (referencia para los tumores de la cabeza y la relación con la porta)"
+    },
+    {
+     "c": "S-432",
+     "t": "Vesícula biliar, conductos biliares extrahepáticos y conducto pancreático"
+    },
+    {
+     "c": "S-457",
+     "t": "Inervación autónoma del páncreas: esquema"
+    },
+    {
+     "c": "S-547",
+     "t": "Radiología abdominal: TC axiales"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Diagnóstico: 2 de 3 criterios",
+     "fuente": "Atlanta revisada 2012",
+     "cols": [
+      "Criterio",
+      "Detalle"
+     ],
+     "filas": [
+      [
+       "Clínico",
+       "Dolor abdominal característico (epigástrico, intenso, irradiado al dorso)"
+      ],
+      [
+       "Bioquímico",
+       "Lipasa o amilasa > 3 veces el valor máximo normal"
+      ],
+      [
+       "Imágenes",
+       "TC con contraste, RM o ecografía compatibles"
+      ]
+     ]
+    },
+    {
+     "titulo": "Gravedad",
+     "fuente": "Atlanta revisada 2012",
+     "cols": [
+      "Grado",
+      "Falla orgánica",
+      "Complicaciones locales o sistémicas"
+     ],
+     "filas": [
+      [
+       "Leve",
+       "No",
+       "No"
+      ],
+      [
+       "Moderadamente grave",
+       "Transitoria (< 48 h)",
+       "Y/o presentes, sin falla persistente"
+      ],
+      [
+       "Grave",
+       "Persistente (> 48 h), única o múltiple",
+       "Frecuentes"
+      ]
+     ],
+     "nota": "Falla orgánica (Marshall modificado ≥ 2): PaO₂/FiO₂ ≤ 300 · creatinina ≥ 1,9 mg/dL · tensión sistólica < 90 mmHg sin respuesta a fluidos."
+    },
+    {
+     "titulo": "Colecciones locales",
+     "fuente": "Atlanta revisada 2012",
+     "cols": [
+      "Tiempo",
+      "Pancreatitis intersticial edematosa",
+      "Pancreatitis necrotizante"
+     ],
+     "filas": [
+      [
+       "< 4 semanas",
+       "Colección líquida aguda peripancreática",
+       "Colección necrótica aguda"
+      ],
+      [
+       "> 4 semanas",
+       "Pseudoquiste",
+       "Necrosis encapsulada (walled-off)"
+      ]
+     ],
+     "nota": "Cualquiera puede ser estéril o infectada."
+    },
+    {
+     "titulo": "BISAP (primeras 24 h, 1 punto cada uno)",
+     "fuente": "Wu y col., 2008",
+     "cols": [
+      "Letra",
+      "Criterio"
+     ],
+     "filas": [
+      [
+       "B",
+       "BUN > 25 mg/dL"
+      ],
+      [
+       "I",
+       "Alteración del estado mental"
+      ],
+      [
+       "S",
+       "SIRS"
+      ],
+      [
+       "A",
+       "Edad > 60 años"
+      ],
+      [
+       "P",
+       "Derrame pleural"
+      ]
+     ],
+     "nota": "≥ 3 puntos: mayor riesgo de falla orgánica y mortalidad."
+    }
    ]
   },
   {
@@ -5666,7 +6712,25 @@
      "Coincide con la ficha: en la enfermedad resecable la cirugía es la pancreatoduodenectomía (Whipple modificado con conservación pilórica) para cabeza y gancho, y la pancreatectomía distal para cuerpo y cola, seguida de tratamiento adyuvante. Harrison precisa que el estándar es mFOLFIRINOX durante 24 semanas (mediana de supervivencia de 54 meses contra 35 con gemcitabina sola) y que la quimioterapia neoadyuvante se considera en la enfermedad limítrofe o localmente avanzada.",
      "Medianas de supervivencia: 18 a 23 meses en la enfermedad resecable (cerca de 20 % a 5 años), 6 a 10 meses en la localmente avanzada (30 % de los pacientes, que recibe quimioterapia o quimiorradioterapia) y 8,3 a 12,8 meses en la metastásica. Algunos recomiendan una laparoscopia de estadificación para evitar una cirugía inútil si hay metástasis."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-433",
+     "t": "Páncreas in situ (referencia para los tumores de la cabeza y la relación con la porta)"
+    },
+    {
+     "c": "S-436",
+     "t": "Arterias del hígado, páncreas, duodeno y bazo"
+    },
+    {
+     "c": "S-438",
+     "t": "Arterias del duodeno y de la cabeza del páncreas"
+    },
+    {
+     "c": "S-442",
+     "t": "Venas del estómago, duodeno, páncreas y bazo"
+    }
+   ]
   },
   {
    "id": "cx-hidatidosis-hepatica",
@@ -5790,6 +6854,16 @@
      "pie": "Ciclo de la hidatidosis hepática",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-430",
+     "t": "Hígado in situ: sistemas vascular y de conductos biliares"
+    },
+    {
+     "c": "S-431",
+     "t": "Estructura del hígado: esquema"
+    }
    ]
   },
   {
@@ -5895,7 +6969,17 @@
      "La fiebre es el signo inicial más frecuente y la mitad de los pacientes no tiene hepatomegalia, dolor en el hipocondrio derecho ni ictericia, por lo que puede presentarse como fiebre de origen desconocido, sobre todo en ancianos. El dato de laboratorio más fiable es la fosfatasa alcalina elevada (70 %); hay leucocitosis en el 77 % y bacteriemia en la tercera parte.",
      "En los abscesos intraabdominales el tratamiento es el control del foco y el drenaje, con antibióticos de amplio espectro que cubran gramnegativos aerobios, facultativos y anaerobios como coadyuvantes; casi todos los fracasos se deben a no drenar, y con buen control de la fuente la antibioticoterapia puede limitarse a 4 o 5 días."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-430",
+     "t": "Hígado in situ: sistemas vascular y de conductos biliares"
+    },
+    {
+     "c": "S-446",
+     "t": "Tributarias de la vena porta hepática y anastomosis portocava"
+    }
+   ]
   },
   {
    "id": "cx-tumores-hepaticos",
@@ -6011,7 +7095,66 @@
      "Coincide con la ficha en que el carcinoma hepatocelular se trata con resección, trasplante o ablación local en las etapas iniciales (supervivencia media general mayor de 5 años) y con quimioembolización transarterial en las intermedias, que mejora la supervivencia de 16 meses (evolución natural) a 20 a 30 meses.",
      "Harrison agrega el tratamiento sistémico de los tumores avanzados (atezolizumab más bevacizumab, sorafenib, lenvatinib, regorafenib, cabozantinib y ramucirumab), que elevó la mediana de supervivencia de 8 a 19 meses en primera línea, y señala que el trasplante cura tumor y cirrosis a la vez pero se limita a menos del 5 % de los casos por escasez de donantes."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-430",
+     "t": "Hígado in situ: sistemas vascular y de conductos biliares"
+    },
+    {
+     "c": "S-436",
+     "t": "Arterias del hígado, páncreas, duodeno y bazo"
+    },
+    {
+     "c": "S-446",
+     "t": "Tributarias de la vena porta hepática y anastomosis portocava"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Puntuación de Child-Pugh",
+     "fuente": "Child-Turcotte-Pugh",
+     "cols": [
+      "Parámetro",
+      "1 punto",
+      "2 puntos",
+      "3 puntos"
+     ],
+     "filas": [
+      [
+       "Bilirrubina (mg/dL)",
+       "< 2",
+       "2 a 3",
+       "> 3"
+      ],
+      [
+       "Albúmina (g/dL)",
+       "> 3,5",
+       "2,8 a 3,5",
+       "< 2,8"
+      ],
+      [
+       "RIN",
+       "< 1,7",
+       "1,7 a 2,3",
+       "> 2,3"
+      ],
+      [
+       "Ascitis",
+       "No",
+       "Leve (responde a diuréticos)",
+       "Moderada o tensa"
+      ],
+      [
+       "Encefalopatía",
+       "No",
+       "Grado 1-2",
+       "Grado 3-4"
+      ]
+     ],
+     "nota": "Clase A: 5-6 puntos · Clase B: 7-9 · Clase C: 10-15."
+    }
+   ]
   },
   {
    "id": "cx-ictericia-obstructiva",
@@ -6131,6 +7274,20 @@
      "alto": 240,
      "pie": "Estudio de la ictericia",
      "credito": "Esquema propio de NikaMed"
+    }
+   ],
+   "anatomia": [
+    {
+     "c": "S-432",
+     "t": "Vesícula biliar, conductos biliares extrahepáticos y conducto pancreático"
+    },
+    {
+     "c": "S-430",
+     "t": "Hígado in situ: sistemas vascular y de conductos biliares"
+    },
+    {
+     "c": "S-433",
+     "t": "Páncreas in situ (referencia para los tumores de la cabeza y la relación con la porta)"
     }
    ]
   },
@@ -6267,6 +7424,60 @@
      "pie": "Anatomía de la región inguinal",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-215",
+     "t": "Conducto inguinal y cordón espermático"
+    },
+    {
+     "c": "S-216",
+     "t": "Región inguinal: disecciones"
+    },
+    {
+     "c": "S-217",
+     "t": "Pared anterior del abdomen: visión interna"
+    },
+    {
+     "c": "S-213",
+     "t": "Pared anterior del abdomen: disección profunda"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Clasificación de Nyhus",
+     "fuente": "Nyhus, 1993",
+     "cols": [
+      "Tipo",
+      "Hernia"
+     ],
+     "filas": [
+      [
+       "I",
+       "Indirecta con anillo profundo normal (niños, jóvenes)"
+      ],
+      [
+       "II",
+       "Indirecta con anillo dilatado y pared posterior conservada"
+      ],
+      [
+       "IIIa",
+       "Directa"
+      ],
+      [
+       "IIIb",
+       "Indirecta grande que destruye la pared posterior (incluye mixtas y por deslizamiento)"
+      ],
+      [
+       "IIIc",
+       "Crural o femoral"
+      ],
+      [
+       "IV",
+       "Recidivada (a: directa · b: indirecta · c: femoral · d: combinada)"
+      ]
+     ]
+    }
    ]
   },
   {
@@ -6365,6 +7576,16 @@
      "pie": "Anatomía de la región inguinal",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-218",
+     "t": "Vaina femoral y conducto inguinal"
+    },
+    {
+     "c": "S-216",
+     "t": "Región inguinal: disecciones"
+    }
    ]
   },
   {
@@ -6460,7 +7681,17 @@
      "La hernia umbilical representa entre el 4 y el 13 % de las hernias de la pared, aumenta desde la quinta década y se clasifica según la European Hernia Society en pequeñas (menos de 2 cm), medianas (2 a 4 cm) y grandes (más de 4 cm).",
      "Por la rigidez del anillo y su diámetro pequeño suelen ser poco reductibles o incarceradas; las no tratadas pueden alcanzar gran tamaño, con cambios tróficos y úlceras cutáneas, y en cirróticos pueden perforarse con salida de líquido ascítico. Los defectos menores de 2 cm admiten cierre anatómico y los mayores, técnica de Mayo (solapamiento) o malla."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-211",
+     "t": "Pared anterior del abdomen: disección superficial"
+    },
+    {
+     "c": "S-214",
+     "t": "Vaina del músculo recto del abdomen: cortes transversales"
+    }
+   ]
   },
   {
    "id": "cx-eventracion-evisceracion",
@@ -6581,6 +7812,16 @@
      "pie": "Neumoperitoneo progresivo de Goñi Moreno",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-213",
+     "t": "Pared anterior del abdomen: disección profunda"
+    },
+    {
+     "c": "S-214",
+     "t": "Vaina del músculo recto del abdomen: cortes transversales"
+    }
    ]
   },
   {
@@ -6679,6 +7920,20 @@
      "alto": 332,
      "pie": "Complicaciones de una hernia",
      "credito": "Esquema propio de NikaMed"
+    }
+   ],
+   "anatomia": [
+    {
+     "c": "S-216",
+     "t": "Región inguinal: disecciones"
+    },
+    {
+     "c": "S-218",
+     "t": "Vaina femoral y conducto inguinal"
+    },
+    {
+     "c": "S-215",
+     "t": "Conducto inguinal y cordón espermático"
     }
    ]
   },
@@ -6801,6 +8056,20 @@
      "alto": 332,
      "pie": "Dolor inguinal: con y sin masa",
      "credito": "Esquema propio de NikaMed"
+    }
+   ],
+   "anatomia": [
+    {
+     "c": "S-215",
+     "t": "Conducto inguinal y cordón espermático"
+    },
+    {
+     "c": "S-498",
+     "t": "Testículo, epidídimo y conducto deferente"
+    },
+    {
+     "c": "S-115",
+     "t": "Nervios femoral y cutáneo femoral lateral"
     }
    ]
   },
@@ -6962,6 +8231,66 @@
      "pie": "Estudio del nódulo tiroideo",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-525",
+     "t": "Glándula tiroides: visión anterior"
+    },
+    {
+     "c": "S-526",
+     "t": "Glándula tiroides: visión posterior"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Sistema Bethesda para citología tiroidea",
+     "fuente": "Bethesda 2023",
+     "cols": [
+      "Categoría",
+      "Diagnóstico",
+      "Riesgo de malignidad",
+      "Conducta habitual"
+     ],
+     "filas": [
+      [
+       "I",
+       "No diagnóstica",
+       "≈ 13 %",
+       "Repetir PAAF guiada por ecografía"
+      ],
+      [
+       "II",
+       "Benigna",
+       "≈ 4 %",
+       "Seguimiento clínico y ecográfico"
+      ],
+      [
+       "III",
+       "Atipia de significado indeterminado",
+       "≈ 22 %",
+       "Repetir PAAF, estudio molecular o lobectomía"
+      ],
+      [
+       "IV",
+       "Neoplasia folicular",
+       "≈ 30 %",
+       "Estudio molecular o lobectomía"
+      ],
+      [
+       "V",
+       "Sospechosa de malignidad",
+       "≈ 74 %",
+       "Lobectomía o tiroidectomía total"
+      ],
+      [
+       "VI",
+       "Maligna",
+       "≈ 97 %",
+       "Lobectomía o tiroidectomía total"
+      ]
+     ]
+    }
    ]
   },
   {
@@ -7100,7 +8429,17 @@
      "Harrison coincide en que ante citología sospechosa o maligna corresponde la cirugía tras una ecografía de los ganglios cervicales, y en que se debe discutir con el paciente la lobectomía frente a la tiroidectomía total. Su sistema Bethesda (versión 2) asigna riesgo de malignidad de 50 a 75 % a la categoría V (sospechoso) y de 97 a 99 % a la VI (cáncer), con 25 a 40 % para la neoplasia folicular y 10 a 30 % para AUS/FLUS.",
      "Ante citología indeterminada (riesgo de 25 a 30 %), Harrison agrega las pruebas moleculares (secuenciación de nueva generación y expresión génica), cuyo valor predictivo negativo supera el 95 % y permite una vigilancia no quirúrgica; recomienda explicar al paciente que el pronóstico suele ser favorable."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-525",
+     "t": "Glándula tiroides: visión anterior"
+    },
+    {
+     "c": "S-345",
+     "t": "Ganglios linfáticos cervicales"
+    }
+   ]
   },
   {
    "id": "cx-patologia-benigna-tiroides",
@@ -7197,7 +8536,17 @@
      "La tiroiditis subaguda (De Quervain) afecta tres veces más a mujeres, con pico entre los 30 y 50 años; cursa con tiroides dolorosa y a veces fiebre, con dolor referido a la mandíbula o al oído. Evoluciona en tres fases durante unos seis meses (tirotóxica, hipotiroidea y de recuperación); en la fase tirotóxica la captación de yodo radiactivo es menor de 5 % y la eritrosedimentación está elevada, con anticuerpos antitiroideos negativos. En el 15 % queda un hipotiroidismo permanente, sobre todo con autoinmunidad tiroidea.",
      "Harrison trata los síntomas con dosis altas de ácido acetilsalicílico (por ejemplo, 600 mg cada 4 a 6 horas) o AINE, y agrega glucocorticoides si no alcanza; la enfermedad de Graves causa del 60 al 80 % de las tirotoxicosis y se trata con antitiroideos, yodo radiactivo o tiroidectomía, esta última subtotal o casi total en recidivas o bocios voluminosos."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-525",
+     "t": "Glándula tiroides: visión anterior"
+    },
+    {
+     "c": "S-526",
+     "t": "Glándula tiroides: visión posterior"
+    }
+   ]
   },
   {
    "id": "cx-complicaciones-tiroidectomia",
@@ -7324,6 +8673,20 @@
      "pie": "Complicaciones de la tiroidectomía",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-526",
+     "t": "Glándula tiroides: visión posterior"
+    },
+    {
+     "c": "S-527",
+     "t": "Glándulas tiroides y paratiroides (continuación)"
+    },
+    {
+     "c": "S-378",
+     "t": "Nervios de la laringe y corte frontal"
+    }
    ]
   },
   {
@@ -7449,6 +8812,20 @@
      "pie": "Triángulos del cuello",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-192",
+     "t": "Músculos del cuello: visión lateral"
+    },
+    {
+     "c": "S-345",
+     "t": "Ganglios linfáticos cervicales"
+    },
+    {
+     "c": "S-196",
+     "t": "Fascias del cuello"
+    }
    ]
   },
   {
@@ -7545,7 +8922,21 @@
       "txt": "Cuidados diarios: aspiración de secreciones, piel periestoma, fijación de la cánula, control de la insuflación del balón (evitar el exceso: traqueomalacia y fístula traqueoesofágica) y recambio periódico con asepsia"
      }
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-375",
+     "t": "Cartílagos de la laringe: tiroides, cricoides, epiglotis, aritenoides y membranas"
+    },
+    {
+     "c": "S-379",
+     "t": "Tráquea y bronquios mayores"
+    },
+    {
+     "c": "S-190",
+     "t": "Músculos del cuello: visión anterior"
+    }
+   ]
   },
   {
    "id": "cx-fractura-cadera",
@@ -7671,6 +9062,83 @@
      "pie": "Fractura de cadera: intra y extracapsular",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-170",
+     "t": "Articulación de la cadera: cápsula y ligamentos"
+    },
+    {
+     "c": "S-171",
+     "t": "Articulación de la cadera: radiografía anteroposterior"
+    },
+    {
+     "c": "S-278",
+     "t": "Arterias de la cabeza y el cuello del fémur"
+    },
+    {
+     "c": "S-172",
+     "t": "Fémur: visiones anterior y posterior"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Fractura del cuello femoral: Garden",
+     "fuente": "Garden, 1961",
+     "cols": [
+      "Tipo",
+      "Fractura",
+      "Riesgo de necrosis"
+     ],
+     "filas": [
+      [
+       "I",
+       "Incompleta, impactada en valgo",
+       "Bajo"
+      ],
+      [
+       "II",
+       "Completa sin desplazamiento",
+       "Bajo"
+      ],
+      [
+       "III",
+       "Completa, parcialmente desplazada",
+       "Alto"
+      ],
+      [
+       "IV",
+       "Completa, totalmente desplazada",
+       "Alto"
+      ]
+     ]
+    },
+    {
+     "titulo": "Ángulo del trazo: Pauwels",
+     "fuente": "Pauwels",
+     "cols": [
+      "Tipo",
+      "Ángulo con la horizontal",
+      "Estabilidad"
+     ],
+     "filas": [
+      [
+       "I",
+       "< 30°",
+       "Estable"
+      ],
+      [
+       "II",
+       "30° a 50°",
+       "Intermedia"
+      ],
+      [
+       "III",
+       "> 50°",
+       "Inestable (cizallamiento)"
+      ]
+     ]
+    }
    ]
   },
   {
@@ -7778,6 +9246,45 @@
    },
    "fisiopatologia": [
     "Todas las fracturas expuestas deben considerarse lesiones contaminadas; la clasificación de Gustilo y Anderson, aunque no es definitiva, orienta la elección del antibiótico. La infección es una complicación frecuente de las expuestas, asociada a un desbridamiento inicial inadecuado, a mayor lesión de partes blandas y a mayor contaminación; es una infección exógena, distinta en su fisiopatología de la osteomielitis hematógena (Orrego y Morán, caps. 3 y 4)."
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Clasificación de Gustilo y Anderson",
+     "fuente": "Gustilo (1976, 1984)",
+     "cols": [
+      "Tipo",
+      "Herida y partes blandas",
+      "Antibiótico habitual"
+     ],
+     "filas": [
+      [
+       "I",
+       "Herida < 1 cm, limpia, mínimo daño",
+       "Cefalosporina de 1.ª generación"
+      ],
+      [
+       "II",
+       "Herida de 1 a 10 cm, sin daño extenso",
+       "Cefalosporina de 1.ª generación"
+      ],
+      [
+       "IIIA",
+       "> 10 cm o alta energía, con cobertura ósea posible",
+       "Cefalosporina + aminoglucósido"
+      ],
+      [
+       "IIIB",
+       "Pérdida de partes blandas y periostio; requiere colgajo; contaminación masiva",
+       "Cefalosporina + aminoglucósido"
+      ],
+      [
+       "IIIC",
+       "Lesión arterial que requiere reparación",
+       "Cefalosporina + aminoglucósido"
+      ]
+     ],
+     "nota": "Con contaminación rural o fecal se agrega penicilina. Verificar profilaxis antitetánica."
+    }
    ]
   },
   {
@@ -7881,6 +9388,20 @@
      "alto": 236,
      "pie": "Síndrome compartimental agudo",
      "credito": "Esquema propio de NikaMed"
+    }
+   ],
+   "anatomia": [
+    {
+     "c": "S-554",
+     "t": "Cortes transversales seriados del miembro inferior"
+    },
+    {
+     "c": "S-286",
+     "t": "Músculos de la pierna: plano profundo del compartimento posterior"
+    },
+    {
+     "c": "S-288",
+     "t": "Músculos de la pierna: compartimento anterior (plano superficial)"
     }
    ]
   },
@@ -7989,7 +9510,21 @@
      "ATLS inmoviliza la diáfisis femoral con tracción en línea para enderezar el miembro y luego un dispositivo que mantenga la alineación (férulas de tracción), y aclara que no son adecuadas con fractura pélvica asociada, fracturas del cuello o peritrocantéreas ni con fractura ipsilateral de tibia y fémur. Férulas en una fractura de fémur o estabilización pélvica pueden formar parte de la revisión primaria para mitigar la pérdida de sangre que causa shock.",
      "Los huesos largos y los compartimentos musculares son uno de los lugares de pérdida de sangre (\"uno en el suelo y cuatro más\"), y la embolia grasa y el síndrome de aplastamiento pueden desarrollarse tras lesiones graves, como describe la ficha."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-172",
+     "t": "Fémur: visiones anterior y posterior"
+    },
+    {
+     "c": "S-174",
+     "t": "Tibia y peroné: visiones anterior y posterior"
+    },
+    {
+     "c": "S-554",
+     "t": "Cortes transversales seriados del miembro inferior"
+    }
+   ]
   },
   {
    "id": "cx-lesiones-rodilla",
@@ -8098,6 +9633,20 @@
    "fisiopatologia": [
     "La lesión meniscal aguda es más frecuente en jóvenes y deportistas por un mecanismo indirecto: rotación con la rodilla en semiflexión y el pie fijo al suelo, a menudo con valgo o varo forzado, por lo que pueden coexistir lesiones de los ligamentos colaterales o cruzados (Orrego y Morán, cap. 14).",
     "Las roturas crónicas predominan después de los 40 o 50 años y son de etiología degenerativa. En niños y adolescentes puede verse un menisco discoide sintomático, una anormalidad congénita (5 %) generalmente del compartimento externo y bilateral en la mitad de los casos (Orrego y Morán, cap. 14)."
+   ],
+   "anatomia": [
+    {
+     "c": "S-173",
+     "t": "Rodilla: ligamentos cruzados y colaterales"
+    },
+    {
+     "c": "S-281",
+     "t": "Rodilla: menisco medial y lateral y cápsula (visión superior e inferior)"
+    },
+    {
+     "c": "S-282",
+     "t": "Rodilla: visiones posterior y sagital"
+    }
    ]
   },
   {
@@ -8217,6 +9766,20 @@
      "alto": 160,
      "pie": "Estudio del dolor radicular",
      "credito": "Esquema propio de NikaMed"
+    }
+   ],
+   "anatomia": [
+    {
+     "c": "S-18",
+     "t": "Raíces de los nervios espinales y vértebras"
+    },
+    {
+     "c": "S-148",
+     "t": "Articulaciones de la columna vertebral: región lumbar"
+    },
+    {
+     "c": "S-117",
+     "t": "Nervio ciático y cutáneo femoral posterior"
     }
    ]
   },
@@ -8448,6 +10011,97 @@
      "pie": "Secuencia xABCDE",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-303",
+     "t": "Arterias principales y puntos de localización del pulso"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Secuencia XABCDE",
+     "fuente": "ATLS",
+     "cols": [
+      "Letra",
+      "Prioridad"
+     ],
+     "filas": [
+      [
+       "X",
+       "Control de la hemorragia externa exanguinante"
+      ],
+      [
+       "A",
+       "Vía aérea con restricción del movimiento cervical"
+      ],
+      [
+       "B",
+       "Ventilación y oxigenación"
+      ],
+      [
+       "C",
+       "Circulación y control de hemorragias"
+      ],
+      [
+       "D",
+       "Déficit neurológico (Glasgow, pupilas)"
+      ],
+      [
+       "E",
+       "Exposición y prevención de la hipotermia"
+      ]
+     ]
+    },
+    {
+     "titulo": "Escala de coma de Glasgow",
+     "fuente": "Teasdale y Jennett",
+     "cols": [
+      "Puntos",
+      "Apertura ocular (E)",
+      "Respuesta verbal (V)",
+      "Respuesta motora (M)"
+     ],
+     "filas": [
+      [
+       "6",
+       "—",
+       "—",
+       "Obedece órdenes"
+      ],
+      [
+       "5",
+       "—",
+       "Orientada",
+       "Localiza el dolor"
+      ],
+      [
+       "4",
+       "Espontánea",
+       "Confusa",
+       "Retira (flexión normal)"
+      ],
+      [
+       "3",
+       "A la voz",
+       "Palabras inapropiadas",
+       "Flexión anormal (decorticación)"
+      ],
+      [
+       "2",
+       "Al dolor",
+       "Sonidos incomprensibles",
+       "Extensión (descerebración)"
+      ],
+      [
+       "1",
+       "Nula",
+       "Nula",
+       "Nula"
+      ]
+     ],
+     "nota": "TEC leve: 13-15 · moderado: 9-12 · grave: ≤ 8 (indica proteger la vía aérea)."
+    }
    ]
   },
   {
@@ -8553,7 +10207,71 @@
      "El choque hemorrágico es un choque hipovolémico: tiene presión venosa central y presión capilar pulmonar de enclavamiento bajas, gasto cardíaco bajo y resistencia vascular sistémica alta; se diferencia del distributivo (resistencia baja con gasto alto) y del cardiógeno u obstructivo (presiones de llenado altas).",
      "Harrison recuerda que el choque hipovolémico también ocurre sin hemorragia (vómitos o diarrea graves, pérdidas renales, quemaduras) y que en el trauma deben descartarse causas obstructivas como el neumotórax a tensión y el taponamiento cardíaco; los tipos no son excluyentes y puede haber choque mixto."
     ]
-   }
+   },
+   "clasificaciones": [
+    {
+     "titulo": "Clases de hemorragia",
+     "fuente": "ATLS 10.ª ed.",
+     "cols": [
+      "Parámetro",
+      "Clase I",
+      "Clase II",
+      "Clase III",
+      "Clase IV"
+     ],
+     "filas": [
+      [
+       "Pérdida de volemia",
+       "< 15 %",
+       "15-30 %",
+       "31-40 %",
+       "> 40 %"
+      ],
+      [
+       "Frecuencia cardíaca",
+       "Normal",
+       "Normal o ↑",
+       "↑",
+       "↑↑"
+      ],
+      [
+       "Presión arterial",
+       "Normal",
+       "Normal",
+       "Normal o ↓",
+       "↓"
+      ],
+      [
+       "Presión de pulso",
+       "Normal",
+       "↓",
+       "↓",
+       "↓"
+      ],
+      [
+       "Diuresis",
+       "Normal",
+       "Normal",
+       "↓",
+       "↓↓"
+      ],
+      [
+       "Glasgow",
+       "Normal",
+       "Normal",
+       "↓",
+       "↓"
+      ],
+      [
+       "Hemoderivados",
+       "Vigilar",
+       "Posible",
+       "Sí",
+       "Transfusión masiva"
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "cx-trauma-torax",
@@ -8692,6 +10410,20 @@
      "pie": "Neumotórax a tensión",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-206",
+     "t": "Nervios y arterias intercostales"
+    },
+    {
+     "c": "S-385",
+     "t": "Pulmones en la cavidad torácica: visión anterior"
+    },
+    {
+     "c": "S-307",
+     "t": "Corazón in situ: relación con el esternón, los pulmones y la pleura"
+    }
    ]
   },
   {
@@ -8808,7 +10540,21 @@
      "El FAST puede hacerse como parte de la revisión primaria y es positivo en cualquier ventana; un FAST negativo no descarta y debe repetirse a intervalos en el paciente persistentemente inestable. La aspiración o lavado peritoneal diagnóstico se usa cuando no se identificaron otras fuentes de sangrado y debe hacerlo un cirujano.",
      "Los patrones de fractura pélvica asociados a sangrado son libro abierto, cizallamiento vertical y compresión lateral; para el retroperitoneo se lleva al paciente a TC por exclusión."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-418",
+     "t": "Pared y vísceras abdominales: corte paramediano (sagital)"
+    },
+    {
+     "c": "S-434",
+     "t": "Bazo"
+    },
+    {
+     "c": "S-541",
+     "t": "Corte transversal del abdomen a nivel de T10"
+    }
+   ]
   },
   {
    "id": "cx-restriccion-espinal",
@@ -8906,7 +10652,17 @@
     "puntos": [
      "Coincide en que, a diferencia del trauma cerrado, el trauma penetrante del cuello o de la columna por lo general no requiere restricción del movimiento con collar cervical: ATLS agrega que el collar puede ocultar o retrasar la evaluación de las heridas y que esas lesiones suelen ser mecánicamente estables, de modo que manipular la cabeza durante la intubación no produce disfunción neurológica."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-137",
+     "t": "Columna vertebral completa: vistas anterior, lateral y posterior"
+    },
+    {
+     "c": "S-23",
+     "t": "Arterias de la médula espinal: esquema"
+    }
+   ]
   },
   {
    "id": "cx-quemaduras",
@@ -9058,6 +10814,79 @@
      "pie": "Reposición según Parkland",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-4",
+     "t": "Corte transversal de la piel"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Regla de los 9 (adulto)",
+     "fuente": "Wallace",
+     "cols": [
+      "Región",
+      "% de superficie corporal"
+     ],
+     "filas": [
+      [
+       "Cabeza y cuello",
+       "9"
+      ],
+      [
+       "Cada miembro superior",
+       "9"
+      ],
+      [
+       "Tronco anterior",
+       "18"
+      ],
+      [
+       "Tronco posterior",
+       "18"
+      ],
+      [
+       "Cada miembro inferior",
+       "18"
+      ],
+      [
+       "Periné",
+       "1"
+      ]
+     ],
+     "nota": "La palma con dedos del paciente equivale a 1 %. Las quemaduras superficiales (eritema) no se computan."
+    },
+    {
+     "titulo": "Profundidad",
+     "fuente": "Clasificación de Benaim",
+     "cols": [
+      "Tipo",
+      "Aspecto",
+      "Dolor",
+      "Evolución"
+     ],
+     "filas": [
+      [
+       "A (superficial o flictenular)",
+       "Eritema o flictenas, fondo rosado",
+       "Intenso",
+       "Epiteliza sola"
+      ],
+      [
+       "AB (intermedia)",
+       "Fondo blanquecino o moteado",
+       "Variable",
+       "Incierta; puede requerir injerto"
+      ],
+      [
+       "B (profunda)",
+       "Escara blanca, parda o carbonizada",
+       "Ausente",
+       "Requiere escarectomía e injerto"
+      ]
+     ]
+    }
    ]
   },
   {
@@ -9157,6 +10986,16 @@
      "alto": 252,
      "pie": "Certificación de muerte encefálica",
      "credito": "Esquema propio de NikaMed"
+    }
+   ],
+   "anatomia": [
+    {
+     "c": "S-40",
+     "t": "Tronco encefálico: visión anterior"
+    },
+    {
+     "c": "S-45",
+     "t": "Círculo arterial cerebral (polígono de Willis)"
     }
    ]
   },
@@ -9279,6 +11118,82 @@
      "alto": 190,
      "pie": "Índice tobillo-brazo",
      "credito": "Esquema propio de NikaMed"
+    }
+   ],
+   "anatomia": [
+    {
+     "c": "S-333",
+     "t": "Arterias del miembro inferior: referencia de las ramas pelvianas (iliaca interna) y la femoral"
+    },
+    {
+     "c": "S-270",
+     "t": "Arterias y nervios del muslo: visiones anteriores"
+    },
+    {
+     "c": "S-303",
+     "t": "Arterias principales y puntos de localización del pulso"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Estadios de Fontaine",
+     "fuente": "Fontaine",
+     "cols": [
+      "Estadio",
+      "Clínica"
+     ],
+     "filas": [
+      [
+       "I",
+       "Asintomático"
+      ],
+      [
+       "IIa",
+       "Claudicación a más de 200 m"
+      ],
+      [
+       "IIb",
+       "Claudicación a menos de 200 m"
+      ],
+      [
+       "III",
+       "Dolor en reposo"
+      ],
+      [
+       "IV",
+       "Úlcera o gangrena"
+      ]
+     ]
+    },
+    {
+     "titulo": "Índice tobillo-brazo",
+     "fuente": "Guías de enfermedad arterial periférica",
+     "cols": [
+      "Valor",
+      "Interpretación"
+     ],
+     "filas": [
+      [
+       "> 1,40",
+       "Arterias no compresibles (calcificadas)"
+      ],
+      [
+       "1,00 a 1,40",
+       "Normal"
+      ],
+      [
+       "0,91 a 0,99",
+       "Limítrofe"
+      ],
+      [
+       "≤ 0,90",
+       "Enfermedad arterial periférica"
+      ],
+      [
+       "< 0,40",
+       "Isquemia grave"
+      ]
+     ]
     }
    ]
   },
@@ -9419,6 +11334,59 @@
      "alto": 192,
      "pie": "Isquemia arterial aguda: categorías",
      "credito": "Esquema propio de NikaMed"
+    }
+   ],
+   "anatomia": [
+    {
+     "c": "S-333",
+     "t": "Arterias del miembro inferior: referencia de las ramas pelvianas (iliaca interna) y la femoral"
+    },
+    {
+     "c": "S-303",
+     "t": "Arterias principales y puntos de localización del pulso"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Categorías de Rutherford (isquemia aguda)",
+     "fuente": "SVS/ISCVS",
+     "cols": [
+      "Categoría",
+      "Sensibilidad",
+      "Motilidad",
+      "Doppler arterial / venoso",
+      "Conducta"
+     ],
+     "filas": [
+      [
+       "I · Viable",
+       "Normal",
+       "Normal",
+       "Audible / audible",
+       "Estudiar y revascularizar de forma programada"
+      ],
+      [
+       "IIa · Amenaza marginal",
+       "Pérdida leve (dedos)",
+       "Normal",
+       "Suele no oírse / audible",
+       "Revascularizar pronto"
+      ],
+      [
+       "IIb · Amenaza inmediata",
+       "Más allá de los dedos, dolor en reposo",
+       "Déficit leve a moderado",
+       "Inaudible / audible",
+       "Revascularizar de urgencia"
+      ],
+      [
+       "III · Irreversible",
+       "Anestesia profunda",
+       "Parálisis (rigor)",
+       "Inaudible / inaudible",
+       "Amputación"
+      ]
+     ]
     }
    ]
   },
@@ -9566,6 +11534,16 @@
      "pie": "Seguimiento del aneurisma según el diámetro",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-341",
+     "t": "Arterias y venas de la pared posterior del abdomen"
+    },
+    {
+     "c": "S-342",
+     "t": "Vasos de la pared posterior del abdomen (continuación)"
+    }
    ]
   },
   {
@@ -9683,7 +11661,17 @@
      "Harrison agrega que el estudio ATTRACT (692 pacientes con TVP femoral o iliofemoral) no redujo el síndrome postrombótico con trombólisis dirigida por catéter en conjunto, con una tendencia favorable en la TVP iliofemoral; y que las medias de compresión (30 a 40 o 20 a 30 mmHg) alivian la molestia pero no previenen el síndrome postrombótico.",
      "Como profilaxis hospitalaria enumera heparina no fraccionada 5.000 U dos o tres veces al día, enoxaparina 40 mg al día, dalteparina o fondaparinux 2,5 mg al día, y compresión neumática intermitente cuando los anticoagulantes están contraindicados."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-334",
+     "t": "Venas del miembro inferior"
+    },
+    {
+     "c": "S-335",
+     "t": "Venas de la pierna"
+    }
+   ]
   },
   {
    "id": "cx-insuficiencia-venosa-varices",
@@ -9780,6 +11768,69 @@
    "fisiopatologia": [
     "La insuficiencia venosa crónica es la insuficiencia valvular o parietal de las venas de los miembros inferiores, con falla del retorno de la columna sanguínea desde los pies hacia el corazón; favorece la estasis venosa y desencadena grados evolutivos con características propias (Giménez, cap. 20).",
     "Evolución clínica: telangiectasias, flebectasias, várices, corona flebectásica, edema, pigmentación, eccema varicoso, lipodermatoesclerosis, hipodermitis y atrofia blanca (Giménez, cap. 20)."
+   ],
+   "anatomia": [
+    {
+     "c": "S-266",
+     "t": "Nervios cutáneos y venas superficiales del miembro inferior: visión anterior"
+    },
+    {
+     "c": "S-334",
+     "t": "Venas del miembro inferior"
+    },
+    {
+     "c": "S-335",
+     "t": "Venas de la pierna"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Componente clínico (C) de CEAP",
+     "fuente": "CEAP 2020",
+     "cols": [
+      "Clase",
+      "Signos"
+     ],
+     "filas": [
+      [
+       "C0",
+       "Sin signos visibles"
+      ],
+      [
+       "C1",
+       "Telangiectasias o venas reticulares"
+      ],
+      [
+       "C2",
+       "Várices"
+      ],
+      [
+       "C3",
+       "Edema"
+      ],
+      [
+       "C4a",
+       "Pigmentación o eccema"
+      ],
+      [
+       "C4b",
+       "Lipodermatoesclerosis o atrofia blanca"
+      ],
+      [
+       "C4c",
+       "Corona flebectásica"
+      ],
+      [
+       "C5",
+       "Úlcera cicatrizada"
+      ],
+      [
+       "C6",
+       "Úlcera activa"
+      ]
+     ],
+     "nota": "E: etiología · A: anatomía · P: fisiopatología."
+    }
    ]
   },
   {
@@ -9889,7 +11940,57 @@
      "Una herida que llega al hueso es evidencia clínica de osteomielitis; se pide radiografía en las úlceras crónicas que no responden y la resonancia es el estudio más específico. La osteomielitis se trata con antibióticos prolongados y desbridamiento del hueso infectado cuando es posible.",
      "Hay que considerar la insuficiencia vascular en todos los pacientes: la derivación arterial periférica suele ser eficaz para cicatrizar y evitar la amputación del miembro isquémico."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-292",
+     "t": "Dorso del pie: músculos profundos y arterias"
+    },
+    {
+     "c": "S-293",
+     "t": "Planta del pie: disección superficial"
+    },
+    {
+     "c": "S-297",
+     "t": "Pie: músculos interóseos y arterias profundas"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Clasificación de Wagner",
+     "fuente": "Wagner-Meggitt",
+     "cols": [
+      "Grado",
+      "Lesión"
+     ],
+     "filas": [
+      [
+       "0",
+       "Pie de riesgo, sin úlcera"
+      ],
+      [
+       "1",
+       "Úlcera superficial"
+      ],
+      [
+       "2",
+       "Úlcera profunda hasta tendón o cápsula"
+      ],
+      [
+       "3",
+       "Profunda con absceso u osteomielitis"
+      ],
+      [
+       "4",
+       "Gangrena localizada (antepié o talón)"
+      ],
+      [
+       "5",
+       "Gangrena extensa de todo el pie"
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "cx-hpb-obstruccion-urinaria-baja",
@@ -10090,6 +12191,61 @@
      "pie": "Zonas de la próstata",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-496",
+     "t": "Próstata y vesículas seminales"
+    },
+    {
+     "c": "S-503",
+     "t": "Uretra masculina"
+    },
+    {
+     "c": "S-464",
+     "t": "Vejiga urinaria: orientación y estructura (con los uréteres)"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Puntaje IPSS (7 preguntas, 0 a 5 cada una)",
+     "fuente": "IPSS / AUA",
+     "cols": [
+      "Síntoma",
+      "Tipo"
+     ],
+     "filas": [
+      [
+       "Vaciado incompleto",
+       "Vaciado"
+      ],
+      [
+       "Frecuencia (antes de 2 h)",
+       "Llenado"
+      ],
+      [
+       "Intermitencia",
+       "Vaciado"
+      ],
+      [
+       "Urgencia",
+       "Llenado"
+      ],
+      [
+       "Chorro débil",
+       "Vaciado"
+      ],
+      [
+       "Esfuerzo para orinar",
+       "Vaciado"
+      ],
+      [
+       "Nocturia",
+       "Llenado"
+      ]
+     ],
+     "nota": "0-7: leve · 8-19: moderado · 20-35: grave. Se agrega una pregunta de calidad de vida (0-6)."
+    }
    ]
   },
   {
@@ -10210,6 +12366,16 @@
    },
    "farmacos": [
     "fx-tamsulosina"
+   ],
+   "anatomia": [
+    {
+     "c": "S-465",
+     "t": "Vejiga urinaria: mujer y varón"
+    },
+    {
+     "c": "S-503",
+     "t": "Uretra masculina"
+    }
    ]
   },
   {
@@ -10360,6 +12526,20 @@
      "pie": "Cólico renal: conducta",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-459",
+     "t": "Riñones in situ: visión anterior"
+    },
+    {
+     "c": "S-463",
+     "t": "Uréteres en el abdomen y la pelvis"
+    },
+    {
+     "c": "S-462",
+     "t": "Estructura macroscópica del riñón"
+    }
    ]
   },
   {
@@ -10470,6 +12650,20 @@
      "alto": 258,
      "pie": "Escroto agudo",
      "credito": "Esquema propio de NikaMed"
+    }
+   ],
+   "anatomia": [
+    {
+     "c": "S-498",
+     "t": "Testículo, epidídimo y conducto deferente"
+    },
+    {
+     "c": "S-497",
+     "t": "Escroto y contenido"
+    },
+    {
+     "c": "S-510",
+     "t": "Arterias y venas del testículo: visión anterior"
     }
    ]
   },
@@ -10608,6 +12802,20 @@
      "pie": "Trauma de uretra",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-459",
+     "t": "Riñones in situ: visión anterior"
+    },
+    {
+     "c": "S-465",
+     "t": "Vejiga urinaria: mujer y varón"
+    },
+    {
+     "c": "S-503",
+     "t": "Uretra masculina"
+    }
    ]
   },
   {
@@ -10742,6 +12950,48 @@
      "pie": "Interpretación del PSA",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-496",
+     "t": "Próstata y vesículas seminales"
+    },
+    {
+     "c": "S-484",
+     "t": "Cavidad pélvica: hombre"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Grupos de grado ISUP",
+     "fuente": "ISUP 2014 / OMS",
+     "cols": [
+      "Grupo",
+      "Gleason"
+     ],
+     "filas": [
+      [
+       "1",
+       "≤ 6 (3+3)"
+      ],
+      [
+       "2",
+       "7 (3+4)"
+      ],
+      [
+       "3",
+       "7 (4+3)"
+      ],
+      [
+       "4",
+       "8 (4+4, 3+5, 5+3)"
+      ],
+      [
+       "5",
+       "9 o 10"
+      ]
+     ]
+    }
    ]
   },
   {
@@ -10855,6 +13105,50 @@
      "pie": "Qué abarca cada tipo de anestesia",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Estado físico ASA",
+     "fuente": "American Society of Anesthesiologists",
+     "cols": [
+      "Clase",
+      "Definición",
+      "Ejemplo"
+     ],
+     "filas": [
+      [
+       "ASA I",
+       "Paciente sano",
+       "No fuma, consumo mínimo de alcohol"
+      ],
+      [
+       "ASA II",
+       "Enfermedad sistémica leve",
+       "HTA o diabetes controladas, embarazo, obesidad IMC 30-40"
+      ],
+      [
+       "ASA III",
+       "Enfermedad sistémica grave",
+       "EPOC, diabetes mal controlada, IMC ≥ 40, diálisis"
+      ],
+      [
+       "ASA IV",
+       "Enfermedad grave que es amenaza constante para la vida",
+       "IAM o ACV recientes (< 3 meses), sepsis"
+      ],
+      [
+       "ASA V",
+       "Moribundo que no sobreviviría sin la operación",
+       "Aneurisma aórtico roto, trauma masivo"
+      ],
+      [
+       "ASA VI",
+       "Muerte encefálica, donante de órganos",
+       "—"
+      ]
+     ],
+     "nota": "Se agrega «E» cuando la cirugía es de emergencia."
+    }
    ]
   },
   {
@@ -10955,7 +13249,13 @@
      "Farreras ubica la foliculitis, el forúnculo y el ántrax entre las infecciones superficiales que afectan al folículo piloso, con S. aureus y S. pyogenes como los microorganismos más frecuentes; la etiología estafilocócica aumentó y es más común cuando hay puerta de entrada o secreción purulenta.",
      "Agrega un dato que la ficha, basada en Michans (2002), no incluye: el absceso subcutáneo es la forma más frecuente de presentación de las infecciones por S. aureus resistente a meticilina adquirido en la comunidad y productor de leucocidina de Panton-Valentine, por lo que hoy se tiene en cuenta el SARM ante un absceso."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-4",
+     "t": "Corte transversal de la piel"
+    }
+   ]
   },
   {
    "id": "cx-infecciones-severas-partes-blandas",
@@ -11053,7 +13353,17 @@
      "Harrison describe la fascitis necrosante (por Streptococcus pyogenes del grupo A, bacterias mixtas aerobias y anaerobias, Clostridium o SARM productor de leucocidina de Panton-Valentine) con un diagnóstico inicial difícil: dolor desproporcionado o fiebre inexplicable, luego edema duro, ampollas violáceas, piel azulada o negra por trombosis de los vasos dérmicos y toxicidad con shock y falla multiorgánica. El edema con ampollas púrpuras, equimosis y anestesia cutánea obliga a explorar los planos profundos.",
      "La forma por bacterias mixtas comienza con la ruptura de una barrera mucosa (tumor, divertículo, hemorroide, fisura anal, rotura uretral) y se favorece por vasculopatía periférica, diabetes y cirugía o trauma penetrante abdominal; el exudado al periné produce la gangrena de Fournier, con inflamación masiva de escroto, pene, periné y pared abdominal. En el 20 a 40 % de la fascitis por S. pyogenes hay miositis con creatinfosfocinasa muy elevada; el gas en tejidos profundo casi nunca se encuentra."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-4",
+     "t": "Corte transversal de la piel"
+    },
+    {
+     "c": "S-512",
+     "t": "Arterias y venas del periné masculino"
+    }
+   ]
   },
   {
    "id": "cx-hemorragia-digestiva-baja",
@@ -11222,6 +13532,16 @@
      "pie": "Hemorragia digestiva baja",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-440",
+     "t": "Arterias del intestino grueso"
+    },
+    {
+     "c": "S-441",
+     "t": "Arterias del recto y el conducto anal en el hombre"
+    }
    ]
   },
   {
@@ -11315,6 +13635,20 @@
     "Hernia de Spiegel: protrusión de grasa preperitoneal o saco peritoneal por un defecto de la fascia de Spiegel (0,1 a 2 % de las hernias de la pared). Afecta a personas de edad avanzada, sobre todo mujeres; la etiología es desconocida y en general adquirida, y suele verse en el ángulo entre la línea semilunar y la línea semicircular de Douglas, donde un vaso perforante facilita la salida (Giménez, cap. 15).",
     "Hernia obturatriz: las vísceras siguen el canal del paquete vasculonervioso en la membrana obturatriz hasta el muslo. Es adquirida y típica de mujeres seniles, emaciadas y multíparas; causa el 0,2 a 1,6 % de las oclusiones intestinales, es más frecuente en el lado derecho (60 %, el sigmoides la evitaría a la izquierda) y se presenta con obstrucción aguda en el 63 a 90 % (Giménez, cap. 15).",
     "Las hernias lumbares se manifiestan por la región lumbar (entre la 12.ª costilla, la cresta ilíaca, los músculos espinales y el oblicuo mayor); las más comunes son las del triángulo de Petit (inferior) y del cuadrilátero de Grynfelt (superior) (Giménez, cap. 15)."
+   ],
+   "anatomia": [
+    {
+     "c": "S-210",
+     "t": "Pared posterolateral del abdomen"
+    },
+    {
+     "c": "S-116",
+     "t": "Nervio obturador"
+    },
+    {
+     "c": "S-545",
+     "t": "Región lumbar del dorso: corte transversal"
+    }
    ]
   },
   {
@@ -11468,7 +13802,21 @@
      "Coincide en que el tratamiento de los abscesos intraabdominales es el control del foco y el drenaje, con antibióticos de amplio espectro como coadyuvantes que cubran gramnegativos aerobios, facultativos y anaerobios. Casi todos los fracasos del tratamiento se deben a no drenar, y con buen control del foco la antibioticoterapia puede limitarse a 4 o 5 días.",
      "Los cultivos de los sitios de drenaje no son fiables para definir la causa de la infección. Los abscesos asociados a diverticulitis suelen quedar localizados tras la rotura del divertículo y no siempre necesitan intervención quirúrgica."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-416",
+     "t": "Bolsa omental (transcavidad de los epiplones)"
+    },
+    {
+     "c": "S-419",
+     "t": "Peritoneo de la pared posterior del abdomen"
+    },
+    {
+     "c": "S-541",
+     "t": "Corte transversal del abdomen a nivel de T10"
+    }
+   ]
   },
   {
    "id": "cx-hda-variceal",
@@ -11610,7 +13958,62 @@
      "Farreras agrega que la terlipresina es la única que demostró aumentar la supervivencia (aunque terlipresina, somatostatina y octreótido son igual de eficaces para controlar el sangrado) y que, por su efecto vasoconstrictor sistémico, debe evitarse en la cardiopatía isquémica o la hipertensión arterial. Si la endoscopia descarta el origen variceal, se suspende el tratamiento vasoactivo.",
      "Define como fracaso terapéutico cualquier hemorragia dentro de los primeros 5 días (120 horas) y señala que la mortalidad llega al 25 a 30 % en las 6 semanas siguientes en los de alto riesgo: Child B con más de 7 puntos y sangrado activo en la endoscopia, Child C de menos de 14 puntos o gradiente de presión venosa hepática de 20 mmHg o más. En ellos, un TIPS con stent recubierto lo más precoz posible (primeras 24 a 72 horas) previene el fracaso."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-446",
+     "t": "Tributarias de la vena porta hepática y anastomosis portocava"
+    },
+    {
+     "c": "S-340",
+     "t": "Venas del esófago"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Puntuación de Child-Pugh",
+     "fuente": "Child-Turcotte-Pugh",
+     "cols": [
+      "Parámetro",
+      "1 punto",
+      "2 puntos",
+      "3 puntos"
+     ],
+     "filas": [
+      [
+       "Bilirrubina (mg/dL)",
+       "< 2",
+       "2 a 3",
+       "> 3"
+      ],
+      [
+       "Albúmina (g/dL)",
+       "> 3,5",
+       "2,8 a 3,5",
+       "< 2,8"
+      ],
+      [
+       "RIN",
+       "< 1,7",
+       "1,7 a 2,3",
+       "> 2,3"
+      ],
+      [
+       "Ascitis",
+       "No",
+       "Leve (responde a diuréticos)",
+       "Moderada o tensa"
+      ],
+      [
+       "Encefalopatía",
+       "No",
+       "Grado 1-2",
+       "Grado 3-4"
+      ]
+     ],
+     "nota": "Clase A: 5-6 puntos · Clase B: 7-9 · Clase C: 10-15."
+    }
+   ]
   },
   {
    "id": "cx-megacolon-fecaloma",
@@ -11726,7 +14129,17 @@
      "Harrison incluye el megacolon (a veces por enfermedad de Hirschsprung o de Chagas) entre las causas de estreñimiento por tránsito lento y la pseudoobstrucción colónica, y recomienda descartar causas metabólicas (calcio, potasio y TSH) en el estudio. En el estreñimiento resistente, además de la fibra, propone un laxante osmótico (sales de magnesio, lactulosa, sorbitol, polietilenglicol) y evacuar con enema o supositorio (glicerina o bisacodilo) según haga falta, con 15 a 20 minutos en el retrete después del desayuno sin esfuerzo excesivo.",
      "Aclara además que los fármacos contra la motilidad (codeína, tintura de opio) deben evitarse en la enfermedad inflamatoria intestinal grave porque pueden desencadenar megacolon tóxico."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-428",
+     "t": "Mucosa y musculatura del intestino grueso"
+    },
+    {
+     "c": "S-452",
+     "t": "Inervación autónoma del intestino grueso"
+    }
+   ]
   },
   {
    "id": "cx-glandulas-salivales",
@@ -11830,6 +14243,16 @@
    "fisiopatologia": [
     "La sialoadenitis es la inflamación del tejido glandular salival, de origen viral o bacteriano. Las virales, más comunes en la niñez, suelen ser bilaterales, con edema y dolor glandular; la parotiditis urliana puede comprometer también el páncreas y las gónadas (Giménez, cap. 24).",
     "Las bacterianas sin obstrucción ductal son poco frecuentes y aparecen en inmunosuprimidos, intubados por largo tiempo, con mala higiene bucal o con deshidratación importante; son unilaterales en el 80 %. Los cálculos de los conductos de Wharton o, menos a menudo, de Stenon causan estasis salival y dilatación ductal (Giménez, cap. 24)."
+   ],
+   "anatomia": [
+    {
+     "c": "S-396",
+     "t": "Glándulas salivares"
+    },
+    {
+     "c": "S-64",
+     "t": "Ramos del nervio facial y glándula parótida"
+    }
    ]
   },
   {
@@ -11969,6 +14392,65 @@
    "fisiopatologia": [
     "Intervienen factores anatómicos (variantes, adherencias, deformaciones por tumores), técnicos (pérdida de información háptica y de la visión tridimensional en la laparoscopia) y humanos (falta de experiencia, exceso de confianza, cansancio, urgencia, sesgos de confirmación e ilusiones de percepción) (Giménez, cap. 58).",
     "Una variante frecuente es un conducto sectorial posterior derecho que desemboca bajo y de forma extrahepática; puede confundirse con el cístico y ser clipado o seccionado. La tracción inadecuada de la vesícula (hacia abajo y afuera, en lugar de ventral y lateral) acoda y eleva la vía biliar y deforma la anatomía (Giménez, cap. 58)."
+   ],
+   "anatomia": [
+    {
+     "c": "S-432",
+     "t": "Vesícula biliar, conductos biliares extrahepáticos y conducto pancreático"
+    },
+    {
+     "c": "S-436",
+     "t": "Arterias del hígado, páncreas, duodeno y bazo"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Clasificación de Strasberg",
+     "fuente": "Strasberg, 1995",
+     "cols": [
+      "Tipo",
+      "Lesión"
+     ],
+     "filas": [
+      [
+       "A",
+       "Fuga del muñón cístico o de un conducto de Luschka"
+      ],
+      [
+       "B",
+       "Oclusión de un conducto hepático derecho aberrante"
+      ],
+      [
+       "C",
+       "Sección sin ligadura de un conducto derecho aberrante (fuga)"
+      ],
+      [
+       "D",
+       "Lesión lateral de un conducto principal"
+      ],
+      [
+       "E1",
+       "Sección o estenosis a más de 2 cm de la confluencia"
+      ],
+      [
+       "E2",
+       "A menos de 2 cm de la confluencia"
+      ],
+      [
+       "E3",
+       "Hiliar, con confluencia conservada"
+      ],
+      [
+       "E4",
+       "Destrucción de la confluencia (derecho e izquierdo separados)"
+      ],
+      [
+       "E5",
+       "Lesión del conducto derecho aberrante más el hepático común"
+      ]
+     ],
+     "nota": "E1 a E5 equivalen a Bismuth 1 a 5."
+    }
    ]
   },
   {
@@ -12123,6 +14605,101 @@
      "pie": "Estadificación BCLC simplificada",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-430",
+     "t": "Hígado in situ: sistemas vascular y de conductos biliares"
+    },
+    {
+     "c": "S-431",
+     "t": "Estructura del hígado: esquema"
+    },
+    {
+     "c": "S-436",
+     "t": "Arterias del hígado, páncreas, duodeno y bazo"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Estadificación BCLC",
+     "fuente": "Barcelona Clinic Liver Cancer (2022)",
+     "cols": [
+      "Estadio",
+      "Características",
+      "Tratamiento de elección"
+     ],
+     "filas": [
+      [
+       "0 · Muy temprano",
+       "Nódulo único ≤ 2 cm, función hepática conservada, ECOG 0",
+       "Ablación o resección"
+      ],
+      [
+       "A · Temprano",
+       "Único, o hasta 3 nódulos ≤ 3 cm, ECOG 0",
+       "Resección, trasplante o ablación"
+      ],
+      [
+       "B · Intermedio",
+       "Multinodular, sin invasión vascular ni metástasis, ECOG 0",
+       "Quimioembolización (trasplante o sistémico en casos seleccionados)"
+      ],
+      [
+       "C · Avanzado",
+       "Invasión portal o diseminación extrahepática, ECOG 1-2",
+       "Tratamiento sistémico"
+      ],
+      [
+       "D · Terminal",
+       "Función hepática muy deteriorada o ECOG 3-4",
+       "Cuidados paliativos"
+      ]
+     ]
+    },
+    {
+     "titulo": "Puntuación de Child-Pugh",
+     "fuente": "Child-Turcotte-Pugh",
+     "cols": [
+      "Parámetro",
+      "1 punto",
+      "2 puntos",
+      "3 puntos"
+     ],
+     "filas": [
+      [
+       "Bilirrubina (mg/dL)",
+       "< 2",
+       "2 a 3",
+       "> 3"
+      ],
+      [
+       "Albúmina (g/dL)",
+       "> 3,5",
+       "2,8 a 3,5",
+       "< 2,8"
+      ],
+      [
+       "RIN",
+       "< 1,7",
+       "1,7 a 2,3",
+       "> 2,3"
+      ],
+      [
+       "Ascitis",
+       "No",
+       "Leve (responde a diuréticos)",
+       "Moderada o tensa"
+      ],
+      [
+       "Encefalopatía",
+       "No",
+       "Grado 1-2",
+       "Grado 3-4"
+      ]
+     ],
+     "nota": "Clase A: 5-6 puntos · Clase B: 7-9 · Clase C: 10-15."
+    }
    ]
   },
   {
@@ -12236,7 +14813,17 @@
     "puntos": [
      "Harrison trata el cáncer de vesícula junto con el colangiocarcinoma y señala, en el plano molecular, amplificaciones de ERBB2 en cerca del 20 % del cáncer de vesícula biliar; no detalla la cirugía, por lo que la conducta de la ficha (resección oncológica definitiva con linfadenectomía en los tumores incidentales T1b, T2 o T3) se mantiene según su fuente."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-432",
+     "t": "Vesícula biliar, conductos biliares extrahepáticos y conducto pancreático"
+    },
+    {
+     "c": "S-430",
+     "t": "Hígado in situ: sistemas vascular y de conductos biliares"
+    }
+   ]
   },
   {
    "id": "cx-cancer-via-biliar",
@@ -12337,7 +14924,17 @@
      "Harrison clasifica el colangiocarcinoma por ubicación anatómica: intrahepático (20 a 30 %), perihiliar (50 a 60 %) y distal (20 a 30 %), con los dos últimos llamados extrahepáticos y las vías biliares de segundo orden como punto de separación (octava edición del AJCC). Los tres subtipos difieren en epidemiología, factores de riesgo, célula de origen, patogenia y tratamiento, y las opciones además de la cirugía son limitadas.",
      "El intrahepático se origina de colangiocitos, hepatocitos adultos y células progenitoras, a diferencia del carcinoma hepatocelular; los extrahepáticos, del epitelio biliar y las glándulas peribiliares. Su perfil mutacional también difiere (fusiones de FGFR2 y mutaciones de IDH)."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-432",
+     "t": "Vesícula biliar, conductos biliares extrahepáticos y conducto pancreático"
+    },
+    {
+     "c": "S-430",
+     "t": "Hígado in situ: sistemas vascular y de conductos biliares"
+    }
+   ]
   },
   {
    "id": "cx-tumores-hepaticos-benignos",
@@ -12441,7 +15038,17 @@
      "Coincide en la conducta. Harrison indica que los hemangiomas (cerca del 5 % de la población) se diagnostican por ecografía, salvo en cirróticos y pacientes oncológicos que necesitan imágenes con contraste, y no requieren seguimiento; solo las lesiones sintomáticas por compresión se consideran para resección.",
      "La hiperplasia nodular focal está en menos del 2 %, sobre todo en mujeres de 40 a 50 años; es una proliferación policlonal por una malformación arterial, la RM tiene especificidad de 100 % con intensificación arterial homogénea y cicatriz central, la forma atípica exige biopsia y no se trata porque no degenera ni se complica. Los adenomas son proliferaciones clonales por mutaciones oncógenas aisladas."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-430",
+     "t": "Hígado in situ: sistemas vascular y de conductos biliares"
+    },
+    {
+     "c": "S-431",
+     "t": "Estructura del hígado: esquema"
+    }
+   ]
   },
   {
    "id": "cx-polipos-poliposis",
@@ -12582,7 +15189,17 @@
      "Harrison resume los síndromes de poliposis: la poliposis adenomatosa familiar (miles de adenomas en el colon, herencia autosómica dominante, pérdida en el cromosoma 5 con el gen APC) con potencial maligno frecuente; Gardner (intestino delgado y grueso, con osteomas, fibromas, lipomas, quistes epidermoides y cáncer de ampolla); Turcot (con tumores encefálicos); poliposis asociada a MYH; Lynch (sin poliposis, adenomas del colon proximal y tumores de endometrio y ovario).",
      "Los síndromes de Peutz-Jeghers (hamartomas en delgado, colon y estómago, con pigmentación mucocutánea y tumores de ovario, mama, páncreas y endometrio) y de poliposis juvenil (hamartomas que rara vez degeneran en adenoma) tienen potencial maligno raro."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-428",
+     "t": "Mucosa y musculatura del intestino grueso"
+    },
+    {
+     "c": "S-440",
+     "t": "Arterias del intestino grueso"
+    }
+   ]
   },
   {
    "id": "cx-hiperparatiroidismo",
@@ -12691,7 +15308,17 @@
      "La ficha no detalla cuándo operar el hiperparatiroidismo primario asintomático. Harrison, con base en el Cuarto Taller Internacional (2014), indica cirugía con: calcio sérico más de 1 mg/dL por encima del normal; depuración de creatinina menor de 60 mL/min; calciuria de 24 horas mayor de 400 mg/día con riesgo de cálculos, o nefrolitiasis o nefrocalcinosis en las imágenes; densidad ósea con puntuación T de −2,5 o menos en columna lumbar, cadera total, cuello femoral o tercio distal del radio, o fractura vertebral; o edad menor de 50 años.",
      "Si no se cumple ninguno, la vigilancia es segura con calcio y creatinina o filtrado estimado anuales y densitometría de tres sitios cada 1 a 2 años. Harrison señala además que la paratiroidectomía bien realizada mejora de forma sostenida la densidad mineral ósea y puede revertir manifestaciones neuromusculares y algunas neuropsiquiátricas."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-526",
+     "t": "Glándula tiroides: visión posterior"
+    },
+    {
+     "c": "S-527",
+     "t": "Glándulas tiroides y paratiroides (continuación)"
+    }
+   ]
   },
   {
    "id": "cx-enfermedad-carotidea",
@@ -12785,7 +15412,17 @@
      "Coincide en operar la estenosis sintomática dentro de las dos semanas del inicio de los síntomas, que es cuando la endarterectomía rinde más según el metaanálisis de NASCET y ECST. Harrison cuantifica el beneficio: en NASCET, con estenosis de 70 % o más, el infarto ipsolateral a dos años fue de 26 % con tratamiento médico y de 9 % con cirugía (reducción absoluta de 17 %, relativa de 65 %); el efecto fue menor con estenosis de 50 a 70 % y en ECST la cirugía fue perjudicial con estenosis menores de 30 %.",
      "Si hay estenosis carotídea significativa tras un ACV, Harrison deriva a endarterectomía en la misma internación sin importar el tamaño del infarto. Aclara que NASCET y ECST excluyeron pacientes de alto riesgo con enfermedad grave cardíaca, pulmonar o renal. El tratamiento médico de base incluye aspirina, atorvastatina 80 mg (LDL menor de 70 mg/100 mL) y presión sistólica a largo plazo menor de 120 mmHg."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-324",
+     "t": "Arterias carótidas"
+    },
+    {
+     "c": "S-323",
+     "t": "Arterias de la cabeza y el cuello"
+    }
+   ]
   },
   {
    "id": "cx-cancer-union-esofagogastrica",
@@ -12878,7 +15515,49 @@
     "puntos": [
      "Harrison trata el adenocarcinoma de la unión gastroesofágica junto con el esofágico: los factores de riesgo incluyen la esofagitis crónica por reflujo y el esófago de Barrett (cuyo riesgo de progresión es de 0,4 a 0,5 % por año), y muchos pacientes nuevos son jóvenes y con buena condición física. Para el tratamiento sistémico se estudian HER2, PD-L1, hipermutación e inestabilidad microsatelital."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-413",
+     "t": "Unión gastroesofágica"
+    },
+    {
+     "c": "S-411",
+     "t": "Esófago: estrechamientos y relaciones"
+    },
+    {
+     "c": "S-435",
+     "t": "Arterias del estómago, el hígado y el bazo (tronco celíaco)"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Clasificación de Siewert",
+     "fuente": "Siewert y Stein",
+     "cols": [
+      "Tipo",
+      "Centro del tumor respecto del cardias",
+      "Cirugía orientativa"
+     ],
+     "filas": [
+      [
+       "I (esófago distal)",
+       "1 a 5 cm por encima",
+       "Esofagectomía"
+      ],
+      [
+       "II (cardias verdadero)",
+       "De 1 cm por encima a 2 cm por debajo",
+       "Esofagectomía distal o gastrectomía total ampliada"
+      ],
+      [
+       "III (subcardial)",
+       "2 a 5 cm por debajo",
+       "Gastrectomía total"
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "cx-consentimiento-bioetica",
@@ -13234,7 +15913,17 @@
     "tipo": "libro",
     "nota": "Contenido basado en Giménez 2.ª ed. (2025), el texto argentino más actualizado; donde existe una guía o consenso argentino se cita y prevalece."
    },
-   "revisarAntes": "Contrastar con la guía o el protocolo vigente de la institución antes de aplicar."
+   "revisarAntes": "Contrastar con la guía o el protocolo vigente de la institución antes de aplicar.",
+   "anatomia": [
+    {
+     "c": "S-333",
+     "t": "Arterias del miembro inferior: referencia de las ramas pelvianas (iliaca interna) y la femoral"
+    },
+    {
+     "c": "S-303",
+     "t": "Arterias principales y puntos de localización del pulso"
+    }
+   ]
   },
   {
    "id": "cx-trauma-colon-recto",
@@ -13341,7 +16030,17 @@
      "ATLS señala que las lesiones cerradas del intestino resultan de una desaceleración brusca con cizallamiento cerca de un punto fijo, sobre todo con el cinturón de seguridad mal colocado: una equimosis lineal transversal en la pared abdominal (signo del cinturón) o una fractura por distracción lumbar (Chance) se asocian con lesión intestinal. El diagnóstico de las vísceras huecas puede ser difícil porque no siempre sangran y la lesión superficial de partes blandas dificulta evaluar la peritonitis.",
      "La lesión concomitante de víscera hueca aparece en menos del 5 % de los pacientes con lesión aislada de órgano sólido, y el shock, la inestabilidad hemodinámica o la hemorragia continua por lesión de hígado, bazo o riñón son indicación de laparotomía urgente."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-428",
+     "t": "Mucosa y musculatura del intestino grueso"
+    },
+    {
+     "c": "S-221",
+     "t": "Recto in situ: mujer y hombre"
+    }
+   ]
   },
   {
    "id": "cx-neumotorax-derrame-pleural",
@@ -13509,6 +16208,16 @@
      "pie": "Neumotórax a tensión",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-385",
+     "t": "Pulmones en la cavidad torácica: visión anterior"
+    },
+    {
+     "c": "S-206",
+     "t": "Nervios y arterias intercostales"
+    }
    ]
   },
   {
@@ -13615,6 +16324,16 @@
    },
    "farmacos": [
     "fx-anestesicos-locales"
+   ],
+   "anatomia": [
+    {
+     "c": "S-307",
+     "t": "Corazón in situ: relación con el esternón, los pulmones y la pleura"
+    },
+    {
+     "c": "S-318",
+     "t": "Arterias coronarias: visiones anterior y posterior"
+    }
    ]
   },
   {
@@ -13734,7 +16453,17 @@
      "Coincide en que el tratamiento inicial es la quimiorradioterapia: radioterapia de haz externo más 5-FU y mitomicina C logra la desaparición del tumor demostrada por biopsia en más del 80 % de los pacientes con lesión menor de 3 cm, con recurrencias en menos del 10 %; así cerca del 70 % se cura sin cirugía ni colostomía. La cirugía radical (resección abdominoperineal) se reserva para el tumor residual.",
      "Los cánceres del ano son del 1 al 2 % de los tumores malignos del colon; los epidermoides (distales a la línea pectínea) son cerca del 55 % y los cloacógenos o basaloides cerca de un tercio, con igual pronóstico ajustado por tamaño y ganglios. Se asocian al virus del papiloma humano (verrugas, neoplasia intraepitelial anal) y el riesgo es mayor en varones homosexuales y en personas con sida; la vacunación parece reducir el riesgo, y la inmunoterapia anti-PD-1 ayudó en algunos con enfermedad recurrente."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-226",
+     "t": "Recto y conducto anal"
+    },
+    {
+     "c": "S-353",
+     "t": "Drenaje linfático del abdomen y la pelvis: esquema"
+    }
+   ]
   },
   {
    "id": "cx-prolapso-rectal",
@@ -13843,7 +16572,17 @@
      "La vía abdominal incluye la rectopexia con malla (Ripstein) con o sin resección del sigmoides redundante (Frykman-Goldberg), que se reserva para estreñimiento y obstrucción rectoanal; la rectopexia ventral no necesita resecar el sigmoides, da mejores resultados funcionales y se hace por laparoscopia o robótica sin mayor recurrencia. Ante inercia colónica total se agrega una colectomía subtotal.",
      "Al estudiar el prolapso, Harrison pide diferenciarlo del prolapso mucoso de las hemorroides (surcos radiales y no pliegues circunferenciales), hacer colonoscopia para descartar un tumor o pólipo como punta directriz, proctograma y marcadores radioopacos si hay estreñimiento (retención mayor de 20 % a los 5 días indica inercia), y manometría y ecografía endoanal antes de operar si hay incontinencia (50 a 70 % de los casos)."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-223",
+     "t": "Musculatura anorrectal"
+    },
+    {
+     "c": "S-221",
+     "t": "Recto in situ: mujer y hombre"
+    }
+   ]
   },
   {
    "id": "cx-quiste-sacrococcigeo",
@@ -13953,7 +16692,13 @@
      "Coincide en que el tratamiento es quirúrgico y depende de la forma de presentación: con absceso, desbridamiento y drenaje urgentes; en la fase electiva o sin absceso, escisión del sinus con cierre primario o puesta a plano con marsupialización, y a veces colgajos cutáneos para cubrir la herida.",
      "Farreras acepta hoy el origen adquirido (obstrucción de un folículo piloso o inclusión de pelos con reacción a cuerpo extraño) sobre la hipótesis congénita, y pide el diagnóstico diferencial con el absceso y la fístula perianal."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-224",
+     "t": "Músculo esfínter externo del ano: visiones perineales"
+    }
+   ]
   },
   {
    "id": "cx-fracturas-generalidades",
@@ -14311,6 +17056,20 @@
      "pie": "Fractura de pelvis: manejo inicial",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-152",
+     "t": "Ligamentos de la pelvis ósea"
+    },
+    {
+     "c": "S-154",
+     "t": "Ligamentos de la hemipelvis ósea"
+    },
+    {
+     "c": "S-507",
+     "t": "Arterias de la pelvis: mujer"
+    }
    ]
   },
   {
@@ -14414,7 +17173,17 @@
      "La ficha dice reducir \"lo antes posible\". Orrego y Morán precisa reducir de inmediato, antes de las 6 horas, para disminuir la necrosis avascular.",
      "Orrego y Morán: el 95 % son posteriores, con posición \"púdica\" (aducción, flexión y rotación interna con acortamiento); se asocian a otras lesiones en 40 a 70 % (rodilla, cotilo, pierna) y hay que descartar lesiones del esqueleto axial y comprobar el nervio ciático. Las luxaciones complejas (fractura de cotilo o de cabeza) requieren reducción abierta y osteosíntesis."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-170",
+     "t": "Articulación de la cadera: cápsula y ligamentos"
+    },
+    {
+     "c": "S-117",
+     "t": "Nervio ciático y cutáneo femoral posterior"
+    }
+   ]
   },
   {
    "id": "cx-fractura-columna-vertebral",
@@ -14523,7 +17292,21 @@
      "ATLS define el shock neurogénico como un shock distributivo con hipotensión y bradicardia (piel caliente y seca) por pérdida del tono simpático en lesiones medulares por encima de T6; puede desarrollarse a las horas o días de la lesión y durar de 1 a 3 semanas, y la hipotensión agrava la lesión primaria al disminuir la perfusión medular. Una lesión más alta y completa da un shock más grave.",
      "El \"shock espinal\" es para ATLS un nombre inapropiado sin relación con la inestabilidad hemodinámica: es una pérdida transitoria del tono muscular y arreflexia distal a la lesión que puede persistir días hasta una semana (la ficha, basada en el Manual CTO, habla de 24 horas a 1 mes)."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-137",
+     "t": "Columna vertebral completa: vistas anterior, lateral y posterior"
+    },
+    {
+     "c": "S-145",
+     "t": "Vértebras lumbares"
+    },
+    {
+     "c": "S-148",
+     "t": "Articulaciones de la columna vertebral: región lumbar"
+    }
+   ]
   },
   {
    "id": "cx-fracturas-pie-calcaneo-metatarsianos",
@@ -14630,7 +17413,17 @@
     "puntos": [
      "La ficha menciona el síndrome compartimental como complicación del calcáneo: ATLS lo reconoce por dolor desproporcionado, dolor al estiramiento pasivo, edema tenso y parestesias, con la pérdida de pulsos como signo tardío, y advierte que cuando el pulso desaparece puede ser tarde para salvar el músculo."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-178",
+     "t": "Calcáneo"
+    },
+    {
+     "c": "S-177",
+     "t": "Huesos del pie: visiones lateral y medial"
+    }
+   ]
   },
   {
    "id": "cx-discapacidad-comunicacion",
@@ -14816,7 +17609,21 @@
      "Harrison coincide en que la tríada de hematuria, dolor en el flanco y masa palpable era la forma clásica de presentación y hoy es poco frecuente; matiza los síndromes paraneoplásicos: la eritrocitosis aparece solo en cerca del 3 % al inicio y es más frecuente la anemia, que indica enfermedad metastásica. Otros síndromes son la hipercalcemia, la disfunción hepática no metastásica (síndrome de Stauffer) y la disfibrinogenemia adquirida.",
      "Debe considerarse cancerosa toda masa renal sólida hasta que se demuestre lo contrario. Si no hay metástasis, la cirugía está indicada aun con invasión de la vena renal o de la cava inferior; la RM ayuda a evaluar el trombo cavo. En tumores pequeños de células claras la cirugía puede demorarse, con biopsia con aguja y control radiográfico."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-462",
+     "t": "Estructura macroscópica del riñón"
+    },
+    {
+     "c": "S-467",
+     "t": "Arterias intrarrenales y segmentos del riñón"
+    },
+    {
+     "c": "S-459",
+     "t": "Riñones in situ: visión anterior"
+    }
+   ]
   },
   {
    "id": "cx-cancer-vejiga-urotelial",
@@ -14921,7 +17728,17 @@
      "En el cáncer de vejiga sin invasión muscular de riesgo intermedio o alto, Harrison cuantifica el beneficio de la BCG intravesical semanal durante seis semanas: reduce la recurrencia a los 12 meses de 56 % a 29 % y la progresión a enfermedad con invasión muscular a 27 %; el mantenimiento reduce aún más la recurrencia.",
      "Ante recurrencia tras un segundo ciclo de inducción, o dentro de los seis meses de la exposición inicial a BCG, recomienda la cistectomía radical; si el paciente no es apto o la rechaza, hay alternativas intravesicales (mitomicina C, gemcitabina, docetaxel, valrubicina) o pembrolizumab. Los efectos adversos de la BCG incluyen disuria, polaquiuria, cólicos vesicales y hematuria, y rara vez (menos del 5 %) una respuesta inflamatoria sistémica."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-464",
+     "t": "Vejiga urinaria: orientación y estructura (con los uréteres)"
+    },
+    {
+     "c": "S-468",
+     "t": "Arterias de los riñones y la vejiga urinaria"
+    }
+   ]
   },
   {
    "id": "cx-tumores-testiculares-genitales",
@@ -15019,7 +17836,17 @@
      "Coincide en que ante la sospecha de un tumor germinal el tratamiento inicial es la orquiectomía inguinal radical, que extirpa el testículo y el cordón espermático hasta el anillo inguinal interno, con análisis histopatológico de todo el testículo (puede ser multifocal). Harrison agrega que, con enfermedad metastásica confirmada, la orquiectomía puede diferirse hasta completar la quimioterapia, y que se toman marcadores séricos antes y después de la cirugía.",
      "La mayoría de los seminomas y hasta un tercio de los no seminomatosos no tienen marcadores elevados. La diseminación es primero linfática a los ganglios retroperitoneales (el tumor izquierdo, a los paraaórticos y los vasos renales izquierdos; el derecho, a la región aortocava) y luego hematógena al pulmón; se estadifica con TC de abdomen y pelvis y estudio del tórax."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-498",
+     "t": "Testículo, epidídimo y conducto deferente"
+    },
+    {
+     "c": "S-530",
+     "t": "Testículos"
+    }
+   ]
   },
   {
    "id": "cx-obstruccion-urinaria-alta-baja",
@@ -15133,7 +17960,17 @@
      "Coincide en que la obstrucción por encima de la vejiga produce hidrouréter e hidronefrosis unilaterales mientras que las lesiones vesicales o distales afectan ambos lados, y en que el alivio temprano puede prevenir o revertir el daño renal; la obstrucción crónica causa atrofia renal y pérdida de capacidad excretora, con mayor susceptibilidad a hipertensión, infección y cálculos.",
      "En la infancia la estenosis de la unión ureteropélvica y la inserción anómala del uréter en la vejiga son las causas más frecuentes; el reflujo vesicoureteral sin infección ni obstrucción se resuelve con la edad, y la reimplantación del uréter se indica si el reflujo es grave y es improbable la mejoría espontánea, si la función renal se deteriora o si recurren las infecciones a pesar de la profilaxis antimicrobiana crónica."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-458",
+     "t": "Visión general del aparato urinario"
+    },
+    {
+     "c": "S-463",
+     "t": "Uréteres en el abdomen y la pelvis"
+    }
+   ]
   },
   {
    "id": "cx-fimosis-parafimosis",
@@ -15235,6 +18072,12 @@
    "fisiopatologia": [
     "La fimosis fisiológica de los primeros años no requiere tratamiento; basta educar a los padres sobre su evolución natural. La fimosis secundaria suele deberse a balanitis recurrentes (típicas de pacientes diabéticos) o a liquen escleroso (BXO), con cicatrices y zonas despigmentadas en el prepucio (Manual SCHU, cap. 9).",
     "La parafimosis es una urgencia por el anillo estenótico del prepucio retraído; la incisión dorsal se reserva para liberarlo. La retracción manual de la fimosis tiene riesgo de re-adherencias, fimosis secundaria por lesión del prepucio, BXO y parafimosis (Manual SCHU, cap. 9)."
+   ],
+   "anatomia": [
+    {
+     "c": "S-502",
+     "t": "Pene: estructura"
+    }
    ]
   },
   {
@@ -15334,7 +18177,17 @@
     "puntos": [
      "Harrison indica buscar el varicocele por palpación con el paciente de pie, por su posible papel en la infertilidad, y que es más común del lado izquierdo; también puede ser un hallazgo en tumores renales. Los testículos pequeños y firmes del síndrome de Klinefelter (volumen de 1 a 2 mL en el adulto) se diferencian de los de otras causas de hipogonadismo."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-510",
+     "t": "Arterias y venas del testículo: visión anterior"
+    },
+    {
+     "c": "S-498",
+     "t": "Testículo, epidídimo y conducto deferente"
+    }
+   ]
   },
   {
    "id": "cx-itu-cistitis-pielonefritis",
@@ -15502,6 +18355,16 @@
     "fx-ciprofloxacina",
     "fx-nitrofurantoina",
     "fx-fosfomicina"
+   ],
+   "anatomia": [
+    {
+     "c": "S-458",
+     "t": "Visión general del aparato urinario"
+    },
+    {
+     "c": "S-465",
+     "t": "Vejiga urinaria: mujer y varón"
+    }
    ]
   },
   {
@@ -15638,6 +18501,12 @@
     "fx-ciprofloxacina",
     "fx-azitromicina",
     "fx-doxiciclina"
+   ],
+   "anatomia": [
+    {
+     "c": "S-501",
+     "t": "Pene y genitales externos masculinos: disección profunda"
+    }
    ]
   },
   {
@@ -15763,7 +18632,17 @@
     "puntos": [
      "Harrison confirma el riesgo oncológico que justifica la orquidopexia: los varones con criptorquidia tienen de cuatro a seis veces más riesgo de tumor de células germinales testicular; la orquidopexia antes de la pubertad disminuye pero no elimina ese riesgo, y el testículo contralateral descendido también puede desarrollar la enfermedad, por lo que se mantiene la vigilancia aun tras la corrección."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-499",
+     "t": "Descenso del testículo"
+    },
+    {
+     "c": "S-215",
+     "t": "Conducto inguinal y cordón espermático"
+    }
+   ]
   },
   {
    "id": "cx-hipospadias",
@@ -15871,6 +18750,16 @@
    "fisiopatologia": [
     "Es una hipoplasia de los tejidos de la cara ventral del pene, más allá de la división del cuerpo esponjoso: meato ventral, prepucio alado y curvatura ventral (Manual SCHU, cap. 35).",
     "La etiología no está clara; se sospechan endocrinopatías, bajo peso al nacer, edad materna avanzada (por posible insuficiencia placentaria), diabetes materna y disruptores ambientales como pesticidas (Manual SCHU, cap. 35)."
+   ],
+   "anatomia": [
+    {
+     "c": "S-503",
+     "t": "Uretra masculina"
+    },
+    {
+     "c": "S-502",
+     "t": "Pene: estructura"
+    }
    ]
   },
   {
@@ -15992,7 +18881,17 @@
     "tipo": "libro",
     "nota": "Manual de urología de referencia en español, más actual que Smith y Tanagho 18.ª ed. (2016)."
    },
-   "revisarAntes": "Contrastar con la guía o el protocolo vigente de la institución antes de aplicar."
+   "revisarAntes": "Contrastar con la guía o el protocolo vigente de la institución antes de aplicar.",
+   "anatomia": [
+    {
+     "c": "S-496",
+     "t": "Próstata y vesículas seminales"
+    },
+    {
+     "c": "S-521",
+     "t": "RM sagital de las vísceras pelvianas"
+    }
+   ]
   },
   {
    "id": "cx-cancer-pene",
@@ -16107,6 +19006,16 @@
    "fisiopatologia": [
     "La fimosis es el factor de riesgo más importante (20 a 60 % de los pacientes la tiene; OR 16 para el carcinoma invasor y 1,7 para el in situ). Se suman las lesiones premalignas, el tabaco, el número de parejas sexuales y el VPH, que está en el 30 a 50 % de los invasores, sobre todo el VPH 16; la circuncisión neonatal protege (Manual SCHU, cap. 29).",
     "Los tumores del glande y del meato (centrales) se asocian al VPH y suelen ser carcinomas mal diferenciados; los carcinomas queratinizantes de bajo grado predominan en la piel prepucial (Manual SCHU, cap. 29)."
+   ],
+   "anatomia": [
+    {
+     "c": "S-502",
+     "t": "Pene: estructura"
+    },
+    {
+     "c": "S-501",
+     "t": "Pene y genitales externos masculinos: disección profunda"
+    }
    ]
   },
   {
@@ -16272,6 +19181,20 @@
      "pie": "Trauma de uretra",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-464",
+     "t": "Vejiga urinaria: orientación y estructura (con los uréteres)"
+    },
+    {
+     "c": "S-503",
+     "t": "Uretra masculina"
+    },
+    {
+     "c": "S-512",
+     "t": "Arterias y venas del periné masculino"
+    }
    ]
   },
   {
@@ -16411,6 +19334,16 @@
     "fx-morfina",
     "fx-ketorolaco",
     "fx-ibuprofeno"
+   ],
+   "anatomia": [
+    {
+     "c": "S-433",
+     "t": "Páncreas in situ (referencia para los tumores de la cabeza y la relación con la porta)"
+    },
+    {
+     "c": "S-457",
+     "t": "Inervación autónoma del páncreas: esquema"
+    }
    ]
   },
   {
@@ -16522,7 +19455,13 @@
     "puntos": [
      "Harrison agrega que la neoplasia mucinosa intraductal papilar (IPMN) localizada en un conducto principal, grande y nodular, tiene más probabilidad de comportamiento maligno, y que la neoplasia quística mucinosa puede ser un hallazgo incidental en imágenes y es menos probable que sea invasora (cerca del 20 %), a menos que sea grande y tenga nódulos."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-433",
+     "t": "Páncreas in situ (referencia para los tumores de la cabeza y la relación con la porta)"
+    }
+   ]
   },
   {
    "id": "cx-cancer-prostata-riesgo-tratamiento",
@@ -16655,7 +19594,17 @@
      "Coincide con la ficha en que el cáncer localizado se trata con prostatectomía radical, radioterapia o vigilancia activa y en que la elección depende de los riesgos y preferencias: Harrison aclara que la literatura no demuestra la superioridad de ninguna forma de tratamiento local sobre otra, por la falta de estudios aleatorizados prospectivos y la variación de experiencia de los equipos.",
      "Para el seguimiento, tras la prostatectomía radical el PSA puede volverse indetectable en seis semanas y, si permanece o reaparece detectable, indica enfermedad persistente; tras la radioterapia el PSA no se hace indetectable porque el tejido no maligno residual sigue produciéndolo, y con vigilancia activa el PSA seguirá subiendo en ausencia de tratamiento. La etapa clínica sola (por ejemplo cT1c) es inadecuada para predecir resultados: algunos T3 son curables con tratamiento local y algunos T1 recaen a nivel sistémico."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-496",
+     "t": "Próstata y vesículas seminales"
+    },
+    {
+     "c": "S-517",
+     "t": "Nervios de las vísceras pélvicas: hombre"
+    }
+   ]
   },
   {
    "id": "cx-cancer-via-urinaria-alta",
@@ -16781,7 +19730,17 @@
     "puntos": [
      "Harrison ubica los cánceres de pelvis renal y uréter entre los de las vías urinarias, menos frecuentes que el de vejiga: se estiman unos 20.000 casos nuevos y 5.000 muertes por año, con la incidencia exacta menos precisa porque a menudo se agrupan con los de riñón. En hasta cerca del 15 % de los pacientes con cáncer vesical o de las vías urinarias se identifican factores de riesgo genético de la línea germinal, lo que respalda la consejería genética que menciona la ficha ante sospecha de síndrome de Lynch."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-462",
+     "t": "Estructura macroscópica del riñón"
+    },
+    {
+     "c": "S-463",
+     "t": "Uréteres en el abdomen y la pelvis"
+    }
+   ]
   },
   {
    "id": "cx-traumatismo-encefalocraneano",
@@ -16910,7 +19869,72 @@
      "ATLS detalla el manejo escalonado del neurodeterioro: intubación y ventilación controlada, cabeza elevada 30 a 45° con la columna cervical neutra, hiperventilación de emergencia a PaCO2 de 30 a 35 mmHg solo como medida para salvar vidas (no prolongada, porque aumenta la isquemia), analgesia y sedación, y un bolo de solución salina hipertónica al 5 % (250 mL) o manitol al 20 % (250 mL); con sodio mayor de 160 mEq/L u osmolalidad mayor de 320 mOsm es poco probable que más terapia hiperosmolar sea efectiva.",
      "En la TC, la ausencia o compresión de las cisternas basales y el desplazamiento de la línea media mayor de 5 mm indican presión intracraneal críticamente elevada. En el paciente anticoagulado con warfarina el objetivo es un INR de 1,4 o menos, y con lesión de cabeza ATLS sostiene una presión sistólica más alta (110 mmHg) durante la reanimación."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-26",
+     "t": "Meninges y venas diploicas"
+    },
+    {
+     "c": "S-27",
+     "t": "Arterias meníngeas"
+    },
+    {
+     "c": "S-29",
+     "t": "Senos venosos de la duramadre: corte sagital"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Escala de coma de Glasgow",
+     "fuente": "Teasdale y Jennett",
+     "cols": [
+      "Puntos",
+      "Apertura ocular (E)",
+      "Respuesta verbal (V)",
+      "Respuesta motora (M)"
+     ],
+     "filas": [
+      [
+       "6",
+       "—",
+       "—",
+       "Obedece órdenes"
+      ],
+      [
+       "5",
+       "—",
+       "Orientada",
+       "Localiza el dolor"
+      ],
+      [
+       "4",
+       "Espontánea",
+       "Confusa",
+       "Retira (flexión normal)"
+      ],
+      [
+       "3",
+       "A la voz",
+       "Palabras inapropiadas",
+       "Flexión anormal (decorticación)"
+      ],
+      [
+       "2",
+       "Al dolor",
+       "Sonidos incomprensibles",
+       "Extensión (descerebración)"
+      ],
+      [
+       "1",
+       "Nula",
+       "Nula",
+       "Nula"
+      ]
+     ],
+     "nota": "TEC leve: 13-15 · moderado: 9-12 · grave: ≤ 8 (indica proteger la vía aérea)."
+    }
+   ]
   },
   {
    "id": "cx-soporte-nutricional-quirurgico",
@@ -17168,6 +20192,16 @@
      "pie": "Aneurisma y disección de aorta",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-389",
+     "t": "Grandes vasos del mediastino"
+    },
+    {
+     "c": "S-309",
+     "t": "Corazón: proyección anterior"
+    }
    ]
   },
   {
@@ -17291,7 +20325,17 @@
      "Raynaud: Harrison reserva el tratamiento farmacológico para los casos graves y prefiere los antagonistas del calcio dihidropiridínicos (nifedipino, isradipino, felodipino, amlodipino); el diltiazem puede considerarse pero es menos eficaz. También sirven los bloqueantes α1 (doxazosina, terazosina) y, en el Raynaud secundario como la esclerosis sistémica, los inhibidores de la fosfodiesterasa 5; la nitroglicerina tópica tiene poca evidencia y la simpatectomía digital ayuda a algunos que no responden.",
      "Buerger: la tríada es claudicación de la extremidad afectada, fenómeno de Raynaud y tromboflebitis migratoria superficial; no hay tratamiento específico salvo suspender el tabaco, y el pronóstico es peor en quienes siguen fumando. Harrison admite la derivación de grandes vasos en casos selectos y el desbridamiento local; los antibióticos pueden ayudar, los anticoagulantes y los glucocorticoides no son útiles, y la amputación es el último recurso."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-257",
+     "t": "Arterias de la mano: visiones palmares"
+    },
+    {
+     "c": "S-331",
+     "t": "Arterias del miembro superior"
+    }
+   ]
   },
   {
    "id": "cx-herida-mano-tendones-nervios-vasos",
@@ -17418,6 +20462,28 @@
      "alto": 205,
      "pie": "Zonas de los tendones flexores",
      "credito": "Esquema propio de NikaMed"
+    }
+   ],
+   "anatomia": [
+    {
+     "c": "S-253",
+     "t": "Tendones flexores, arterias y nervios en el carpo"
+    },
+    {
+     "c": "S-255",
+     "t": "Tendones flexores y extensores en los dedos"
+    },
+    {
+     "c": "S-109",
+     "t": "Nervio mediano"
+    },
+    {
+     "c": "S-110",
+     "t": "Nervio cubital"
+    },
+    {
+     "c": "S-257",
+     "t": "Arterias de la mano: visiones palmares"
     }
    ]
   },
@@ -17557,6 +20623,20 @@
     "fx-ibp-omeprazol",
     "fx-ketorolaco",
     "fx-ibuprofeno"
+   ],
+   "anatomia": [
+    {
+     "c": "S-415",
+     "t": "Estómago in situ"
+    },
+    {
+     "c": "S-420",
+     "t": "Duodeno in situ"
+    },
+    {
+     "c": "S-448",
+     "t": "Inervación autónoma del estómago y el duodeno"
+    }
    ]
   },
   {
@@ -17686,6 +20766,12 @@
    },
    "farmacos": [
     "fx-fluconazol"
+   ],
+   "anatomia": [
+    {
+     "c": "S-415",
+     "t": "Estómago in situ"
+    }
    ]
   },
   {
@@ -17810,7 +20896,21 @@
      "Farreras distingue el dumping precoz, mucho más frecuente, dentro de los primeros 30 minutos de la comida (plenitud epigástrica, rubor, palidez, palpitaciones, diaforesis y luego náuseas y diarrea), del tardío, a los 90 a 180 minutos, por hipoglucemia reactiva e hiperinsulinismo tras la rápida absorción de hidratos de carbono; la ficha menciona el tardío a las 2 a 4 horas.",
      "La incidencia de dumping grave y persistente es del 7 % tras vagotomía con antrectomía y del 3 % tras vagotomía con drenaje, y no se describió tras la vagotomía supraselectiva. El tratamiento es conservador: dieta fraccionada en 5 o 6 tomas, líquidos lejos de las comidas y pobre en hidratos de carbono; la cirugía incluye reconvertir un Billroth II en Billroth I. El síndrome del asa aferente es la obstrucción parcial del asa en una gastroyeyunostomía con dolor posprandial y vómitos biliosos que calman el dolor."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-415",
+     "t": "Estómago in situ"
+    },
+    {
+     "c": "S-420",
+     "t": "Duodeno in situ"
+    },
+    {
+     "c": "S-448",
+     "t": "Inervación autónoma del estómago y el duodeno"
+    }
+   ]
   },
   {
    "id": "cx-polipos-gastricos",
@@ -17924,7 +21024,13 @@
     "puntos": [
      "Farreras advierte que los pólipos hiperplásicos gástricos múltiples y los pólipos múltiples de las enfermedades genéticas (poliposis juvenil, Cronkhite-Canada, Peutz-Jeghers, Cowden o adenocarcinoma gástrico con poliposis proximal) pueden dar una imagen endoscópica parecida a la enfermedad de Ménétrier, y que el carcinoma gástrico difuso, el linfoma y la amiloidosis también imitan la gastropatía hipertrófica."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-415",
+     "t": "Estómago in situ"
+    }
+   ]
   },
   {
    "id": "cx-bezoares-cuerpos-extranos-gastricos",
@@ -18020,7 +21126,17 @@
     "puntos": [
      "Harrison solo trata los bezoares como una causa de obstrucción intestinal por anomalías intraluminales, junto con las heces, los cuerpos extraños (como el bario espeso), los cálculos que llegan por fístula colecistoentérica y los enterolitos; no describe su diagnóstico ni su tratamiento, que siguen basados en Michans (2002)."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-415",
+     "t": "Estómago in situ"
+    },
+    {
+     "c": "S-413",
+     "t": "Unión gastroesofágica"
+    }
+   ]
   },
   {
    "id": "cx-colangitis-esclerosante-primaria",
@@ -18138,7 +21254,17 @@
      "La ficha, basada en la Enciclopedia de Cirugía Digestiva (2001–2009), dice que ninguna droga, incluido el ácido ursodesoxicólico, modificó la historia natural. Farreras 20 recoge que el ácido ursodesoxicólico a 20 mg/kg/día disminuyó la intensidad de la colestasis y la progresión de las lesiones, aunque no aumenta la esperanza de vida, y que deben evitarse dosis mayores de 25 mg/kg/día por su asociación con mal pronóstico.",
      "Farreras coincide en el resto del tratamiento de sostén: vitaminas liposolubles, calcio y triglicéridos de cadena media en la colestasis grave; colestiramina para el prurito (también fibratos, rifampicina o naltrexona); dilatación o prótesis temporales en estenosis segmentarias; profilaxis antibiótica ante colangitis frecuentes. El trasplante hepático da una supervivencia esperable del 90 % al año y del 60 al 80 % a los 5 años. Cerca del 70 % de los pacientes tiene enfermedad inflamatoria intestinal, sobre todo colitis ulcerosa."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-430",
+     "t": "Hígado in situ: sistemas vascular y de conductos biliares"
+    },
+    {
+     "c": "S-432",
+     "t": "Vesícula biliar, conductos biliares extrahepáticos y conducto pancreático"
+    }
+   ]
   },
   {
    "id": "cx-quiste-coledoco",
@@ -18239,7 +21365,49 @@
      "Coincide en que una ecografía con un quiste separado de la vesícula sugiere el diagnóstico, que se confirma al demostrar la entrada de los conductos biliares extrahepáticos en el quiste; el tratamiento es la extirpación del quiste con anastomosis bilioentérica.",
      "Harrison subraya el alto riesgo posterior de colangiocarcinoma y describe aparte la ectasia biliar congénita (enfermedad de Caroli: colangitis recurrente, abscesos y cálculos en los conductos intrahepáticos dilatados)."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-432",
+     "t": "Vesícula biliar, conductos biliares extrahepáticos y conducto pancreático"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Clasificación de Todani",
+     "fuente": "Todani, 1977",
+     "cols": [
+      "Tipo",
+      "Descripción"
+     ],
+     "filas": [
+      [
+       "I",
+       "Dilatación sacular o fusiforme del conducto extrahepático (la más frecuente)"
+      ],
+      [
+       "II",
+       "Divertículo verdadero del colédoco"
+      ],
+      [
+       "III",
+       "Coledococele (porción intraduodenal)"
+      ],
+      [
+       "IVa",
+       "Quistes múltiples intra y extrahepáticos"
+      ],
+      [
+       "IVb",
+       "Quistes múltiples extrahepáticos"
+      ],
+      [
+       "V",
+       "Dilataciones intrahepáticas (enfermedad de Caroli)"
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "cx-atresia-biliar",
@@ -18339,7 +21507,17 @@
      "Coincide en que la sospecha clínica, de laboratorio e imagenológica se confirma con exploración quirúrgica y colangiografía operatoria. Harrison indica que cerca del 10 % de los casos admite coledocoyeyunostomía en Y de Roux y que en el resto se hace la portoenterostomía de Kasai para restablecer parcialmente el flujo biliar.",
      "Aun con una anastomosis exitosa, la mayoría desarrolla colangitis crónica, fibrosis hepática extensa e hipertensión portal, y la atresia biliar es la indicación más frecuente de trasplante hepático en la infancia."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-432",
+     "t": "Vesícula biliar, conductos biliares extrahepáticos y conducto pancreático"
+    },
+    {
+     "c": "S-430",
+     "t": "Hígado in situ: sistemas vascular y de conductos biliares"
+    }
+   ]
   },
   {
    "id": "cx-trauma-duodenopancreatico",
@@ -18449,7 +21627,21 @@
      "Coincide en que la lesión pancreática suele deberse a un golpe epigástrico directo que comprime el páncreas contra la columna, y en que no se confía en la amilasa: un nivel normal temprano no excluye un traumatismo pancreático importante y puede elevarse por fuentes no pancreáticas.",
      "ATLS agrega que la TC con contraste puede no identificar una lesión significativa en las primeras 8 horas (se repite o se pide otra imagen ante la sospecha), que el duodeno y el páncreas son retroperitoneales y por eso difíciles de reconocer, no evaluables con lavado peritoneal y mal visualizados con FAST, y que la exploración quirúrgica puede estar justificada tras estudios no concluyentes."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-420",
+     "t": "Duodeno in situ"
+    },
+    {
+     "c": "S-433",
+     "t": "Páncreas in situ (referencia para los tumores de la cabeza y la relación con la porta)"
+    },
+    {
+     "c": "S-438",
+     "t": "Arterias del duodeno y de la cabeza del páncreas"
+    }
+   ]
   },
   {
    "id": "cx-cervicobraquialgia-radiculopatia",
@@ -18583,6 +21775,20 @@
      "pie": "Estudio del dolor radicular",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-12",
+     "t": "Dermatomas de los miembros superior e inferior"
+    },
+    {
+     "c": "S-106",
+     "t": "Plexo braquial: esquema"
+    },
+    {
+     "c": "S-22",
+     "t": "Nervio espinal, raíces y ramos"
+    }
    ]
   },
   {
@@ -18686,7 +21892,21 @@
     "puntos": [
      "La ficha, basada en Michans (2002), describe la técnica de punción subclavia y yugular interna. Harrison, para la nutrición parenteral, desaconseja los catéteres en la vena yugular o femoral por la dificultad de mantener un apósito seco y estéril sobre el sitio de inserción."
     ]
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-329",
+     "t": "Venas superficiales del cuello"
+    },
+    {
+     "c": "S-332",
+     "t": "Venas del miembro superior"
+    },
+    {
+     "c": "S-328",
+     "t": "Venas de la cabeza y el cuello"
+    }
+   ]
   },
   {
    "id": "cx-accesos-vasculares-hemodialisis",
@@ -18802,6 +22022,16 @@
    },
    "farmacos": [
     "fx-vancomicina"
+   ],
+   "anatomia": [
+    {
+     "c": "S-331",
+     "t": "Arterias del miembro superior"
+    },
+    {
+     "c": "S-332",
+     "t": "Venas del miembro superior"
+    }
    ]
   },
   {
@@ -19202,7 +22432,17 @@
     "url": "https://www.cancer.gov/types/gi-neuroendocrine-tumors/hp/gi-neuroendocrine-treatment-pdq",
     "tipo": "guia",
     "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-426",
+     "t": "Ciego y orificio ileal"
+    },
+    {
+     "c": "S-440",
+     "t": "Arterias del intestino grueso"
+    }
+   ]
   },
   {
    "id": "cx-tnm-esofago",
@@ -19342,7 +22582,21 @@
     "url": "https://www.cancer.gov/types/esophageal/hp/esophageal-treatment-pdq",
     "tipo": "guia",
     "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-411",
+     "t": "Esófago: estrechamientos y relaciones"
+    },
+    {
+     "c": "S-339",
+     "t": "Arterias del esófago"
+    },
+    {
+     "c": "S-539",
+     "t": "Mediastino: corte transversal"
+    }
+   ]
   },
   {
    "id": "cx-tnm-estomago",
@@ -19502,7 +22756,17 @@
     "url": "https://www.cancer.gov/types/stomach/hp/stomach-treatment-pdq",
     "tipo": "guia",
     "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-415",
+     "t": "Estómago in situ"
+    },
+    {
+     "c": "S-435",
+     "t": "Arterias del estómago, el hígado y el bazo (tronco celíaco)"
+    }
+   ]
   },
   {
    "id": "cx-tnm-colorrectal",
@@ -19644,7 +22908,17 @@
     "url": "https://www.cancer.gov/types/colorectal/hp/colon-treatment-pdq",
     "tipo": "guia",
     "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-440",
+     "t": "Arterias del intestino grueso"
+    },
+    {
+     "c": "S-353",
+     "t": "Drenaje linfático del abdomen y la pelvis: esquema"
+    }
+   ]
   },
   {
    "id": "cx-tnm-ano",
@@ -19776,7 +23050,17 @@
     "url": "https://www.cancer.gov/types/anal/hp/anal-treatment-pdq",
     "tipo": "guia",
     "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-226",
+     "t": "Recto y conducto anal"
+    },
+    {
+     "c": "S-353",
+     "t": "Drenaje linfático del abdomen y la pelvis: esquema"
+    }
+   ]
   },
   {
    "id": "cx-tnm-hepatocarcinoma",
@@ -19900,6 +23184,12 @@
      "alto": 190,
      "pie": "Estadificación BCLC simplificada",
      "credito": "Esquema propio de NikaMed"
+    }
+   ],
+   "anatomia": [
+    {
+     "c": "S-430",
+     "t": "Hígado in situ: sistemas vascular y de conductos biliares"
     }
    ]
   },
@@ -20032,7 +23322,13 @@
     "url": "https://www.cancer.gov/types/gallbladder/hp/gallbladder-treatment-pdq",
     "tipo": "guia",
     "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-432",
+     "t": "Vesícula biliar, conductos biliares extrahepáticos y conducto pancreático"
+    }
+   ]
   },
   {
    "id": "cx-tnm-colangio-intrahepatico",
@@ -20155,7 +23451,17 @@
     "url": "https://www.cancer.gov/types/liver/hp/bile-duct-treatment-pdq",
     "tipo": "guia",
     "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-430",
+     "t": "Hígado in situ: sistemas vascular y de conductos biliares"
+    },
+    {
+     "c": "S-431",
+     "t": "Estructura del hígado: esquema"
+    }
+   ]
   },
   {
    "id": "cx-tnm-colangio-perihiliar",
@@ -20275,7 +23581,49 @@
     "url": "https://www.cancer.gov/types/liver/hp/bile-duct-treatment-pdq",
     "tipo": "guia",
     "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-432",
+     "t": "Vesícula biliar, conductos biliares extrahepáticos y conducto pancreático"
+    },
+    {
+     "c": "S-430",
+     "t": "Hígado in situ: sistemas vascular y de conductos biliares"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Clasificación de Bismuth-Corlette",
+     "fuente": "Klatskin",
+     "cols": [
+      "Tipo",
+      "Extensión"
+     ],
+     "filas": [
+      [
+       "I",
+       "Por debajo de la confluencia"
+      ],
+      [
+       "II",
+       "Llega a la confluencia"
+      ],
+      [
+       "IIIa",
+       "Se extiende al conducto hepático derecho"
+      ],
+      [
+       "IIIb",
+       "Se extiende al conducto hepático izquierdo"
+      ],
+      [
+       "IV",
+       "Compromete ambos conductos o es multicéntrico"
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "cx-tnm-colangio-distal",
@@ -20394,7 +23742,17 @@
     "url": "https://www.cancer.gov/types/liver/hp/bile-duct-treatment-pdq",
     "tipo": "guia",
     "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-432",
+     "t": "Vesícula biliar, conductos biliares extrahepáticos y conducto pancreático"
+    },
+    {
+     "c": "S-433",
+     "t": "Páncreas in situ (referencia para los tumores de la cabeza y la relación con la porta)"
+    }
+   ]
   },
   {
    "id": "cx-tnm-pancreas",
@@ -20525,7 +23883,17 @@
     "url": "https://www.cancer.gov/types/pancreatic/hp/pancreatic-treatment-pdq",
     "tipo": "guia",
     "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-433",
+     "t": "Páncreas in situ (referencia para los tumores de la cabeza y la relación con la porta)"
+    },
+    {
+     "c": "S-436",
+     "t": "Arterias del hígado, páncreas, duodeno y bazo"
+    }
+   ]
   },
   {
    "id": "cx-tnm-tiroides-diferenciado",
@@ -20637,7 +24005,17 @@
     "url": "https://www.cancer.gov/types/thyroid/hp/thyroid-treatment-pdq",
     "tipo": "guia",
     "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-525",
+     "t": "Glándula tiroides: visión anterior"
+    },
+    {
+     "c": "S-345",
+     "t": "Ganglios linfáticos cervicales"
+    }
+   ]
   },
   {
    "id": "cx-tnm-tiroides-medular-anaplasico",
@@ -20753,7 +24131,17 @@
     "url": "https://www.cancer.gov/types/thyroid/hp/thyroid-treatment-pdq",
     "tipo": "guia",
     "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-525",
+     "t": "Glándula tiroides: visión anterior"
+    },
+    {
+     "c": "S-345",
+     "t": "Ganglios linfáticos cervicales"
+    }
+   ]
   },
   {
    "id": "cx-tnm-glandulas-salivales",
@@ -20874,7 +24262,17 @@
     "url": "https://www.cancer.gov/types/head-and-neck/hp/adult/salivary-gland-treatment-pdq",
     "tipo": "guia",
     "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-396",
+     "t": "Glándulas salivares"
+    },
+    {
+     "c": "S-64",
+     "t": "Ramos del nervio facial y glándula parótida"
+    }
+   ]
   },
   {
    "id": "cx-tnm-sarcoma-partes-blandas",
@@ -21219,7 +24617,13 @@
     "url": "https://www.cancer.gov/types/prostate/hp/prostate-treatment-pdq",
     "tipo": "guia",
     "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-496",
+     "t": "Próstata y vesículas seminales"
+    }
+   ]
   },
   {
    "id": "cx-tnm-vejiga",
@@ -21347,7 +24751,13 @@
     "url": "https://www.cancer.gov/types/bladder/hp/bladder-treatment-pdq",
     "tipo": "guia",
     "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-464",
+     "t": "Vejiga urinaria: orientación y estructura (con los uréteres)"
+    }
+   ]
   },
   {
    "id": "cx-tnm-via-urinaria-alta",
@@ -21463,7 +24873,17 @@
     "url": "https://www.cancer.gov/types/kidney/hp/transitional-cell-treatment-pdq",
     "tipo": "guia",
     "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-462",
+     "t": "Estructura macroscópica del riñón"
+    },
+    {
+     "c": "S-463",
+     "t": "Uréteres en el abdomen y la pelvis"
+    }
+   ]
   },
   {
    "id": "cx-tnm-rinon",
@@ -21586,7 +25006,17 @@
     "url": "https://www.cancer.gov/types/kidney/hp/kidney-treatment-pdq",
     "tipo": "guia",
     "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-462",
+     "t": "Estructura macroscópica del riñón"
+    },
+    {
+     "c": "S-467",
+     "t": "Arterias intrarrenales y segmentos del riñón"
+    }
+   ]
   },
   {
    "id": "cx-tnm-testiculo",
@@ -21740,7 +25170,13 @@
     "url": "https://www.cancer.gov/types/testicular/hp/testicular-treatment-pdq",
     "tipo": "guia",
     "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-530",
+     "t": "Testículos"
+    }
+   ]
   },
   {
    "id": "cx-tnm-pene",
@@ -21872,7 +25308,13 @@
     "url": "https://www.cancer.gov/types/penile/hp/penile-treatment-pdq",
     "tipo": "guia",
     "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-502",
+     "t": "Pene: estructura"
+    }
+   ]
   },
   {
    "id": "cx-tnm-uretra",
@@ -21987,7 +25429,13 @@
     "url": "https://www.cancer.gov/types/urethral/hp/urethral-treatment-pdq",
     "tipo": "guia",
     "nota": "Prefijos: c clínico (antes de tratar), p anatomopatológico (pieza operatoria), y después de neoadyuvancia, r recurrencia. La AJCC está publicando una versión 9 tumor por tumor: confirmá cuál usa el informe."
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-503",
+     "t": "Uretra masculina"
+    }
+   ]
   },
   {
    "id": "cx-anatomia-miembro-inferior",
@@ -22087,7 +25535,25 @@
     "anio": "",
     "archivo": "Netter 8.ª ed.",
     "tipo": "libro"
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-268",
+     "t": "Músculos del muslo: compartimento anterior"
+    },
+    {
+     "c": "S-274",
+     "t": "Arterias y nervios del muslo: visión posterior"
+    },
+    {
+     "c": "S-333",
+     "t": "Arterias del miembro inferior: referencia de las ramas pelvianas (iliaca interna) y la femoral"
+    },
+    {
+     "c": "S-117",
+     "t": "Nervio ciático y cutáneo femoral posterior"
+    }
+   ]
   },
   {
    "id": "cx-nomenclatura-lesiones-tejidos",
@@ -22398,7 +25864,49 @@
     "anio": "",
     "archivo": "Silberman y Varaona 3.ª ed.",
     "tipo": "libro"
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-179",
+     "t": "Tobillo: radiografías de frente y perfil"
+    },
+    {
+     "c": "S-180",
+     "t": "Ligamentos del tarso y del pie"
+    },
+    {
+     "c": "S-174",
+     "t": "Tibia y peroné: visiones anterior y posterior"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Clasificación de Danis-Weber",
+     "fuente": "Danis-Weber",
+     "cols": [
+      "Tipo",
+      "Fractura del peroné",
+      "Sindesmosis"
+     ],
+     "filas": [
+      [
+       "A",
+       "Infrasindesmal",
+       "Indemne"
+      ],
+      [
+       "B",
+       "Transindesmal",
+       "Puede estar lesionada"
+      ],
+      [
+       "C",
+       "Suprasindesmal",
+       "Lesionada: inestable"
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "cx-esguince-tobillo-aquiles",
@@ -22510,7 +26018,17 @@
     "anio": "2014",
     "archivo": "Orrego y Morán (2014)",
     "tipo": "libro"
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-180",
+     "t": "Ligamentos del tarso y del pie"
+    },
+    {
+     "c": "S-290",
+     "t": "Vainas tendinosas de la región del tobillo"
+    }
+   ]
   },
   {
    "id": "cx-fractura-astragalo",
@@ -22602,6 +26120,16 @@
    },
    "seguimiento": [
     "Controles radiográficos buscando necrosis avascular y artrosis."
+   ],
+   "anatomia": [
+    {
+     "c": "S-177",
+     "t": "Huesos del pie: visiones lateral y medial"
+    },
+    {
+     "c": "S-179",
+     "t": "Tobillo: radiografías de frente y perfil"
+    }
    ]
   },
   {
@@ -22700,7 +26228,17 @@
     "anio": "",
     "archivo": "Silberman y Varaona 3.ª ed.",
     "tipo": "libro"
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-174",
+     "t": "Tibia y peroné: visiones anterior y posterior"
+    },
+    {
+     "c": "S-281",
+     "t": "Rodilla: menisco medial y lateral y cápsula (visión superior e inferior)"
+    }
+   ]
   },
   {
    "id": "cx-luxaciones-rodilla-pie",
@@ -22795,7 +26333,17 @@
     "anio": "2019",
     "archivo": "Manual CTO 11.ª ed., Traumatología",
     "tipo": "libro"
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-173",
+     "t": "Rodilla: ligamentos cruzados y colaterales"
+    },
+    {
+     "c": "S-282",
+     "t": "Rodilla: visiones posterior y sagital"
+    }
+   ]
   },
   {
    "id": "cx-gonartrosis-dolor-anterior-rodilla",
@@ -22907,6 +26455,48 @@
      "url": "https://commons.wikimedia.org/wiki/File:Osteoarthritis_on_X-ray.jpg",
      "licencia": "CC BY-SA 4.0",
      "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   ],
+   "anatomia": [
+    {
+     "c": "S-173",
+     "t": "Rodilla: ligamentos cruzados y colaterales"
+    },
+    {
+     "c": "S-281",
+     "t": "Rodilla: menisco medial y lateral y cápsula (visión superior e inferior)"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Grados radiológicos de Kellgren-Lawrence",
+     "fuente": "Kellgren y Lawrence, 1957",
+     "cols": [
+      "Grado",
+      "Radiografía"
+     ],
+     "filas": [
+      [
+       "0",
+       "Normal"
+      ],
+      [
+       "1",
+       "Dudosa: posible osteofito"
+      ],
+      [
+       "2",
+       "Leve: osteofitos definidos, posible pinzamiento"
+      ],
+      [
+       "3",
+       "Moderada: pinzamiento claro, esclerosis"
+      ],
+      [
+       "4",
+       "Grave: gran pinzamiento, esclerosis y deformidad"
+      ]
+     ]
     }
    ]
   },
@@ -23299,7 +26889,13 @@
     "anio": "2019",
     "archivo": "Manual CTO 11.ª ed., Traumatología",
     "tipo": "libro"
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-137",
+     "t": "Columna vertebral completa: vistas anterior, lateral y posterior"
+    }
+   ]
   },
   {
    "id": "cx-amputaciones-munon",
@@ -23597,7 +27193,17 @@
     "anio": "2019",
     "archivo": "Manual CTO 11.ª ed., Traumatología",
     "tipo": "libro"
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-170",
+     "t": "Articulación de la cadera: cápsula y ligamentos"
+    },
+    {
+     "c": "S-171",
+     "t": "Articulación de la cadera: radiografía anteroposterior"
+    }
+   ]
   },
   {
    "id": "cx-artrosis-necrosis-cadera",
@@ -23690,7 +27296,21 @@
     "anio": "2014",
     "archivo": "Orrego y Morán (2014)",
     "tipo": "libro"
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-170",
+     "t": "Articulación de la cadera: cápsula y ligamentos"
+    },
+    {
+     "c": "S-171",
+     "t": "Articulación de la cadera: radiografía anteroposterior"
+    },
+    {
+     "c": "S-278",
+     "t": "Arterias de la cabeza y el cuello del fémur"
+    }
+   ]
   },
   {
    "id": "cx-asepsia-bioseguridad",
@@ -23946,6 +27566,20 @@
      "pie": "Qué abarca cada tipo de anestesia",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-17",
+     "t": "Meninges y raíces nerviosas espinales"
+    },
+    {
+     "c": "S-18",
+     "t": "Raíces de los nervios espinales y vértebras"
+    },
+    {
+     "c": "S-147",
+     "t": "Ligamentos de la columna: región lumbosacra"
+    }
    ]
   },
   {
@@ -24118,7 +27752,17 @@
     "anio": "",
     "archivo": "Michans, Cirugía 5.ª ed.; Galindo, Cirugía Digestiva (SACD), II-217",
     "tipo": "libro"
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-415",
+     "t": "Estómago in situ"
+    },
+    {
+     "c": "S-424",
+     "t": "Mesocolon y raíz del mesenterio"
+    }
+   ]
   },
   {
    "id": "cx-criptitis-papilitis-cuerpos-extranos",
@@ -24225,7 +27869,17 @@
     "anio": "",
     "archivo": "Michans, Cirugía 5.ª ed.; SACP, Enfermedades del colon, recto y ano",
     "tipo": "libro"
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-226",
+     "t": "Recto y conducto anal"
+    },
+    {
+     "c": "S-223",
+     "t": "Musculatura anorrectal"
+    }
+   ]
   },
   {
    "id": "cx-trauma-hepatico-hemobilia",
@@ -24328,7 +27982,17 @@
     "anio": "2025",
     "archivo": "Giménez, Cirugía 2.ª ed., cap. 79-4; Galindo, Cirugía Digestiva (SACD)",
     "tipo": "libro"
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-430",
+     "t": "Hígado in situ: sistemas vascular y de conductos biliares"
+    },
+    {
+     "c": "S-436",
+     "t": "Arterias del hígado, páncreas, duodeno y bazo"
+    }
+   ]
   },
   {
    "id": "cx-trauma-escrotal-orquitis",
@@ -24434,6 +28098,16 @@
      "pie": "Escroto agudo",
      "credito": "Esquema propio de NikaMed"
     }
+   ],
+   "anatomia": [
+    {
+     "c": "S-497",
+     "t": "Escroto y contenido"
+    },
+    {
+     "c": "S-498",
+     "t": "Testículo, epidídimo y conducto deferente"
+    }
    ]
   },
   {
@@ -24535,6 +28209,16 @@
      "alto": 326,
      "pie": "Niveles ganglionares del cuello",
      "credito": "Esquema propio de NikaMed"
+    }
+   ],
+   "anatomia": [
+    {
+     "c": "S-345",
+     "t": "Ganglios linfáticos cervicales"
+    },
+    {
+     "c": "S-344",
+     "t": "Ganglios linfáticos de la cabeza y el cuello"
     }
    ]
   },
@@ -24663,6 +28347,20 @@
      "alto": 196,
      "pie": "Vía aérea en el traumatizado",
      "credito": "Esquema propio de NikaMed"
+    }
+   ],
+   "anatomia": [
+    {
+     "c": "S-375",
+     "t": "Cartílagos de la laringe: tiroides, cricoides, epiglotis, aritenoides y membranas"
+    },
+    {
+     "c": "S-379",
+     "t": "Tráquea y bronquios mayores"
+    },
+    {
+     "c": "S-378",
+     "t": "Nervios de la laringe y corte frontal"
     }
    ]
   },
@@ -25029,7 +28727,17 @@
     "anio": "2025",
     "archivo": "Manual de Urología SCHU 3.ª ed., cap. 25; Smith y Tanagho 18.ª ed.",
     "tipo": "libro"
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-464",
+     "t": "Vejiga urinaria: orientación y estructura (con los uréteres)"
+    },
+    {
+     "c": "S-463",
+     "t": "Uréteres en el abdomen y la pelvis"
+    }
+   ]
   },
   {
    "id": "cx-fracturas-humero-codo",
@@ -25128,7 +28836,29 @@
     "anio": "",
     "archivo": "Silberman y Varaona, Ortopedia y Traumatología 3.ª ed.; seminario de miembro superior",
     "tipo": "libro"
-   }
+   },
+   "anatomia": [
+    {
+     "c": "S-155",
+     "t": "Húmero y escápula"
+    },
+    {
+     "c": "S-159",
+     "t": "Huesos del codo"
+    },
+    {
+     "c": "S-160",
+     "t": "Codo: radiografías"
+    },
+    {
+     "c": "S-111",
+     "t": "Nervio radial en el brazo y nervios de la región posterior del hombro"
+    },
+    {
+     "c": "S-238",
+     "t": "Arteria braquial in situ"
+    }
+   ]
   }
  ],
  "cobertura": {
