@@ -43,8 +43,20 @@ RX_SEG = re.compile(r'evoluci[oó]n|pron[oó]stico|seguimiento|complicaci|curso|
 RX_GUIA = re.compile(r'consenso|gu[ií]a de|gu[ií]a nacional|ministerio|sociedad|calendario|ley |sac|sadi|ana?ssat|mintra', re.I)
 
 
-def corta(t, n=430):
+RX_META = re.compile(r'^(?:Fuente:|Este módulo|Esta sección|El programa pide|Acá se completa|En la UP \d+ se estudió)|Este módulo|el programa pide', re.I)
+
+
+def depura(t):
     t = limpia(t)
+    t = re.sub(r'\s*Fuente:.*$', '', t)
+    t = re.sub(r'\s*\((?:ver|véase|ver el|ver los)[^)]*módulo[^)]*\)', '', t)
+    partes = re.split(r'(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÑ¿«(])', t)
+    partes = [x for x in partes if not RX_META.search(x)]
+    return ' '.join(partes).strip()
+
+
+def corta(t, n=430):
+    t = depura(t)
     if len(t) <= n:
         return t
     c = t[:n]
@@ -91,12 +103,12 @@ def ficha_de(m, up):
                 continue
             if RX_TRAT.search(ctx):
                 trat_ctx.append((ctx, it))
-            elif RX_EST.search(ctx) and not RX_CLIN.search(ctx):
+            elif RX_CLIN.search(ctx):
+                p['diagnostico'] += it
+            elif RX_EST.search(ctx):
                 p['estudios'] += it
             elif RX_SEG.search(ctx):
                 p['seguimiento'] += it
-            elif RX_CLIN.search(ctx):
-                p['diagnostico'] += it
             elif RX_FIS.search(ctx) or not ctx:
                 p['fisiopatologia'] += it
             else:
@@ -119,9 +131,18 @@ def ficha_de(m, up):
             filas = [[limpia(c) for c in r] for r in args[1]]
             if len(hd) > 6 or len(filas) > 24 or not filas or any(len(r) != len(hd) for r in filas):
                 continue
-            titulo = ctx or (m['titulo'].split(':')[0] + ' · ' + (hd[0] or 'cuadro'))
+            GEN = {'dato', 'aspecto', 'tipo', 'forma', 'factor', 'situación', 'situacion', 'síndrome', 'sindrome', 'causa', 'estudio', 'fármaco', 'farmaco', 'área', 'area', 'entidad', 'manifestación', 'manifestacion', 'trastorno', 'concepto', 'problema', 'signo', 'fase', 'parámetro', 'parametro', 'grupo', 'tratamiento'}
+            h0 = hd[0].strip()
+            if h0.lower().startswith('diagnóstico diferencial') or h0.lower().startswith('diagnostico diferencial'):
+                titulo = 'Diagnóstico diferencial'
+            elif h0 and h0.lower() not in GEN and len(h0) <= 46:
+                titulo = h0
+            else:
+                titulo = ctx or (m['titulo'].split(':')[0].split('(')[0].strip() + ' · cuadro')
             if any(t['titulo'] == titulo for t in tablas):
-                titulo = titulo + ' · ' + (hd[0] or str(len(tablas) + 1))
+                titulo = (ctx + ' · ' + h0) if ctx and ctx != titulo else titulo + ' (' + str(len(tablas) + 1) + ')'
+                if any(t['titulo'] == titulo for t in tablas):
+                    titulo = titulo + ' (' + str(len(tablas) + 1) + ')'
             f = kw.get('fuente')
             f = re.sub(r'^[,;\s]+', '', limpia(f)) if isinstance(f, str) else ''
             tablas.append({'titulo': titulo[:90], 'fuente': f[:200] or 'Guía SIAM NikaMed', 'cols': hd, 'filas': filas})
@@ -130,7 +151,7 @@ def ficha_de(m, up):
     d = {
         'id': 'siam-u%d-' % up + slug(m['titulo'].split(':')[0] if m['titulo'].lower().startswith('farmacolog') is False else m['titulo']),
         'area': 'siam', 'titulo': re.sub(r'\s*\(con lista de cotejo\)', '', m['titulo']), 'alias': [], 'up': ['sm%d' % up],
-        'unidad': 'UP%d · %s' % (up, NOMBRES['up%d' % up]), 'definicion': corta(defin, 520),
+        'unidad': 'UP%d · %s' % (up, NOMBRES['up%d' % up]), 'definicion': corta(defin, 520) or corta(m['intro'], 520) or limpia(m['titulo']),
     }
     for k, v in p.items():
         v = [corta(x) for x in v if x]

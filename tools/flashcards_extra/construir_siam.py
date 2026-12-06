@@ -32,8 +32,37 @@ for m, uid in MODULOS:
                 nt += 1
         fichas.append(p)
 assert len({p['id'] for p in fichas}) == len(fichas)
+
+# verificación contra las fuentes (verificacion_siam.py)
+from verificacion_siam import VERIFICACION, CORRECCIONES
+
+
+def _reemplaza(o, a, b):
+    if isinstance(o, str):
+        return o.replace(a, b)
+    if isinstance(o, list):
+        return [_reemplaza(x, a, b) for x in o]
+    if isinstance(o, dict):
+        return {k: _reemplaza(v, a, b) for k, v in o.items()}
+    return o
+
+
+nver = 0
+for i, p in enumerate(fichas):
+    for pre, a, b in CORRECCIONES:
+        if p['id'].startswith(pre):
+            fichas[i] = p = _reemplaza(p, a, b)
+    for pre, nota in VERIFICACION.items():
+        if p['id'].startswith(pre):
+            n0 = p['fuente'].get('nota')
+            p['fuente']['nota'] = (n0 + ' ' if n0 else '') + nota
+            nver += 1
+            break
+for pre, a, b in CORRECCIONES:
+    assert any(a not in json.dumps(p, ensure_ascii=False) for p in fichas if p['id'].startswith(pre)), ('corrección sin aplicar', pre)
+
 d = {'meta': {'version': '0.2.0', 'area': 'siam', 'unidades': unidades,
               'descargo': 'Material educativo para estudiantes de medicina, basado en consensos argentinos, Harrison, Farreras y la guía SIAM. Cada ficha cita su fuente. No reemplaza la guía vigente ni el juicio del médico tratante.'},
      'patologias': fichas}
 open(os.path.join(RAIZ, 'data', 'flashcards_siam.json'), 'w', encoding='utf-8', newline='\n').write(json.dumps(d, ensure_ascii=False, indent=1) + '\n')
-print('SIAM · fichas', len(fichas), '| cuadros', nt, '| láminas', sum(len(p.get('anatomia', [])) for p in fichas))
+print('SIAM · fichas', len(fichas), '| verificadas', nver, '| cuadros', nt, '| láminas', sum(len(p.get('anatomia', [])) for p in fichas))

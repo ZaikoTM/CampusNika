@@ -3053,7 +3053,7 @@
     "sm3"
    ],
    "unidad": "UP3 · El adulto mayor en su vida cotidiana II",
-   "definicion": "Primario: secreción autónoma y excesiva de PTH por una o más paratiroides, con calcio alto y PTH inapropiadamente normal o alta. Secundario: aumento compensador de PTH ante hipocalcemia (insuficiencia renal, déficit de vitamina D). Terciario: paratiroides que se vuelven autónomas tras un hiperparatiroidismo secundario prolongado (ERC, trasplante renal) con hipercalcemia. Fuente: Harrison, 21.ª ed., cap. 410.",
+   "definicion": "Primario: secreción autónoma y excesiva de PTH por una o más paratiroides, con calcio alto y PTH inapropiadamente normal o alta. Secundario: aumento compensador de PTH ante hipocalcemia (insuficiencia renal, déficit de vitamina D). Terciario: paratiroides que se vuelven autónomas tras un hiperparatiroidismo secundario prolongado (ERC, trasplante renal) con hipercalcemia.",
    "banderas": [
     "Pedir una gammagrafía para «confirmar» el diagnóstico: el diagnóstico es bioquímico; las imágenes solo localizan.",
     "Operar a un paciente con hipercalcemia hipocalciúrica familiar: la HHF es benigna y no se opera; se sospecha con calciuria baja y antecedentes familiares.",
@@ -3134,7 +3134,7 @@
     "sociedad": "Guía SIAM NikaMed",
     "anio": "",
     "tipo": "libro",
-    "nota": "† = dato general de práctica clínica, a verificar con la guía vigente."
+    "nota": "† = dato general de práctica clínica, a verificar con la guía vigente. Verificada el 6/12/2026. Cotejada con Harrison cap. 410: los criterios de cirugía (calcio > 1 mg/dl sobre el límite, depuración < 60 ml/min, calciuria > 400 mg/24 h, T-score < −2,5, edad < 50 años) coinciden con el cuadro 410-2. El umbral de crisis (> 14 mg/dl), la dosis de zoledronato y el cinacalcet son práctica clínica estándar que ese capítulo no detalla."
    },
    "estado": "verificar",
    "anatomia": [
@@ -3189,7 +3189,7 @@
      ]
     },
     {
-     "titulo": "Clínica: «huesos, piedras, abdominales quejidos y psíquicos gemidos»",
+     "titulo": "Aparato",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 54 y 410; Farreras-Rozman, Medicina Interna, 20.ª ed.",
      "cols": [
       "Aparato",
@@ -3332,7 +3332,7 @@
     "sm3"
    ],
    "unidad": "UP3 · El adulto mayor en su vida cotidiana II",
-   "definicion": "Síndrome por déficit de secreción de PTH (hipoparatiroidismo) o por resistencia a su acción (pseudohipoparatiroidismo): calcio bajo, fosfato alto, PTH baja o inapropiadamente normal (alta en el pseudohipoparatiroidismo). Fuente: Harrison, 21.ª ed., cap. 410.",
+   "definicion": "Síndrome por déficit de secreción de PTH (hipoparatiroidismo) o por resistencia a su acción (pseudohipoparatiroidismo): calcio bajo, fosfato alto, PTH baja o inapropiadamente normal (alta en el pseudohipoparatiroidismo).",
    "tratamiento": [
     {
      "titulo": "Hipocalcemia aguda sintomática (tetania, convulsiones, QT largo): urgencia",
@@ -3370,7 +3370,7 @@
     "sociedad": "Guía SIAM NikaMed",
     "anio": "",
     "tipo": "libro",
-    "nota": "† = dato general de práctica clínica, a verificar con la guía vigente."
+    "nota": "† = dato general de práctica clínica, a verificar con la guía vigente. Verificada el 6/12/2026. Cotejo parcial con Harrison cap. 410 (signos de Chvostek y Trousseau y causas). Las dosis de gluconato de calcio y el esquema de calcio con vitamina D son de práctica clínica y no figuran en el capítulo."
    },
    "estado": "verificar",
    "anatomia": [
@@ -3485,7 +3485,7 @@
    "fisiopatologia": [
     "Es una reacción inmunitaria de tipo IV mediada por linfocitos T frente a antígenos virales (por ejemplo, fragmentos del VHS depositados en la piel): se forman complejos inmunes citotóxicos que dañan a los queratinocitos y producen apoptosis.",
     "Hay predisposición genética (alelos del complejo HLA). La lesión inicial es una necrosis de los queratinocitos de la capa basal con infiltrado linfocitario en la interfase (patrón liquenoide).",
-    "Fuente: Material de la cátedra y Robbins y Kumar, Patología humana, 11.ª ed. (Elsevier, 2024)."
+    ""
    ],
    "tratamiento": [
     {
@@ -3532,7 +3532,8 @@
     "guia": "Material de la cátedra; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 60",
     "sociedad": "Guía SIAM NikaMed",
     "anio": "",
-    "tipo": "libro"
+    "tipo": "libro",
+    "nota": "Verificada el 6/12/2026. Cotejada con Harrison cap. 60: el eritema multiforme por herpes simple con lesiones en diana de distribución acral y mucositis, y la causa por Mycoplasma, coinciden. Las dosis de aciclovir y corticoides vienen del material de la cátedra."
    },
    "estado": "verificar",
    "anatomia": [
@@ -3620,7 +3621,7 @@
      ]
     },
     {
-     "titulo": "Diagnóstico y diagnóstico diferencial",
+     "titulo": "Diagnóstico diferencial",
      "fuente": "Material de la cátedra; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 60",
      "cols": [
       "Diagnóstico diferencial",
@@ -3660,24 +3661,24 @@
     "sm3"
    ],
    "unidad": "UP3 · El adulto mayor en su vida cotidiana II",
-   "definicion": "Enfermedades mucocutáneas agudas por muerte extensa de queratinocitos, con necrosis y desprendimiento en la unión dermoepidérmica. Se clasifican por el % de superficie corporal con desprendimiento: SSJ < 10 %, superposición SSJ/NET 10-30 % y NET > 30 %. Fuente: Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 60; Material de la cátedra.",
+   "definicion": "Enfermedades mucocutáneas agudas por muerte extensa de queratinocitos, con necrosis y desprendimiento en la unión dermoepidérmica. Se clasifican por el % de superficie corporal con desprendimiento: SSJ < 10 %, superposición SSJ/NET 10-30 % y NET > 30 %.",
    "diagnostico": [
     "Pródromo (1-3 días): fiebre, cefalea, rinitis, tos, mialgias, odinofagia, escozor ocular; puede haber citopenias, hepatitis o adenopatías.",
     "Piel: máculas eritematovioláceas mal definidas que confluyen en cara y tronco y se extienden en forma centrífuga (horas a días); dianas atípicas (centro oscuro, dos anillos); ampollas flácidas que se rompen y dejan áreas denudadas exudativas. Signo de Nikolsky falsamente positivo (la epidermis necrótica se desprende con la presión). Caída de uñas. La piel duele.",
     "Mucosas: en el 90 % hay compromiso de ≥ 2 mucosas antes o después de la erupción: boca (erosiones hemorrágicas dolorosas con pseudomembranas blanco-grisáceas y costras en los labios), ojos (hiperemia, erosiones, fotofobia, desprendimiento de pestañas; formas graves: ulceración corneal, uveítis, sinequias) y genitales.",
-    "Extracutáneo: fiebre alta, dolor, astenia; pulmón (disnea, hipersecreción, insuficiencia respiratoria en el 25 %), digestivo (necrosis epitelial esofágica o colónica, diarrea, melena, perforación) y renal (proteinuria, hematuria, azoemia)."
+    "Extracutáneo: fiebre alta, dolor, astenia; pulmón (disnea, hipersecreción, insuficiencia respiratoria en el 25 %), digestivo (necrosis epitelial esofágica o colónica, diarrea, melena, perforación) y renal (proteinuria, hematuria, azoemia).",
+    "Clínico, con biopsia de piel (anatomía patológica e inmunofluorescencia directa) para confirmar y descartar los diagnósticos diferenciales. Histología: necrosis epidérmica de espesor completo con desprendimiento subepidérmico, infiltrado mononuclear moderado en la dermis papilar (linfocitos T CD8⁺), pocos eosinófilos; la inmunofluorescencia directa es negativa.",
+    "Evaluación inicial: signos vitales y gases arteriales, electrolitos, balance de líquidos, hemograma (neutropenia = mal pronóstico), función renal, transaminasas, amilasa (salival) y glucemia; cultivos si hay sospecha de infección."
    ],
    "fisiopatologia": [
     "El fármaco o su metabolito reactivo es reconocido por linfocitos T CD8⁺ citotóxicos y células NK (reacción de hipersensibilidad tipo IV). Estas células liberan granulisina, perforinas y granzimas y activan Fas-ligando y TNF-α: apoptosis masiva de los queratinocitos.",
     "La granulisina (proteína citotóxica) está en altas concentraciones en el líquido de las ampollas. La IL-15 aumenta la capacidad citotóxica de los linfocitos. Algunos pacientes no pueden detoxificar los metabolitos reactivos del fármaco.",
-    "Fuente: Material de la cátedra (clase de dermatología)."
+    ""
    ],
    "seguimiento": [
-    "Clínico, con biopsia de piel (anatomía patológica e inmunofluorescencia directa) para confirmar y descartar los diagnósticos diferenciales. Histología: necrosis epidérmica de espesor completo con desprendimiento subepidérmico, infiltrado mononuclear moderado en la dermis papilar (linfocitos T CD8⁺), pocos eosinófilos; la inmunofluorescencia directa es negativa.",
-    "Evaluación inicial: signos vitales y gases arteriales, electrolitos, balance de líquidos, hemograma (neutropenia = mal pronóstico), función renal, transaminasas, amilasa (salival) y glucemia; cultivos si hay sospecha de infección.",
     "Agudas: sepsis (S. aureus y Pseudomonas), insuficiencia respiratoria (30 %), falla multiorgánica (15 %), deshidratación y alteraciones electrolíticas.",
     "Secuelas: oftálmicas (20-75 %), alteraciones ungueales (50 %), alteraciones del color de la piel, sinequias de párpados y genitales (dispareunia, 25 %), estenosis esofágica, intestinal, bronquial (bronquiolitis obliterante), uretral y anal.",
-    "Evolución: el desprendimiento epidérmico dura 5-7 días y la reepitelización lleva días a semanas. Mortalidad: 5-12 % en el SSJ y más del 30 % en la NET (Harrison: ≥ 10 % y casi 30 %). Peor pronóstico con mayor edad, mayor % de desprendimiento, neutropenia y afectación respiratoria o digestiva."
+    "Evolución: el desprendimiento epidérmico dura 5-7 días y la reepitelización lleva días a semanas. Mortalidad: 5-12 % en el SSJ y más del 30 % en la NET (cifras del material de la cátedra; Harrison no las detalla). Peor pronóstico con mayor edad, mayor % de desprendimiento, neutropenia y afectación respiratoria o digestiva."
    ],
    "banderas": [
     "Fiebre alta, dolor de garganta y ardor ocular 1-3 días antes de la erupción, en un paciente que empezó un fármaco hace 1 a 3 semanas.",
@@ -3741,7 +3742,7 @@
     "sociedad": "Guía SIAM NikaMed",
     "anio": "",
     "tipo": "libro",
-    "nota": "† = dato general de práctica clínica, a verificar con la guía vigente."
+    "nota": "† = dato general de práctica clínica, a verificar con la guía vigente. Verificada el 6/12/2026. Cotejada con Harrison cap. 60: la clasificación por superficie desprendida (SSJ < 10 %, superposición 10 a 30 %, NET > 30 %) coincide. El SCORTEN y sus mortalidades (3,2 / 12,1 / 35,8 / 58,3 / 90 %) son los publicados; Harrison no los detalla. El tratamiento inmunomodulador es del material de la cátedra."
    },
    "estado": "verificar",
    "anatomia": [
@@ -3752,7 +3753,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Síndrome de Stevens-Johnson y necrólisis epidérmica tóxica (síndrome de Lyell) · Dato",
+     "titulo": "Síndrome de Stevens-Johnson y necrólisis epidérmica tóxica · cuadro",
      "fuente": "Material de la cátedra; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 60",
      "cols": [
       "Dato",
@@ -3782,7 +3783,7 @@
      ]
     },
     {
-     "titulo": "Diagnóstico y pronóstico",
+     "titulo": "Factor pronóstico (SCORTEN)",
      "fuente": "Material de la cátedra (SCORTEN); se calcula en el ingreso y a las 24 horas",
      "cols": [
       "Factor pronóstico (SCORTEN)",
@@ -3820,7 +3821,7 @@
      ]
     },
     {
-     "titulo": "Diagnóstico y pronóstico · SCORTEN",
+     "titulo": "SCORTEN",
      "fuente": "Material de la cátedra (SCORTEN/NET)",
      "cols": [
       "SCORTEN",
@@ -3850,7 +3851,7 @@
      ]
     },
     {
-     "titulo": "Diagnóstico y pronóstico · Diagnóstico diferencial",
+     "titulo": "Diagnóstico diferencial",
      "fuente": "Material de la cátedra; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 60",
      "cols": [
       "Diagnóstico diferencial",
@@ -3898,7 +3899,7 @@
     "sm3"
    ],
    "unidad": "UP3 · El adulto mayor en su vida cotidiana II",
-   "definicion": "Los trastornos del movimiento se reconocen mirando al paciente: cada uno tiene una «cara» propia. El programa pide definición, características generales, diagnóstico y tratamiento. Este módulo sigue a Harrison (cap. 436), a Guyton (cap. 57) y a las clases de neurología, y agrega los extrapiramidalismos por fármacos, muy frecuentes en el adulto mayor.",
+   "definicion": "Los trastornos del movimiento se reconocen mirando al paciente: cada uno tiene una «cara» propia.",
    "banderas": [
     "Indicar metoclopramida, haloperidol o cinarizina para náuseas, mareo o agitación en un anciano y no sospechar parkinsonismo inducido, que se confunde con Parkinson y suele tratarse con levodopa (que no sirve).",
     "La regla: parkinsonismo bilateral simétrico de aparición subaguda + fármaco antidopaminérgico = suspendé el fármaco."
@@ -3907,7 +3908,8 @@
     "guia": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 436; Guyton y Hall, Tratado de Fisiología Médica, 15.ª ed. (Elsevier, 2026), cap. 57; Material de la cátedra",
     "sociedad": "Guía SIAM NikaMed",
     "anio": "",
-    "tipo": "libro"
+    "tipo": "libro",
+    "nota": "Verificada el 6/12/2026. Cotejo parcial con Harrison cap. 436: los tipos de movimientos anormales y los tratamientos (tetrabenazina, toxina botulínica) figuran en el capítulo. Los extrapiramidalismos por fármacos y sus dosis son del material de la cátedra."
    },
    "estado": "verificar",
    "anatomia": [
@@ -3926,7 +3928,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Trastornos motores generales · Trastorno",
+     "titulo": "Trastornos motores generales · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 436; Guyton y Hall, Tratado de Fisiología Médica, 15.ª ed. (Elsevier, 2026), cap. 57; Material de la cátedra",
      "cols": [
       "Trastorno",
@@ -4044,7 +4046,7 @@
     "sm3"
    ],
    "unidad": "UP3 · El adulto mayor en su vida cotidiana II",
-   "definicion": "Vértigo: ilusión de movimiento (giro) del entorno o de uno mismo. Mareo (dizziness): término amplio: sensación de cabeza vacía, presíncope, desequilibrio o vértigo. Inestabilidad: inseguridad al caminar sin giro. Síndrome vestibular: conjunto de vértigo, nistagmo, náuseas y alteración del equilibrio por una lesión del aparato vestibular periférico (laberinto y nervio) o central (tronco encefálico y cerebelo). Fuente: Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 22.",
+   "definicion": "Vértigo: ilusión de movimiento (giro) del entorno o de uno mismo. Mareo (dizziness): término amplio: sensación de cabeza vacía, presíncope, desequilibrio o vértigo. Inestabilidad: inseguridad al caminar sin giro. Síndrome vestibular: conjunto de vértigo, nistagmo, náuseas y alteración del equilibrio por una lesión del aparato vestibular periférico (laberinto y nervio) o central (tronco encefálico y cerebelo).",
    "banderas": [
     "En un paciente con factores de riesgo vascular (hipertensión, diabetes, FA, edad avanzada) con vértigo agudo continuo, la TC puede ser normal: usá los tres signos del examen HINTS (Head Impulse, Nystagmus, Test of Skew).",
     "Si el impulso cefálico es normal, el nistagmo cambia de dirección o hay desviación vertical de la mirada (skew), es CENTRAL (más sensible que una RM precoz). Además: cefalea intensa de comienzo reciente, imposibilidad de caminar, déficit neurológico, diplopía o disartria: pedí RM con difusión y activá el protocolo de ACV."
@@ -4054,7 +4056,7 @@
     "sociedad": "Guía SIAM NikaMed",
     "anio": "",
     "tipo": "libro",
-    "nota": "† = dato general de práctica clínica, a verificar con la guía vigente."
+    "nota": "† = dato general de práctica clínica, a verificar con la guía vigente. Verificada el 6/12/2026. Cotejo parcial con Harrison cap. 22: figuran la maniobra de Epley, la enfermedad de Ménière y las benzodiacepinas. La maniobra de Dix-Hallpike, los signos HINTS y la betahistina son práctica clínica estándar que ese capítulo no menciona."
    },
    "estado": "verificar",
    "anatomia": [
@@ -4233,7 +4235,7 @@
     "sm3"
    ],
    "unidad": "UP3 · El adulto mayor en su vida cotidiana II",
-   "definicion": "Conjunto de signos (ataxia, dismetría, disdiadococinesia, temblor intencional, hipotonía, disartria y nistagmo) debido a una lesión del cerebelo y sus vías. La ataxia es la descoordinación del movimiento y la marcha sin debilidad. Fuente: Guyton y Hall, Tratado de Fisiología Médica, 15.ª ed. (Elsevier, 2026), cap. 57; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 439.",
+   "definicion": "Conjunto de signos (ataxia, dismetría, disdiadococinesia, temblor intencional, hipotonía, disartria y nistagmo) debido a una lesión del cerebelo y sus vías. La ataxia es la descoordinación del movimiento y la marcha sin debilidad.",
    "tratamiento": [
     {
      "titulo": "Diagnóstico y tratamiento",
@@ -4261,7 +4263,8 @@
     "guia": "Guyton y Hall, Tratado de Fisiología Médica, 15.ª ed. (Elsevier, 2026), cap. 57; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 439",
     "sociedad": "Guía SIAM NikaMed",
     "anio": "",
-    "tipo": "libro"
+    "tipo": "libro",
+    "nota": "Verificada el 6/12/2026. Cotejo parcial con Harrison cap. 439 (ataxia de Friedreich y causas de ataxia) y Guyton. Los signos cerebelosos son los clásicos."
    },
    "estado": "verificar",
    "anatomia": [
@@ -4280,7 +4283,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Síndrome cerebeloso (ataxia) · Signo",
+     "titulo": "Síndrome cerebeloso · cuadro",
      "fuente": "Guyton y Hall, Tratado de Fisiología Médica, 15.ª ed. (Elsevier, 2026), cap. 57; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 439",
      "cols": [
       "Signo",
@@ -4371,7 +4374,7 @@
    "fisiopatologia": [
     "Morfología: pérdida de neuronas de la parte compacta de la sustancia negra (palidez macroscópica), con gliosis y cuerpos de Lewy intracitoplasmáticos. También hay cuerpos de Lewy en el locus coeruleus, el núcleo dorsal del vago, el núcleo basal de Meynert y la corteza (por eso comparte base con la demencia con cuerpos de Lewy) (Robbins y Harrison).",
     "Fisiopatología: la α-sinucleína se pliega mal y se acumula; se suman disfunción mitocondrial, estrés oxidativo, inflamación y excitotoxicidad. Cuando aparecen los síntomas motores ya se perdió ≈ 60 % de las neuronas dopaminérgicas y la enfermedad lleva 5-6 años de evolución.",
-    "Consecuencia: el estriado queda sin dopamina: se debilita la vía directa y se refuerza la indirecta, con exceso de inhibición del tálamo y de la corteza motora (ver el módulo de la base motora)."
+    "Consecuencia: el estriado queda sin dopamina: se debilita la vía directa y se refuerza la indirecta, con exceso de inhibición del tálamo y de la corteza motora."
    ],
    "tratamiento": [
     {
@@ -4419,7 +4422,7 @@
     "sociedad": "Guía SIAM NikaMed",
     "anio": "",
     "tipo": "libro",
-    "nota": "† = dato general de práctica clínica, a verificar con la guía vigente."
+    "nota": "† = dato general de práctica clínica, a verificar con la guía vigente. Verificada el 6/12/2026. Cotejada con Harrison cap. 435: los signos cardinales, la respuesta a la levodopa, los ICOMT, los IMAO-B, la amantadina y la estimulación cerebral profunda figuran. La prevalencia y las dosis de inicio vienen del seminario de la cátedra."
    },
    "estado": "verificar",
    "anatomia": [
@@ -4468,7 +4471,7 @@
      ]
     },
     {
-     "titulo": "Cuadro clínico",
+     "titulo": "Signo cardinal",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 435; Material de la cátedra (seminario de neurología)",
      "cols": [
       "Signo cardinal",
@@ -4499,7 +4502,7 @@
      ]
     },
     {
-     "titulo": "Cuadro clínico · Síntomas no motores",
+     "titulo": "Síntomas no motores",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 435; Material de la cátedra",
      "cols": [
       "Síntomas no motores",
@@ -4535,7 +4538,7 @@
      ]
     },
     {
-     "titulo": "Diagnóstico y diagnóstico diferencial",
+     "titulo": "Diagnóstico diferencial",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 435; Material de la cátedra",
      "cols": [
       "Diagnóstico diferencial",
@@ -4654,7 +4657,7 @@
     "sm3"
    ],
    "unidad": "UP3 · El adulto mayor en su vida cotidiana II",
-   "definicion": "Enfermedad degenerativa y progresiva de las articulaciones sinoviales caracterizada por pérdida del cartílago articular, remodelado del hueso subcondral con formación de osteofitos, esclerosis y quistes e inflamación sinovial leve. Clínicamente: dolor mecánico, rigidez breve y limitación funcional. Fuente: Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 371; Robbins y Kumar, Patología humana, 11.ª ed. (Elsevier, 2024), cap. 19.",
+   "definicion": "Enfermedad degenerativa y progresiva de las articulaciones sinoviales caracterizada por pérdida del cartílago articular, remodelado del hueso subcondral con formación de osteofitos, esclerosis y quistes e inflamación sinovial leve. Clínicamente: dolor mecánico, rigidez breve y limitación funcional.",
    "diagnostico": [
     "El diagnóstico es clínico en la artrosis típica de manos y rodillas; no se indican radiografías ni RM de rutina. La radiografía puede mostrar los signos clásicos en etapas avanzadas.",
     "Signos radiográficos: disminución asimétrica del espacio articular, osteofitos marginales, esclerosis subcondral, quistes subcondrales y, en etapas avanzadas, deformidad. Se pide cuando hay dudas diagnósticas, antes de una cirugía o para descartar otras causas.",
@@ -4663,7 +4666,7 @@
    "fisiopatologia": [
     "El condrocito responde a la sobrecarga y a la inflamación liberando enzimas (metaloproteinasas, agrecanasas) y citocinas (IL-1β, TNF-α) que degradan la matriz (colágeno tipo II y agrecano). El cartílago se fibrila, se adelgaza y se erosiona hasta dejar el hueso expuesto («eburneación»).",
     "El hueso subcondral responde con esclerosis, quistes y osteofitos (formación de hueso en los bordes); la sinovial se inflama de forma leve y secundaria. El cartílago no tiene vasos ni nervios: por eso se pierde mucho antes de que duela; el dolor viene del hueso, la sinovial, los ligamentos y los músculos.",
-    "Fuente: Robbins y Kumar, Patología humana, 11.ª ed. (Elsevier, 2024), cap. 19 (figuras 19.31 y 19.32) y Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 371."
+    ""
    ],
    "tratamiento": [
     {
@@ -4700,7 +4703,7 @@
       },
       {
        "etiqueta": "5",
-       "texto": "Infiltraciones con glucocorticoides (metilprednisolona) para brotes dolorosos (alivio de semanas; no repetir más de 3-4 veces por año); ácido hialurónico: eficacia discutida; condroprotectores (glucosamina, condroitín, diacereína): evidencia débil (ver el módulo de antiartrósicos)."
+       "texto": "Infiltraciones con glucocorticoides (metilprednisolona) para brotes dolorosos (alivio de semanas; no repetir más de 3-4 veces por año); ácido hialurónico: eficacia discutida; condroprotectores (glucosamina, condroitín, diacereína): evidencia débil."
       }
      ]
     },
@@ -4718,7 +4721,8 @@
     "guia": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 371; Material de la cátedra",
     "sociedad": "Guía SIAM NikaMed",
     "anio": "",
-    "tipo": "libro"
+    "tipo": "libro",
+    "nota": "Verificada el 6/12/2026. Cotejada con Harrison cap. 371: la pérdida del espacio articular y los osteofitos, el paracetamol, la duloxetina, los AINE tópicos y la artroplastia figuran. Las cifras de prevalencia vienen del material de la cátedra."
    },
    "estado": "verificar",
    "anatomia": [
@@ -4793,7 +4797,7 @@
      ]
     },
     {
-     "titulo": "Diagnóstico por imágenes",
+     "titulo": "Diagnóstico diferencial",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 371; Material de la cátedra",
      "cols": [
       "Diagnóstico diferencial",
@@ -4837,7 +4841,7 @@
     "sm3"
    ],
    "unidad": "UP3 · El adulto mayor en su vida cotidiana II",
-   "definicion": "Según la OMS, en la mujer posmenopáusica y el varón de más de 50 años, densidad mineral ósea con T-score ≤ −2,5 DE respecto del adulto joven. También se diagnostica clínicamente ante una fractura por fragilidad (de cadera o vertebral) sin trauma mayor, aunque el T-score sea mayor. Osteopenia: T-score entre −1 y −2,5. Fractura por fragilidad: la que se produce por una caída desde la propia altura o menos. Fuente: Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 411;",
+   "definicion": "Según la OMS, en la mujer posmenopáusica y el varón de más de 50 años, densidad mineral ósea con T-score ≤ −2,5 DE respecto del adulto joven. También se diagnostica clínicamente ante una fractura por fragilidad (de cadera o vertebral) sin trauma mayor, aunque el T-score sea mayor. Osteopenia: T-score entre −1 y −2,5. Fractura por fragilidad: la que se produce por una caída desde la propia altura o menos.",
    "diagnostico": [
     "Silenciosa hasta la fractura. Fracturas por fragilidad: vertebrales (dolor dorsal o lumbar agudo, pérdida de talla > 4 cm, cifosis dorsal, protrusión abdominal), cadera (dolor, impotencia funcional, acortamiento y rotación externa) y radio distal (Colles).",
     "Consecuencias: dolor crónico, discapacidad, institucionalización y mortalidad aumentada; las fracturas vertebrales múltiples reducen la capacidad pulmonar y producen reflujo y saciedad precoz."
@@ -4845,7 +4849,7 @@
    "fisiopatologia": [
     "El hueso se renueva continuamente: los osteoclastos reabsorben y los osteoblastos forman. La PTH, el estrógeno, el calcitriol, el RANKL/OPG y la carga mecánica regulan el equilibrio. En la osteoporosis la resorción supera a la formación (falta de estrógeno, exceso de PTH, déficit de vitamina D, glucocorticoides).",
     "El resultado es un hueso cortical más fino y trabéculas perforadas: menos masa y peor arquitectura. Los fármacos antirresortivos (bisfosfonatos, denosumab) frenan al osteoclasto; los anabólicos (teriparatida, romosozumab) estimulan al osteoblasto.",
-    "Fuente: Guyton y Hall, Tratado de Fisiología Médica, 15.ª ed. (Elsevier, 2026), cap. 80; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 411."
+    ""
    ],
    "tratamiento": [
     {
@@ -4905,7 +4909,7 @@
     "sociedad": "Guía SIAM NikaMed",
     "anio": "",
     "tipo": "libro",
-    "nota": "† = dato general de práctica clínica, a verificar con la guía vigente."
+    "nota": "† = dato general de práctica clínica, a verificar con la guía vigente. Verificada el 6/12/2026. Cotejada con Harrison cap. 411: la definición de la OMS (T-score ≤ −2,5), los bisfosfonatos, el denosumab, la teriparatida, el romosozumab y el raloxifeno figuran. Las dosis semanales de bisfosfonatos son las habituales de práctica clínica."
    },
    "estado": "verificar",
    "anatomia": [
@@ -4986,7 +4990,7 @@
      ]
     },
     {
-     "titulo": "Diagnóstico · Diagnóstico diferencial",
+     "titulo": "Diagnóstico diferencial",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 411 y 412; Material de la cátedra",
      "cols": [
       "Diagnóstico diferencial",
@@ -5062,7 +5066,7 @@
     "sm3"
    ],
    "unidad": "UP3 · El adulto mayor en su vida cotidiana II",
-   "definicion": "Gota: enfermedad por depósito de cristales de urato monosódico en articulaciones, tejido subcutáneo (tofos), riñón (litiasis) y otros tejidos, en un paciente con hiperuricemia (urato sérico > 6,8 mg/dl). Cursa con ataques agudos de artritis y, sin tratamiento, gota crónica tofácea. Pseudogota (enfermedad por depósito de pirofosfato de calcio, CPPD): cristales de pirofosfato de calcio; produce condrocalcinosis y ataques agudos (sobre todo rodilla y muñeca). Fuente: Harrison, Principios de Medicina Interna, 21.ª ed.",
+   "definicion": "Gota: enfermedad por depósito de cristales de urato monosódico en articulaciones, tejido subcutáneo (tofos), riñón (litiasis) y otros tejidos, en un paciente con hiperuricemia (urato sérico > 6,8 mg/dl). Cursa con ataques agudos de artritis y, sin tratamiento, gota crónica tofácea. Pseudogota (enfermedad por depósito de pirofosfato de calcio, CPPD): cristales de pirofosfato de calcio; produce condrocalcinosis y ataques agudos (sobre todo rodilla y muñeca).",
    "diagnostico": [
     "Análisis del líquido sinovial (el estándar): cristales de urato monosódico (agujas, birrefringencia negativa fuerte con luz polarizada) dentro de leucocitos, recuento de 2000-100 000 leucocitos/µl; siempre cultivo para descartar infección.",
     "Uricemia: puede ser normal durante el ataque; se mide fuera de la crisis. Además: función renal, hemograma, lípidos y glucemia (síndrome metabólico), y uricosuria de 24 h si se plantea el uso de uricosúricos.",
@@ -5113,7 +5117,8 @@
     "guia": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 372; Material de la cátedra",
     "sociedad": "Guía SIAM NikaMed",
     "anio": "",
-    "tipo": "libro"
+    "tipo": "libro",
+    "nota": "Verificada el 6/12/2026. Cotejada con Harrison cap. 372: el alopurinol como primera línea (meta de urato < 5 a 6 mg/dl) y la indicación en tofos, gota crónica y litiasis úrica coinciden. La indicación con 2 o más ataques por año es de las guías ACR y EULAR. La colchicina es práctica estándar que ese capítulo no menciona."
    },
    "estado": "verificar",
    "anatomia": [
@@ -5188,7 +5193,7 @@
      ]
     },
     {
-     "titulo": "Diagnóstico",
+     "titulo": "Diagnóstico diferencial",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 372; Material de la cátedra",
      "cols": [
       "Diagnóstico diferencial",
@@ -5228,7 +5233,7 @@
     "sm3"
    ],
    "unidad": "UP3 · El adulto mayor en su vida cotidiana II",
-   "definicion": "Síndrome de dolor musculoesquelético crónico generalizado (más de 3 meses, en ambos lados y por encima y por debajo de la cintura), con fatiga, sueño no reparador, trastornos cognitivos («niebla mental») y síntomas somáticos, en ausencia de otra enfermedad que lo explique. Se considera un síndrome de sensibilización central. Fuente: Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 373; Material de la cátedra.",
+   "definicion": "Síndrome de dolor musculoesquelético crónico generalizado (más de 3 meses, en ambos lados y por encima y por debajo de la cintura), con fatiga, sueño no reparador, trastornos cognitivos («niebla mental») y síntomas somáticos, en ausencia de otra enfermedad que lo explique. Se considera un síndrome de sensibilización central.",
    "diagnostico": [
     "Dolor difuso, constante, que migra, con rigidez; fatiga intensa; sueño no reparador; cefaleas; parestesias; trastornos de la memoria y la concentración; colon irritable y síntomas urinarios.",
     "Criterios ACR 2010/2016: índice de dolor generalizado (WPI) ≥ 7 y escala de gravedad de síntomas (SSS) ≥ 5, o WPI 4-6 y SSS ≥ 9, con síntomas durante ≥ 3 meses y sin otra enfermedad que los explique. Los criterios de 1990 (≥ 11 de 18 puntos dolorosos a la palpación) hoy se usan como orientación.",
@@ -5262,7 +5267,8 @@
     "guia": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 373; Material de la cátedra",
     "sociedad": "Guía SIAM NikaMed",
     "anio": "",
-    "tipo": "libro"
+    "tipo": "libro",
+    "nota": "Verificada el 6/12/2026. Cotejada con Harrison cap. 373: el dolor generalizado, los puntos dolorosos (criterio de 1990: 11 de 18) y el tratamiento con ejercicio y fármacos neuromoduladores figuran. Los criterios ACR 2010/2016 son los publicados."
    },
    "estado": "verificar",
    "anatomia": [
@@ -5295,7 +5301,7 @@
      ]
     },
     {
-     "titulo": "Clínica y diagnóstico",
+     "titulo": "Diagnóstico diferencial",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 373; Material de la cátedra",
      "cols": [
       "Diagnóstico diferencial",
@@ -5361,7 +5367,7 @@
     "sm3"
    ],
    "unidad": "UP3 · El adulto mayor en su vida cotidiana II",
-   "definicion": "El material de la cátedra («Artritis en el anciano», Rev Colomb Reumatol 2007; «Hablemos de patología articular», Medifam 2002) destaca que las enfermedades reumáticas inflamatorias se presentan de forma distinta en el adulto mayor. Este módulo resume las tres entidades que hay que reconocer: la artritis reumatoide de inicio tardío, la polimialgia reumática y la arteritis de células gigantes, esta última una urgencia por riesgo de ceguera.",
+   "definicion": "El material de la cátedra («Artritis en el anciano», Rev Colomb Reumatol 2007; «Hablemos de patología articular», Medifam 2002) destaca que las enfermedades reumáticas inflamatorias se presentan de forma distinta en el adulto mayor.",
    "banderas": [
     "Una cefalea nueva en un mayor de 50 años con VSG alta exige sospechar arteritis de células gigantes: la pérdida visual es irreversible. Iniciá corticoides antes de la biopsia y pedí oftalmología."
    ],
@@ -5370,7 +5376,7 @@
     "sociedad": "Guía SIAM NikaMed",
     "anio": "",
     "tipo": "libro",
-    "nota": "† = dato general de práctica clínica, a verificar con la guía vigente."
+    "nota": "† = dato general de práctica clínica, a verificar con la guía vigente. Verificada el 6/12/2026. Sin cotejo contra Harrison: el contenido viene de los artículos de la cátedra («Artritis en el anciano», 2007; «Hablemos de patología articular», 2002)."
    },
    "estado": "verificar",
    "anatomia": [
@@ -5385,7 +5391,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Artritis inflamatorias en el anciano · Entidad",
+     "titulo": "Artritis inflamatorias en el anciano · cuadro",
      "fuente": "Material de la cátedra (Artritis en el anciano; Hablemos de patología articular); Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 356-373†",
      "cols": [
       "Entidad",
@@ -5425,7 +5431,7 @@
     "sm3"
    ],
    "unidad": "UP3 · El adulto mayor en su vida cotidiana II",
-   "definicion": "Conjunto de opiniones, creencias y sentimientos de una persona acerca de su propio cuerpo y su aspecto físico. Tener una imagen corporal positiva es sentirse bastante satisfecho con el propio aspecto, valorar el cuerpo por sus capacidades y aceptar sus imperfecciones. Fuente: Material de la cátedra (lectura sobre adulto mayor e imagen corporal); Dolto (imagen inconsciente del cuerpo).",
+   "definicion": "Conjunto de opiniones, creencias y sentimientos de una persona acerca de su propio cuerpo y su aspecto físico. Tener una imagen corporal positiva es sentirse bastante satisfecho con el propio aspecto, valorar el cuerpo por sus capacidades y aceptar sus imperfecciones.",
    "diagnostico": [
     "Cuerpo anatómico, cuerpo erógeno y cuerpo simbólico: el cuerpo es una construcción relacional: se forma a partir de la relación con el otro (la madre, la mirada del entorno), que le da forma y unidad y es «espejo». La imagen inconsciente del cuerpo (Dolto) y la imagen corporal consciente se reelaboran a lo largo de la vida.",
     "El adulto mayor se encuentra con un cuerpo cambiante (arrugas, pérdida de masa muscular, canas, menor movilidad) y con una sociedad que lo juzga por su aspecto: «¿cómo me veo?» y «¿cómo me ven?». El cuento «La otra» muestra esa extrañeza ante el espejo y la adaptación progresiva a una nueva imagen.",
@@ -5438,12 +5444,12 @@
     "sociedad": "Guía SIAM NikaMed",
     "anio": "",
     "tipo": "libro",
-    "nota": "† = dato general de práctica clínica, a verificar con la guía vigente."
+    "nota": "† = dato general de práctica clínica, a verificar con la guía vigente. Verificada el 6/12/2026. Sin cotejo contra Harrison: es contenido de psicología (Salvarezza, Kübler-Ross, Erikson) del material de la cátedra."
    },
    "estado": "verificar",
    "clasificaciones": [
     {
-     "titulo": "Pérdidas y duelos en la vejez",
+     "titulo": "Tipo de pérdida",
      "fuente": "Material de la cátedra; Salvarezza L., Psicogeriatría, cap. 4 «Percepción de control, auto-concepto y bienestar en el anciano» (1998)",
      "cols": [
       "Tipo de pérdida",
@@ -5474,7 +5480,7 @@
      ]
     },
     {
-     "titulo": "Pérdidas y duelos en la vejez · Fase del duelo (Kübler-Ross)",
+     "titulo": "Fase del duelo (Kübler-Ross)",
      "fuente": "Modelo de Kübler-Ross†; no son fases lineales: pueden mezclarse y repetirse",
      "cols": [
       "Fase del duelo (Kübler-Ross)",
@@ -5555,7 +5561,7 @@
     "sm3"
    ],
    "unidad": "UP3 · El adulto mayor en su vida cotidiana II",
-   "definicion": "Acontecimiento involuntario que hace que la persona pierda el equilibrio y caiga al suelo o a un nivel inferior; «desde la propia altura» = caída desde la posición de pie o sentado. Síndrome de caídas: ≥ 2 caídas en 6 meses o una caída con lesión. Fuente: Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 26 y 477; Material de la cátedra.",
+   "definicion": "Acontecimiento involuntario que hace que la persona pierda el equilibrio y caiga al suelo o a un nivel inferior; «desde la propia altura» = caída desde la posición de pie o sentado. Síndrome de caídas: ≥ 2 caídas en 6 meses o una caída con lesión.",
    "diagnostico": [
     "Anamnesis: circunstancias (¿hubo pródromo, pérdida de conocimiento, dolor de pecho, palpitaciones, mareo al pararse?), antecedentes de caídas, fármacos, alcohol, visión y audición, incontinencia, miedo a caer.",
     "Examen físico: presión arterial y frecuencia cardíaca acostado y de pie (ortostatismo), auscultación cardíaca (soplos, arritmia), examen neurológico (fuerza, sensibilidad, reflejos, ataxia, signos extrapiramidales), visión y audición, pies y calzado, articulaciones.",
@@ -5589,7 +5595,8 @@
     "guia": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 26; Material de la cátedra",
     "sociedad": "Guía SIAM NikaMed",
     "anio": "",
-    "tipo": "libro"
+    "tipo": "libro",
+    "nota": "Verificada el 6/12/2026. Cotejo parcial con Harrison cap. 26: figuran las pruebas funcionales (Levántate y anda) y la evaluación de las caídas. Las cifras de frecuencia son las habituales de la literatura geriátrica."
    },
    "estado": "verificar",
    "anatomia": [
@@ -5665,7 +5672,7 @@
      ]
     },
     {
-     "titulo": "Evaluación tras una caída",
+     "titulo": "Causa de la caída",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 26; Material de la cátedra",
      "cols": [
       "Causa de la caída",
@@ -5716,21 +5723,22 @@
     "sm3"
    ],
    "unidad": "UP3 · El adulto mayor en su vida cotidiana II",
-   "definicion": "En la UP 1 se estudió el mecanismo y los efectos adversos generales de los AINE y el paracetamol. Acá se completa el programa de la UP 3: estructura química y clasificación, farmacocinética, aplicaciones (analgésica, antiinflamatoria, antifebril y cardioprotectora), interacciones, contraindicaciones y consideraciones particulares de los inhibidores no selectivos de la ciclooxigenasa (salicilatos, paraaminofenoles, ácido acético, ácido propiónico y enólicos) y de los inhibidores selectivos de la COX-2.",
+   "definicion": "Farmacología: antiinflamatorios no esteroideos y analgesia no opioide en reumatología (continuación de la UP 1)",
    "fisiopatologia": [
     "Todos inhiben la ciclooxigenasa (COX) y bloquean la síntesis de prostaglandinas (PGE₂, PGI₂, tromboxano A₂). COX-1 (constitutiva) protege el estómago, el riñón y las plaquetas: su inhibición explica úlcera, sangrado y lesión renal. COX-2 (inducible) produce las prostaglandinas de la inflamación, el dolor y la fiebre: su inhibición explica la eficacia.",
-    "Fuente: Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 42; módulo de AINE de la UP 1."
+    ""
    ],
    "fuente": {
     "guia": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 42; Material de la cátedra",
     "sociedad": "Guía SIAM NikaMed",
     "anio": "",
-    "tipo": "libro"
+    "tipo": "libro",
+    "nota": "Verificada el 6/12/2026. Sin cotejo contra el original de Goodman y Gilman (el libro no está disponible en el equipo): las dosis y equivalencias son las estándar."
    },
    "estado": "verificar",
    "clasificaciones": [
     {
-     "titulo": "Clasificación y características de cada familia",
+     "titulo": "Familia",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 42; Material de la cátedra",
      "cols": [
       "Familia",
@@ -5781,7 +5789,7 @@
     "sm3"
    ],
    "unidad": "UP3 · El adulto mayor en su vida cotidiana II",
-   "definicion": "Los glucocorticoides son los antiinflamatorios e inmunosupresores más potentes. En el adulto mayor son muy útiles (polimialgia, arteritis, artritis, EPOC, hipercalcemia) pero muy riesgosos (osteoporosis, diabetes, infecciones, hipertensión, psicosis). El programa pide mecanismo de acción, farmacocinética, aplicaciones terapéuticas, indicaciones, contraindicaciones, efectos secundarios e interacciones. Este módulo sigue a Goodman y Gilman (cap. 50).",
+   "definicion": "Los glucocorticoides son los antiinflamatorios e inmunosupresores más potentes. En el adulto mayor son muy útiles (polimialgia, arteritis, artritis, EPOC, hipercalcemia) pero muy riesgosos (osteoporosis, diabetes, infecciones, hipertensión, psicosis).",
    "fisiopatologia": [
     "Mecanismo genómico (horas): el glucocorticoide atraviesa la membrana, se une al receptor de glucocorticoides (GR) citoplasmático; el complejo pasa al núcleo y reprime la transcripción de genes inflamatorios (inhibe NF-κB y AP-1: baja IL-1, IL-2, IL-6, TNF-α, COX-2) y activa genes antiinflamatorios (anexina-1/lipocortina, IκB, MKP-1). También reduce eosinófilos, linfocitos T y la migración de neutrófilos.",
     "Efectos metabólicos y mineralocorticoides: estimulan la gluconeogénesis, la proteólisis muscular y la redistribución de la grasa; algunos (hidrocortisona, fludrocortisona) retienen sodio y agua (receptor mineralocorticoide).",
@@ -5794,12 +5802,13 @@
     "guia": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 50",
     "sociedad": "Guía SIAM NikaMed",
     "anio": "",
-    "tipo": "libro"
+    "tipo": "libro",
+    "nota": "Verificada el 6/12/2026. Sin cotejo contra el original de Goodman y Gilman (el libro no está disponible en el equipo): las dosis y equivalencias son las estándar."
    },
    "estado": "verificar",
    "clasificaciones": [
     {
-     "titulo": "Mecanismo de acción y farmacocinética",
+     "titulo": "Corticoide",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 50",
      "cols": [
       "Corticoide",
@@ -5888,7 +5897,7 @@
      ]
     },
     {
-     "titulo": "Efectos adversos: son dosis y tiempo dependientes",
+     "titulo": "Sistema",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 50",
      "cols": [
       "Sistema",
@@ -5944,7 +5953,7 @@
     "sm3"
    ],
    "unidad": "UP3 · El adulto mayor en su vida cotidiana II",
-   "definicion": "Fármacos de acción lenta (efecto a las 4-8 semanas) que mejoran los síntomas de la artrosis y pueden persistir tras suspenderlos. Se los llama también condroprotectores, aunque no hay evidencia sólida de que modifiquen la evolución. Fuente: Material de la cátedra; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 371; Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 42†.",
+   "definicion": "Fármacos de acción lenta (efecto a las 4-8 semanas) que mejoran los síntomas de la artrosis y pueden persistir tras suspenderlos. Se los llama también condroprotectores, aunque no hay evidencia sólida de que modifiquen la evolución.",
    "contraste": {
     "estado": "difiere",
     "fuente": "Diferencias entre fuentes: ¿sirven los condroprotectores?",
@@ -5959,12 +5968,12 @@
     "sociedad": "Guía SIAM NikaMed",
     "anio": "",
     "tipo": "libro",
-    "nota": "† = dato general de práctica clínica, a verificar con la guía vigente."
+    "nota": "† = dato general de práctica clínica, a verificar con la guía vigente. Verificada el 6/12/2026. Sin cotejo contra el original de Goodman y Gilman (el libro no está disponible en el equipo): las dosis y equivalencias son las estándar."
    },
    "estado": "verificar",
    "clasificaciones": [
     {
-     "titulo": "Farmacología · Fármaco",
+     "titulo": "Farmacología · cuadro",
      "fuente": "Material de la cátedra; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 371†; † = práctica clínica",
      "cols": [
       "Fármaco",
@@ -6016,7 +6025,7 @@
     "sm3"
    ],
    "unidad": "UP3 · El adulto mayor en su vida cotidiana II",
-   "definicion": "Los antigotosos se dividen en dos grandes grupos: los que tratan la inflamación aguda (AINE, colchicina, glucocorticoides) y los que bajan el urato (inhibidores de la xantina oxidasa y uricosúricos). El programa pide definición, mecanismos de acción, farmacocinética, indicaciones, contraindicaciones y efectos adversos. Este módulo sigue a Goodman (cap. 42) y a la clase de la cátedra.",
+   "definicion": "Los antigotosos se dividen en dos grandes grupos: los que tratan la inflamación aguda (AINE, colchicina, glucocorticoides) y los que bajan el urato (inhibidores de la xantina oxidasa y uricosúricos).",
    "banderas": [
     "Iniciar el hipouricemiante en plena crisis o a dosis altas sin profilaxis: empeora los ataques.",
     "Dar colchicina a dosis plenas con ERC o con claritromicina: toxicidad grave.",
@@ -6026,12 +6035,13 @@
     "guia": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 42; Material de la cátedra",
     "sociedad": "Guía SIAM NikaMed",
     "anio": "",
-    "tipo": "libro"
+    "tipo": "libro",
+    "nota": "Verificada el 6/12/2026. Sin cotejo contra el original de Goodman y Gilman (el libro no está disponible en el equipo): las dosis y equivalencias son las estándar."
    },
    "estado": "verificar",
    "clasificaciones": [
     {
-     "titulo": "Farmacología · Fármaco",
+     "titulo": "Farmacología · cuadro",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 42; Material de la cátedra",
      "cols": [
       "Fármaco",
@@ -6083,7 +6093,7 @@
     "sm3"
    ],
    "unidad": "UP3 · El adulto mayor en su vida cotidiana II",
-   "definicion": "El programa pide definición, mecanismos de acción y tipos de antiparkinsonianos, los anticolinérgicos (definición, mecanismo, farmacocinética, farmacodinamia, indicaciones, efectos adversos y contraindicaciones), la levodopa (importancia de la asociación con carbidopa) y otros fármacos dopaminérgicos. Este módulo sigue a Goodman (cap. 21), a la clase de la cátedra y al seminario de neurología.",
+   "definicion": "Farmacología: antiparkinsonianos (levodopa, agonistas dopaminérgicos, IMAO-B, ICOMT, amantadina y anticolinérgicos)",
    "contraste": {
     "estado": "difiere",
     "fuente": "Diferencias entre fuentes: ¿cuál es el primer fármaco?",
@@ -6097,7 +6107,8 @@
     "guia": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 21; Material de la cátedra (antiparkinsonianos)",
     "sociedad": "Guía SIAM NikaMed",
     "anio": "",
-    "tipo": "libro"
+    "tipo": "libro",
+    "nota": "Verificada el 6/12/2026. Sin cotejo contra el original de Goodman y Gilman (el libro no está disponible en el equipo): las dosis y equivalencias son las estándar."
    },
    "estado": "verificar",
    "anatomia": [
@@ -6116,7 +6127,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Farmacología · Grupo",
+     "titulo": "Farmacología · cuadro",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 21; Material de la cátedra (antiparkinsonianos)",
      "cols": [
       "Grupo",
@@ -6174,7 +6185,7 @@
     "sm4"
    ],
    "unidad": "UP4 · El adulto mayor en su vida cotidiana III",
-   "definicion": "La funcionalidad (lo que la persona puede hacer por sí misma) es el mejor indicador de salud en el adulto mayor y lo primero que se pierde en una demencia. Este módulo enseña a medir las actividades de la vida diaria, a leer el contexto familiar y domiciliario y a cuidar al cuidador. Es la base de los módulos de delirium, demencia y Alzheimer.",
+   "definicion": "La funcionalidad (lo que la persona puede hacer por sí misma) es el mejor indicador de salud en el adulto mayor y lo primero que se pierde en una demencia. Es la base de los módulos de delirium, demencia y Alzheimer.",
    "diagnostico": [
     "Cuidador principal: suele ser una mujer de la familia (esposa, hija o nuera); cuida sin formación, sin descanso y muchas veces sin ayuda. Su salud es parte de la del paciente.",
     "Red de apoyo: familia, vecinos, centro de día, club de jubilados, cuidadores domiciliarios, PAMI/obra social (Programa de Atención Domiciliaria†), trabajo social.",
@@ -6191,7 +6202,7 @@
    "estado": "verificar",
    "clasificaciones": [
     {
-     "titulo": "El adulto mayor en el ámbito domiciliario-familiar · Nivel",
+     "titulo": "Nivel",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 477; Material de la cátedra (Psicología, UP 4)",
      "cols": [
       "Nivel",
@@ -6221,7 +6232,7 @@
      ]
     },
     {
-     "titulo": "El contexto familiar y el hogar",
+     "titulo": "Escala del cuidador",
      "fuente": "Material de la cátedra; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 477†",
      "cols": [
       "Escala del cuidador",
@@ -6252,7 +6263,7 @@
     "sm4"
    ],
    "unidad": "UP4 · El adulto mayor en su vida cotidiana III",
-   "definicion": "La depresión del adulto mayor es frecuente, grave y subdiagnosticada: se expresa distinto (menos tristeza y más quejas somáticas, apatía, irritabilidad y quejas de memoria), se confunde con demencia y aumenta el riesgo de suicidio (sobre todo en varones mayores de 75). Este módulo enseña a sospecharla, medirla y distinguirla de lo que parece depresión y no lo es.",
+   "definicion": "La depresión del adulto mayor es frecuente, grave y subdiagnosticada: se expresa distinto (menos tristeza y más quejas somáticas, apatía, irritabilidad y quejas de memoria), se confunde con demencia y aumenta el riesgo de suicidio (sobre todo en varones mayores de 75).",
    "diagnostico": [
     "Cuestionario autoadministrado o en entrevista, de respuestas sí/no, sin ítems somáticos (para no confundirlos con la enfermedad): versión de 15 ítems (GDS-15) y versión de 30 ítems.",
     "GDS-15: 0-4 normal; 5-9 sospecha de depresión leve a moderada; 10-15 depresión establecida†. GDS-30: 0-9 normal; 10-19 depresión leve; 20-30 depresión grave†.",
@@ -6277,7 +6288,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Diagnóstico diferencial en la vejez · Aspecto",
+     "titulo": "Diagnóstico diferencial en la vejez · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 477; Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 18; Material de la cátedra",
      "cols": [
       "Aspecto",
@@ -6313,7 +6324,7 @@
      ]
     },
     {
-     "titulo": "Cómo se mide: la Escala de Depresión Geriátrica (GDS) de Yesavage",
+     "titulo": "Cuadro que parece depresión",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 477; Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 18†",
      "cols": [
       "Cuadro que parece depresión",
@@ -6364,7 +6375,7 @@
     "sm4"
    ],
    "unidad": "UP4 · El adulto mayor en su vida cotidiana III",
-   "definicion": "Proceso por el cual la persona mayor recuerda y relata su pasado; Butler la describió como una «revisión de vida» para dar sentido a la propia historia y elaborar los duelos (Erikson: integridad frente a desesperanza). Se usa en talleres de reminiscencia y en la terapia de reminiscencia de las demencias con fotos, música y objetos. Fuente: Material de la cátedra (Psicología); Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 477†.",
+   "definicion": "Proceso por el cual la persona mayor recuerda y relata su pasado; Butler la describió como una «revisión de vida» para dar sentido a la propia historia y elaborar los duelos (Erikson: integridad frente a desesperanza). Se usa en talleres de reminiscencia y en la terapia de reminiscencia de las demencias con fotos, música y objetos.",
    "fisiopatologia": [
     "Gradiente temporal (ley de Ribot): en la demencia de tipo Alzheimer se pierde primero la memoria reciente y se conserva más tiempo la remota: por eso el paciente cuenta con detalle historias de su juventud y no recuerda qué comió. Esto no es reminiscencia sana: es un signo de déficit.",
     "Reminiscencia normal frente a confabulación: la primera relata hechos verdaderos, con sentido y emoción; la confabulación llena los huecos de memoria con datos falsos sin intención de mentir (síndrome de Korsakoff, demencias).",
@@ -6394,7 +6405,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Trastornos mnésicos frente a reminiscencia · Cuadro",
+     "titulo": "Cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 29-30; Material de la cátedra (Psicología, UP 4)",
      "cols": [
       "Cuadro",
@@ -6440,7 +6451,7 @@
     "sm4"
    ],
    "unidad": "UP4 · El adulto mayor en su vida cotidiana III",
-   "definicion": "A) Alteración de la atención (capacidad de dirigir, focalizar y mantener la atención) y de la conciencia (orientación al entorno). B) Inicio agudo (horas a días) y curso fluctuante a lo largo del día. C) Otra alteración cognitiva (memoria, orientación, lenguaje, visuoespacial, percepción). D) No se explica mejor por un trastorno neurocognitivo previo ni ocurre en coma. E) Evidencia de una causa médica, intoxicación o abstinencia, o efecto de un fármaco. Fuente: Harrison, Principios de Medicina Interna, 21.ª ed.",
+   "definicion": "A) Alteración de la atención (capacidad de dirigir, focalizar y mantener la atención) y de la conciencia (orientación al entorno). B) Inicio agudo (horas a días) y curso fluctuante a lo largo del día. C) Otra alteración cognitiva (memoria, orientación, lenguaje, visuoespacial, percepción). D) No se explica mejor por un trastorno neurocognitivo previo ni ocurre en coma. E) Evidencia de una causa médica, intoxicación o abstinencia, o efecto de un fármaco.",
    "banderas": [
     "Dar benzodiacepinas «para que duerma» (empeoran la confusión). Contener físicamente sin necesidad (aumenta la agitación y las lesiones). Atribuirlo a la demencia y no buscar la causa. Tratar con haloperidol a todos o dejar el antipsicótico indefinidamente (se retira cuando cede el cuadro)."
    ],
@@ -6468,7 +6479,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Delirium (síndrome confusional agudo) y delirios (ideas delirantes) · Variante",
+     "titulo": "Variante",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 27; Material de la cátedra",
      "cols": [
       "Variante",
@@ -6494,7 +6505,7 @@
      ]
     },
     {
-     "titulo": "Delirium (síndrome confusional agudo) y delirios (ideas delirantes) · Método de evaluación",
+     "titulo": "Método de evaluación",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 27†",
      "cols": [
       "Método de evaluación",
@@ -6576,7 +6587,7 @@
      ]
     },
     {
-     "titulo": "Tratamiento: causa, entorno y, solo si hace falta, fármacos",
+     "titulo": "Medida no farmacológica (programa HELP)",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 27; Material de la cátedra†",
      "cols": [
       "Medida no farmacológica (programa HELP)",
@@ -6617,7 +6628,7 @@
      ]
     },
     {
-     "titulo": "Delirios (ideas delirantes): concepto, clasificación y manejo",
+     "titulo": "Tipo de delirio",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 451 y 29†; Material de la cátedra",
      "cols": [
       "Tipo de delirio",
@@ -6658,7 +6669,7 @@
      ]
     },
     {
-     "titulo": "Delirios (ideas delirantes): concepto, clasificación y manejo · Causa de delirios en el ad",
+     "titulo": "Causa de delirios en el adulto mayor",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 29 y 451†",
      "cols": [
       "Causa de delirios en el adulto mayor",
@@ -6709,7 +6720,7 @@
     "sm4"
    ],
    "unidad": "UP4 · El adulto mayor en su vida cotidiana III",
-   "definicion": "Declive cognitivo significativo en uno o más dominios (atención compleja, función ejecutiva, aprendizaje y memoria, lenguaje, perceptivo-motor o cognición social), documentado por una prueba estandarizada, que interfiere con la independencia (al menos AVD instrumentales), no ocurre solo durante un delirium y no se explica mejor por otro trastorno mental. Fuente: Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 29;",
+   "definicion": "Declive cognitivo significativo en uno o más dominios (atención compleja, función ejecutiva, aprendizaje y memoria, lenguaje, perceptivo-motor o cognición social), documentado por una prueba estandarizada, que interfiere con la independencia (al menos AVD instrumentales), no ocurre solo durante un delirium y no se explica mejor por otro trastorno mental.",
    "fisiopatologia": [
     "Alzheimer: acumulación de β-amiloide (placas) y de proteína tau hiperfosforilada (ovillos) con pérdida sináptica y neuronal y déficit colinérgico.",
     "Vascular: infartos corticales o subcorticales y enfermedad de pequeño vaso (lipohialinosis, angiopatía amiloide).",
@@ -6735,7 +6746,7 @@
       },
       {
        "etiqueta": "Cuidador y familia",
-       "texto": "educación, apoyo psicológico, descanso y recursos (ver el módulo de actividades cotidianas)."
+       "texto": "educación, apoyo psicológico, descanso y recursos."
       },
       {
        "etiqueta": "Aspectos legales y éticos",
@@ -6768,7 +6779,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Demencia · Etiología",
+     "titulo": "Etiología",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 29; Farreras-Rozman, Medicina Interna, 20.ª ed.†",
      "cols": [
       "Etiología",
@@ -6809,7 +6820,7 @@
      ]
     },
     {
-     "titulo": "Demencia · Causa tratable de deterioro cognitivo",
+     "titulo": "Causa tratable de deterioro cognitivo",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 29 y 477",
      "cols": [
       "Causa tratable de deterioro cognitivo",
@@ -6901,7 +6912,7 @@
      ]
     },
     {
-     "titulo": "Diagnóstico: de la entrevista al laboratorio y la imagen · Escala",
+     "titulo": "Escala",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 29†",
      "cols": [
       "Escala",
@@ -6961,7 +6972,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Mini-Mental State Examination (MMSE) · Área",
+     "titulo": "Mini-Mental State Examination · cuadro",
      "fuente": "Allegri y cols., Grupo de Neuropsicología Clínica de la Sociedad Neurológica Argentina, Rev Neurol Arg 1999;24(1):31-35 (material de la cátedra); Harrison, Principios de Medicina Interna, 21.ª ed. (20",
      "cols": [
       "Área",
@@ -7039,7 +7050,7 @@
      ]
     },
     {
-     "titulo": "Errores típicos al administrarlo",
+     "titulo": "Error",
      "fuente": "Allegri y cols., Grupo de Neuropsicología Clínica de la Sociedad Neurológica Argentina, Rev Neurol Arg 1999;24(1):31-35 (material de la cátedra)",
      "cols": [
       "Error",
@@ -7090,7 +7101,7 @@
     "sm4"
    ],
    "unidad": "UP4 · El adulto mayor en su vida cotidiana III",
-   "definicion": "Es la causa más frecuente de demencia y el cuadro neurodegenerativo más tomado. Se caracteriza por amnesia episódica progresiva seguida de afasia, apraxia, agnosia y trastornos de conducta. Se estudia con Harrison (cap. 431) y la patología de Robbins. El programa pide: definición, epidemiología, etiología, anatomía patológica, fisiopatología, cuadro clínico, diagnóstico, diferenciales, evolución y tratamiento.",
+   "definicion": "Es la causa más frecuente de demencia y el cuadro neurodegenerativo más tomado. Se caracteriza por amnesia episódica progresiva seguida de afasia, apraxia, agnosia y trastornos de conducta. Se estudia con Harrison (cap. 431) y la patología de Robbins.",
    "diagnostico": [
     "Clínico: historia de declive progresivo y gradual de la memoria episódica con otro déficit cognitivo, excluyendo otras causas (criterios NIA-AA: EA probable, posible y definitiva por anatomía patológica).",
     "Estudios que apoyan: RMN/TC con atrofia temporal medial, PET-FDG con hipometabolismo temporoparietal, LCR con Aβ42 bajo y tau/p-tau elevadas, PET amiloide positivo; no se piden de rutina.",
@@ -7120,7 +7131,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Enfermedad de Alzheimer · Aspecto",
+     "titulo": "Enfermedad de Alzheimer · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 431; Robbins y Kumar, Patología humana, 11.ª ed. (Elsevier, 2024), cap. 21",
      "cols": [
       "Aspecto",
@@ -7150,7 +7161,7 @@
      ]
     },
     {
-     "titulo": "Anatomía patológica y fisiopatología",
+     "titulo": "Hallazgo",
      "fuente": "Robbins y Kumar, Patología humana, 11.ª ed. (Elsevier, 2024), cap. 21; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 431",
      "cols": [
       "Hallazgo",
@@ -7186,7 +7197,7 @@
      ]
     },
     {
-     "titulo": "Cuadro clínico: de los olvidos al final",
+     "titulo": "Estadio",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 431",
      "cols": [
       "Estadio",
@@ -7212,7 +7223,7 @@
      ]
     },
     {
-     "titulo": "Tratamiento",
+     "titulo": "Objetivo",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 431; Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 21†",
      "cols": [
       "Objetivo",
@@ -7283,7 +7294,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Otras enfermedades neurodegenerativas y demencias · Entidad",
+     "titulo": "Otras enfermedades neurodegenerativas y demencias · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 29 y 432-434; Robbins y Kumar, Patología humana, 11.ª ed. (Elsevier, 2024), cap. 21†",
      "cols": [
       "Entidad",
@@ -7343,7 +7354,7 @@
      ]
     },
     {
-     "titulo": "Otras enfermedades neurodegenerativas y demencias · Criterio",
+     "titulo": "Criterio",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 29 y 431-434",
      "cols": [
       "Criterio",
@@ -7401,7 +7412,7 @@
     "sm4"
    ],
    "unidad": "UP4 · El adulto mayor en su vida cotidiana III",
-   "definicion": "La estenosis aórtica (EA) es la obstrucción al vaciado del ventrículo izquierdo a nivel de la válvula aórtica. En el adulto mayor es casi siempre calcificada y degenerativa. Tiene un largo período asintomático y, cuando aparecen angina, síncope o insuficiencia cardíaca, la supervivencia cae de forma marcada si no se reemplaza la válvula. El programa pide: definición, etiología, fisiopatogenia, cuadro clínico, diagnóstico, diferenciales, evolución y tratamiento.",
+   "definicion": "La estenosis aórtica (EA) es la obstrucción al vaciado del ventrículo izquierdo a nivel de la válvula aórtica. En el adulto mayor es casi siempre calcificada y degenerativa. Tiene un largo período asintomático y, cuando aparecen angina, síncope o insuficiencia cardíaca, la supervivencia cae de forma marcada si no se reemplaza la válvula.",
    "banderas": [
     "La decisión se toma con una valoración geriátrica: fragilidad (velocidad de marcha de 5 m, fuerza de prensión), función cognitiva (MMSE), AVD (Katz), desnutrición (albúmina), comorbilidades y expectativa de vida, además de las preferencias del paciente. Una demencia avanzada y una fragilidad extrema pueden contraindicar una intervención."
    ],
@@ -7429,7 +7440,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Estenosis aórtica · Aspecto",
+     "titulo": "Estenosis aórtica · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 261",
      "cols": [
       "Aspecto",
@@ -7455,7 +7466,7 @@
      ]
     },
     {
-     "titulo": "Estenosis aórtica · Síntoma",
+     "titulo": "Síntoma",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 261",
      "cols": [
       "Síntoma",
@@ -7485,7 +7496,7 @@
      ]
     },
     {
-     "titulo": "Diagnóstico",
+     "titulo": "Hallazgo",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 261",
      "cols": [
       "Hallazgo",
@@ -7592,7 +7603,7 @@
     "sm4"
    ],
    "unidad": "UP4 · El adulto mayor en su vida cotidiana III",
-   "definicion": "La estenosis mitral (EM) es la obstrucción del llenado del ventrículo izquierdo por el estrechamiento de la válvula mitral. Su causa casi siempre es la fiebre reumática, aunque en el anciano puede deberse a la calcificación del anillo. Se manifiesta con disnea, fibrilación auricular, hipertensión pulmonar y embolias. El programa pide definición, etiología, fisiopatogenia, clínica, diagnóstico, diferenciales, evolución y tratamiento.",
+   "definicion": "La estenosis mitral (EM) es la obstrucción del llenado del ventrículo izquierdo por el estrechamiento de la válvula mitral. Su causa casi siempre es la fiebre reumática, aunque en el anciano puede deberse a la calcificación del anillo. Se manifiesta con disnea, fibrilación auricular, hipertensión pulmonar y embolias.",
    "fuente": {
     "guia": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 263",
     "sociedad": "Guía SIAM NikaMed",
@@ -7617,7 +7628,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Estenosis mitral · Aspecto",
+     "titulo": "Estenosis mitral · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 263",
      "cols": [
       "Aspecto",
@@ -7643,7 +7654,7 @@
      ]
     },
     {
-     "titulo": "Estenosis mitral · Síntoma o signo",
+     "titulo": "Síntoma o signo",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 263",
      "cols": [
       "Síntoma o signo",
@@ -7778,7 +7789,7 @@
     "sm4"
    ],
    "unidad": "UP4 · El adulto mayor en su vida cotidiana III",
-   "definicion": "Las estenosis tricuspídea y pulmonar son mucho menos frecuentes que las izquierdas. El programa pide sus características generales: la tricuspídea es casi siempre reumática y se asocia a la estenosis mitral; la pulmonar es casi siempre congénita.",
+   "definicion": "Las estenosis tricuspídea y pulmonar son mucho menos frecuentes que las izquierdas.",
    "fuente": {
     "guia": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 266-267",
     "sociedad": "Guía SIAM NikaMed",
@@ -7802,7 +7813,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Otras valvulopatías estenóticas · Aspecto",
+     "titulo": "Otras valvulopatías estenóticas · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 266-267",
      "cols": [
       "Aspecto",
@@ -7858,7 +7869,7 @@
     "sm4"
    ],
    "unidad": "UP4 · El adulto mayor en su vida cotidiana III",
-   "definicion": "La catarata es la opacificación del cristalino y la primera causa de ceguera reversible en el mundo. En el adulto mayor es casi siempre senil y se cura con cirugía (facoemulsificación con implante de lente intraocular), una de las operaciones más eficaces y frecuentes. El programa pide definición, epidemiología, etiología, fisiopatología, clínica, diagnóstico, diferenciales, evolución y tratamiento.",
+   "definicion": "La catarata es la opacificación del cristalino y la primera causa de ceguera reversible en el mundo. En el adulto mayor es casi siempre senil y se cura con cirugía (facoemulsificación con implante de lente intraocular), una de las operaciones más eficaces y frecuentes.",
    "diagnostico": [
     "Examen oftalmológico: agudeza visual, reflejo rojo (oscuridad o sombras), lámpara de hendidura con pupila dilatada y fondo de ojo (descartar patología retiniana que limite el resultado).",
     "Diferenciales: glaucoma, DMAE, retinopatía diabética, opacidades corneales, desprendimiento de retina y neuropatía óptica: se pesquisan siempre antes de atribuir la pérdida a la catarata.",
@@ -7874,7 +7885,7 @@
    "estado": "verificar",
    "clasificaciones": [
     {
-     "titulo": "Catarata · Aspecto",
+     "titulo": "Catarata · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 32; Kanski, Oftalmología clínica",
      "cols": [
       "Aspecto",
@@ -7904,7 +7915,7 @@
      ]
     },
     {
-     "titulo": "Catarata · Síntoma o signo",
+     "titulo": "Síntoma o signo",
      "fuente": "Kanski, Oftalmología clínica; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 32",
      "cols": [
       "Síntoma o signo",
@@ -8006,7 +8017,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Glaucoma · Aspecto",
+     "titulo": "Glaucoma · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 32; Kanski, Oftalmología clínica",
      "cols": [
       "Aspecto",
@@ -8119,7 +8130,7 @@
    "estado": "verificar",
    "clasificaciones": [
     {
-     "titulo": "Degeneración macular asociada a la edad (DMAE) · Aspecto",
+     "titulo": "Degeneración macular asociada a la edad · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 32; Kanski, Oftalmología clínica",
      "cols": [
       "Aspecto",
@@ -8175,14 +8186,14 @@
     "sm4"
    ],
    "unidad": "UP4 · El adulto mayor en su vida cotidiana III",
-   "definicion": "Los antidemenciales mejoran los síntomas (cognición, función y conducta) durante un tiempo limitado, pero no detienen la enfermedad. Hay dos grupos: los inhibidores de la colinesterasa (donepezilo, rivastigmina, galantamina) para la demencia leve a moderada y la memantina para la moderada a grave; además aparecen los anticuerpos antiamiloide. El programa pide mecanismo de acción, tipos, farmacocinética, farmacodinamia, indicaciones, efectos adversos y contraindicaciones. Fuente: Goodman y Gilman, cap. 21 y 12.",
+   "definicion": "Los antidemenciales mejoran los síntomas (cognición, función y conducta) durante un tiempo limitado, pero no detienen la enfermedad. Hay dos grupos: los inhibidores de la colinesterasa (donepezilo, rivastigmina, galantamina) para la demencia leve a moderada y la memantina para la moderada a grave; además aparecen los anticuerpos antiamiloide.",
    "contraste": {
     "estado": "difiere",
     "fuente": "Diferencias entre fuentes: anticuerpos antiamiloide y otros «antidemenciales»",
     "puntos": [
      "Goodman y Gilman (cap. 21): los anticuerpos antiamiloide por vía intravenosa (aducanumab, lecanemab, donanemab) eliminan placas; la evidencia clínica es modesta y hay riesgo de ARIA (edema y hemorragias cerebrales); requieren RM de control.",
      "Cátedra: menciona la «nueva era» con el primer anticuerpo monoclonal antiamiloide (aducanumab); hoy el aducanumab se retiró y se usan lecanemab y donanemab en Alzheimer temprano, con disponibilidad limitada en Argentina†.",
-     "Otros fármacos: vitamina E, ginkgo biloba, piracetam, cerebrolisina y los «neuroprotectores» no tienen eficacia demostrada (ver el módulo de neurotrópicos de la UP 2); no se recomiendan."
+     "Otros fármacos: vitamina E, ginkgo biloba, piracetam, cerebrolisina y los «neuroprotectores» no tienen eficacia demostrada; no se recomiendan."
     ]
    },
    "fuente": {
@@ -8209,7 +8220,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Farmacología · Característica",
+     "titulo": "Característica",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 21 (cuadro 21-1); Material de la cátedra†",
      "cols": [
       "Característica",
@@ -8274,7 +8285,7 @@
     "sm4"
    ],
    "unidad": "UP4 · El adulto mayor en su vida cotidiana III",
-   "definicion": "En la demencia, agitación, agresividad, delirios, alucinaciones, insomnio, apatía y depresión son muy frecuentes y generan la mayor carga familiar. La primera línea es no farmacológica; los psicofármacos se usan solo cuando hay sufrimiento o riesgo, en la dosis más baja, por el menor tiempo posible y con reevaluación periódica. Este módulo cubre mecanismo, tipos, farmacocinética, farmacodinamia, indicaciones, efectos adversos y contraindicaciones.",
+   "definicion": "En la demencia, agitación, agresividad, delirios, alucinaciones, insomnio, apatía y depresión son muy frecuentes y generan la mayor carga familiar. La primera línea es no farmacológica; los psicofármacos se usan solo cuando hay sufrimiento o riesgo, en la dosis más baja, por el menor tiempo posible y con reevaluación periódica.",
    "banderas": [
     "Benzodiacepinas y Z-drugs (caídas, fracturas, delirium), antipsicóticos típicos o atípicos en demencia sin necesidad (mortalidad), antidepresivos tricíclicos y paroxetina (anticolinérgicos), antihistamínicos de primera generación (difenhidramina) y anticolinérgicos (oxibutinina, biperideno).",
     "Cuando se necesita un psicofármaco, que sea el de menor riesgo, a dosis mínima y con fecha de revisión."
@@ -8289,7 +8300,7 @@
    "estado": "verificar",
    "clasificaciones": [
     {
-     "titulo": "Farmacología · Síntoma conductual",
+     "titulo": "Síntoma conductual",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 18-19 y 22; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 29†",
      "cols": [
       "Síntoma conductual",
@@ -8330,7 +8341,7 @@
      ]
     },
     {
-     "titulo": "Farmacología · Grupo",
+     "titulo": "Farmacología · cuadro",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 18, 19 y 22",
      "cols": [
       "Grupo",
@@ -8419,7 +8430,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Insuficiencia aórtica · Aspecto",
+     "titulo": "Insuficiencia aórtica · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 262",
      "cols": [
       "Aspecto",
@@ -8615,7 +8626,7 @@
      ]
     },
     {
-     "titulo": "Diagnóstico · Parámetro",
+     "titulo": "Diagnóstico (6)",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 262; Manual Washington de Ecocardiografía, 2.ª ed., cap. 10 (cifras de corte ACC/AHA)†",
      "cols": [
       "Parámetro",
@@ -8707,7 +8718,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Insuficiencia mitral · Aspecto",
+     "titulo": "Insuficiencia mitral · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 264",
      "cols": [
       "Aspecto",
@@ -8749,7 +8760,7 @@
      ]
     },
     {
-     "titulo": "Etiología: el mecanismo manda (clasificación de Carpentier)",
+     "titulo": "Tipo (Carpentier)",
      "fuente": "Manual Washington de Ecocardiografía, 2.ª ed., cap. 11; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 264",
      "cols": [
       "Tipo (Carpentier)",
@@ -8857,7 +8868,7 @@
      ]
     },
     {
-     "titulo": "Diagnóstico · Parámetro",
+     "titulo": "Diagnóstico (5)",
      "fuente": "Manual Washington de Ecocardiografía, 2.ª ed., cap. 11 (Tabla 11-1); cifras de corte ACC/AHA†",
      "cols": [
       "Parámetro",
@@ -8972,7 +8983,7 @@
    "estado": "verificar",
    "clasificaciones": [
     {
-     "titulo": "Prolapso de la válvula mitral · Aspecto",
+     "titulo": "Prolapso de la válvula mitral · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 265; Manual Washington de Ecocardiografía, 2.ª ed., cap. 11",
      "cols": [
       "Aspecto",
@@ -9008,7 +9019,7 @@
      ]
     },
     {
-     "titulo": "Prolapso de la válvula mitral · Hallazgo",
+     "titulo": "Hallazgo",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 265",
      "cols": [
       "Hallazgo",
@@ -9039,7 +9050,7 @@
      ]
     },
     {
-     "titulo": "Prolapso de la válvula mitral · Complicación",
+     "titulo": "Complicación",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 265†",
      "cols": [
       "Complicación",
@@ -9080,7 +9091,7 @@
     "sm5"
    ],
    "unidad": "UP5 · El adulto mayor en su vida cotidiana IV",
-   "definicion": "Las insuficiencias tricuspídea y pulmonar son menos frecuentes en la clínica y suelen ser funcionales: la válvula es normal y falla el ventrículo derecho (dilatado por hipertensión pulmonar o por insuficiencia del lado izquierdo). El programa pide sus características generales: etiología, clínica, diagnóstico y manejo.",
+   "definicion": "Las insuficiencias tricuspídea y pulmonar son menos frecuentes en la clínica y suelen ser funcionales: la válvula es normal y falla el ventrículo derecho (dilatado por hipertensión pulmonar o por insuficiencia del lado izquierdo).",
    "fuente": {
     "guia": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 266-267 y 268",
     "sociedad": "Guía SIAM NikaMed",
@@ -9104,7 +9115,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Otras valvulopatías regurgitantes · Aspecto",
+     "titulo": "Otras valvulopatías regurgitantes · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 266-267 y 268",
      "cols": [
       "Aspecto",
@@ -9188,7 +9199,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Insuficiencia venosa periférica · Aspecto",
+     "titulo": "Insuficiencia venosa periférica · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 282; Robbins y Kumar, Patología humana, 11.ª ed. (Elsevier, 2024), cap. 8",
      "cols": [
       "Aspecto",
@@ -9234,7 +9245,7 @@
      ]
     },
     {
-     "titulo": "Anatomía y fisiología: por qué las venas de la pierna necesitan válvulas",
+     "titulo": "Sistema",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 282",
      "cols": [
       "Sistema",
@@ -9270,7 +9281,7 @@
      ]
     },
     {
-     "titulo": "Cuadro clínico: la clasificación CEAP",
+     "titulo": "Clase CEAP",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 282 (clasificación CEAP)†",
      "cols": [
       "Clase CEAP",
@@ -9422,7 +9433,7 @@
      ]
     },
     {
-     "titulo": "Tratamiento",
+     "titulo": "Medida",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 282",
      "cols": [
       "Medida",
@@ -9516,7 +9527,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Enfermedad tromboembólica · Aspecto",
+     "titulo": "Enfermedad tromboembólica · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 117 y 279; Robbins y Kumar, Patología humana, 11.ª ed. (Elsevier, 2024), cap. 4",
      "cols": [
       "Aspecto",
@@ -9558,7 +9569,7 @@
      ]
     },
     {
-     "titulo": "La tríada de Virchow, factor por factor",
+     "titulo": "Componente",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 117; Robbins y Kumar, Patología humana, 11.ª ed. (Elsevier, 2024), cap. 4",
      "cols": [
       "Componente",
@@ -9625,7 +9636,7 @@
      ]
     },
     {
-     "titulo": "Destino del trombo",
+     "titulo": "Evolución",
      "fuente": "Robbins y Kumar, Patología humana, 11.ª ed. (Elsevier, 2024), cap. 4",
      "cols": [
       "Evolución",
@@ -9699,7 +9710,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Trombosis venosa profunda (TVP) · Aspecto",
+     "titulo": "Trombosis venosa profunda · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 279",
      "cols": [
       "Aspecto",
@@ -9741,7 +9752,7 @@
      ]
     },
     {
-     "titulo": "Manifestaciones clínicas",
+     "titulo": "Signo o síntoma",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 279",
      "cols": [
       "Signo o síntoma",
@@ -9797,7 +9808,7 @@
      ]
     },
     {
-     "titulo": "Diagnóstico: de la probabilidad clínica al estudio por imágenes",
+     "titulo": "Variable de Wells (TVP)",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 279 (modelo de Wells)†",
      "cols": [
       "Variable de Wells (TVP)",
@@ -9847,7 +9858,7 @@
      ]
     },
     {
-     "titulo": "Diagnóstico: de la probabilidad clínica al estudio por imágenes · Puntaje de Wells",
+     "titulo": "Puntaje de Wells",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 279†",
      "cols": [
       "Puntaje de Wells",
@@ -9873,7 +9884,7 @@
      ]
     },
     {
-     "titulo": "Diagnóstico: de la probabilidad clínica al estudio por imágenes · Estudio",
+     "titulo": "Diagnóstico: de la probabilidad clínica al estudio por imágenes",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 279",
      "cols": [
       "Estudio",
@@ -10003,7 +10014,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Tromboembolismo pulmonar (TEP) · Aspecto",
+     "titulo": "Tromboembolismo pulmonar · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 279",
      "cols": [
       "Aspecto",
@@ -10049,7 +10060,7 @@
      ]
     },
     {
-     "titulo": "Cuadro clínico",
+     "titulo": "Síntoma o signo",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 279",
      "cols": [
       "Síntoma o signo",
@@ -10105,7 +10116,7 @@
      ]
     },
     {
-     "titulo": "Diagnóstico",
+     "titulo": "Variable de Wells (TEP)",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 279 (Wells para TEP)†",
      "cols": [
       "Variable de Wells (TEP)",
@@ -10143,7 +10154,7 @@
      ]
     },
     {
-     "titulo": "Diagnóstico · Puntaje de Wells (TEP)",
+     "titulo": "Puntaje de Wells (TEP)",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 279†",
      "cols": [
       "Puntaje de Wells (TEP)",
@@ -10169,7 +10180,7 @@
      ]
     },
     {
-     "titulo": "Diagnóstico · Estudio",
+     "titulo": "Diagnóstico",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 279",
      "cols": [
       "Estudio",
@@ -10225,7 +10236,7 @@
      ]
     },
     {
-     "titulo": "Estratificación del riesgo: de eso depende el tratamiento",
+     "titulo": "Categoría (ESC)",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 279 (clasificación ESC)†",
      "cols": [
       "Categoría (ESC)",
@@ -10288,7 +10299,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Precursores de melanoma · Aspecto",
+     "titulo": "Precursores de melanoma · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 76; Giménez, Cirugía (2.ª ed.), cap. 22 (Melanoma)",
      "cols": [
       "Aspecto",
@@ -10330,7 +10341,7 @@
      ]
     },
     {
-     "titulo": "Tipos de precursores y qué hacer con cada uno",
+     "titulo": "Precursor",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 76; Giménez, Cirugía (2.ª ed.), cap. 22 (Melanoma)†",
      "cols": [
       "Precursor",
@@ -10396,7 +10407,7 @@
      ]
     },
     {
-     "titulo": "Cómo reconocer una lesión sospechosa: ABCDE y «patito feo»",
+     "titulo": "Letra",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 76; Giménez, Cirugía (2.ª ed.), cap. 22 (Melanoma)",
      "cols": [
       "Letra",
@@ -10444,7 +10455,7 @@
      ]
     },
     {
-     "titulo": "Diagnóstico y abordaje terapéutico básico",
+     "titulo": "Medida",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 76",
      "cols": [
       "Medida",
@@ -10515,7 +10526,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Melanoma · Aspecto",
+     "titulo": "Melanoma · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 76; Giménez, Cirugía (2.ª ed.), cap. 22 (Melanoma)",
      "cols": [
       "Aspecto",
@@ -10557,7 +10568,7 @@
      ]
     },
     {
-     "titulo": "Melanoma · Subtipo",
+     "titulo": "Subtipo",
      "fuente": "Giménez, Cirugía (2.ª ed.), cap. 22 (Melanoma), cuadro 22-1",
      "cols": [
       "Subtipo",
@@ -10700,7 +10711,7 @@
      ]
     },
     {
-     "titulo": "Estadificación y pronóstico",
+     "titulo": "Categoría T (Breslow)",
      "fuente": "Giménez, Cirugía (2.ª ed.), cap. 22 (Melanoma), cuadro 22-2 y 22-3; AJCC†",
      "cols": [
       "Categoría T (Breslow)",
@@ -10742,7 +10753,7 @@
      ]
     },
     {
-     "titulo": "Estadificación y pronóstico · Estadio",
+     "titulo": "Estadio",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 76†",
      "cols": [
       "Estadio",
@@ -10824,7 +10835,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Enfermedad hemorroidal · Aspecto",
+     "titulo": "Enfermedad hemorroidal · cuadro",
      "fuente": "Michans, Cirugía (5.ª ed.), cap. 45 (Ano); Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 328",
      "cols": [
       "Aspecto",
@@ -10866,7 +10877,7 @@
      ]
     },
     {
-     "titulo": "Anatomía: las almohadillas y la línea pectínea",
+     "titulo": "Estructura",
      "fuente": "Michans, Cirugía (5.ª ed.), cap. 45 (Ano)",
      "cols": [
       "Estructura",
@@ -10902,7 +10913,7 @@
      ]
     },
     {
-     "titulo": "Clasificación y clínica",
+     "titulo": "Grado",
      "fuente": "Michans, Cirugía (5.ª ed.), cap. 45 (Ano), tabla 45-1",
      "cols": [
       "Grado",
@@ -10938,7 +10949,7 @@
      ]
     },
     {
-     "titulo": "Clasificación y clínica · Tipo",
+     "titulo": "Clasificación y clínica",
      "fuente": "Michans, Cirugía (5.ª ed.), cap. 45 (Ano)",
      "cols": [
       "Tipo",
@@ -11015,7 +11026,7 @@
      ]
     },
     {
-     "titulo": "Diagnóstico y diagnósticos diferenciales · Diagnóstico diferencial",
+     "titulo": "Diagnóstico diferencial",
      "fuente": "Michans, Cirugía (5.ª ed.), cap. 45 (Ano); Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 328",
      "cols": [
       "Diagnóstico diferencial",
@@ -11063,7 +11074,7 @@
     "sm5"
    ],
    "unidad": "UP5 · El adulto mayor en su vida cotidiana IV",
-   "definicion": "La osteoporosis es una enfermedad esquelética sistémica caracterizada por baja masa ósea y deterioro de la microarquitectura del hueso, con mayor fragilidad y riesgo de fractura. Es silenciosa hasta que se fractura: la fractura de cadera es una de las principales causas de discapacidad y muerte del adulto mayor. Este módulo continúa el de la unidad anterior (donde se vio la fisiopatología, el diagnóstico básico y los fármacos) y lo profundiza en riesgo, diagnóstico, diferenciales y estrategia de tratamiento.",
+   "definicion": "La osteoporosis es una enfermedad esquelética sistémica caracterizada por baja masa ósea y deterioro de la microarquitectura del hueso, con mayor fragilidad y riesgo de fractura. Es silenciosa hasta que se fractura: la fractura de cadera es una de las principales causas de discapacidad y muerte del adulto mayor.",
    "banderas": [
     "Una fractura de cadera o vertebral por un traumatismo mínimo (caída desde la propia altura) diagnostica osteoporosis aunque la DXA no llegue a −2,5. Indica tratamiento y evaluación de causas secundarias. No se espera la DXA para tratar: la «brecha de tratamiento» (menos de un tercio de los fracturados se trata) es el gran problema."
    ],
@@ -11091,7 +11102,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Osteoporosis · Aspecto",
+     "titulo": "Osteoporosis · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 411",
      "cols": [
       "Aspecto",
@@ -11169,7 +11180,7 @@
      ]
     },
     {
-     "titulo": "Clasificación: primaria y secundaria · Causa secundaria",
+     "titulo": "Causa secundaria",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 411",
      "cols": [
       "Causa secundaria",
@@ -11241,7 +11252,7 @@
      ]
     },
     {
-     "titulo": "Manifestaciones clínicas",
+     "titulo": "Fractura",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 411",
      "cols": [
       "Fractura",
@@ -11333,7 +11344,7 @@
     "sm5"
    ],
    "unidad": "UP5 · El adulto mayor en su vida cotidiana IV",
-   "definicion": "El calcio es el catión más abundante del organismo (≈ 1 kg: 99 % en el hueso). El calcio plasmático (8,5-10,5 mg/dL) se mantiene en equilibrio gracias a la PTH, la vitamina D y la calcitonina. El programa pide definición, tipos, mecanismo de acción, farmacocinética, farmacodinamia, indicaciones, efectos adversos y contraindicaciones.",
+   "definicion": "El calcio es el catión más abundante del organismo (≈ 1 kg: 99 % en el hueso). El calcio plasmático (8,5-10,5 mg/dL) se mantiene en equilibrio gracias a la PTH, la vitamina D y la calcitonina.",
    "fuente": {
     "guia": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 52; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 411",
     "sociedad": "Guía SIAM NikaMed",
@@ -11357,7 +11368,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Farmacología · Aspecto",
+     "titulo": "Farmacología · cuadro",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 52; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 411",
      "cols": [
       "Aspecto",
@@ -11399,7 +11410,7 @@
      ]
     },
     {
-     "titulo": "Farmacología · Sal de calcio",
+     "titulo": "Sal de calcio",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 52; Material de la cátedra†",
      "cols": [
       "Sal de calcio",
@@ -11457,7 +11468,7 @@
     "sm5"
    ],
    "unidad": "UP5 · El adulto mayor en su vida cotidiana IV",
-   "definicion": "La vitamina D es una prohormona liposoluble que regula la absorción intestinal de calcio y fosfato, la mineralización ósea y la función muscular. En el adulto mayor el déficit es muy frecuente (menor síntesis cutánea, menor exposición solar, menor conversión renal), con mayor riesgo de osteomalacia, osteoporosis, caídas y fracturas. El programa pide definición, farmacocinética, farmacodinamia, indicaciones, efectos adversos y contraindicaciones.",
+   "definicion": "La vitamina D es una prohormona liposoluble que regula la absorción intestinal de calcio y fosfato, la mineralización ósea y la función muscular. En el adulto mayor el déficit es muy frecuente (menor síntesis cutánea, menor exposición solar, menor conversión renal), con mayor riesgo de osteomalacia, osteoporosis, caídas y fracturas.",
    "banderas": [
     "Con dosis excesivas sostenidas aparecen sed, poliuria, náuseas, constipación, debilidad y confusión, por hipercalcemia. Se suspende la vitamina D y el calcio, se hidrata, se pueden usar glucocorticoides o bisfosfonatos y se controla el calcio. El calcitriol tiene vida media corta (la hipercalcemia se resuelve en días); el colecalciferol persiste semanas."
    ],
@@ -11471,7 +11482,7 @@
    "estado": "verificar",
    "clasificaciones": [
     {
-     "titulo": "Farmacología · Aspecto",
+     "titulo": "Farmacología · cuadro",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 52; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 411",
      "cols": [
       "Aspecto",
@@ -11513,7 +11524,7 @@
      ]
     },
     {
-     "titulo": "Farmacología · Forma",
+     "titulo": "Farmacología · cuadro (2)",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 52; Material de la cátedra†",
      "cols": [
       "Forma",
@@ -11565,7 +11576,7 @@
     "sm5"
    ],
    "unidad": "UP5 · El adulto mayor en su vida cotidiana IV",
-   "definicion": "Los «fijadores del calcio» son los fármacos que mejoran la densidad ósea y reducen las fracturas: fijan el calcio al hueso al frenar su resorción (bisfosfonatos, denosumab, raloxifeno, calcitonina, terapia hormonal) o al estimular la formación ósea (teriparatida, abaloparatida, romosozumab). Se agregan siempre a calcio y vitamina D. El programa pide mecanismo, clasificación, farmacocinética, farmacodinamia, indicaciones, efectos adversos y contraindicaciones.",
+   "definicion": "Los «fijadores del calcio» son los fármacos que mejoran la densidad ósea y reducen las fracturas: fijan el calcio al hueso al frenar su resorción (bisfosfonatos, denosumab, raloxifeno, calcitonina, terapia hormonal) o al estimular la formación ósea (teriparatida, abaloparatida, romosozumab). Se agregan siempre a calcio y vitamina D.",
    "banderas": [
     "Son efectos adversos raros pero graves de los antirresortivos potentes (bisfosfonatos y denosumab), sobre todo con uso prolongado (> 5 años) o a altas dosis oncológicas. Antes de empezar, revisión odontológica; evitar extracciones durante el tratamiento. Dolor en el muslo o la ingle sin traumatismo obliga a estudiar el fémur (Rx): fractura atípica subtrocantérica."
    ],
@@ -11602,7 +11613,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Farmacología · Grupo",
+     "titulo": "Farmacología · cuadro",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 52; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 411",
      "cols": [
       "Grupo",
@@ -11662,7 +11673,7 @@
      ]
     },
     {
-     "titulo": "Farmacología · Fármaco",
+     "titulo": "Farmacología · cuadro (2)",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 52; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 411",
      "cols": [
       "Fármaco",
@@ -11755,7 +11766,7 @@
    "estado": "verificar",
    "clasificaciones": [
     {
-     "titulo": "Farmacología · Grupo",
+     "titulo": "Farmacología · cuadro",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed.†; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 282; Material de la cátedra†",
      "cols": [
       "Grupo",
@@ -11838,7 +11849,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Farmacología · Grupo",
+     "titulo": "Farmacología · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 328",
      "cols": [
       "Grupo",
@@ -11908,7 +11919,7 @@
     "sm5"
    ],
    "unidad": "UP5 · El adulto mayor en su vida cotidiana IV",
-   "definicion": "Los anticoagulantes impiden la formación del coágulo (bloquean la cascada de la coagulación) y los fibrinolíticos disuelven el trombo ya formado (activan el plasminógeno). Los antiagregantes plaquetarios (aspirina, clopidogrel) actúan sobre las plaquetas y se ven en otras unidades. El programa pide mecanismo, tipos, farmacocinética, farmacodinamia, indicaciones, interacciones, efectos adversos y contraindicaciones.",
+   "definicion": "Los anticoagulantes impiden la formación del coágulo (bloquean la cascada de la coagulación) y los fibrinolíticos disuelven el trombo ya formado (activan el plasminógeno). Los antiagregantes plaquetarios (aspirina, clopidogrel) actúan sobre las plaquetas y se ven en otras unidades.",
    "banderas": [
     "Los DOAC están contraindicados en prótesis valvulares mecánicas, estenosis mitral moderada a grave y síndrome antifosfolípido (con peor desenlace que la warfarina). Ajustar la dosis o evitarlos en insuficiencia renal grave (ClCr < 15-30). No se monitorean con INR: si hay sangrado, se usa el antídoto específico o el concentrado de complejo protrombínico."
    ],
@@ -11931,7 +11942,7 @@
    "estado": "verificar",
    "clasificaciones": [
     {
-     "titulo": "Farmacología · Grupo",
+     "titulo": "Farmacología · cuadro",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 36; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 118",
      "cols": [
       "Grupo",
@@ -11993,7 +12004,7 @@
      ]
     },
     {
-     "titulo": "Farmacología · Manejo de INR elevado",
+     "titulo": "Manejo de INR elevado",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 118; Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 36†",
      "cols": [
       "Manejo de INR elevado",
@@ -12019,7 +12030,7 @@
      ]
     },
     {
-     "titulo": "Farmacología · Anticoagulante",
+     "titulo": "Anticoagulante",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 118; Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 36†",
      "cols": [
       "Anticoagulante",
@@ -12098,7 +12109,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Miocardiopatías genéticas · Aspecto",
+     "titulo": "Miocardiopatías genéticas · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 259; Consenso Argentino de Diagnóstico y Tratamiento de la Miocardiopatía Hipertrófica, SAC 2025 (Rev Argent Cardiol 2025;94 supl. 2)",
      "cols": [
       "Aspecto",
@@ -12140,7 +12151,7 @@
      ]
     },
     {
-     "titulo": "Miocardiopatías genéticas · Miocardiopatía",
+     "titulo": "Miocardiopatía",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 259; Consenso Argentino de Diagnóstico y Tratamiento de la Miocardiopatía Hipertrófica, SAC 2025 (Rev Argent Cardiol 2025;94 supl. 2)",
      "cols": [
       "Miocardiopatía",
@@ -12182,7 +12193,7 @@
      ]
     },
     {
-     "titulo": "Miocardiopatías genéticas · Fenocopia (diferencial)",
+     "titulo": "Fenocopia (diferencial)",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 259; Consenso Argentino de Diagnóstico y Tratamiento de la Miocardiopatía Hipertrófica, SAC 2025 (Rev Argent Cardiol 2025;94 supl. 2)",
      "cols": [
       "Fenocopia (diferencial)",
@@ -12224,7 +12235,7 @@
      ]
     },
     {
-     "titulo": "Miocardiopatías genéticas · Tratamiento",
+     "titulo": "Miocardiopatías genéticas · cuadro (4)",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 259; Consenso Argentino de Diagnóstico y Tratamiento de la Miocardiopatía Hipertrófica, SAC 2025 (Rev Argent Cardiol 2025;94 supl. 2)",
      "cols": [
       "Tratamiento",
@@ -12311,7 +12322,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Miocardiopatía hipertrófica · Aspecto",
+     "titulo": "Miocardiopatía hipertrófica · cuadro",
      "fuente": "Consenso Argentino de Diagnóstico y Tratamiento de la Miocardiopatía Hipertrófica, SAC 2025 (Rev Argent Cardiol 2025;94 supl. 2); Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 259",
      "cols": [
       "Aspecto",
@@ -12357,7 +12368,7 @@
      ]
     },
     {
-     "titulo": "Miocardiopatía hipertrófica · Hallazgo",
+     "titulo": "Hallazgo",
      "fuente": "Consenso Argentino de Diagnóstico y Tratamiento de la Miocardiopatía Hipertrófica, SAC 2025 (Rev Argent Cardiol 2025;94 supl. 2); Manual Washington de Ecocardiografía, 2.ª ed., cap. 9",
      "cols": [
       "Hallazgo",
@@ -12444,7 +12455,7 @@
      ]
     },
     {
-     "titulo": "Tratamiento",
+     "titulo": "Medida",
      "fuente": "Consenso Argentino de Diagnóstico y Tratamiento de la Miocardiopatía Hipertrófica, SAC 2025 (Rev Argent Cardiol 2025;94 supl. 2); Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 259†",
      "cols": [
       "Medida",
@@ -12535,7 +12546,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Miocardiopatía dilatada · Aspecto",
+     "titulo": "Miocardiopatía dilatada · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 259",
      "cols": [
       "Aspecto",
@@ -12581,7 +12592,7 @@
      ]
     },
     {
-     "titulo": "Miocardiopatía dilatada · Hallazgo",
+     "titulo": "Hallazgo",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 259; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Hallazgo",
@@ -12627,7 +12638,7 @@
      ]
     },
     {
-     "titulo": "Miocardiopatía dilatada · Tratamiento",
+     "titulo": "Miocardiopatía dilatada · cuadro (3)",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 259; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Tratamiento",
@@ -12728,7 +12739,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Miocardiopatía restrictiva · Aspecto",
+     "titulo": "Miocardiopatía restrictiva · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 259",
      "cols": [
       "Aspecto",
@@ -12770,7 +12781,7 @@
      ]
     },
     {
-     "titulo": "Miocardiopatía restrictiva · Causa",
+     "titulo": "Miocardiopatía restrictiva · cuadro (2)",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 259",
      "cols": [
       "Causa",
@@ -12818,7 +12829,7 @@
      ]
     },
     {
-     "titulo": "Miocardiopatía restrictiva · Hallazgo",
+     "titulo": "Hallazgo",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 259; Manual Washington de Ecocardiografía, 2.ª ed.",
      "cols": [
       "Hallazgo",
@@ -12869,7 +12880,7 @@
      ]
     },
     {
-     "titulo": "Miocardiopatía restrictiva · Dato",
+     "titulo": "Miocardiopatía restrictiva · cuadro (4)",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 259; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Dato",
@@ -12953,7 +12964,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Las miocardiopatías en situaciones clínicas especiales · Aspecto",
+     "titulo": "Las miocardiopatías en situaciones clínicas especiales · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 259; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 258†",
      "cols": [
       "Aspecto",
@@ -12991,7 +13002,7 @@
      ]
     },
     {
-     "titulo": "Las miocardiopatías en situaciones clínicas especiales · Fármaco",
+     "titulo": "Las miocardiopatías en situaciones clínicas especiales · cuadro (2)",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 258 y 259†; Prescribí por nombre genérico (Ley 25.649); verificá cobertura y disponibilidad en el PMO, el Programa Remediar y las obras ",
      "cols": [
       "Fármaco",
@@ -13047,7 +13058,7 @@
      ]
     },
     {
-     "titulo": "Las miocardiopatías en situaciones clínicas especiales · Miocardiopatía previa",
+     "titulo": "Miocardiopatía previa",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 259†",
      "cols": [
       "Miocardiopatía previa",
@@ -13118,7 +13129,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Miocardiopatía chagásica · Aspecto",
+     "titulo": "Miocardiopatía chagásica · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 227; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Aspecto",
@@ -13164,7 +13175,7 @@
      ]
     },
     {
-     "titulo": "Miocardiopatía chagásica · Forma de la fase crónica",
+     "titulo": "Forma de la fase crónica",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 227",
      "cols": [
       "Forma de la fase crónica",
@@ -13200,7 +13211,7 @@
      ]
     },
     {
-     "titulo": "Miocardiopatía chagásica · Estadio de Kuschnir",
+     "titulo": "Estadio de Kuschnir",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 227†",
      "cols": [
       "Estadio de Kuschnir",
@@ -13236,7 +13247,7 @@
      ]
     },
     {
-     "titulo": "Miocardiopatía chagásica · Tratamiento",
+     "titulo": "Miocardiopatía chagásica · cuadro (4)",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 227; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)†",
      "cols": [
       "Tratamiento",
@@ -13329,7 +13340,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Enfermedad de Chagas · Aspecto",
+     "titulo": "Enfermedad de Chagas · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 227; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Aspecto",
@@ -13367,7 +13378,7 @@
      ]
     },
     {
-     "titulo": "Enfermedad de Chagas · Fase",
+     "titulo": "Enfermedad de Chagas · cuadro (2)",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 227",
      "cols": [
       "Fase",
@@ -13409,7 +13420,7 @@
      ]
     },
     {
-     "titulo": "Enfermedad de Chagas · Método diagnóstico",
+     "titulo": "Método diagnóstico",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 227; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Método diagnóstico",
@@ -13457,7 +13468,7 @@
      ]
     },
     {
-     "titulo": "Enfermedad de Chagas · Indicación de tratamiento antiparasitario",
+     "titulo": "Indicación de tratamiento antiparasitario",
      "fuente": "Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra); Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 227",
      "cols": [
       "Indicación de tratamiento antiparasitario",
@@ -13530,7 +13541,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Insuficiencia cardíaca · Aspecto",
+     "titulo": "Insuficiencia cardíaca · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 257; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 258",
      "cols": [
       "Aspecto",
@@ -13576,7 +13587,7 @@
      ]
     },
     {
-     "titulo": "Insuficiencia cardíaca · Grupo de causas",
+     "titulo": "Grupo de causas",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 257",
      "cols": [
       "Grupo de causas",
@@ -13632,7 +13643,7 @@
      ]
     },
     {
-     "titulo": "Insuficiencia cardíaca · Desencadenante",
+     "titulo": "Desencadenante",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 257; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 258",
      "cols": [
       "Desencadenante",
@@ -13725,7 +13736,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Insuficiencia cardíaca · Tipo de IC (por FEVI)",
+     "titulo": "Tipo de IC (por FEVI)",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 257; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Tipo de IC (por FEVI)",
@@ -13756,7 +13767,7 @@
      ]
     },
     {
-     "titulo": "Insuficiencia cardíaca · Estadio ACC/AHA",
+     "titulo": "Estadio ACC/AHA",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 257; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Estadio ACC/AHA",
@@ -13787,7 +13798,7 @@
      ]
     },
     {
-     "titulo": "Insuficiencia cardíaca · Clase funcional NYHA",
+     "titulo": "Clase funcional NYHA",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 257",
      "cols": [
       "Clase funcional NYHA",
@@ -13818,7 +13829,7 @@
      ]
     },
     {
-     "titulo": "Insuficiencia cardíaca · Forma clínica",
+     "titulo": "Forma clínica",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 257",
      "cols": [
       "Forma clínica",
@@ -13874,7 +13885,7 @@
      ]
     },
     {
-     "titulo": "Cuadro clínico y criterios de Framingham",
+     "titulo": "Criterios mayores",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 257; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Criterios mayores",
@@ -13924,7 +13935,7 @@
      ]
     },
     {
-     "titulo": "Cuadro clínico y criterios de Framingham · Síntoma o signo",
+     "titulo": "Síntoma o signo",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 257",
      "cols": [
       "Síntoma o signo",
@@ -14017,7 +14028,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Tratamiento de la insuficiencia cardíaca · Aspecto",
+     "titulo": "Tratamiento de la insuficiencia cardíaca · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 258; Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 33; Compendio de preguntas de parciales y mesas finale",
      "cols": [
       "Aspecto",
@@ -14059,7 +14070,7 @@
      ]
     },
     {
-     "titulo": "Medidas higiénico-dietéticas: lo que el paciente tiene que hacer",
+     "titulo": "Medida",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 258; Material de la cátedra†",
      "cols": [
       "Medida",
@@ -14115,7 +14126,7 @@
      ]
     },
     {
-     "titulo": "Medidas higiénico-dietéticas: lo que el paciente tiene que hacer · Grupo",
+     "titulo": "Medidas higiénico-dietéticas: lo que el paciente tiene que hacer",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 258; Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 33; Compendio de preguntas de parciales y mesas finale",
      "cols": [
       "Grupo",
@@ -14283,7 +14294,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Digitálicos y otros cardiotónicos · Fármaco",
+     "titulo": "Digitálicos y otros cardiotónicos · cuadro",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 33; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Fármaco",
@@ -14337,7 +14348,7 @@
      ]
     },
     {
-     "titulo": "Digitálicos y otros cardiotónicos · Indicación absoluta (pregunta de mesa)",
+     "titulo": "Indicación absoluta (pregunta de mesa)",
      "fuente": "Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Indicación absoluta (pregunta de mesa)",
@@ -14408,7 +14419,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Insuficiencia cardíaca aguda, edema agudo de pulmón y complicaciones · Perfil (calor/frío ",
+     "titulo": "Perfil (calor/frío – húmedo/seco)",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 258",
      "cols": [
       "Perfil (calor/frío – húmedo/seco)",
@@ -14473,7 +14484,7 @@
      ]
     },
     {
-     "titulo": "Edema agudo de pulmón (EAP) · Fármaco o medida",
+     "titulo": "Fármaco o medida",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 258; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Fármaco o medida",
@@ -14533,7 +14544,7 @@
      ]
     },
     {
-     "titulo": "Complicaciones de la insuficiencia cardíaca",
+     "titulo": "Complicación",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 258",
      "cols": [
       "Complicación",
@@ -14664,7 +14675,7 @@
      ]
     },
     {
-     "titulo": "IC con FEVI mejorada (IC-FEm)",
+     "titulo": "Tema",
      "fuente": "Consenso de Insuficiencia Cardíaca, Sociedad Argentina de Cardiología 2022 (Rev Argent Cardiol 2023;91 supl. 2), cap. 4.3",
      "cols": [
       "Tema",
@@ -14694,7 +14705,7 @@
      ]
     },
     {
-     "titulo": "IC-FEp (FEVI ≥ 50 %)",
+     "titulo": "Medida",
      "fuente": "Consenso de Insuficiencia Cardíaca, Sociedad Argentina de Cardiología 2022 (Rev Argent Cardiol 2023;91 supl. 2), cap. 5",
      "cols": [
       "Medida",
@@ -14795,7 +14806,7 @@
      ]
     },
     {
-     "titulo": "Insuficiencia cardíaca aguda según el consenso SAC · Oxigenoterapia y soporte",
+     "titulo": "Oxigenoterapia y soporte",
      "fuente": "Consenso de Insuficiencia Cardíaca, Sociedad Argentina de Cardiología 2022 (Rev Argent Cardiol 2023;91 supl. 2), cap. 6.2",
      "cols": [
       "Oxigenoterapia y soporte",
@@ -14821,7 +14832,7 @@
      ]
     },
     {
-     "titulo": "Alta y período posalta temprano",
+     "titulo": "Recomendación",
      "fuente": "Consenso de Insuficiencia Cardíaca, Sociedad Argentina de Cardiología 2022 (Rev Argent Cardiol 2023;91 supl. 2), cap. 6.3",
      "cols": [
       "Recomendación",
@@ -15021,7 +15032,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Trastornos del nódulo sinusal · Trastorno",
+     "titulo": "Trastornos del nódulo sinusal · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 244",
      "cols": [
       "Trastorno",
@@ -15103,7 +15114,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Bloqueos auriculoventriculares y de rama · Grado",
+     "titulo": "Grado",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 245",
      "cols": [
       "Grado",
@@ -15227,7 +15238,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Marcapasos artificiales · Indicaciones de marcapasos definitivo",
+     "titulo": "Indicaciones de marcapasos definitivo",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 245†",
      "cols": [
       "Indicaciones de marcapasos definitivo",
@@ -15265,7 +15276,7 @@
      ]
     },
     {
-     "titulo": "Marcapasos artificiales · Código NBG (5 letras)",
+     "titulo": "Código NBG (5 letras)",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 245†",
      "cols": [
       "Código NBG (5 letras)",
@@ -15301,7 +15312,7 @@
      ]
     },
     {
-     "titulo": "Marcapasos artificiales · Complicaciones del marcapasos",
+     "titulo": "Complicaciones del marcapasos",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 245†",
      "cols": [
       "Complicaciones del marcapasos",
@@ -15399,7 +15410,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Taquiarritmias supraventriculares · Arritmia",
+     "titulo": "Arritmia",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 246-250; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 249",
      "cols": [
       "Arritmia",
@@ -15453,7 +15464,7 @@
      ]
     },
     {
-     "titulo": "Tratamiento de la crisis de TPSV",
+     "titulo": "Fármaco o maniobra",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 249; Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 34",
      "cols": [
       "Fármaco o maniobra",
@@ -15528,7 +15539,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Síndrome de preexcitación · Aspecto",
+     "titulo": "Síndrome de preexcitación · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 249; Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 34",
      "cols": [
       "Aspecto",
@@ -15600,7 +15611,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Aleteo (flutter) auricular · Aspecto",
+     "titulo": "Aleteo · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 246-250; Consenso de Fibrilación Auricular, Sociedad Argentina de Cardiología 2025 (Rev Argent Cardiol 2026;94 supl. 3), cap. 1.8",
      "cols": [
       "Aspecto",
@@ -15723,7 +15734,7 @@
      ]
     },
     {
-     "titulo": "Prevención de la embolia: anticoagulación",
+     "titulo": "Puntaje CHA₂DS₂-VA (SAC 2025)",
      "fuente": "Consenso de Fibrilación Auricular, Sociedad Argentina de Cardiología 2025 (Rev Argent Cardiol 2026;94 supl. 3), cap. 4, tabla 1",
      "cols": [
       "Puntaje CHA₂DS₂-VA (SAC 2025)",
@@ -15761,7 +15772,7 @@
      ]
     },
     {
-     "titulo": "Prevención de la embolia: anticoagulación · Anticoagulante",
+     "titulo": "Anticoagulante",
      "fuente": "Consenso de Fibrilación Auricular, Sociedad Argentina de Cardiología 2025 (Rev Argent Cardiol 2026;94 supl. 3), cap. 4, tablas 4 y 5",
      "cols": [
       "Anticoagulante",
@@ -15803,7 +15814,7 @@
      ]
     },
     {
-     "titulo": "Prevención de la embolia: anticoagulación · Recomendación del consenso argentino",
+     "titulo": "Recomendación del consenso argentino",
      "fuente": "Consenso de Fibrilación Auricular, Sociedad Argentina de Cardiología 2025 (Rev Argent Cardiol 2026;94 supl. 3), cap. 4, tabla 5",
      "cols": [
       "Recomendación del consenso argentino",
@@ -15837,7 +15848,7 @@
      ]
     },
     {
-     "titulo": "Prevención de la embolia: anticoagulación · Interacciones de los anticoagulantes",
+     "titulo": "Interacciones de los anticoagulantes",
      "fuente": "Consenso de Fibrilación Auricular, Sociedad Argentina de Cardiología 2025 (Rev Argent Cardiol 2026;94 supl. 3), cap. 4.5, tabla 6",
      "cols": [
       "Interacciones de los anticoagulantes",
@@ -15939,7 +15950,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Arritmias ventriculares · Arritmia",
+     "titulo": "Arritmia",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 252-256",
      "cols": [
       "Arritmia",
@@ -15987,7 +15998,7 @@
      ]
     },
     {
-     "titulo": "Arritmias ventriculares · Criterios de Brugada (taquicardia de QRS ancho)",
+     "titulo": "Arritmias ventriculares · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 252-256",
      "cols": [
       "Criterios de Brugada (taquicardia de QRS ancho)",
@@ -16092,7 +16103,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Cardioversión eléctrica, desfibrilación, cardiodesfibrilador implantable y ablación con ca",
+     "titulo": "Procedimiento",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 252-256; Consenso de Muerte Súbita, Sociedad Argentina de Cardiología 2026 (Rev Argent Cardiol 2026;94 supl. 4); Goodman y Gilman, Las b",
      "cols": [
       "Procedimiento",
@@ -16198,7 +16209,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Antiarrítmicos de clase I, II y IV · Fármaco",
+     "titulo": "Antiarrítmicos de clase I, II y IV · cuadro",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 34",
      "cols": [
       "Fármaco",
@@ -16302,7 +16313,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Antiarrítmicos de clase III y otros · Aspecto",
+     "titulo": "Antiarrítmicos de clase III y otros · cuadro",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 34",
      "cols": [
       "Aspecto",
@@ -16348,7 +16359,7 @@
      ]
     },
     {
-     "titulo": "Antiarrítmicos de clase III y otros · Fármaco",
+     "titulo": "Antiarrítmicos de clase III y otros · cuadro (2)",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 34",
      "cols": [
       "Fármaco",
@@ -16451,7 +16462,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Insomnio · Aspecto",
+     "titulo": "Insomnio · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 31",
      "cols": [
       "Aspecto",
@@ -16497,7 +16508,7 @@
      ]
     },
     {
-     "titulo": "Insomnio · Diagnóstico diferencial",
+     "titulo": "Diagnóstico diferencial",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 31",
      "cols": [
       "Diagnóstico diferencial",
@@ -16535,7 +16546,7 @@
      ]
     },
     {
-     "titulo": "Insomnio · Medida terapéutica",
+     "titulo": "Medida terapéutica",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 31; Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 22",
      "cols": [
       "Medida terapéutica",
@@ -16598,7 +16609,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Somnolencia diurna · Aspecto",
+     "titulo": "Somnolencia diurna · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 31",
      "cols": [
       "Aspecto",
@@ -16639,7 +16650,7 @@
      ]
     },
     {
-     "titulo": "Somnolencia diurna · Causas de somnolencia diurna excesiva",
+     "titulo": "Causas de somnolencia diurna excesiva",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 31",
      "cols": [
       "Causas de somnolencia diurna excesiva",
@@ -16712,7 +16723,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Síndrome de apneas e hipopneas obstructivas del sueño (SAHOS) · Aspecto",
+     "titulo": "Síndrome de apneas e hipopneas obstructivas del sueño · cuadro",
      "fuente": "Guías prácticas de diagnóstico y tratamiento del síndrome de apneas e hipopneas obstructivas del sueño, actualización 2018, Asociación Argentina de Medicina Respiratoria (Rev Am Med Respir 2019;19(1))",
      "cols": [
       "Aspecto",
@@ -16758,7 +16769,7 @@
      ]
     },
     {
-     "titulo": "Síndrome de apneas e hipopneas obstructivas del sueño (SAHOS) · Estudio diagnóstico",
+     "titulo": "Estudio diagnóstico",
      "fuente": "Guías prácticas de diagnóstico y tratamiento del síndrome de apneas e hipopneas obstructivas del sueño, actualización 2018, Asociación Argentina de Medicina Respiratoria (Rev Am Med Respir 2019;19(1))",
      "cols": [
       "Estudio diagnóstico",
@@ -16794,7 +16805,7 @@
      ]
     },
     {
-     "titulo": "Síndrome de apneas e hipopneas obstructivas del sueño (SAHOS) · Tratamiento",
+     "titulo": "Síndrome de apneas e hipopneas obstructivas del sueño · cuadro (3)",
      "fuente": "Guías prácticas de diagnóstico y tratamiento del síndrome de apneas e hipopneas obstructivas del sueño, actualización 2018, Asociación Argentina de Medicina Respiratoria (Rev Am Med Respir 2019;19(1))",
      "cols": [
       "Tratamiento",
@@ -16858,7 +16869,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Otros trastornos del ciclo sueño-vigilia · Trastorno",
+     "titulo": "Otros trastornos del ciclo sueño-vigilia · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 31; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 485",
      "cols": [
       "Trastorno",
@@ -16951,7 +16962,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Disfunción sexual masculina · Aspecto",
+     "titulo": "Disfunción sexual masculina · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 397; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Aspecto",
@@ -16993,7 +17004,7 @@
      ]
     },
     {
-     "titulo": "Disfunción sexual masculina · Escalón terapéutico",
+     "titulo": "Escalón terapéutico",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 397; Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 49; Compendio de preguntas de parciales y mesas finale",
      "cols": [
       "Escalón terapéutico",
@@ -17031,7 +17042,7 @@
      ]
     },
     {
-     "titulo": "Disfunción sexual masculina · Otros trastornos",
+     "titulo": "Otros trastornos",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 397",
      "cols": [
       "Otros trastornos",
@@ -17096,7 +17107,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Disfunción sexual femenina, menopausia y parafilias · Componente",
+     "titulo": "Componente",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 397; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Componente",
@@ -17127,7 +17138,7 @@
      ]
     },
     {
-     "titulo": "Disfunción sexual femenina, menopausia y parafilias · Aspecto",
+     "titulo": "Disfunción sexual femenina, menopausia y parafilias · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 397",
      "cols": [
       "Aspecto",
@@ -17153,7 +17164,7 @@
      ]
     },
     {
-     "titulo": "Disfunción sexual femenina, menopausia y parafilias · Parafilias",
+     "titulo": "Parafilias",
      "fuente": "Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra); DSM-5†",
      "cols": [
       "Parafilias",
@@ -17200,7 +17211,7 @@
    "estado": "verificar",
    "clasificaciones": [
     {
-     "titulo": "Fármacos hipnóticos y sedantes · Grupo",
+     "titulo": "Fármacos hipnóticos y sedantes · cuadro",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 22; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 31",
      "cols": [
       "Grupo",
@@ -17246,7 +17257,7 @@
      ]
     },
     {
-     "titulo": "Fármacos hipnóticos y sedantes · Reacciones adversas y precauciones",
+     "titulo": "Reacciones adversas y precauciones",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 22; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 31",
      "cols": [
       "Reacciones adversas y precauciones",
@@ -17318,7 +17329,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Farmacología de la función sexual · Fármaco",
+     "titulo": "Farmacología de la función sexual · cuadro",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 49; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 397",
      "cols": [
       "Fármaco",
@@ -17356,7 +17367,7 @@
      ]
     },
     {
-     "titulo": "Farmacología de la función sexual · Andrógenos y testosterona",
+     "titulo": "Andrógenos y testosterona",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 49; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 397",
      "cols": [
       "Andrógenos y testosterona",
@@ -17417,7 +17428,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Valoración geriátrica integral del sueño y el sueño en la internación · Dominio",
+     "titulo": "Dominio",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 31; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Dominio",
@@ -17473,7 +17484,7 @@
      ]
     },
     {
-     "titulo": "Valoración geriátrica integral del sueño y el sueño en la internación · Sueño en el hospit",
+     "titulo": "Sueño en el hospital",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 31",
      "cols": [
       "Sueño en el hospital",
@@ -17507,7 +17518,7 @@
      ]
     },
     {
-     "titulo": "Valoración geriátrica integral del sueño y el sueño en la internación · Insomnio en situac",
+     "titulo": "Insomnio en situaciones frecuentes",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 31",
      "cols": [
       "Insomnio en situaciones frecuentes",
@@ -17572,7 +17583,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Terapia sexual, psicología del envejecer y sexualidad · Técnica",
+     "titulo": "Técnica",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 397; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Técnica",
@@ -17613,7 +17624,7 @@
      ]
     },
     {
-     "titulo": "Terapia sexual, psicología del envejecer y sexualidad · Concepto psicológico",
+     "titulo": "Concepto psicológico",
      "fuente": "Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Concepto psicológico",
@@ -17651,7 +17662,7 @@
      ]
     },
     {
-     "titulo": "Terapia sexual, psicología del envejecer y sexualidad · Prevención de ITS en el adulto may",
+     "titulo": "Prevención de ITS en el adulto mayor",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 397; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Prevención de ITS en el adulto mayor",
@@ -17702,7 +17713,7 @@
    "estado": "verificar",
    "clasificaciones": [
     {
-     "titulo": "Hipnóticos en el adulto mayor · Riesgo en el adulto mayor",
+     "titulo": "Riesgo en el adulto mayor",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 22; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 31",
      "cols": [
       "Riesgo en el adulto mayor",
@@ -17740,7 +17751,7 @@
      ]
     },
     {
-     "titulo": "Hipnóticos en el adulto mayor · Paso de la deprescripción",
+     "titulo": "Paso de la deprescripción",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 22; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 31",
      "cols": [
       "Paso de la deprescripción",
@@ -17778,7 +17789,7 @@
      ]
     },
     {
-     "titulo": "Hipnóticos en el adulto mayor · Melatonina y agonistas melatoninérgicos",
+     "titulo": "Melatonina y agonistas melatoninérgicos",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 31; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 485; Goodman y Gilman, Las bases farmacológicas de la terapéutica, 1",
      "cols": [
       "Melatonina y agonistas melatoninérgicos",
@@ -17816,7 +17827,7 @@
      ]
     },
     {
-     "titulo": "Hipnóticos en el adulto mayor · Alternativas con evidencia limitada",
+     "titulo": "Alternativas con evidencia limitada",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 31; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 485",
      "cols": [
       "Alternativas con evidencia limitada",
@@ -17868,7 +17879,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Sueño, cognición, dolor y salud · Sistema",
+     "titulo": "Sistema",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 31; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 485",
      "cols": [
       "Sistema",
@@ -17914,7 +17925,7 @@
      ]
     },
     {
-     "titulo": "Sueño, cognición, dolor y salud · Medida de higiene para el adulto mayor",
+     "titulo": "Medida de higiene para el adulto mayor",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 31",
      "cols": [
       "Medida de higiene para el adulto mayor",
@@ -17991,7 +18002,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Hipogonadismo, priapismo, Peyronie y problemas urológicos con repercusión sexual · Entidad",
+     "titulo": "Hipogonadismo, priapismo, Peyronie y problemas urológicos con repercusión sexual · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 397; Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 49",
      "cols": [
       "Entidad",
@@ -18052,7 +18063,7 @@
      ]
     },
     {
-     "titulo": "Hipogonadismo, priapismo, Peyronie y problemas urológicos con repercusión sexual · Prueba ",
+     "titulo": "Prueba o estudio",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 397; Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 49",
      "cols": [
       "Prueba o estudio",
@@ -18129,7 +18140,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Menopausia, terapia hormonal y sexualidad de la mujer mayor · Aspecto",
+     "titulo": "Menopausia, terapia hormonal y sexualidad de la mujer mayor · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 397; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Aspecto",
@@ -18179,7 +18190,7 @@
      ]
     },
     {
-     "titulo": "Menopausia, terapia hormonal y sexualidad de la mujer mayor · Sexualidad y enfermedades de",
+     "titulo": "Sexualidad y enfermedades de la mujer mayor",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 397",
      "cols": [
       "Sexualidad y enfermedades de la mujer mayor",
@@ -18240,7 +18251,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "El sueño en las enfermedades del adulto mayor y fármacos que lo alteran · Situación",
+     "titulo": "El sueño en las enfermedades del adulto mayor y fármacos que lo alteran · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 31; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 297",
      "cols": [
       "Situación",
@@ -18296,7 +18307,7 @@
      ]
     },
     {
-     "titulo": "El sueño en las enfermedades del adulto mayor y fármacos que lo alteran · Fármacos que alt",
+     "titulo": "Fármacos que alteran el sueño",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 31; Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 22",
      "cols": [
       "Fármacos que alteran el sueño",
@@ -18365,7 +18376,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Parasomnias, trastornos del ritmo y otros trastornos del sueño · Parasomnia",
+     "titulo": "Parasomnia",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 31",
      "cols": [
       "Parasomnia",
@@ -18413,7 +18424,7 @@
      ]
     },
     {
-     "titulo": "Parasomnias, trastornos del ritmo y otros trastornos del sueño · Trastorno circadiano",
+     "titulo": "Trastorno circadiano",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 31; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 485",
      "cols": [
       "Trastorno circadiano",
@@ -18454,7 +18465,7 @@
      ]
     },
     {
-     "titulo": "Parasomnias, trastornos del ritmo y otros trastornos del sueño · Apnea central e hipoventi",
+     "titulo": "Apnea central e hipoventilación",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 297; Guías prácticas de diagnóstico y tratamiento del síndrome de apneas e hipopneas obstructivas del sueño, actualización 2018, Asociac",
      "cols": [
       "Apnea central e hipoventilación",
@@ -18500,7 +18511,7 @@
    "estado": "verificar",
    "clasificaciones": [
     {
-     "titulo": "Farmacología comparada · Benzodiazepina",
+     "titulo": "Benzodiazepina",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 22",
      "cols": [
       "Benzodiazepina",
@@ -18566,7 +18577,7 @@
      ]
     },
     {
-     "titulo": "Farmacología comparada · Aspecto farmacológico",
+     "titulo": "Aspecto farmacológico",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 22",
      "cols": [
       "Aspecto farmacológico",
@@ -18612,7 +18623,7 @@
      ]
     },
     {
-     "titulo": "Farmacología comparada · Otros sedantes",
+     "titulo": "Otros sedantes",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 22",
      "cols": [
       "Otros sedantes",
@@ -18693,7 +18704,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Función sexual en detalle · Fase de la respuesta masculina",
+     "titulo": "Fase de la respuesta masculina",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 397; Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 49",
      "cols": [
       "Fase de la respuesta masculina",
@@ -18729,7 +18740,7 @@
      ]
     },
     {
-     "titulo": "Función sexual en detalle · Fase de la respuesta femenina",
+     "titulo": "Fase de la respuesta femenina",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 397",
      "cols": [
       "Fase de la respuesta femenina",
@@ -18765,7 +18776,7 @@
      ]
     },
     {
-     "titulo": "Función sexual en detalle · Eje hormonal",
+     "titulo": "Eje hormonal",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 397; Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 49",
      "cols": [
       "Eje hormonal",
@@ -18803,7 +18814,7 @@
      ]
     },
     {
-     "titulo": "Función sexual en detalle · Eyaculación precoz: diagnóstico y tratamiento",
+     "titulo": "Eyaculación precoz: diagnóstico y tratamiento",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 397; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Eyaculación precoz: diagnóstico y tratamiento",
@@ -18850,7 +18861,7 @@
    "estado": "verificar",
    "clasificaciones": [
     {
-     "titulo": "SAHOS · Aspecto",
+     "titulo": "SAHOS · cuadro",
      "fuente": "Guías prácticas de diagnóstico y tratamiento del síndrome de apneas e hipopneas obstructivas del sueño, actualización 2018, Asociación Argentina de Medicina Respiratoria (Rev Am Med Respir 2019;19(1))",
      "cols": [
       "Aspecto",
@@ -18884,7 +18895,7 @@
      ]
     },
     {
-     "titulo": "SAHOS · Alternativa al CPAP",
+     "titulo": "Alternativa al CPAP",
      "fuente": "Guías prácticas de diagnóstico y tratamiento del síndrome de apneas e hipopneas obstructivas del sueño, actualización 2018, Asociación Argentina de Medicina Respiratoria (Rev Am Med Respir 2019;19(1))",
      "cols": [
       "Alternativa al CPAP",
@@ -18922,7 +18933,7 @@
      ]
     },
     {
-     "titulo": "SAHOS · Situación especial",
+     "titulo": "Situación especial",
      "fuente": "Guías prácticas de diagnóstico y tratamiento del síndrome de apneas e hipopneas obstructivas del sueño, actualización 2018, Asociación Argentina de Medicina Respiratoria (Rev Am Med Respir 2019;19(1))",
      "cols": [
       "Situación especial",
@@ -18964,7 +18975,7 @@
      ]
     },
     {
-     "titulo": "SAHOS · Adherencia al CPAP: problemas y soluciones",
+     "titulo": "Adherencia al CPAP: problemas y soluciones",
      "fuente": "Guías prácticas de diagnóstico y tratamiento del síndrome de apneas e hipopneas obstructivas del sueño, actualización 2018, Asociación Argentina de Medicina Respiratoria (Rev Am Med Respir 2019;19(1))",
      "cols": [
       "Adherencia al CPAP: problemas y soluciones",
@@ -19029,7 +19040,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Tratamiento detallado de narcolepsia, piernas inquietas e insomnio · Componente de la TCC-",
+     "titulo": "Componente de la TCC-I",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 31",
      "cols": [
       "Componente de la TCC-I",
@@ -19063,7 +19074,7 @@
      ]
     },
     {
-     "titulo": "Tratamiento detallado de narcolepsia, piernas inquietas e insomnio · Fármaco de la narcole",
+     "titulo": "Fármaco de la narcolepsia",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 31; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Fármaco de la narcolepsia",
@@ -19101,7 +19112,7 @@
      ]
     },
     {
-     "titulo": "Tratamiento detallado de narcolepsia, piernas inquietas e insomnio · Síndrome de piernas i",
+     "titulo": "Tratamiento detallado de narcolepsia, piernas inquietas e insomnio · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 31",
      "cols": [
       "Síndrome de piernas inquietas: criterios y tratamiento",
@@ -19143,7 +19154,7 @@
      ]
     },
     {
-     "titulo": "Tratamiento detallado de narcolepsia, piernas inquietas e insomnio · Hipersomnia y otras c",
+     "titulo": "Tratamiento detallado de narcolepsia, piernas inquietas e insomnio · cuadro (4)",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 31",
      "cols": [
       "Hipersomnia y otras causas de somnolencia: estudio",
@@ -19212,7 +19223,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Sexualidad en la vejez · Aspecto",
+     "titulo": "Sexualidad en la vejez · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 397; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Aspecto",
@@ -19254,7 +19265,7 @@
      ]
     },
     {
-     "titulo": "Sexualidad en la vejez · Intervención",
+     "titulo": "Intervención",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 397",
      "cols": [
       "Intervención",
@@ -19305,7 +19316,7 @@
    "estado": "guia",
    "clasificaciones": [
     {
-     "titulo": "Atención del paciente terminal y cuidados paliativos · Principio",
+     "titulo": "Principio",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 12; Ley 26.529 de derechos del paciente (2009) y Ley 26.742 (2012); Ley 27.678 de cuidados paliativos (2022, Decreto reglamentario 311/2",
      "cols": [
       "Principio",
@@ -19351,7 +19362,7 @@
      ]
     },
     {
-     "titulo": "Atención del paciente terminal y cuidados paliativos · Quiénes se benefician",
+     "titulo": "Quiénes se benefician",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 12",
      "cols": [
       "Quiénes se benefician",
@@ -19381,7 +19392,7 @@
      ]
     },
     {
-     "titulo": "Atención del paciente terminal y cuidados paliativos · Escala de estado funcional",
+     "titulo": "Escala de estado funcional",
      "fuente": "Material de la cátedra: presentaciones de cáncer de esófago y de estómago; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 12",
      "cols": [
       "Escala de estado funcional",
@@ -19446,7 +19457,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Control de síntomas en el paciente terminal · Síntoma",
+     "titulo": "Síntoma",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 12; Manual de control de síntomas en pacientes con cáncer avanzado y terminal (Porta, Gómez-Batiste, Tuca)†",
      "cols": [
       "Síntoma",
@@ -19512,7 +19523,7 @@
      ]
     },
     {
-     "titulo": "Control de síntomas en el paciente terminal · Vía y organización",
+     "titulo": "Vía y organización",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 12",
      "cols": [
       "Vía y organización",
@@ -19575,7 +19586,7 @@
    "estado": "verificar",
    "clasificaciones": [
     {
-     "titulo": "Últimos días de vida, sedación paliativa, directivas anticipadas y decisiones al final de ",
+     "titulo": "Signos de los últimos días",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 12; Ellershaw y Ward. Care of the dying patient: the last hours or days of life. BMJ 2003†",
      "cols": [
       "Signos de los últimos días",
@@ -19659,7 +19670,7 @@
      ]
     },
     {
-     "titulo": "Últimos días de vida, sedación paliativa, directivas anticipadas y decisiones al final de ",
+     "titulo": "Principios éticos aplicados",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 12; Comité Ético de la SECPAL. Aspectos éticos de la sedación en cuidados paliativos. Med Pal 2002†",
      "cols": [
       "Principios éticos aplicados",
@@ -19717,7 +19728,7 @@
    "estado": "verificar",
    "clasificaciones": [
     {
-     "titulo": "Dolor · Etapa",
+     "titulo": "Etapa",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 13",
      "cols": [
       "Etapa",
@@ -19748,7 +19759,7 @@
      ]
     },
     {
-     "titulo": "Dolor · Fibras sensitivas",
+     "titulo": "Fibras sensitivas",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 13",
      "cols": [
       "Fibras sensitivas",
@@ -19774,7 +19785,7 @@
      ]
     },
     {
-     "titulo": "Dolor · Analgesia endógena",
+     "titulo": "Analgesia endógena",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 13; Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 23",
      "cols": [
       "Analgesia endógena",
@@ -19808,7 +19819,7 @@
      ]
     },
     {
-     "titulo": "Dolor · Tipo de dolor",
+     "titulo": "Tipo de dolor",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 13; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Tipo de dolor",
@@ -19871,7 +19882,7 @@
    "estado": "verificar",
    "clasificaciones": [
     {
-     "titulo": "Evaluación del dolor y tratamiento · Aspecto de la evaluación",
+     "titulo": "Aspecto de la evaluación",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 13; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 12",
      "cols": [
       "Aspecto de la evaluación",
@@ -19909,7 +19920,7 @@
      ]
     },
     {
-     "titulo": "Evaluación del dolor y tratamiento · Escalón",
+     "titulo": "Escalón",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 12; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 13; Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14",
      "cols": [
       "Escalón",
@@ -19939,7 +19950,7 @@
      ]
     },
     {
-     "titulo": "Evaluación del dolor y tratamiento · AINE: ventana terapéutica estrecha",
+     "titulo": "AINE: ventana terapéutica estrecha",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 42; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "AINE: ventana terapéutica estrecha",
@@ -19977,7 +19988,7 @@
      ]
     },
     {
-     "titulo": "Evaluación del dolor y tratamiento · Coadyuvantes",
+     "titulo": "Coadyuvantes",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 13; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 12",
      "cols": [
       "Coadyuvantes",
@@ -20057,7 +20068,7 @@
    "estado": "verificar",
    "clasificaciones": [
     {
-     "titulo": "Opioides · Aspecto",
+     "titulo": "Opioides · cuadro",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 23; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 12",
      "cols": [
       "Aspecto",
@@ -20123,7 +20134,7 @@
      ]
     },
     {
-     "titulo": "Opioides · Aspecto práctico",
+     "titulo": "Aspecto práctico",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 23; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 12; Compendio de preguntas de parciales y mesas finales",
      "cols": [
       "Aspecto práctico",
@@ -20169,7 +20180,7 @@
      ]
     },
     {
-     "titulo": "Opioides · Efecto adverso",
+     "titulo": "Efecto adverso",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 23; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 12; Compendio de preguntas de parciales y mesas finales",
      "cols": [
       "Efecto adverso",
@@ -20225,7 +20236,7 @@
      ]
     },
     {
-     "titulo": "Opioides · Prescripción de opioides (alcaloides) en Argentina",
+     "titulo": "Opioides · cuadro (4)",
      "fuente": "Goodman y Gilman, Las bases farmacológicas de la terapéutica, 14.ª ed., cap. 23; Normativa de estupefacientes (Ley 17.818/Ley 19.303): verificar vigencia†",
      "cols": [
       "Prescripción de opioides (alcaloides) en Argentina",
@@ -20294,7 +20305,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Cáncer de esófago · Aspecto",
+     "titulo": "Cáncer de esófago · cuadro",
      "fuente": "Material de la cátedra: presentaciones de cáncer de esófago y de estómago; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 80; Compendio de preguntas de parciales y mesas finales de la",
      "cols": [
       "Aspecto",
@@ -20340,7 +20351,7 @@
      ]
     },
     {
-     "titulo": "Cáncer de esófago · Aspecto clínico",
+     "titulo": "Aspecto clínico",
      "fuente": "Material de la cátedra: presentaciones de cáncer de esófago y de estómago; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 323",
      "cols": [
       "Aspecto clínico",
@@ -20378,7 +20389,7 @@
      ]
     },
     {
-     "titulo": "Cáncer de esófago · Estudio",
+     "titulo": "Cáncer de esófago · cuadro (3)",
      "fuente": "Material de la cátedra: presentaciones de cáncer de esófago y de estómago; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 80",
      "cols": [
       "Estudio",
@@ -20424,7 +20435,7 @@
      ]
     },
     {
-     "titulo": "Cáncer de esófago · TNM del esófago (cátedra)",
+     "titulo": "TNM del esófago (cátedra)",
      "fuente": "Material de la cátedra: presentaciones de cáncer de esófago y de estómago",
      "cols": [
       "TNM del esófago (cátedra)",
@@ -20466,7 +20477,7 @@
      ]
     },
     {
-     "titulo": "Cáncer de esófago · Tratamiento",
+     "titulo": "Cáncer de esófago · cuadro (5)",
      "fuente": "Material de la cátedra: presentaciones de cáncer de esófago y de estómago; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Tratamiento",
@@ -20559,7 +20570,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Cáncer de estómago · Aspecto",
+     "titulo": "Cáncer de estómago · cuadro",
      "fuente": "Material de la cátedra: presentaciones de cáncer de esófago y de estómago; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 80; Compendio de preguntas de parciales y mesas finales de la",
      "cols": [
       "Aspecto",
@@ -20613,7 +20624,7 @@
      ]
     },
     {
-     "titulo": "Cáncer de estómago · Manifestación clínica",
+     "titulo": "Manifestación clínica",
      "fuente": "Material de la cátedra: presentaciones de cáncer de esófago y de estómago; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Manifestación clínica",
@@ -20651,7 +20662,7 @@
      ]
     },
     {
-     "titulo": "Cáncer de estómago · Estudio",
+     "titulo": "Cáncer de estómago · cuadro (3)",
      "fuente": "Material de la cátedra: presentaciones de cáncer de esófago y de estómago; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 80",
      "cols": [
       "Estudio",
@@ -20693,7 +20704,7 @@
      ]
     },
     {
-     "titulo": "Cáncer de estómago · TNM del estómago (cátedra)",
+     "titulo": "TNM del estómago (cátedra)",
      "fuente": "Material de la cátedra: presentaciones de cáncer de esófago y de estómago",
      "cols": [
       "TNM del estómago (cátedra)",
@@ -20735,7 +20746,7 @@
      ]
     },
     {
-     "titulo": "Cáncer de estómago · Tratamiento del cáncer de estómago",
+     "titulo": "Tratamiento del cáncer de estómago",
      "fuente": "Material de la cátedra: presentaciones de cáncer de esófago y de estómago; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Tratamiento del cáncer de estómago",
@@ -20773,7 +20784,7 @@
      ]
     },
     {
-     "titulo": "Cáncer de estómago · Cáncer de esófago vs de estómago",
+     "titulo": "Cáncer de esófago vs de estómago",
      "fuente": "Material de la cátedra: presentaciones de cáncer de esófago y de estómago; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Cáncer de esófago vs de estómago",
@@ -20840,7 +20851,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Pénfigos · Aspecto",
+     "titulo": "Pénfigos · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 59; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Aspecto",
@@ -20874,7 +20885,7 @@
      ]
     },
     {
-     "titulo": "Pénfigos · Tipo",
+     "titulo": "Pénfigos · cuadro (2)",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 59",
      "cols": [
       "Tipo",
@@ -20915,7 +20926,7 @@
      ]
     },
     {
-     "titulo": "Pénfigos · Diagnóstico",
+     "titulo": "Diagnóstico",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 59; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Diagnóstico",
@@ -20953,7 +20964,7 @@
      ]
     },
     {
-     "titulo": "Pénfigos · Diagnóstico diferencial",
+     "titulo": "Diagnóstico diferencial",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 59",
      "cols": [
       "Diagnóstico diferencial",
@@ -20987,7 +20998,7 @@
      ]
     },
     {
-     "titulo": "Pénfigos · Tratamiento",
+     "titulo": "Pénfigos · cuadro (5)",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 59; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)†",
      "cols": [
       "Tratamiento",
@@ -21056,7 +21067,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Úlceras por presión (lesiones por presión) · Aspecto",
+     "titulo": "Úlceras por presión · cuadro",
      "fuente": "Academia Nacional de Medicina. Primer consenso de úlceras por presión: bases para la prevención, diagnóstico y tratamiento. Buenos Aires, 2017; Compendio de preguntas de parciales y mesas finales de l",
      "cols": [
       "Aspecto",
@@ -21094,7 +21105,7 @@
      ]
     },
     {
-     "titulo": "Úlceras por presión (lesiones por presión) · Estadio (categoría)",
+     "titulo": "Estadio (categoría)",
      "fuente": "Academia Nacional de Medicina. Primer consenso de úlceras por presión: bases para la prevención, diagnóstico y tratamiento. Buenos Aires, 2017; Compendio de preguntas de parciales y mesas finales de l",
      "cols": [
       "Estadio (categoría)",
@@ -21136,7 +21147,7 @@
      ]
     },
     {
-     "titulo": "Úlceras por presión (lesiones por presión) · Prevención (lo más importante)",
+     "titulo": "Prevención (lo más importante)",
      "fuente": "Academia Nacional de Medicina. Primer consenso de úlceras por presión: bases para la prevención, diagnóstico y tratamiento. Buenos Aires, 2017",
      "cols": [
       "Prevención (lo más importante)",
@@ -21178,7 +21189,7 @@
      ]
     },
     {
-     "titulo": "Úlceras por presión (lesiones por presión) · Tratamiento",
+     "titulo": "Úlceras por presión · cuadro (4)",
      "fuente": "Academia Nacional de Medicina. Primer consenso de úlceras por presión: bases para la prevención, diagnóstico y tratamiento. Buenos Aires, 2017; Compendio de preguntas de parciales y mesas finales de l",
      "cols": [
       "Tratamiento",
@@ -21220,7 +21231,7 @@
      ]
     },
     {
-     "titulo": "Úlceras por presión (lesiones por presión) · Dermatitis asociada a la incontinencia (DAI) ",
+     "titulo": "Úlceras por presión · cuadro (5)",
      "fuente": "Academia Nacional de Medicina. Primer consenso de úlceras por presión: bases para la prevención, diagnóstico y tratamiento. Buenos Aires, 2017",
      "cols": [
       "Dermatitis asociada a la incontinencia (DAI) vs úlcera por presión",
@@ -21280,7 +21291,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Coma · Estado",
+     "titulo": "Estado",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 28; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Estado",
@@ -21340,7 +21351,7 @@
      ]
     },
     {
-     "titulo": "Coma · Causas de coma",
+     "titulo": "Causas de coma",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 28",
      "cols": [
       "Causas de coma",
@@ -21382,7 +21393,7 @@
      ]
     },
     {
-     "titulo": "Coma · Evaluación del paciente en coma",
+     "titulo": "Evaluación del paciente en coma",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 28; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Evaluación del paciente en coma",
@@ -21432,7 +21443,7 @@
      ]
     },
     {
-     "titulo": "Coma · Escala de coma de Glasgow",
+     "titulo": "Escala de coma de Glasgow",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 28; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Escala de coma de Glasgow",
@@ -21462,7 +21473,7 @@
      ]
     },
     {
-     "titulo": "Coma · Reflejos pupilares y de tronco",
+     "titulo": "Reflejos pupilares y de tronco",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 28; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Reflejos pupilares y de tronco",
@@ -21535,7 +21546,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Paro cardiorrespiratorio · Aspecto",
+     "titulo": "Paro cardiorrespiratorio · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 306; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Aspecto",
@@ -21577,7 +21588,7 @@
      ]
     },
     {
-     "titulo": "Paro cardiorrespiratorio · RCP de alta calidad (adulto)",
+     "titulo": "RCP de alta calidad (adulto)",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 306; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra); Guías de la AHA 2025 y del Consejo Euro",
      "cols": [
       "RCP de alta calidad (adulto)",
@@ -21639,7 +21650,7 @@
      ]
     },
     {
-     "titulo": "Paro cardiorrespiratorio · Cuidados posparo y pronóstico",
+     "titulo": "Cuidados posparo y pronóstico",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 306; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)†",
      "cols": [
       "Cuidados posparo y pronóstico",
@@ -21702,7 +21713,7 @@
    "estado": "guia",
    "clasificaciones": [
     {
-     "titulo": "Ética médica · Concepto",
+     "titulo": "Ética médica · cuadro",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 12; Ley 26.529 de derechos del paciente (2009) y Ley 26.742 (2012); Ley 27.678 de cuidados paliativos (2022, Decreto reglamentario 311/2",
      "cols": [
       "Concepto",
@@ -21744,7 +21755,7 @@
      ]
     },
     {
-     "titulo": "Ética médica · Principio de la bioética",
+     "titulo": "Principio de la bioética",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 12; Comité Ético de la SECPAL†",
      "cols": [
       "Principio de la bioética",
@@ -21807,7 +21818,7 @@
    "estado": "verificar",
    "clasificaciones": [
     {
-     "titulo": "Psicología · Fase (Kübler-Ross)",
+     "titulo": "Fase (Kübler-Ross)",
      "fuente": "Colell Brunet R. Análisis de las actitudes ante la muerte y el enfermo al final de la vida (tesis doctoral, 2005; material de la cátedra); Araujo Muñoz MC. El afrontamiento de la muerte en el paciente",
      "cols": [
       "Fase (Kübler-Ross)",
@@ -21848,7 +21859,7 @@
      ]
     },
     {
-     "titulo": "Psicología · Duelo",
+     "titulo": "Duelo",
      "fuente": "Colell Brunet R. Análisis de las actitudes ante la muerte y el enfermo al final de la vida (tesis doctoral, 2005; material de la cátedra); Compendio de preguntas de parciales y mesas finales de la mat",
      "cols": [
       "Duelo",
@@ -21886,7 +21897,7 @@
      ]
     },
     {
-     "titulo": "Psicología · Comunicación de malas noticias (protocolo SPIKES)",
+     "titulo": "Psicología · cuadro",
      "fuente": "Protocolo SPIKES (Baile y cols., Oncologist 2000); Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 12",
      "cols": [
       "Comunicación de malas noticias (protocolo SPIKES)",
@@ -21920,7 +21931,7 @@
      ]
     },
     {
-     "titulo": "Psicología · Acompañamiento del moribundo y de la familia",
+     "titulo": "Acompañamiento del moribundo y de la familia",
      "fuente": "Colell Brunet R. Análisis de las actitudes ante la muerte y el enfermo al final de la vida (tesis doctoral, 2005; material de la cátedra); Araujo Muñoz MC. El afrontamiento de la muerte en el paciente",
      "cols": [
       "Acompañamiento del moribundo y de la familia",
@@ -21979,7 +21990,7 @@
    "estado": "verificar",
    "clasificaciones": [
     {
-     "titulo": "Medicina legal · Signos de muerte (diagnóstico de muerte)",
+     "titulo": "Signos de muerte (diagnóstico de muerte)",
      "fuente": "Patitó JA y cols. Medicina Legal, libro IX «La muerte y la medicina legal» (tratado de la cátedra); Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Signos de muerte (diagnóstico de muerte)",
@@ -22013,7 +22024,7 @@
      ]
     },
     {
-     "titulo": "Medicina legal · Forma médico-legal de la muerte",
+     "titulo": "Forma médico-legal de la muerte",
      "fuente": "Patitó JA y cols. Medicina Legal, libro IX «La muerte y la medicina legal» (tratado de la cátedra)",
      "cols": [
       "Forma médico-legal de la muerte",
@@ -22059,7 +22070,7 @@
      ]
     },
     {
-     "titulo": "Medicina legal · Muerte encefálica (diagnóstico y trasplantes)",
+     "titulo": "Muerte encefálica (diagnóstico y trasplantes)",
      "fuente": "Patitó JA y cols. Medicina Legal, libro IX «La muerte y la medicina legal» (tratado de la cátedra); Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 28; Ley 27.447†",
      "cols": [
       "Muerte encefálica (diagnóstico y trasplantes)",
@@ -22122,7 +22133,7 @@
    "estado": "verificar",
    "clasificaciones": [
     {
-     "titulo": "Tanatosemiología y crono-tanato-diagnóstico · Fenómeno",
+     "titulo": "Fenómeno",
      "fuente": "Patitó JA y cols. Medicina Legal, libro IX «La muerte y la medicina legal» (tratado de la cátedra); Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Fenómeno",
@@ -22176,7 +22187,7 @@
      ]
     },
     {
-     "titulo": "Tanatosemiología y crono-tanato-diagnóstico · Crono-tanato-diagnóstico (resumen práctico)",
+     "titulo": "Crono-tanato-diagnóstico (resumen práctico)",
      "fuente": "Patitó JA y cols. Medicina Legal, libro IX «La muerte y la medicina legal» (tratado de la cátedra); Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)†",
      "cols": [
       "Crono-tanato-diagnóstico (resumen práctico)",
@@ -22231,7 +22242,7 @@
    "estado": "verificar",
    "clasificaciones": [
     {
-     "titulo": "Certificado de defunción, autopsia, inhumación, cremación, embalsamamiento, exhumación y t",
+     "titulo": "Certificado de defunción",
      "fuente": "Patitó JA y cols. Medicina Legal, libro IX «La muerte y la medicina legal» (tratado de la cátedra); Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Certificado de defunción",
@@ -22273,7 +22284,7 @@
      ]
     },
     {
-     "titulo": "Certificado de defunción, autopsia, inhumación, cremación, embalsamamiento, exhumación y t",
+     "titulo": "Autopsia",
      "fuente": "Patitó JA y cols. Medicina Legal, libro IX «La muerte y la medicina legal» (tratado de la cátedra)",
      "cols": [
       "Autopsia",
@@ -22303,7 +22314,7 @@
      ]
     },
     {
-     "titulo": "Certificado de defunción, autopsia, inhumación, cremación, embalsamamiento, exhumación y t",
+     "titulo": "Destino del cadáver",
      "fuente": "Patitó JA y cols. Medicina Legal, libro IX «La muerte y la medicina legal» (tratado de la cátedra)",
      "cols": [
       "Destino del cadáver",
@@ -22337,7 +22348,7 @@
      ]
     },
     {
-     "titulo": "Certificado de defunción, autopsia, inhumación, cremación, embalsamamiento, exhumación y t",
+     "titulo": "Testamento",
      "fuente": "Código Civil y Comercial de la Nación (Ley 26.994): ológrafo, acto público con dos testigos, capacidad desde los 16 años y legítima del cónyuge y los ascendientes de 1/2 (confirmados); el resto, verif",
      "cols": [
       "Testamento",
@@ -22371,7 +22382,7 @@
      ]
     },
     {
-     "titulo": "Certificado de defunción, autopsia, inhumación, cremación, embalsamamiento, exhumación y t",
+     "titulo": "Secreto médico y denuncia",
      "fuente": "Ley 17.132 y Código Penal†; Patitó JA y cols. Medicina Legal, libro IX «La muerte y la medicina legal» (tratado de la cátedra)",
      "cols": [
       "Secreto médico y denuncia",
@@ -22413,7 +22424,7 @@
    "estado": "verificar",
    "clasificaciones": [
     {
-     "titulo": "Psicología de la muerte ampliada · Idea",
+     "titulo": "Idea",
      "fuente": "Araujo Muñoz MC. El afrontamiento de la muerte en el paciente en fase terminal y en su familia (2015; material de la cátedra); Compendio de preguntas de parciales y mesas finales de la materia (materi",
      "cols": [
       "Idea",
@@ -22451,7 +22462,7 @@
      ]
     },
     {
-     "titulo": "Psicología de la muerte ampliada · Fase",
+     "titulo": "Psicología de la muerte ampliada · cuadro",
      "fuente": "Araujo Muñoz MC. El afrontamiento de la muerte en el paciente en fase terminal y en su familia (2015; material de la cátedra)",
      "cols": [
       "Fase",
@@ -22481,7 +22492,7 @@
      ]
     },
     {
-     "titulo": "Psicología de la muerte ampliada · Paciente y familia",
+     "titulo": "Paciente y familia",
      "fuente": "Araujo Muñoz MC. El afrontamiento de la muerte en el paciente en fase terminal y en su familia (2015; material de la cátedra)",
      "cols": [
       "Paciente y familia",
@@ -22511,7 +22522,7 @@
      ]
     },
     {
-     "titulo": "Psicología de la muerte ampliada · Actitudes del profesional ante la muerte",
+     "titulo": "Actitudes del profesional ante la muerte",
      "fuente": "Colell Brunet R. Análisis de las actitudes ante la muerte y el enfermo al final de la vida (tesis doctoral, 2005; material de la cátedra)",
      "cols": [
       "Actitudes del profesional ante la muerte",
@@ -22571,7 +22582,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Pénfigos según el seminario · Concepto del seminario",
+     "titulo": "Concepto del seminario",
      "fuente": "Seminario de la materia (dictado por docentes del área; se cita el contenido, no a las personas); Sociedad Argentina de Dermatología. Guía de pénfigo (2023), citada en el seminario; Harrison, Principi",
      "cols": [
       "Concepto del seminario",
@@ -22613,7 +22624,7 @@
      ]
     },
     {
-     "titulo": "Pénfigos según el seminario · Variante",
+     "titulo": "Variante",
      "fuente": "Seminario de la materia (dictado por docentes del área; se cita el contenido, no a las personas); Sociedad Argentina de Dermatología. Guía de pénfigo (2023), citada en el seminario",
      "cols": [
       "Variante",
@@ -22655,7 +22666,7 @@
      ]
     },
     {
-     "titulo": "Pénfigos según el seminario · Diagnóstico (seminario)",
+     "titulo": "Diagnóstico (seminario)",
      "fuente": "Seminario de la materia (dictado por docentes del área; se cita el contenido, no a las personas); Sociedad Argentina de Dermatología. Guía de pénfigo (2023), citada en el seminario",
      "cols": [
       "Diagnóstico (seminario)",
@@ -22689,7 +22700,7 @@
      ]
     },
     {
-     "titulo": "Pénfigos según el seminario · Tratamiento escalonado (seminario)",
+     "titulo": "Tratamiento escalonado (seminario)",
      "fuente": "Seminario de la materia (dictado por docentes del área; se cita el contenido, no a las personas); Sociedad Argentina de Dermatología. Guía de pénfigo (2023), citada en el seminario",
      "cols": [
       "Tratamiento escalonado (seminario)",
@@ -22761,7 +22772,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Trastornos de la conciencia según el seminario · Componente de la conciencia",
+     "titulo": "Componente de la conciencia",
      "fuente": "Seminario de la materia (dictado por docentes del área; se cita el contenido, no a las personas); Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 28",
      "cols": [
       "Componente de la conciencia",
@@ -22807,7 +22818,7 @@
      ]
     },
     {
-     "titulo": "Trastornos de la conciencia según el seminario · Causas de deterioro de la conciencia",
+     "titulo": "Causas de deterioro de la conciencia",
      "fuente": "Seminario de la materia (dictado por docentes del área; se cita el contenido, no a las personas)",
      "cols": [
       "Causas de deterioro de la conciencia",
@@ -22837,7 +22848,7 @@
      ]
     },
     {
-     "titulo": "Trastornos de la conciencia según el seminario · Examen en el coma (seminario)",
+     "titulo": "Examen en el coma (seminario)",
      "fuente": "Seminario de la materia (dictado por docentes del área; se cita el contenido, no a las personas); Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 28",
      "cols": [
       "Examen en el coma (seminario)",
@@ -22899,7 +22910,7 @@
      ]
     },
     {
-     "titulo": "Trastornos de la conciencia según el seminario · Patrón respiratorio",
+     "titulo": "Patrón respiratorio",
      "fuente": "Seminario de la materia (dictado por docentes del área; se cita el contenido, no a las personas); Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 28",
      "cols": [
       "Patrón respiratorio",
@@ -22925,7 +22936,7 @@
      ]
     },
     {
-     "titulo": "Trastornos de la conciencia según el seminario · Hernias cerebrales (supratentoriales)",
+     "titulo": "Hernias cerebrales (supratentoriales)",
      "fuente": "Seminario de la materia (dictado por docentes del área; se cita el contenido, no a las personas); Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 28",
      "cols": [
       "Hernias cerebrales (supratentoriales)",
@@ -22951,7 +22962,7 @@
      ]
     },
     {
-     "titulo": "Trastornos de la conciencia según el seminario · Muerte encefálica (seminario)",
+     "titulo": "Muerte encefálica (seminario)",
      "fuente": "Seminario de la materia (dictado por docentes del área; se cita el contenido, no a las personas); Patitó (tratado de la cátedra)†",
      "cols": [
       "Muerte encefálica (seminario)",
@@ -23019,7 +23030,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Esófago y estómago según el seminario · Tema del seminario",
+     "titulo": "Tema del seminario",
      "fuente": "Seminario de la materia (dictado por docentes del área; se cita el contenido, no a las personas); Material de la cátedra: presentaciones de cáncer de esófago y de estómago; Harrison, Principios de Med",
      "cols": [
       "Tema del seminario",
@@ -23077,7 +23088,7 @@
      ]
     },
     {
-     "titulo": "Esófago y estómago según el seminario · Secuelas nutricionales de la cirugía gástrica",
+     "titulo": "Secuelas nutricionales de la cirugía gástrica",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 80; Revisiones de cirugía gástrica†",
      "cols": [
       "Secuelas nutricionales de la cirugía gástrica",
@@ -23132,7 +23143,7 @@
    "estado": "guia",
    "clasificaciones": [
     {
-     "titulo": "Derechos del paciente, consentimiento informado y normas del final de la vida en Argentina",
+     "titulo": "Norma",
      "fuente": "Ley 26.529 de derechos del paciente (2009) y Ley 26.742 (2012); Ley 27.678 de cuidados paliativos (2022, Decreto reglamentario 311/2023); Seminario de la materia (dictado por docentes del área; se cit",
      "cols": [
       "Norma",
@@ -23234,7 +23245,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Úlceras por presión según el consenso argentino (PriCUPP 2017) · Aspecto del consenso",
+     "titulo": "Aspecto del consenso",
      "fuente": "Academia Nacional de Medicina. Primer consenso de úlceras por presión: bases para la prevención, diagnóstico y tratamiento. Buenos Aires, 2017",
      "cols": [
       "Aspecto del consenso",
@@ -23284,7 +23295,7 @@
      ]
     },
     {
-     "titulo": "Úlceras por presión según el consenso argentino (PriCUPP 2017) · Dermatitis asociada a la ",
+     "titulo": "Dermatitis asociada a la incontinencia (DAI)",
      "fuente": "Academia Nacional de Medicina. Primer consenso de úlceras por presión: bases para la prevención, diagnóstico y tratamiento. Buenos Aires, 2017",
      "cols": [
       "Dermatitis asociada a la incontinencia (DAI)",
@@ -23314,7 +23325,7 @@
      ]
     },
     {
-     "titulo": "Úlceras por presión según el consenso argentino (PriCUPP 2017) · Infección de la úlcera: a",
+     "titulo": "Infección de la úlcera: antibióticos (PriCUPP)",
      "fuente": "Academia Nacional de Medicina. Primer consenso de úlceras por presión: bases para la prevención, diagnóstico y tratamiento. Buenos Aires, 2017",
      "cols": [
       "Infección de la úlcera: antibióticos (PriCUPP)",
@@ -23344,7 +23355,7 @@
      ]
     },
     {
-     "titulo": "Úlceras por presión según el consenso argentino (PriCUPP 2017) · Nutrición en el paciente ",
+     "titulo": "Nutrición en el paciente con úlceras (PriCUPP)",
      "fuente": "Academia Nacional de Medicina. Primer consenso de úlceras por presión: bases para la prevención, diagnóstico y tratamiento. Buenos Aires, 2017",
      "cols": [
       "Nutrición en el paciente con úlceras (PriCUPP)",
@@ -23398,7 +23409,7 @@
    "estado": "verificar",
    "clasificaciones": [
     {
-     "titulo": "RCP y soporte vital · Aspecto",
+     "titulo": "RCP y soporte vital · cuadro",
      "fuente": "American Heart Association. Guidelines for CPR and ECC 2025 (algoritmo de paro cardíaco del adulto); Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 306",
      "cols": [
       "Aspecto",
@@ -23444,7 +23455,7 @@
      ]
     },
     {
-     "titulo": "RCP y soporte vital · Simulación del paro cardíaco (práctica de la materia)",
+     "titulo": "RCP y soporte vital · cuadro (2)",
      "fuente": "Seminario de la materia (dictado por docentes del área; se cita el contenido, no a las personas); American Heart Association. Guidelines for CPR and ECC 2025 (algoritmo de paro cardíaco del adulto)",
      "cols": [
       "Simulación del paro cardíaco (práctica de la materia)",
@@ -23509,7 +23520,7 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Cuidados paliativos fuera del cáncer · Trayectoria de declive (Lynn)†",
+     "titulo": "Trayectoria de declive (Lynn)†",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 12; Lynn y Adamson†",
      "cols": [
       "Trayectoria de declive (Lynn)†",
@@ -23531,7 +23542,7 @@
      ]
     },
     {
-     "titulo": "Cuidados paliativos fuera del cáncer · Enfermedad",
+     "titulo": "Enfermedad",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 12; Compendio de preguntas de parciales y mesas finales de la materia (material de la cátedra)",
      "cols": [
       "Enfermedad",
@@ -23572,7 +23583,7 @@
      ]
     },
     {
-     "titulo": "Cuidados paliativos fuera del cáncer · Dolor en el adulto mayor con demencia",
+     "titulo": "Dolor en el adulto mayor con demencia",
      "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 13; Harrison, Principios de Medicina Interna, 21.ª ed. (2022), cap. 12",
      "cols": [
       "Dolor en el adulto mayor con demencia",
