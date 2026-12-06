@@ -951,7 +951,7 @@ function openUpReal(upId, unit) {
     const firstTabBtn = document.querySelector('.up-tab-btn');
     // Flashcards: solo en las materias con tarjetas cargadas
     const fcBtn = document.getElementById('btn-tab-flashcards');
-    if (fcBtn) fcBtn.style.display = (EstudioState.modulo === 'ginecologia' || EstudioState.modulo === 'cirugia' || (EstudioState.modulo === 'siam' && /^up[12]$/i.test(upId))) ? '' : 'none';
+    if (fcBtn) fcBtn.style.display = (EstudioState.modulo === 'ginecologia' || EstudioState.modulo === 'cirugia' || (EstudioState.modulo === 'siam' && /^up[1-9]$/i.test(upId))) ? '' : 'none';
     const fcHost = document.getElementById('up-flashcards-host');
     if (fcHost) { fcHost.dataset.up = ''; fcHost.innerHTML = ''; }
     if (firstTabBtn) showUpTab('temario', firstTabBtn);

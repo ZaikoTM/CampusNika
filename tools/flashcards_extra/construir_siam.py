@@ -5,7 +5,16 @@ sys.stdout.reconfigure(encoding='utf-8')
 HERE = os.path.dirname(os.path.abspath(__file__)); RAIZ = os.path.abspath(os.path.join(HERE, '..', '..'))
 sys.path.insert(0, HERE)
 import siam_up1, siam_up2
-MODULOS = [(siam_up1, 'sm1'), (siam_up2, 'sm2')]
+from generar_siam import fichas_unidad
+
+
+class _M:
+    def __init__(self, n):
+        self.FICHAS, self.LAMINAS, self.CLASIF = fichas_unidad(n)
+        self.UNIDAD = self.FICHAS[0]['unidad'] if self.FICHAS else ''
+
+
+MODULOS = [(siam_up1, 'sm1'), (siam_up2, 'sm2')] + [(_M(n), 'sm%d' % n) for n in range(3, 10)]
 
 lam = {p['c']: p['t'] for p in json.load(open(os.path.join(RAIZ, 'data', 'atlas_laminas.json'), encoding='utf-8'))['placas']}
 fichas, unidades, nt = [], {}, 0

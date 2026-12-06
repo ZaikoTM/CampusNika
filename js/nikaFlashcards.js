@@ -8,7 +8,7 @@
   const URL_FX = 'data/flashcards_farmacos.json';
   const URL_SM = 'data/flashcards_siam.json';
   const KEY_OK = 'nika_fc_ok';
-  const PAPEL = { 'sm1': '#bbf7d0', 'sm2': '#fecdd3', 'cr1': '#c7f9cc', 'cr2': '#fbcfe8', 'cr3': '#fecdd3', 'cr4': '#ddd6fe', 'cr5': '#fde68a', 'cr6': '#bae6fd', 'fx1': '#fecdd3', 'fx2': '#ddd6fe', 'fx3': '#bae6fd', 'fx4': '#fbcfe8', 'fx5': '#bbf7d0', 'mc1': '#bae6fd', 'mc2': '#fbcfe8', 'mc3': '#ddd6fe', 'mc4': '#fecdd3', 'mc5': '#bbf7d0', 'cx1': '#c7f9cc', 'cx2': '#bae6fd', 'cx3': '#fde68a', 'cx4': '#fecdd3', 'cx5': '#ddd6fe', 'cx6': '#fed7aa', 'cx7': '#e9d5ff', 'cx8': '#fbcfe8', 'cx9': '#fff3a3', 'cx10': '#bbf7d0', 'cx11': '#c7d2fe', 'up1': '#fff3a3', 'up2': '#fbcfe8', 'up3-sec1': '#bbf7d0', 'up3-sec2': '#ddd6fe', 'up3-sec3': '#fed7aa', 'up3-sec4': '#bae6fd', 'up3-sec5': '#fecdd3', 'up4': '#e9d5ff' };
+  const PAPEL = { 'sm1': '#bbf7d0', 'sm2': '#fecdd3', 'sm3': '#ddd6fe', 'sm4': '#bae6fd', 'sm5': '#fed7aa', 'sm6': '#fbcfe8', 'sm7': '#fde68a', 'sm8': '#c7d2fe', 'sm9': '#e9d5ff', 'cr1': '#c7f9cc', 'cr2': '#fbcfe8', 'cr3': '#fecdd3', 'cr4': '#ddd6fe', 'cr5': '#fde68a', 'cr6': '#bae6fd', 'fx1': '#fecdd3', 'fx2': '#ddd6fe', 'fx3': '#bae6fd', 'fx4': '#fbcfe8', 'fx5': '#bbf7d0', 'mc1': '#bae6fd', 'mc2': '#fbcfe8', 'mc3': '#ddd6fe', 'mc4': '#fecdd3', 'mc5': '#bbf7d0', 'cx1': '#c7f9cc', 'cx2': '#bae6fd', 'cx3': '#fde68a', 'cx4': '#fecdd3', 'cx5': '#ddd6fe', 'cx6': '#fed7aa', 'cx7': '#e9d5ff', 'cx8': '#fbcfe8', 'cx9': '#fff3a3', 'cx10': '#bbf7d0', 'cx11': '#c7d2fe', 'up1': '#fff3a3', 'up2': '#fbcfe8', 'up3-sec1': '#bbf7d0', 'up3-sec2': '#ddd6fe', 'up3-sec3': '#fed7aa', 'up3-sec4': '#bae6fd', 'up3-sec5': '#fecdd3', 'up4': '#e9d5ff' };
   const LOGO = 'assets/N%20NIKA.png';
   const PALETA = ['#fff3a3', '#fbcfe8', '#bbf7d0', '#ddd6fe', '#fed7aa', '#bae6fd', '#fecdd3', '#e9d5ff', '#c7f9cc', '#fde68a'];
   const areaDeUnidad = (u) => (/^cx\d+$/.test(String(u)) ? 'cirugia' : /^sm\d+$/.test(String(u)) ? 'siam' : /^cr\d+$/.test(String(u)) ? 'criterios' : /^fx\d+$/.test(String(u)) ? 'farmacos' : /^mc\d+$/.test(String(u)) ? 'anticoncepcion' : 'ginecologia');
@@ -788,8 +788,9 @@
     { id: 'final', ico: '🏁', nom: 'Final', desc: 'Todo el temario de la materia', c: '#ec4899' }
   ];
   const ALCANCES_SM = [
-    { id: 'unidad', ico: '🎯', nom: 'Una unidad problema', desc: 'Por ahora, UP1 y UP2 de S.I.A.M.', c: '#6366f1' },
-    { id: 'final', ico: '🏁', nom: 'Todas las tarjetas', desc: 'Todo lo cargado de la materia', c: '#ec4899' }
+    { id: 'unidad', ico: '🎯', nom: 'Una unidad problema', desc: 'UP1 a UP9 de S.I.A.M.', c: '#6366f1' },
+    { id: 'parcial', ico: '📄', nom: 'Parcial', desc: 'UP1 a UP5 (primer parcial)', c: '#0ea5e9' },
+    { id: 'final', ico: '🏁', nom: 'Final', desc: 'Todo el temario de la materia', c: '#ec4899' }
   ];
   // Qué tiene que completar la persona: se arma con las secciones que realmente trae esa ficha
   const guiaDe = (p, c) => {
@@ -806,7 +807,7 @@
   const poolDe = (st) => {
     let ups = null;
     const ar = st.area || 'ginecologia';
-    if (st.alcance === 'unidad') ups = [st.unidad]; else if (st.alcance === 'parcial') ups = ar === 'cirugia' ? PARCIAL_CX : ar === 'criterios' ? ['cr1', 'cr2', 'cr3', 'cr4', 'cr5', 'cr6'] : ar === 'farmacos' ? ['fx1', 'fx2', 'fx3', 'fx4', 'fx5'] : ar === 'anticoncepcion' ? Object.keys(MC_UNIDADES) : ar === 'siam' ? ['sm1', 'sm2'] : PARCIAL_UPS;
+    if (st.alcance === 'unidad') ups = [st.unidad]; else if (st.alcance === 'parcial') ups = ar === 'cirugia' ? PARCIAL_CX : ar === 'criterios' ? ['cr1', 'cr2', 'cr3', 'cr4', 'cr5', 'cr6'] : ar === 'farmacos' ? ['fx1', 'fx2', 'fx3', 'fx4', 'fx5'] : ar === 'anticoncepcion' ? Object.keys(MC_UNIDADES) : ar === 'siam' ? ['sm1', 'sm2', 'sm3', 'sm4', 'sm5'] : PARCIAL_UPS;
     const c = CONTENIDOS.find((x) => x.id === st.cont);
     let l = fichasDe(ups).filter((p) => (areaDe(p) === ar || (ar === 'ginecologia' && st.alcance !== 'unidad' && areaDe(p) === 'anticoncepcion')) && seccionesDe(c).some((s) => tieneSec(p, s)));
     if (st.soloPend) { const ok = leerOk(); l = l.filter((p) => !ok[p.id]); }
@@ -883,7 +884,7 @@
       const setup = () => {
         const total = poolDe(st).length;
         host.innerHTML = '<div class="fcs-setup"><section class="fcs-sec"><h3><span>1</span> ¿Qué unidad querés practicar?</h3>' +
-          '<div class="fcs-uni"><button type="button" class="fcs-pill' + (st.alcance === 'final' ? ' on' : '') + '" data-alc="final">Toda la materia</button><button type="button" class="fcs-pill' + (st.alcance === 'parcial' ? ' on' : '') + '" data-alc="parcial">' + (st.area === 'cirugia' ? 'Parcial (UP1–UP6)' : st.area === 'siam' ? 'Parcial (UP1–UP2)' : 'Parcial (UP1–UP3)') + '</button></div>' +
+          '<div class="fcs-uni"><button type="button" class="fcs-pill' + (st.alcance === 'final' ? ' on' : '') + '" data-alc="final">Toda la materia</button><button type="button" class="fcs-pill' + (st.alcance === 'parcial' ? ' on' : '') + '" data-alc="parcial">' + (st.area === 'cirugia' ? 'Parcial (UP1–UP6)' : st.area === 'siam' ? 'Parcial (UP1–UP5)' : 'Parcial (UP1–UP3)') + '</button></div>' +
           '<div class="fcs-uni"><button type="button" class="fcs-pill' + (st.area === 'ginecologia' ? ' on' : '') + '" data-parea="ginecologia">🌸 Ginecología y Obstetricia</button><button type="button" class="fcs-pill' + (st.area === 'cirugia' ? ' on' : '') + '" data-parea="cirugia">🔪 Cirugía</button><button type="button" class="fcs-pill' + (st.area === 'siam' ? ' on' : '') + '" data-parea="siam">🩺 S.I.A.M.</button><button type="button" class="fcs-pill' + (st.area === 'criterios' ? ' on' : '') + '" data-parea="criterios">📊 Criterios y escalas</button><button type="button" class="fcs-pill' + (st.area === 'anticoncepcion' ? ' on' : '') + '" data-parea="anticoncepcion">🛡️ Métodos anticonceptivos</button></div>' +
           selUnidad(d, st.alcance === 'unidad' ? st : Object.assign({}, st, { unidad: '' })) + '</section>' +
           '<section class="fcs-sec"><h3><span>2</span> ¿Qué querés ver al dar vuelta la tarjeta?</h3>' + tiles('cont', CONTENIDOS.filter((c) => !c.solo || c.solo === st.area), st) + '</section>' +
