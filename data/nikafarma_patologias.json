@@ -235,6 +235,97 @@
           "pie": "Criterios diagnósticos del síndrome de ovario poliquístico",
           "credito": "Esquema propio de NikaMed"
         }
+      ],
+      "anatomia": [
+        {
+          "c": "S-487",
+          "t": "Útero y anexos",
+          "s": "gineco"
+        },
+        {
+          "c": "S-524",
+          "t": "Hipotálamo e hipófisis",
+          "s": "gineco"
+        }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Criterios de Rotterdam: 2 de 3 (excluyendo otras causas)",
+          "fuente": "Rotterdam · Gori 3.ª ed. y consenso de SOP",
+          "cols": [
+            "Criterio",
+            "Cómo se define"
+          ],
+          "filas": [
+            [
+              "Disfunción ovulatoria",
+              "Oligo o anovulación (ciclos irregulares según la edad ginecológica)"
+            ],
+            [
+              "Hiperandrogenismo",
+              "Clínico (hirsutismo) y/o bioquímico"
+            ],
+            [
+              "Morfología poliquística",
+              "Por ecografía u hormona antimülleriana elevada"
+            ]
+          ]
+        },
+        {
+          "titulo": "Fenotipos",
+          "fuente": "NIH 2012",
+          "cols": [
+            "Fenotipo",
+            "Hiperandrogenismo",
+            "Disfunción ovulatoria",
+            "Ovario poliquístico"
+          ],
+          "filas": [
+            [
+              "A",
+              "Sí",
+              "Sí",
+              "Sí"
+            ],
+            [
+              "B",
+              "Sí",
+              "Sí",
+              "No"
+            ],
+            [
+              "C (ovulatorio)",
+              "Sí",
+              "No",
+              "Sí"
+            ],
+            [
+              "D (no hiperandrogénico)",
+              "No",
+              "Sí",
+              "Sí"
+            ]
+          ]
+        },
+        {
+          "titulo": "Escala de Ferriman-Gallwey modificada",
+          "fuente": "Ferriman-Gallwey",
+          "cols": [
+            "Aspecto",
+            "Detalle"
+          ],
+          "filas": [
+            [
+              "9 zonas",
+              "Labio superior, mentón, tórax, abdomen superior e inferior, brazo, muslo, dorso y región lumbosacra"
+            ],
+            [
+              "Puntaje por zona",
+              "0 (sin vello terminal) a 4 (vello de tipo masculino)"
+            ]
+          ],
+          "nota": "El punto de corte de hirsutismo varía según la etnia (habitualmente 4 a 8)."
+        }
       ]
     },
     {
@@ -415,6 +506,81 @@
           "alto": 240,
           "pie": "Algoritmo de evaluación del SUA: de la sospecha al tratamiento dirigido",
           "credito": "Esquema propio de NikaMed"
+        }
+      ],
+      "anatomia": [
+        {
+          "c": "S-487",
+          "t": "Útero y anexos",
+          "s": "gineco"
+        },
+        {
+          "c": "S-529",
+          "t": "Órganos genitales internos femeninos",
+          "s": "gineco"
+        },
+        {
+          "c": "S-488",
+          "t": "Útero, vagina y estructuras de sostén",
+          "s": "gineco"
+        }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "FIGO PALM-COEIN",
+          "fuente": "FIGO · Gori 3.ª ed.",
+          "cols": [
+            "Sigla",
+            "Causa",
+            "Grupo"
+          ],
+          "filas": [
+            [
+              "P",
+              "Pólipo",
+              "Estructural"
+            ],
+            [
+              "A",
+              "Adenomiosis",
+              "Estructural"
+            ],
+            [
+              "L",
+              "Leiomioma (submucoso u otros)",
+              "Estructural"
+            ],
+            [
+              "M",
+              "Malignidad e hiperplasia",
+              "Estructural"
+            ],
+            [
+              "C",
+              "Coagulopatía",
+              "No estructural"
+            ],
+            [
+              "O",
+              "Disfunción ovulatoria",
+              "No estructural"
+            ],
+            [
+              "E",
+              "Endometrial",
+              "No estructural"
+            ],
+            [
+              "I",
+              "Iatrogénica",
+              "No estructural"
+            ],
+            [
+              "N",
+              "No clasificada aún",
+              "No estructural"
+            ]
+          ]
         }
       ]
     },
@@ -640,6 +806,65 @@
           "pie": "Preeclampsia: del diagnóstico a la finalización",
           "credito": "Esquema propio de NikaMed"
         }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Clasificación",
+          "fuente": "Consenso de trastornos hipertensivos del embarazo",
+          "cols": [
+            "Cuadro",
+            "Definición"
+          ],
+          "filas": [
+            [
+              "Hipertensión crónica",
+              "Previa al embarazo, antes de las 20 semanas o persistente 12 semanas después del parto"
+            ],
+            [
+              "Hipertensión gestacional",
+              "Desde las 20 semanas, sin proteinuria ni disfunción de órgano"
+            ],
+            [
+              "Preeclampsia",
+              "Desde las 20 semanas con proteinuria y/o disfunción materna o fetal"
+            ],
+            [
+              "Preeclampsia sobreimpuesta",
+              "Hipertensa crónica que agrega disfunción materna o fetal"
+            ],
+            [
+              "Eclampsia",
+              "Convulsiones en el contexto de preeclampsia, sin otra causa"
+            ]
+          ],
+          "nota": "Hipertensión: ≥ 140/90 mmHg. Severa (urgencia): ≥ 160/110 mmHg."
+        },
+        {
+          "titulo": "Síndrome HELLP",
+          "fuente": "Tennessee y Mississippi · Salud de la Mujer (UNLP), tabla 3",
+          "cols": [
+            "Parámetro",
+            "Tennessee (completo)",
+            "Mississippi"
+          ],
+          "filas": [
+            [
+              "Hemólisis",
+              "LDH ≥ 600 UI/L",
+              "LDH ≥ 600 UI/L"
+            ],
+            [
+              "Enzimas hepáticas",
+              "AST ≥ 70 UI/L",
+              "AST o ALT ≥ 40 UI/L (clase 3) · ≥ 70 (clases 1 y 2)"
+            ],
+            [
+              "Plaquetas",
+              "< 100.000/mm³",
+              "Clase 1 ≤ 50.000 · clase 2 50.000-100.000 · clase 3 100.000-150.000"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -819,6 +1044,56 @@
           "pie": "Algoritmo de la mujer con sospecha de embarazo ectópico en la guardia",
           "credito": "Esquema propio de NikaMed"
         }
+      ],
+      "anatomia": [
+        {
+          "c": "S-487",
+          "t": "Útero y anexos",
+          "s": "gineco"
+        },
+        {
+          "c": "S-483",
+          "t": "Cavidad pélvica femenina",
+          "s": "gineco"
+        },
+        {
+          "c": "S-508",
+          "t": "Arterias y venas de las vísceras pélvicas femeninas",
+          "s": "gineco"
+        }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Candidatas habituales a metotrexato",
+          "fuente": "Consenso de embarazo ectópico / práctica habitual",
+          "cols": [
+            "Condición",
+            "Favorable"
+          ],
+          "filas": [
+            [
+              "Estabilidad hemodinámica",
+              "Sí, sin signos de rotura"
+            ],
+            [
+              "β-hCG",
+              "Baja (idealmente < 5.000 mUI/ml)"
+            ],
+            [
+              "Masa anexial",
+              "Menor de 3,5 a 4 cm"
+            ],
+            [
+              "Actividad cardíaca embrionaria",
+              "Ausente"
+            ],
+            [
+              "Seguimiento",
+              "Posible y aceptado"
+            ]
+          ],
+          "nota": "Verificá los puntos de corte en el consenso vigente."
+        }
       ]
     },
     {
@@ -997,6 +1272,56 @@
           "pie": "Diabetes gestacional: del tamizaje al control fetal",
           "credito": "Esquema propio de NikaMed"
         }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Criterios diagnósticos con PTOG de 75 g (semanas 24 a 28)",
+          "fuente": "Consenso de diabetes gestacional 2024",
+          "cols": [
+            "Momento",
+            "IADPSG (un valor basta)",
+            "ALAD / Ministerio de Salud"
+          ],
+          "filas": [
+            [
+              "Ayunas",
+              "≥ 92 mg/dl",
+              "≥ 100 mg/dl (confirmar)"
+            ],
+            [
+              "1 hora",
+              "≥ 180 mg/dl",
+              "No se mide"
+            ],
+            [
+              "2 horas",
+              "≥ 153 mg/dl",
+              "≥ 140 mg/dl"
+            ]
+          ]
+        },
+        {
+          "titulo": "Diabetes previa detectada en el primer trimestre",
+          "fuente": "Consenso de diabetes gestacional 2024",
+          "cols": [
+            "Prueba",
+            "Valor"
+          ],
+          "filas": [
+            [
+              "Glucemia en ayunas",
+              "≥ 126 mg/dl"
+            ],
+            [
+              "Glucemia al azar con síntomas",
+              "≥ 200 mg/dl"
+            ],
+            [
+              "PTOG a los 120 minutos",
+              "≥ 200 mg/dl"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -1154,6 +1479,56 @@
           "pie": "Algoritmo de evaluación y manejo de la pubertad precoz",
           "credito": "Esquema propio de NikaMed"
         }
+      ],
+      "anatomia": [
+        {
+          "c": "S-524",
+          "t": "Hipotálamo e hipófisis",
+          "s": "gineco"
+        },
+        {
+          "c": "S-473",
+          "t": "Mama",
+          "s": "gineco"
+        }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Estadios de Tanner en la mujer",
+          "fuente": "Marshall y Tanner · Gori 3.ª ed., cap. 7",
+          "cols": [
+            "Estadio",
+            "Mamas",
+            "Vello pubiano"
+          ],
+          "filas": [
+            [
+              "1",
+              "Prepuberal",
+              "Sin vello"
+            ],
+            [
+              "2",
+              "Botón mamario; aumenta la areola",
+              "Escaso, largo, en labios mayores"
+            ],
+            [
+              "3",
+              "Crecen mama y areola sin separación de contornos",
+              "Más oscuro y rizado, se extiende al pubis"
+            ],
+            [
+              "4",
+              "Areola y pezón forman un segundo montículo",
+              "Tipo adulto sin llegar a los muslos"
+            ],
+            [
+              "5",
+              "Adulta: la areola vuelve al contorno",
+              "Adulto, se extiende a la cara interna de los muslos"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -1272,7 +1647,57 @@
             ]
           }
         ]
-      }
+      },
+      "anatomia": [
+        {
+          "c": "S-524",
+          "t": "Hipotálamo e hipófisis",
+          "s": "gineco"
+        },
+        {
+          "c": "S-473",
+          "t": "Mama",
+          "s": "gineco"
+        }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Estadios de Tanner en la mujer",
+          "fuente": "Marshall y Tanner · Gori 3.ª ed., cap. 7",
+          "cols": [
+            "Estadio",
+            "Mamas",
+            "Vello pubiano"
+          ],
+          "filas": [
+            [
+              "1",
+              "Prepuberal",
+              "Sin vello"
+            ],
+            [
+              "2",
+              "Botón mamario; aumenta la areola",
+              "Escaso, largo, en labios mayores"
+            ],
+            [
+              "3",
+              "Crecen mama y areola sin separación de contornos",
+              "Más oscuro y rizado, se extiende al pubis"
+            ],
+            [
+              "4",
+              "Areola y pezón forman un segundo montículo",
+              "Tipo adulto sin llegar a los muslos"
+            ],
+            [
+              "5",
+              "Adulta: la areola vuelve al contorno",
+              "Adulto, se extiende a la cara interna de los muslos"
+            ]
+          ]
+        }
+      ]
     },
     {
       "id": "gin-endometriosis",
@@ -1438,6 +1863,79 @@
           "licencia": "CC0",
           "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
         }
+      ],
+      "anatomia": [
+        {
+          "c": "S-483",
+          "t": "Cavidad pélvica femenina",
+          "s": "gineco"
+        },
+        {
+          "c": "S-487",
+          "t": "Útero y anexos",
+          "s": "gineco"
+        },
+        {
+          "c": "S-489",
+          "t": "Ligamentos pélvicos",
+          "s": "gineco"
+        }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Estadios quirúrgicos",
+          "fuente": "ASRM revisada",
+          "cols": [
+            "Estadio",
+            "Extensión",
+            "Puntaje"
+          ],
+          "filas": [
+            [
+              "I",
+              "Mínima",
+              "1 a 5"
+            ],
+            [
+              "II",
+              "Leve",
+              "6 a 15"
+            ],
+            [
+              "III",
+              "Moderada",
+              "16 a 40"
+            ],
+            [
+              "IV",
+              "Grave",
+              "Más de 40"
+            ]
+          ],
+          "nota": "El estadio no se correlaciona bien con la intensidad del dolor."
+        },
+        {
+          "titulo": "Fenotipos",
+          "fuente": "Consenso de endometriosis",
+          "cols": [
+            "Fenotipo",
+            "Localización"
+          ],
+          "filas": [
+            [
+              "Superficial",
+              "Implantes peritoneales"
+            ],
+            [
+              "Ovárica",
+              "Endometrioma"
+            ],
+            [
+              "Profunda",
+              "Infiltra más de 5 mm: ligamentos uterosacros, tabique rectovaginal, intestino, vejiga"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -1599,6 +2097,47 @@
         "fx-clindamicina",
         "fx-gentamicina",
         "fx-azitromicina"
+      ],
+      "anatomia": [
+        {
+          "c": "S-487",
+          "t": "Útero y anexos",
+          "s": "gineco"
+        },
+        {
+          "c": "S-483",
+          "t": "Cavidad pélvica femenina",
+          "s": "gineco"
+        },
+        {
+          "c": "S-355",
+          "t": "Linfáticos de la pelvis y los genitales femeninos",
+          "s": "gineco"
+        }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Criterios diagnósticos",
+          "fuente": "CDC",
+          "cols": [
+            "Grupo",
+            "Criterios"
+          ],
+          "filas": [
+            [
+              "Mínimos (basta uno, con dolor pélvico)",
+              "Dolor a la movilización cervical · dolor uterino · dolor anexial"
+            ],
+            [
+              "Adicionales",
+              "Temperatura > 38,3 °C · flujo cervical mucopurulento o friabilidad · abundantes leucocitos en el fresco · eritrosedimentación o PCR elevadas · infección cervical por gonococo o clamidia"
+            ],
+            [
+              "Específicos",
+              "Biopsia con endometritis · ecografía o RM con trompas engrosadas con líquido o absceso tubo-ovárico · hallazgos laparoscópicos"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -1802,6 +2341,57 @@
           "pie": "Escalera de tratamiento de la hemorragia posparto (de lo simple a lo quirúrgico)",
           "credito": "Esquema propio de NikaMed"
         }
+      ],
+      "anatomia": [
+        {
+          "c": "S-508",
+          "t": "Arterias y venas de las vísceras pélvicas femeninas",
+          "s": "gineco"
+        },
+        {
+          "c": "S-507",
+          "t": "Arterias de la pelvis femenina",
+          "s": "gineco"
+        },
+        {
+          "c": "S-511",
+          "t": "Arterias y venas del periné y del útero",
+          "s": "gineco"
+        }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Las 4 T",
+          "fuente": "Consenso de hemorragia posparto",
+          "cols": [
+            "T",
+            "Causa",
+            "Primera conducta"
+          ],
+          "filas": [
+            [
+              "Tono",
+              "Atonía uterina (la más frecuente)",
+              "Masaje y oxitocina; escalar uterotónicos; balón"
+            ],
+            [
+              "Tejido",
+              "Restos o acretismo",
+              "Extracción manual o legrado"
+            ],
+            [
+              "Trauma",
+              "Desgarros, rotura o inversión uterina",
+              "Revisar canal y suturar"
+            ],
+            [
+              "Trombina",
+              "Coagulopatía",
+              "Hemoderivados y fibrinógeno"
+            ]
+          ],
+          "nota": "Índice de shock = frecuencia cardíaca / presión sistólica."
+        }
       ]
     },
     {
@@ -1986,6 +2576,111 @@
           "pie": "Algoritmo de orientación diagnóstica del flujo vaginal en el consultorio",
           "credito": "Esquema propio de NikaMed"
         }
+      ],
+      "anatomia": [
+        {
+          "c": "S-491",
+          "t": "Periné y genitales externos femeninos",
+          "s": "gineco"
+        },
+        {
+          "c": "S-488",
+          "t": "Útero, vagina y estructuras de sostén",
+          "s": "gineco"
+        }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Diagnóstico diferencial del flujo vaginal",
+          "fuente": "Consenso de microbioma vaginal y flujo genital",
+          "cols": [
+            "",
+            "Vaginosis bacteriana",
+            "Candidiasis",
+            "Tricomoniasis"
+          ],
+          "filas": [
+            [
+              "Flujo",
+              "Blanco grisáceo, homogéneo",
+              "Blanco, grumoso",
+              "Amarillo verdoso, espumoso"
+            ],
+            [
+              "pH",
+              "> 4,5",
+              "≤ 4,5",
+              "> 4,5"
+            ],
+            [
+              "Test de aminas",
+              "Positivo",
+              "Negativo",
+              "A veces positivo"
+            ],
+            [
+              "Microscopía",
+              "Células clave",
+              "Levaduras y seudohifas",
+              "Trofozoítos móviles"
+            ],
+            [
+              "Prurito e inflamación",
+              "No",
+              "Sí",
+              "Frecuente"
+            ],
+            [
+              "Tratar a la pareja",
+              "No de rutina",
+              "No de rutina",
+              "Sí"
+            ]
+          ]
+        },
+        {
+          "titulo": "Criterios de Amsel: 3 de 4",
+          "fuente": "Amsel",
+          "cols": [
+            "Criterio"
+          ],
+          "filas": [
+            [
+              "Flujo blanco grisáceo homogéneo"
+            ],
+            [
+              "pH mayor de 4,5"
+            ],
+            [
+              "Células clave en el fresco"
+            ],
+            [
+              "Test de aminas positivo con KOH al 10 %"
+            ]
+          ]
+        },
+        {
+          "titulo": "Score de Nugent (Gram)",
+          "fuente": "Nugent · Gori 3.ª ed.",
+          "cols": [
+            "Puntaje",
+            "Interpretación"
+          ],
+          "filas": [
+            [
+              "0 a 3",
+              "Microbiota normal"
+            ],
+            [
+              "4 a 6",
+              "Intermedia"
+            ],
+            [
+              "7 a 10",
+              "Vaginosis bacteriana"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -2154,6 +2849,18 @@
       "farmacos": [
         "fx-estradiol",
         "fx-progesterona"
+      ],
+      "anatomia": [
+        {
+          "c": "S-524",
+          "t": "Hipotálamo e hipófisis",
+          "s": "gineco"
+        },
+        {
+          "c": "S-487",
+          "t": "Útero y anexos",
+          "s": "gineco"
+        }
       ]
     },
     {
@@ -2839,6 +3546,23 @@
           "pie": "Ciclo menstrual normal: hormonas, fases ováricas y fases endometriales",
           "credito": "Esquema propio de NikaMed"
         }
+      ],
+      "anatomia": [
+        {
+          "c": "S-524",
+          "t": "Hipotálamo e hipófisis",
+          "s": "gineco"
+        },
+        {
+          "c": "S-529",
+          "t": "Órganos genitales internos femeninos",
+          "s": "gineco"
+        },
+        {
+          "c": "S-505",
+          "t": "Estructuras homólogas de los genitales internos",
+          "s": "gineco"
+        }
       ]
     },
     {
@@ -2972,6 +3696,23 @@
       },
       "farmacos": [
         "fx-cabergolina"
+      ],
+      "anatomia": [
+        {
+          "c": "S-524",
+          "t": "Hipotálamo e hipófisis",
+          "s": "gineco"
+        },
+        {
+          "c": "S-523",
+          "t": "Vasculatura del hipotálamo y la hipófisis",
+          "s": "gineco"
+        },
+        {
+          "c": "S-473",
+          "t": "Mama",
+          "s": "gineco"
+        }
       ]
     },
     {
@@ -3092,6 +3833,18 @@
       "farmacos": [
         "fx-estradiol",
         "fx-progesterona"
+      ],
+      "anatomia": [
+        {
+          "c": "S-487",
+          "t": "Útero y anexos",
+          "s": "gineco"
+        },
+        {
+          "c": "S-524",
+          "t": "Hipotálamo e hipófisis",
+          "s": "gineco"
+        }
       ]
     },
     {
@@ -3221,6 +3974,72 @@
           "licencia": "CC0",
           "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
         }
+      ],
+      "anatomia": [
+        {
+          "c": "S-487",
+          "t": "Útero y anexos",
+          "s": "gineco"
+        },
+        {
+          "c": "S-508",
+          "t": "Arterias y venas de las vísceras pélvicas femeninas",
+          "s": "gineco"
+        },
+        {
+          "c": "S-486",
+          "t": "Vísceras pélvicas femeninas",
+          "s": "gineco"
+        }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Clasificación FIGO de los miomas",
+          "fuente": "FIGO · Gori 3.ª ed., cap. 30",
+          "cols": [
+            "Tipo",
+            "Localización"
+          ],
+          "filas": [
+            [
+              "0",
+              "Submucoso pediculado, totalmente intracavitario"
+            ],
+            [
+              "1",
+              "Submucoso, menos del 50 % intramural"
+            ],
+            [
+              "2",
+              "Submucoso, 50 % o más intramural"
+            ],
+            [
+              "3",
+              "100 % intramural, en contacto con el endometrio"
+            ],
+            [
+              "4",
+              "Intramural"
+            ],
+            [
+              "5",
+              "Subseroso, 50 % o más intramural"
+            ],
+            [
+              "6",
+              "Subseroso, menos del 50 % intramural"
+            ],
+            [
+              "7",
+              "Subseroso pediculado"
+            ],
+            [
+              "8",
+              "Otros (cervical, parásito)"
+            ]
+          ],
+          "nota": "Los híbridos se anotan con dos números (ej.: 2-5)."
+        }
       ]
     },
     {
@@ -3329,7 +4148,19 @@
             ]
           }
         ]
-      }
+      },
+      "anatomia": [
+        {
+          "c": "S-487",
+          "t": "Útero y anexos",
+          "s": "gineco"
+        },
+        {
+          "c": "S-486",
+          "t": "Vísceras pélvicas femeninas",
+          "s": "gineco"
+        }
+      ]
     },
     {
       "id": "gin-aborto",
@@ -3501,6 +4332,18 @@
         "fx-penicilina",
         "fx-gentamicina",
         "fx-metronidazol"
+      ],
+      "anatomia": [
+        {
+          "c": "S-487",
+          "t": "Útero y anexos",
+          "s": "gineco"
+        },
+        {
+          "c": "S-529",
+          "t": "Órganos genitales internos femeninos",
+          "s": "gineco"
+        }
       ]
     },
     {
@@ -3618,7 +4461,19 @@
             "txt": "Anticoncepción posaborto, control posterior y pautas de alarma"
           }
         ]
-      }
+      },
+      "anatomia": [
+        {
+          "c": "S-488",
+          "t": "Útero, vagina y estructuras de sostén",
+          "s": "gineco"
+        },
+        {
+          "c": "S-515",
+          "t": "Inervación de los genitales femeninos: esquema",
+          "s": "gineco"
+        }
+      ]
     },
     {
       "id": "gin-etg",
@@ -3791,6 +4646,71 @@
       },
       "farmacos": [
         "fx-metotrexato"
+      ],
+      "anatomia": [
+        {
+          "c": "S-487",
+          "t": "Útero y anexos",
+          "s": "gineco"
+        },
+        {
+          "c": "S-508",
+          "t": "Arterias y venas de las vísceras pélvicas femeninas",
+          "s": "gineco"
+        }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Diagnóstico diferencial entre mola completa y parcial",
+          "fuente": "Gori 3.ª ed., cuadro 26-1",
+          "cols": [
+            "Característica",
+            "Mola completa",
+            "Mola parcial"
+          ],
+          "filas": [
+            [
+              "Tejido embrionario o fetal",
+              "Ausente",
+              "Presente"
+            ],
+            [
+              "Cariotipo",
+              "Diploide (de origen paterno)",
+              "Triploide"
+            ],
+            [
+              "Gen p57 (de expresión materna)",
+              "Negativo",
+              "Positivo"
+            ],
+            [
+              "Vellosidades hidrópicas",
+              "Distribución difusa",
+              "Distribución focal"
+            ],
+            [
+              "Hiperplasia trofoblástica",
+              "Difusa",
+              "Focal"
+            ],
+            [
+              "Altura uterina",
+              "Mayor que la amenorrea",
+              "Igual o menor"
+            ],
+            [
+              "Metrorragia",
+              "+++ (84 %)",
+              "++"
+            ],
+            [
+              "Malignización",
+              "20 %",
+              "7 %"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -4166,6 +5086,39 @@
           "pie": "Estadios del RCIU precoz y momento del nacimiento",
           "credito": "Esquema propio de NikaMed"
         }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Estadios de la restricción del crecimiento",
+          "fuente": "Protocolo de Barcelona (verificá el consenso vigente)",
+          "cols": [
+            "Estadio",
+            "Criterio",
+            "Finalización orientativa"
+          ],
+          "filas": [
+            [
+              "I",
+              "PFE < p3 o Doppler cerebroplacentario o de arteria umbilical alterados",
+              "37 semanas"
+            ],
+            [
+              "II",
+              "Diástole ausente en arteria umbilical",
+              "34 semanas"
+            ],
+            [
+              "III",
+              "Diástole reversa o ductus venoso con IP > p95",
+              "30 semanas"
+            ],
+            [
+              "IV",
+              "Ductus con onda a reversa o registro patológico",
+              "Desde las 26 semanas"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -4405,6 +5358,34 @@
           "pie": "Parto gemelar: de la presentación al alumbramiento",
           "credito": "Esquema propio de NikaMed"
         }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Corionicidad según el momento de la división",
+          "fuente": "Embriología del gemelar monocigótico",
+          "cols": [
+            "División (días)",
+            "Resultado"
+          ],
+          "filas": [
+            [
+              "0 a 3",
+              "Bicorial biamniótico"
+            ],
+            [
+              "4 a 8",
+              "Monocorial biamniótico"
+            ],
+            [
+              "9 a 12",
+              "Monocorial monoamniótico"
+            ],
+            [
+              "13 o más",
+              "Gemelos unidos"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -4535,7 +5516,75 @@
             ]
           }
         ]
-      }
+      },
+      "anatomia": [
+        {
+          "c": "S-488",
+          "t": "Útero, vagina y estructuras de sostén",
+          "s": "gineco"
+        },
+        {
+          "c": "S-508",
+          "t": "Arterias y venas de las vísceras pélvicas femeninas",
+          "s": "gineco"
+        }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Placenta previa y desprendimiento: diferencias",
+          "fuente": "Salud de la Mujer (UNLP), UP3",
+          "cols": [
+            "",
+            "Placenta previa",
+            "Desprendimiento (DPPNI)"
+          ],
+          "filas": [
+            [
+              "Sangre",
+              "Roja rutilante, intermitente",
+              "Oscura, con coágulos"
+            ],
+            [
+              "Dolor",
+              "No",
+              "Agudo y creciente"
+            ],
+            [
+              "Tono uterino",
+              "Normal",
+              "Hipertonía («útero leñoso»)"
+            ],
+            [
+              "Feto",
+              "Generalmente vivo",
+              "Frecuentemente muerto si supera la mitad"
+            ],
+            [
+              "Asociación",
+              "Cesárea previa, multiparidad, tabaco",
+              "Preeclampsia, trauma"
+            ]
+          ]
+        },
+        {
+          "titulo": "Tipos según la relación con el orificio interno",
+          "fuente": "Nomenclatura ecográfica",
+          "cols": [
+            "Tipo",
+            "Definición"
+          ],
+          "filas": [
+            [
+              "Placenta previa",
+              "Cubre el orificio cervical interno"
+            ],
+            [
+              "Inserción baja",
+              "Borde a menos de 2 cm del orificio, sin cubrirlo"
+            ]
+          ]
+        }
+      ]
     },
     {
       "id": "obs-dppni",
@@ -4660,7 +5709,42 @@
             "txt": "Después del parto vigilar la atonía (masaje y oxitócicos; histerectomía si fracasan) y la hipofibrinogenemia"
           }
         ]
-      }
+      },
+      "anatomia": [
+        {
+          "c": "S-508",
+          "t": "Arterias y venas de las vísceras pélvicas femeninas",
+          "s": "gineco"
+        }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Grados de Page",
+          "fuente": "Page",
+          "cols": [
+            "Grado",
+            "Cuadro"
+          ],
+          "filas": [
+            [
+              "0",
+              "Asintomático, diagnóstico en la placenta"
+            ],
+            [
+              "I",
+              "Metrorragia leve, útero poco sensible, feto sin compromiso"
+            ],
+            [
+              "II",
+              "Hipertonía, sufrimiento fetal"
+            ],
+            [
+              "III",
+              "Feto muerto, shock materno (A sin coagulopatía · B con coagulopatía)"
+            ]
+          ]
+        }
+      ]
     },
     {
       "id": "obs-anemia",
@@ -4787,6 +5871,30 @@
           "alto": 210,
           "pie": "Anemia en el embarazo: del hemograma al tratamiento",
           "credito": "Esquema propio de NikaMed"
+        }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Anemia en el embarazo",
+          "fuente": "OMS · Salud de la Mujer (UNLP)",
+          "cols": [
+            "Trimestre",
+            "Hemoglobina"
+          ],
+          "filas": [
+            [
+              "Primero y tercero",
+              "< 11 g/dl"
+            ],
+            [
+              "Segundo",
+              "< 10,5 g/dl"
+            ],
+            [
+              "Posparto",
+              "< 10 g/dl"
+            ]
+          ]
         }
       ]
     },
@@ -5792,6 +6900,66 @@
           "pie": "Tamizaje del cáncer de cuello: citología en menores de 30 años y prueba de HPV desde los 30",
           "credito": "Esquema propio de NikaMed"
         }
+      ],
+      "anatomia": [
+        {
+          "c": "S-488",
+          "t": "Útero, vagina y estructuras de sostén",
+          "s": "gineco"
+        },
+        {
+          "c": "S-529",
+          "t": "Órganos genitales internos femeninos",
+          "s": "gineco"
+        }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Sistema Bethesda para citología cervical",
+          "fuente": "Bethesda 2014",
+          "cols": [
+            "Sigla",
+            "Significado",
+            "Equivalencia histológica aproximada"
+          ],
+          "filas": [
+            [
+              "NILM",
+              "Negativa para lesión intraepitelial o malignidad",
+              "Normal"
+            ],
+            [
+              "ASC-US",
+              "Células escamosas atípicas de significado indeterminado",
+              "—"
+            ],
+            [
+              "ASC-H",
+              "Atípicas en las que no se descarta lesión de alto grado",
+              "—"
+            ],
+            [
+              "L-SIL",
+              "Lesión escamosa intraepitelial de bajo grado",
+              "HPV / CIN 1"
+            ],
+            [
+              "H-SIL",
+              "Lesión escamosa intraepitelial de alto grado",
+              "CIN 2 y 3"
+            ],
+            [
+              "AGC",
+              "Células glandulares atípicas",
+              "—"
+            ],
+            [
+              "AIS",
+              "Adenocarcinoma in situ",
+              "AIS"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -5917,6 +7085,72 @@
           "alto": 235,
           "pie": "Estudio de la pareja infértil: orden de los estudios",
           "credito": "Esquema propio de NikaMed"
+        }
+      ],
+      "anatomia": [
+        {
+          "c": "S-529",
+          "t": "Órganos genitales internos femeninos",
+          "s": "gineco"
+        },
+        {
+          "c": "S-487",
+          "t": "Útero y anexos",
+          "s": "gineco"
+        },
+        {
+          "c": "S-524",
+          "t": "Hipotálamo e hipófisis",
+          "s": "gineco"
+        }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Valores de referencia del espermograma",
+          "fuente": "OMS 2010 (Salud de la Mujer, UNLP) y OMS 2021, 6.ª ed.",
+          "cols": [
+            "Parámetro",
+            "OMS 2010 (libro)",
+            "OMS 2021"
+          ],
+          "filas": [
+            [
+              "Volumen",
+              "1,5 ml",
+              "1,4 ml"
+            ],
+            [
+              "Concentración",
+              "15 millones/ml",
+              "16 millones/ml"
+            ],
+            [
+              "Número total por eyaculado",
+              "39 millones",
+              "39 millones"
+            ],
+            [
+              "Motilidad total",
+              "40 %",
+              "42 %"
+            ],
+            [
+              "Motilidad progresiva",
+              "32 %",
+              "30 %"
+            ],
+            [
+              "Vitalidad",
+              "58 %",
+              "54 %"
+            ],
+            [
+              "Formas normales",
+              "4 %",
+              "4 %"
+            ]
+          ],
+          "nota": "Confirmá qué edición toma la cátedra."
         }
       ]
     },
@@ -6078,6 +7312,23 @@
           "pie": "Masa anexial: de la evaluación inicial a la conducta",
           "credito": "Esquema propio de NikaMed"
         }
+      ],
+      "anatomia": [
+        {
+          "c": "S-487",
+          "t": "Útero y anexos",
+          "s": "gineco"
+        },
+        {
+          "c": "S-483",
+          "t": "Cavidad pélvica femenina",
+          "s": "gineco"
+        },
+        {
+          "c": "S-508",
+          "t": "Arterias y venas de las vísceras pélvicas femeninas",
+          "s": "gineco"
+        }
       ]
     },
     {
@@ -6212,7 +7463,42 @@
             ]
           }
         ]
-      }
+      },
+      "anatomia": [
+        {
+          "c": "S-529",
+          "t": "Órganos genitales internos femeninos",
+          "s": "gineco"
+        },
+        {
+          "c": "S-487",
+          "t": "Útero y anexos",
+          "s": "gineco"
+        }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Clasificación de la hiperplasia endometrial",
+          "fuente": "OMS 2014 / 2020",
+          "cols": [
+            "Categoría",
+            "Riesgo de progresión a cáncer",
+            "Conducta habitual"
+          ],
+          "filas": [
+            [
+              "Hiperplasia sin atipia",
+              "Bajo (menor del 5 %)",
+              "Progestágenos y control"
+            ],
+            [
+              "Hiperplasia atípica / neoplasia intraepitelial endometrioide",
+              "Alto (con cáncer concomitante frecuente)",
+              "Histerectomía; hormonal si desea fertilidad"
+            ]
+          ]
+        }
+      ]
     },
     {
       "id": "gin-polipo-endometrial",
@@ -6317,7 +7603,19 @@
             "txt": "El carcinoma de endometrio es más frecuente en quienes tuvieron adenomas: controlar a la posmenopáusica con pólipos repetidos"
           }
         ]
-      }
+      },
+      "anatomia": [
+        {
+          "c": "S-529",
+          "t": "Órganos genitales internos femeninos",
+          "s": "gineco"
+        },
+        {
+          "c": "S-487",
+          "t": "Útero y anexos",
+          "s": "gineco"
+        }
+      ]
     },
     {
       "id": "gin-cancer-endometrio",
@@ -6532,6 +7830,67 @@
           "pie": "Cáncer de endometrio: estadios en esquema",
           "credito": "Esquema propio de NikaMed"
         }
+      ],
+      "anatomia": [
+        {
+          "c": "S-487",
+          "t": "Útero y anexos",
+          "s": "gineco"
+        },
+        {
+          "c": "S-355",
+          "t": "Linfáticos de la pelvis y los genitales femeninos",
+          "s": "gineco"
+        },
+        {
+          "c": "S-507",
+          "t": "Arterias de la pelvis femenina",
+          "s": "gineco"
+        }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Estadificación FIGO quirúrgica",
+          "fuente": "FIGO 2009 (existe una actualización FIGO 2023 con datos histológicos y moleculares)",
+          "cols": [
+            "Estadio",
+            "Extensión"
+          ],
+          "filas": [
+            [
+              "IA",
+              "Útero, menos del 50 % del miometrio"
+            ],
+            [
+              "IB",
+              "Útero, 50 % o más del miometrio"
+            ],
+            [
+              "II",
+              "Estroma cervical"
+            ],
+            [
+              "IIIA",
+              "Serosa uterina o anexos"
+            ],
+            [
+              "IIIB",
+              "Vagina o parametrios"
+            ],
+            [
+              "IIIC1 / IIIC2",
+              "Ganglios pelvianos / paraaórticos"
+            ],
+            [
+              "IVA",
+              "Mucosa vesical o rectal"
+            ],
+            [
+              "IVB",
+              "Metástasis a distancia"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -6703,6 +8062,76 @@
           "pie": "Cáncer de cuello: estadios FIGO 2018 en esquema",
           "credito": "Esquema propio de NikaMed"
         }
+      ],
+      "anatomia": [
+        {
+          "c": "S-355",
+          "t": "Linfáticos de la pelvis y los genitales femeninos",
+          "s": "gineco"
+        },
+        {
+          "c": "S-478",
+          "t": "Útero: ligamentos fasciales",
+          "s": "gineco"
+        },
+        {
+          "c": "S-508",
+          "t": "Arterias y venas de las vísceras pélvicas femeninas",
+          "s": "gineco"
+        },
+        {
+          "c": "S-463",
+          "t": "Uréteres en el abdomen y la pelvis",
+          "s": "gineco"
+        }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Estadificación FIGO (resumen)",
+          "fuente": "FIGO 2018 · Salud de la Mujer (UNLP), UP4",
+          "cols": [
+            "Estadio",
+            "Extensión"
+          ],
+          "filas": [
+            [
+              "IA",
+              "Invasión microscópica ≤ 5 mm (IA1 ≤ 3 mm; IA2 > 3 a 5 mm)"
+            ],
+            [
+              "IB",
+              "Invasión > 5 mm limitada al cuello (IB1 ≤ 2 cm; IB2 > 2 a 4 cm; IB3 > 4 cm)"
+            ],
+            [
+              "IIA",
+              "Dos tercios superiores de la vagina, sin parametrios"
+            ],
+            [
+              "IIB",
+              "Parametrios, sin llegar a la pared pelviana"
+            ],
+            [
+              "IIIA",
+              "Tercio inferior de la vagina"
+            ],
+            [
+              "IIIB",
+              "Pared pelviana, hidronefrosis o riñón excluido"
+            ],
+            [
+              "IIIC",
+              "Ganglios pelvianos (C1) o paraaórticos (C2)"
+            ],
+            [
+              "IVA",
+              "Mucosa de vejiga o recto"
+            ],
+            [
+              "IVB",
+              "Metástasis a distancia"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -6860,6 +8289,18 @@
           "alto": 223,
           "pie": "Síntomas mamarios: triage y triple diagnóstico (INC)",
           "credito": "Esquema propio de NikaMed"
+        }
+      ],
+      "anatomia": [
+        {
+          "c": "S-473",
+          "t": "Mama",
+          "s": "gineco"
+        },
+        {
+          "c": "S-474",
+          "t": "Arterias de la mama",
+          "s": "gineco"
         }
       ]
     },
@@ -7053,6 +8494,84 @@
           "pie": "Síntomas mamarios: triage y triple diagnóstico (INC)",
           "credito": "Esquema propio de NikaMed"
         }
+      ],
+      "anatomia": [
+        {
+          "c": "S-473",
+          "t": "Mama",
+          "s": "gineco"
+        },
+        {
+          "c": "S-348",
+          "t": "Vasos y ganglios linfáticos de la mama y la axila",
+          "s": "gineco"
+        },
+        {
+          "c": "S-349",
+          "t": "Drenaje linfático de la mama",
+          "s": "gineco"
+        },
+        {
+          "c": "S-474",
+          "t": "Arterias de la mama",
+          "s": "gineco"
+        }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Categorías BI-RADS",
+          "fuente": "American College of Radiology",
+          "cols": [
+            "Categoría",
+            "Significado",
+            "Probabilidad de cáncer",
+            "Conducta"
+          ],
+          "filas": [
+            [
+              "0",
+              "Incompleta",
+              "—",
+              "Completar estudios"
+            ],
+            [
+              "1",
+              "Negativa",
+              "≈ 0 %",
+              "Control habitual"
+            ],
+            [
+              "2",
+              "Hallazgo benigno",
+              "≈ 0 %",
+              "Control habitual"
+            ],
+            [
+              "3",
+              "Probablemente benigno",
+              "≤ 2 %",
+              "Control a los 6 meses"
+            ],
+            [
+              "4 (A, B, C)",
+              "Sospechoso",
+              "> 2 % a < 95 %",
+              "Biopsia"
+            ],
+            [
+              "5",
+              "Altamente sugestivo de malignidad",
+              "≥ 95 %",
+              "Biopsia y tratamiento"
+            ],
+            [
+              "6",
+              "Cáncer confirmado por biopsia",
+              "100 %",
+              "Tratamiento"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -7221,7 +8740,57 @@
             ]
           }
         ]
-      }
+      },
+      "anatomia": [
+        {
+          "c": "S-466",
+          "t": "Esfínteres uretrales en la mujer",
+          "s": "gineco"
+        },
+        {
+          "c": "S-479",
+          "t": "Diafragma pélvico femenino: visiones medial y superior",
+          "s": "gineco"
+        },
+        {
+          "c": "S-465",
+          "t": "Vejiga urinaria: mujer y varón",
+          "s": "gineco"
+        }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Tipos de incontinencia",
+          "fuente": "ICS",
+          "cols": [
+            "Tipo",
+            "Mecanismo",
+            "Primera línea"
+          ],
+          "filas": [
+            [
+              "De esfuerzo",
+              "Falla del cierre uretral al aumentar la presión abdominal",
+              "Ejercicios de piso pelviano; cinta suburetral"
+            ],
+            [
+              "De urgencia",
+              "Hiperactividad del detrusor",
+              "Reeducación vesical; antimuscarínicos o agonistas β3"
+            ],
+            [
+              "Mixta",
+              "Combina ambas",
+              "Tratar primero lo que más molesta"
+            ],
+            [
+              "Por rebosamiento",
+              "Vaciado incompleto",
+              "Tratar la causa; sondaje intermitente"
+            ]
+          ]
+        }
+      ]
     },
     {
       "id": "gin-prolapso",
@@ -7341,6 +8910,60 @@
           "alto": 210,
           "pie": "Estadios del prolapso según POP-Q",
           "credito": "Esquema propio de NikaMed"
+        }
+      ],
+      "anatomia": [
+        {
+          "c": "S-488",
+          "t": "Útero, vagina y estructuras de sostén",
+          "s": "gineco"
+        },
+        {
+          "c": "S-489",
+          "t": "Ligamentos pélvicos",
+          "s": "gineco"
+        },
+        {
+          "c": "S-479",
+          "t": "Diafragma pélvico femenino: visiones medial y superior",
+          "s": "gineco"
+        },
+        {
+          "c": "S-490",
+          "t": "Fascia endopélvica",
+          "s": "gineco"
+        }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Estadios POP-Q",
+          "fuente": "ICS (POP-Q) · Gori 3.ª ed., cap. 37",
+          "cols": [
+            "Estadio",
+            "Punto más descendido respecto del himen"
+          ],
+          "filas": [
+            [
+              "0",
+              "Sin prolapso"
+            ],
+            [
+              "I",
+              "Más de 1 cm por encima"
+            ],
+            [
+              "II",
+              "Entre 1 cm por encima y 1 cm por debajo"
+            ],
+            [
+              "III",
+              "Más de 1 cm por debajo, sin eversión completa"
+            ],
+            [
+              "IV",
+              "Eversión completa"
+            ]
+          ]
         }
       ]
     },
@@ -7612,7 +9235,19 @@
             ]
           }
         ]
-      }
+      },
+      "anatomia": [
+        {
+          "c": "S-473",
+          "t": "Mama",
+          "s": "gineco"
+        },
+        {
+          "c": "S-487",
+          "t": "Útero y anexos",
+          "s": "gineco"
+        }
+      ]
     },
     {
       "id": "obs-induccion-parto",
@@ -7755,7 +9390,65 @@
         "fx-misoprostol",
         "fx-oxitocina"
       ],
-      "calculadora": "bishop"
+      "calculadora": "bishop",
+      "anatomia": [
+        {
+          "c": "S-488",
+          "t": "Útero, vagina y estructuras de sostén",
+          "s": "gineco"
+        }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Índice de Bishop",
+          "fuente": "Bishop · Williams 26.ª ed., cuadro 26-3",
+          "cols": [
+            "Parámetro",
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "filas": [
+            [
+              "Dilatación (cm)",
+              "Cerrado",
+              "1-2",
+              "3-4",
+              "≥ 5"
+            ],
+            [
+              "Borramiento (%)",
+              "0-30",
+              "40-50",
+              "60-70",
+              "≥ 80"
+            ],
+            [
+              "Altura de la presentación",
+              "−3",
+              "−2",
+              "−1 / 0",
+              "+1 / +2"
+            ],
+            [
+              "Consistencia",
+              "Firme",
+              "Intermedia",
+              "Blanda",
+              "—"
+            ],
+            [
+              "Posición del cuello",
+              "Posterior",
+              "Media",
+              "Anterior",
+              "—"
+            ]
+          ],
+          "nota": "Menor de 6: cuello desfavorable, conviene madurar. 8 o más: favorable."
+        }
+      ]
     },
     {
       "id": "gin-anticoncepcion-ale",
@@ -7941,6 +9634,13 @@
       },
       "oms2025": [
         "Esta ficha sigue el consenso FASGO 2021 (criterios de la OMS 2015). La 6.ª edición de la OMS (3/11/2025) mantiene casi todo: cambia la lactancia con progestágenos (AMPD con menos de 6 semanas: categoría 2) y se revisaron las píldoras de emergencia y los antirretrovirales. Ver la sección «Guía OMS 2025» de cada ficha del método."
+      ],
+      "anatomia": [
+        {
+          "c": "S-529",
+          "t": "Órganos genitales internos femeninos",
+          "s": "gineco"
+        }
       ]
     },
     {
@@ -8184,6 +9884,46 @@
           "alto": 284,
           "pie": "Eficacia de los métodos anticonceptivos: embarazos por 100 mujeres en el primer año de uso habitual",
           "credito": "Esquema propio de NikaMed"
+        }
+      ],
+      "anatomia": [
+        {
+          "c": "S-529",
+          "t": "Órganos genitales internos femeninos",
+          "s": "gineco"
+        }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Categorías de los criterios médicos de elegibilidad",
+          "fuente": "OMS",
+          "cols": [
+            "Categoría",
+            "Significado",
+            "En la práctica"
+          ],
+          "filas": [
+            [
+              "1",
+              "Sin restricción para usar el método",
+              "Usarlo"
+            ],
+            [
+              "2",
+              "Las ventajas superan a los riesgos",
+              "Se puede usar"
+            ],
+            [
+              "3",
+              "Los riesgos superan a las ventajas",
+              "No usar salvo que no haya otra opción, con control"
+            ],
+            [
+              "4",
+              "Riesgo inaceptable",
+              "Contraindicado"
+            ]
+          ]
         }
       ]
     },
@@ -8481,6 +10221,18 @@
       },
       "oms2025": [
         "Este método no figura entre los temas revisados en la 6.ª edición de los CME de la OMS (3/11/2025): sus recomendaciones de 2015 fueron reafirmadas en julio de 2024, por lo que la guía argentina de 2023 sigue vigente en este punto. Cambios generales de 2025: lactancia con progestágenos y DIU, antirretrovirales, uso repetido de la píldora de emergencia, PrEP (condición nueva)."
+      ],
+      "anatomia": [
+        {
+          "c": "S-488",
+          "t": "Útero, vagina y estructuras de sostén",
+          "s": "gineco"
+        },
+        {
+          "c": "S-491",
+          "t": "Periné y genitales externos femeninos",
+          "s": "gineco"
+        }
       ]
     },
     {
@@ -8862,6 +10614,39 @@
         "Se verificaron en el texto de 2025 y coinciden con la guía MSAL 2023: tabaquismo ≥ 35 años (menos de 15 cigarrillos: COC, parche y anillo 3, inyectable 2; 15 o más: 4 y 3); hipertensión con antecedentes sin poder evaluar la presión o controlada: 3 en todos; TVP/TEP actual o antecedente: 4; migraña con aura: 4; migraña sin aura: menores de 35 años inicio 2 / continuación 3, y desde los 35 años inicio 3 / continuación 4.",
         "Posparto sin lactancia: menos de 21 días, categoría 3 (4 con otros factores de TEV); de 21 a 42 días, categoría 2 (3 con otros factores); más de 42 días, categoría 1. Lactancia: menos de 6 semanas 4, de 6 semanas a 6 meses 3, desde los 6 meses 2.",
         "Obesidad (IMC ≥ 30): combinados categoría 2; no limita los LARC ni los progestágenos (revista AMAdA). Edad: desde los 40 años, categoría 2."
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Categorías de los criterios médicos de elegibilidad",
+          "fuente": "OMS",
+          "cols": [
+            "Categoría",
+            "Significado",
+            "En la práctica"
+          ],
+          "filas": [
+            [
+              "1",
+              "Sin restricción para usar el método",
+              "Usarlo"
+            ],
+            [
+              "2",
+              "Las ventajas superan a los riesgos",
+              "Se puede usar"
+            ],
+            [
+              "3",
+              "Los riesgos superan a las ventajas",
+              "No usar salvo que no haya otra opción, con control"
+            ],
+            [
+              "4",
+              "Riesgo inaceptable",
+              "Contraindicado"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -9872,6 +11657,18 @@
           "licencia": "CC0",
           "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
         }
+      ],
+      "anatomia": [
+        {
+          "c": "S-529",
+          "t": "Órganos genitales internos femeninos",
+          "s": "gineco"
+        },
+        {
+          "c": "S-488",
+          "t": "Útero, vagina y estructuras de sostén",
+          "s": "gineco"
+        }
       ]
     },
     {
@@ -10001,6 +11798,18 @@
       "oms2025": [
         "El MEC 2025 define al SIU-LNG como el de 20 µg/24 horas. Posparto (revisado): menos de 48 horas, categoría 1 sin lactancia y 2 con lactancia; de 48 horas a menos de 4 semanas, categoría 3; desde las 4 semanas, categoría 1; sepsis puerperal, categoría 4.",
         "Edad: menores de 20 años categoría 2; nuligestas categoría 2. Con VIH: mismas categorías que el DIU de cobre."
+      ],
+      "anatomia": [
+        {
+          "c": "S-529",
+          "t": "Órganos genitales internos femeninos",
+          "s": "gineco"
+        },
+        {
+          "c": "S-488",
+          "t": "Útero, vagina y estructuras de sostén",
+          "s": "gineco"
+        }
       ]
     },
     {
@@ -10355,6 +12164,18 @@
       },
       "oms2025": [
         "Esterilización femenina posparto (2025): menos de 7 días, aceptar; de 7 a menos de 42 días, retrasar; desde los 42 días, aceptar. Nuliparidad, paridad y lactancia: aceptar. Sin cambios respecto de la guía MSAL 2023."
+      ],
+      "anatomia": [
+        {
+          "c": "S-487",
+          "t": "Útero y anexos",
+          "s": "gineco"
+        },
+        {
+          "c": "S-505",
+          "t": "Estructuras homólogas de los genitales internos",
+          "s": "gineco"
+        }
       ]
     },
     {
@@ -11601,7 +13422,35 @@
             ]
           }
         ]
-      }
+      },
+      "clasificaciones": [
+        {
+          "titulo": "Densitometría (T-score)",
+          "fuente": "OMS",
+          "cols": [
+            "T-score",
+            "Diagnóstico"
+          ],
+          "filas": [
+            [
+              "≥ −1",
+              "Normal"
+            ],
+            [
+              "Entre −1 y −2,5",
+              "Osteopenia"
+            ],
+            [
+              "≤ −2,5",
+              "Osteoporosis"
+            ],
+            [
+              "≤ −2,5 con fractura",
+              "Osteoporosis grave"
+            ]
+          ]
+        }
+      ]
     },
     {
       "id": "gin-embarazo-adolescente",
@@ -11855,7 +13704,59 @@
             ]
           }
         ]
-      }
+      },
+      "anatomia": [
+        {
+          "c": "S-529",
+          "t": "Órganos genitales internos femeninos",
+          "s": "gineco"
+        },
+        {
+          "c": "S-505",
+          "t": "Estructuras homólogas de los genitales internos",
+          "s": "gineco"
+        }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Clasificación de las anomalías müllerianas",
+          "fuente": "AFS / ASRM 1988",
+          "cols": [
+            "Clase",
+            "Anomalía"
+          ],
+          "filas": [
+            [
+              "I",
+              "Hipoplasia o agenesia (incluye Rokitansky)"
+            ],
+            [
+              "II",
+              "Útero unicorne"
+            ],
+            [
+              "III",
+              "Útero didelfo"
+            ],
+            [
+              "IV",
+              "Útero bicorne"
+            ],
+            [
+              "V",
+              "Útero septado"
+            ],
+            [
+              "VI",
+              "Útero arcuato"
+            ],
+            [
+              "VII",
+              "Relacionada con dietilestilbestrol"
+            ]
+          ]
+        }
+      ]
     },
     {
       "id": "gin-eje-hho",
@@ -11946,6 +13847,23 @@
           "pie": "Eje hipotálamo-hipófiso-ovárico: retroalimentación negativa y pico ovulatorio por retroalimentación positiva",
           "credito": "Esquema propio de NikaMed"
         }
+      ],
+      "anatomia": [
+        {
+          "c": "S-524",
+          "t": "Hipotálamo e hipófisis",
+          "s": "gineco"
+        },
+        {
+          "c": "S-523",
+          "t": "Vasculatura del hipotálamo y la hipófisis",
+          "s": "gineco"
+        },
+        {
+          "c": "S-487",
+          "t": "Útero y anexos",
+          "s": "gineco"
+        }
       ]
     },
     {
@@ -12031,6 +13949,18 @@
           "alto": 280,
           "pie": "Ciclo menstrual normal: hormonas, fases ováricas y fases endometriales",
           "credito": "Esquema propio de NikaMed"
+        }
+      ],
+      "anatomia": [
+        {
+          "c": "S-524",
+          "t": "Hipotálamo e hipófisis",
+          "s": "gineco"
+        },
+        {
+          "c": "S-487",
+          "t": "Útero y anexos",
+          "s": "gineco"
         }
       ]
     },
@@ -12132,6 +14062,18 @@
           "pie": "Diferenciación sexual: el sexo cromosómico determina el gonadal y este, el fenotipo",
           "credito": "Esquema propio de NikaMed"
         }
+      ],
+      "anatomia": [
+        {
+          "c": "S-505",
+          "t": "Estructuras homólogas de los genitales internos",
+          "s": "gineco"
+        },
+        {
+          "c": "S-506",
+          "t": "Estructuras homólogas de los genitales externos",
+          "s": "gineco"
+        }
       ]
     },
     {
@@ -12225,6 +14167,23 @@
           "alto": 276,
           "pie": "Abordaje inicial del recién nacido con genitales ambiguos",
           "credito": "Esquema propio de NikaMed"
+        }
+      ],
+      "anatomia": [
+        {
+          "c": "S-506",
+          "t": "Estructuras homólogas de los genitales externos",
+          "s": "gineco"
+        },
+        {
+          "c": "S-505",
+          "t": "Estructuras homólogas de los genitales internos",
+          "s": "gineco"
+        },
+        {
+          "c": "S-491",
+          "t": "Periné y genitales externos femeninos",
+          "s": "gineco"
         }
       ]
     },
@@ -12328,6 +14287,23 @@
           "pie": "Abordaje del dolor abdominopélvico agudo en la mujer en edad fértil",
           "credito": "Esquema propio de NikaMed"
         }
+      ],
+      "anatomia": [
+        {
+          "c": "S-483",
+          "t": "Cavidad pélvica femenina",
+          "s": "gineco"
+        },
+        {
+          "c": "S-487",
+          "t": "Útero y anexos",
+          "s": "gineco"
+        },
+        {
+          "c": "S-463",
+          "t": "Uréteres en el abdomen y la pelvis",
+          "s": "gineco"
+        }
       ]
     },
     {
@@ -12427,6 +14403,18 @@
           "alto": 223,
           "pie": "Inversión uterina: pasos simultáneos y urgentes",
           "credito": "Esquema propio de NikaMed"
+        }
+      ],
+      "anatomia": [
+        {
+          "c": "S-488",
+          "t": "Útero, vagina y estructuras de sostén",
+          "s": "gineco"
+        },
+        {
+          "c": "S-478",
+          "t": "Útero: ligamentos fasciales",
+          "s": "gineco"
         }
       ]
     },
@@ -12690,6 +14678,13 @@
           "pie": "Las cuatro maniobras de Leopold: qué se busca en cada una",
           "credito": "Esquema propio de NikaMed"
         }
+      ],
+      "anatomia": [
+        {
+          "c": "S-475",
+          "t": "Esqueleto óseo de la pelvis",
+          "s": "gineco"
+        }
       ]
     },
     {
@@ -12892,6 +14887,39 @@
           "pie": "Vigilancia fetal anteparto: de los movimientos al Doppler",
           "credito": "Esquema propio de NikaMed"
         }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Perfil biofísico (Manning)",
+          "fuente": "Manning · Williams 26.ª ed., cuadro 20-2",
+          "cols": [
+            "Variable",
+            "2 puntos si…"
+          ],
+          "filas": [
+            [
+              "Registro no estresante",
+              "Reactivo: 2 o más aceleraciones en 20 a 40 minutos"
+            ],
+            [
+              "Movimientos respiratorios",
+              "Al menos un episodio de 30 segundos"
+            ],
+            [
+              "Movimientos corporales",
+              "Tres o más"
+            ],
+            [
+              "Tono",
+              "Al menos una extensión y flexión"
+            ],
+            [
+              "Líquido amniótico",
+              "Bolsillo vertical ≥ 2 cm"
+            ]
+          ],
+          "nota": "En 30 minutos. 8-10: normal · 6: dudoso, repetir · ≤ 4: patológico."
+        }
       ]
     },
     {
@@ -13073,6 +15101,18 @@
           "alto": 235,
           "pie": "Infección urinaria en el embarazo: de la detección al seguimiento",
           "credito": "Esquema propio de NikaMed"
+        }
+      ],
+      "anatomia": [
+        {
+          "c": "S-463",
+          "t": "Uréteres en el abdomen y la pelvis",
+          "s": "gineco"
+        },
+        {
+          "c": "S-465",
+          "t": "Vejiga urinaria: mujer y varón",
+          "s": "gineco"
         }
       ]
     },
@@ -14103,6 +16143,23 @@
           "pie": "Los siete movimientos cardinales del parto en presentación de occipucio",
           "credito": "Esquema propio de NikaMed"
         }
+      ],
+      "anatomia": [
+        {
+          "c": "S-475",
+          "t": "Esqueleto óseo de la pelvis",
+          "s": "gineco"
+        },
+        {
+          "c": "S-477",
+          "t": "Pelvis masculina y femenina: diferencias y medidas",
+          "s": "gineco"
+        },
+        {
+          "c": "S-479",
+          "t": "Diafragma pélvico femenino: visiones medial y superior",
+          "s": "gineco"
+        }
       ]
     },
     {
@@ -14184,6 +16241,18 @@
           "alto": 152,
           "pie": "Las cuatro fases del parto: de la quietud a la recuperación",
           "credito": "Esquema propio de NikaMed"
+        }
+      ],
+      "anatomia": [
+        {
+          "c": "S-486",
+          "t": "Vísceras pélvicas femeninas",
+          "s": "gineco"
+        },
+        {
+          "c": "S-479",
+          "t": "Diafragma pélvico femenino: visiones medial y superior",
+          "s": "gineco"
         }
       ]
     },
@@ -14273,6 +16342,34 @@
           "alto": 200,
           "pie": "Sistema de tres categorías para interpretar el registro de la frecuencia cardíaca fetal",
           "credito": "Esquema propio de NikaMed"
+        }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Categorías del registro",
+          "fuente": "NICHD / ACOG · Williams 26.ª ed., cap. 24",
+          "cols": [
+            "Categoría",
+            "Hallazgos",
+            "Significado"
+          ],
+          "filas": [
+            [
+              "I",
+              "Base 110-160, variabilidad moderada, sin desaceleraciones tardías ni variables",
+              "Normal"
+            ],
+            [
+              "II",
+              "Todo lo que no es I ni III",
+              "Indeterminado: vigilar y reevaluar"
+            ],
+            [
+              "III",
+              "Variabilidad ausente con tardías o variables recurrentes o bradicardia; patrón sinusoidal",
+              "Anormal: actuar"
+            ]
+          ]
         }
       ]
     },
@@ -14373,6 +16470,18 @@
           "pie": "Distocia de hombros: maniobras en orden",
           "credito": "Esquema propio de NikaMed"
         }
+      ],
+      "anatomia": [
+        {
+          "c": "S-475",
+          "t": "Esqueleto óseo de la pelvis",
+          "s": "gineco"
+        },
+        {
+          "c": "S-477",
+          "t": "Pelvis masculina y femenina: diferencias y medidas",
+          "s": "gineco"
+        }
       ]
     },
     {
@@ -14468,6 +16577,18 @@
           "pie": "Parto instrumental: condiciones y pasos",
           "credito": "Esquema propio de NikaMed"
         }
+      ],
+      "anatomia": [
+        {
+          "c": "S-477",
+          "t": "Pelvis masculina y femenina: diferencias y medidas",
+          "s": "gineco"
+        },
+        {
+          "c": "S-479",
+          "t": "Diafragma pélvico femenino: visiones medial y superior",
+          "s": "gineco"
+        }
       ]
     },
     {
@@ -14559,6 +16680,64 @@
           "alto": 223,
           "pie": "Desgarros perineales: clasificación y conducta",
           "credito": "Esquema propio de NikaMed"
+        }
+      ],
+      "anatomia": [
+        {
+          "c": "S-492",
+          "t": "Periné femenino: disección superficial",
+          "s": "gineco"
+        },
+        {
+          "c": "S-493",
+          "t": "Periné femenino: disección profunda",
+          "s": "gineco"
+        },
+        {
+          "c": "S-479",
+          "t": "Diafragma pélvico femenino: visiones medial y superior",
+          "s": "gineco"
+        },
+        {
+          "c": "S-491",
+          "t": "Periné y genitales externos femeninos",
+          "s": "gineco"
+        }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Grados de desgarro perineal",
+          "fuente": "Sultan / RCOG · Williams 26.ª ed., fig. 27-9",
+          "cols": [
+            "Grado",
+            "Estructuras"
+          ],
+          "filas": [
+            [
+              "1.º",
+              "Piel y mucosa vaginal"
+            ],
+            [
+              "2.º",
+              "Músculos del periné, sin esfínter"
+            ],
+            [
+              "3.º A",
+              "Menos del 50 % del esfínter anal externo"
+            ],
+            [
+              "3.º B",
+              "Más del 50 % del esfínter externo"
+            ],
+            [
+              "3.º C",
+              "También el esfínter interno"
+            ],
+            [
+              "4.º",
+              "Esfínteres y mucosa anorrectal"
+            ]
+          ]
         }
       ]
     },
@@ -14668,6 +16847,51 @@
           "pie": "Reanimación del recién nacido: pasos según la frecuencia cardíaca",
           "credito": "Esquema propio de NikaMed"
         }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Puntaje de Apgar",
+          "fuente": "Apgar · Williams 26.ª ed., cap. 32",
+          "cols": [
+            "Signo",
+            "0",
+            "1",
+            "2"
+          ],
+          "filas": [
+            [
+              "Frecuencia cardíaca",
+              "Ausente",
+              "< 100",
+              "≥ 100"
+            ],
+            [
+              "Respiración",
+              "Ausente",
+              "Irregular, débil",
+              "Llanto vigoroso"
+            ],
+            [
+              "Tono",
+              "Flácido",
+              "Alguna flexión",
+              "Movimiento activo"
+            ],
+            [
+              "Reflejos",
+              "Sin respuesta",
+              "Mueca",
+              "Llanto o estornudo"
+            ],
+            [
+              "Color",
+              "Pálido o cianótico",
+              "Cuerpo rosado, extremidades cianóticas",
+              "Totalmente rosado"
+            ]
+          ],
+          "nota": "Al minuto y a los 5 minutos. No define el inicio de la reanimación."
+        }
       ]
     },
     {
@@ -14764,6 +16988,51 @@
           "pie": "Cáncer de ovario: de la sospecha al tratamiento",
           "credito": "Esquema propio de NikaMed"
         }
+      ],
+      "anatomia": [
+        {
+          "c": "S-487",
+          "t": "Útero y anexos",
+          "s": "gineco"
+        },
+        {
+          "c": "S-353",
+          "t": "Drenaje linfático del abdomen y la pelvis",
+          "s": "gineco"
+        },
+        {
+          "c": "S-508",
+          "t": "Arterias y venas de las vísceras pélvicas femeninas",
+          "s": "gineco"
+        }
+      ],
+      "clasificaciones": [
+        {
+          "titulo": "Estadificación FIGO (resumen)",
+          "fuente": "FIGO 2014 · Salud de la Mujer (UNLP), UP4",
+          "cols": [
+            "Estadio",
+            "Extensión"
+          ],
+          "filas": [
+            [
+              "I",
+              "Limitado a ovarios o trompas (IA uno · IB ambos · IC rotura, cápsula o citología positiva)"
+            ],
+            [
+              "II",
+              "Extensión pelviana"
+            ],
+            [
+              "III",
+              "Peritoneo fuera de la pelvis y/o ganglios retroperitoneales (IIIC implantes > 2 cm)"
+            ],
+            [
+              "IV",
+              "Metástasis a distancia (IVA derrame pleural positivo · IVB parénquima u órganos extraabdominales)"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -14853,6 +17122,18 @@
           "alto": 223,
           "pie": "Tumores no epiteliales de ovario: del marcador al seguimiento",
           "credito": "Esquema propio de NikaMed"
+        }
+      ],
+      "anatomia": [
+        {
+          "c": "S-487",
+          "t": "Útero y anexos",
+          "s": "gineco"
+        },
+        {
+          "c": "S-353",
+          "t": "Drenaje linfático del abdomen y la pelvis",
+          "s": "gineco"
         }
       ]
     },
@@ -14945,6 +17226,18 @@
           "alto": 235,
           "pie": "Sangrado posmenopáusico: de la ecografía al diagnóstico",
           "credito": "Esquema propio de NikaMed"
+        }
+      ],
+      "anatomia": [
+        {
+          "c": "S-529",
+          "t": "Órganos genitales internos femeninos",
+          "s": "gineco"
+        },
+        {
+          "c": "S-488",
+          "t": "Útero, vagina y estructuras de sostén",
+          "s": "gineco"
         }
       ]
     }

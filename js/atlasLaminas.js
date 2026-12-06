@@ -216,8 +216,8 @@
     }
 
     Promise.all([
-        fetch('data/atlas_laminas.json').then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }),
-        fetch('data/atlas_regiones.json').then((r) => r.ok ? r.json() : null).catch(() => null)
+        fetch(new URLSearchParams(location.search).get('set') === 'gineco' ? 'data/atlas_laminas_gineco.json' : 'data/atlas_laminas.json').then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }),
+        (new URLSearchParams(location.search).get('set') === 'gineco' ? Promise.resolve(null) : fetch('data/atlas_regiones.json').then((r) => r.ok ? r.json() : null).catch(() => null))
     ]).then(([a, b]) => init(a, b)).catch((e) => {
         console.error('[Modo láminas]', e);
         $('al-grid').innerHTML = '<p class="al-vacio">No pudimos cargar las láminas. Probá recargar la página.</p>';
