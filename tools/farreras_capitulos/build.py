@@ -14,14 +14,14 @@ LIBRO = 'Farreras-Rozman, Medicina Interna 20.ª ed.'
 # n.º de capítulo -> ({unidad: nivel (1 = núcleo, 2 = complementario)}, para qué sirve)
 # Asignación según el programa de contenidos de cada unidad (n = núcleo: tema del programa · c = complementario). Lo que no figura acá no se enlaza.
 ASIGNACION = {
-    'up1': {1: [188], 2: []},
-    'up2': {1: [20, 28], 2: [30, 18]},
-    'up3': {1: [17], 2: []},
+    'up1': {1: [188], 2: [10, 66]},
+    'up2': {1: [20], 2: [30]},
+    'up3': {1: [17, 18], 2: [29]},
     'up4': {1: [25, 24], 2: [26, 29]},
-    'up5': {1: [32, 44], 2: []},
-    'up6': {1: [20], 2: [213]},
-    'up7': {1: [239], 2: [213]},
-    'up8': {1: [120, 129], 2: [10, 66]},
+    'up5': {1: [32, 44, 28], 2: []},
+    'up6': {1: [], 2: []},
+    'up7': {1: [239, 213], 2: []},
+    'up8': {1: [120, 129], 2: []},
     'up9': {1: [184], 2: [342, 12, 101, 45]},
     'up10': {1: [68, 69, 74], 2: [70, 71, 72, 75, 231, 59]},
     'up11': {1: [114], 2: []},
