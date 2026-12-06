@@ -951,7 +951,7 @@ function openUpReal(upId, unit) {
     const firstTabBtn = document.querySelector('.up-tab-btn');
     // Flashcards: solo en las materias con tarjetas cargadas
     const fcBtn = document.getElementById('btn-tab-flashcards');
-    if (fcBtn) fcBtn.style.display = (EstudioState.modulo === 'ginecologia' || EstudioState.modulo === 'cirugia') ? '' : 'none';
+    if (fcBtn) fcBtn.style.display = (EstudioState.modulo === 'ginecologia' || EstudioState.modulo === 'cirugia' || (EstudioState.modulo === 'siam' && /^up1$/i.test(upId))) ? '' : 'none';
     const fcHost = document.getElementById('up-flashcards-host');
     if (fcHost) { fcHost.dataset.up = ''; fcHost.innerHTML = ''; }
     if (firstTabBtn) showUpTab('temario', firstTabBtn);
@@ -3141,6 +3141,7 @@ function showUpTab(tabName, btn) {
         const raw = String(EstudioState.currentUpId || '').toLowerCase();
         let up = raw.replace('__sec', '-sec');
         if (EstudioState.modulo === 'cirugia') up = up.replace(/^up(\d+).*$/, 'cx$1');   // up5 -> cx5
+        if (EstudioState.modulo === 'siam') up = up.replace(/^up(\d+).*$/, 'sm$1');
            // up3__sec2 -> up3-sec2
         const ups = up === 'up3' ? ['up3-sec1', 'up3-sec2', 'up3-sec3', 'up3-sec4', 'up3-sec5'] : [up];
         const lk = document.getElementById('fc-practicar-link'); if (lk) lk.href = 'flashcards.html?modo=practicar&up=' + encodeURIComponent(up);
