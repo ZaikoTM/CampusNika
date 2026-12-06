@@ -309,7 +309,7 @@
         },
         {
           "titulo": "Escala de Ferriman-Gallwey modificada",
-          "fuente": "Ferriman-Gallwey",
+          "fuente": "Ferriman-Gallwey · Gori 3.ª ed.",
           "cols": [
             "Aspecto",
             "Detalle"
@@ -321,10 +321,14 @@
             ],
             [
               "Puntaje por zona",
-              "0 (sin vello terminal) a 4 (vello de tipo masculino)"
+              "1 a 4 según la densidad del vello terminal (sin vello terminal no suma)"
+            ],
+            [
+              "Corte",
+              "Gori toma 8 como límite superior normal"
             ]
           ],
-          "nota": "El punto de corte de hirsutismo varía según la etnia (habitualmente 4 a 8)."
+          "nota": "El punto de corte varía según la etnia (en guías actuales, 4 a 6 en varias poblaciones)."
         }
       ]
     },
@@ -1064,35 +1068,61 @@
       ],
       "clasificaciones": [
         {
-          "titulo": "Candidatas habituales a metotrexato",
-          "fuente": "Consenso de embarazo ectópico / práctica habitual",
+          "titulo": "Metotrexato: selección de pacientes",
+          "fuente": "Gori 3.ª ed., cap. 25",
           "cols": [
             "Condición",
             "Favorable"
           ],
           "filas": [
             [
-              "Estabilidad hemodinámica",
-              "Sí, sin signos de rotura"
+              "Estado",
+              "Paciente sana, hemodinámicamente estable, con posibilidad de seguimiento"
             ],
             [
-              "β-hCG",
-              "Baja (idealmente < 5.000 mUI/ml)"
+              "Rotura tubaria",
+              "Sin signos ni síntomas"
             ],
             [
               "Masa anexial",
-              "Menor de 3,5 a 4 cm"
+              "Menor de 3,5 cm (en general se acepta hasta 3,5 a 4 cm)"
             ],
             [
-              "Actividad cardíaca embrionaria",
-              "Ausente"
+              "β-hCG",
+              "La dosis única es ideal con menos de 5.000 UI/L"
+            ]
+          ]
+        },
+        {
+          "titulo": "Metotrexato: contraindicaciones",
+          "fuente": "Gori 3.ª ed., cap. 25",
+          "cols": [
+            "Absolutas",
+            "Relativas"
+          ],
+          "filas": [
+            [
+              "Embarazo intrauterino · lactancia",
+              "Actividad cardíaca positiva"
             ],
             [
-              "Seguimiento",
-              "Posible y aceptado"
+              "Anemia, leucopenia o trombocitopenia",
+              "β-hCG inicial > 5.000 UI/L"
+            ],
+            [
+              "Disfunción hepática o renal",
+              "Masa anexial > 4 cm"
+            ],
+            [
+              "Enfermedad pulmonar activa · úlcera péptica activa",
+              "Imposibilidad de seguimiento"
+            ],
+            [
+              "Inmunodeficiencia · sensibilidad al fármaco",
+              "—"
             ]
           ],
-          "nota": "Verificá los puntos de corte en el consenso vigente."
+          "nota": "Dosis única: 1 mg/kg o 50 mg/m² IM, con β-hCG los días 4 y 7 y luego semanal; si no desciende al menos un 15 %, segunda dosis."
         }
       ]
     },
@@ -1884,7 +1914,7 @@
       "clasificaciones": [
         {
           "titulo": "Estadios quirúrgicos",
-          "fuente": "ASRM revisada",
+          "fuente": "ASRM revisada · Gori 3.ª ed.",
           "cols": [
             "Estadio",
             "Extensión",
@@ -2136,7 +2166,8 @@
               "Específicos",
               "Biopsia con endometritis · ecografía o RM con trompas engrosadas con líquido o absceso tubo-ovárico · hallazgos laparoscópicos"
             ]
-          ]
+          ],
+          "nota": "Gori usa una versión anterior: exige dolor abdominal directo, dolor a la movilización cervical y dolor anexial, más datos adicionales como fiebre mayor de 38 °C o leucocitosis mayor de 10.000."
         }
       ]
     },
@@ -2640,7 +2671,7 @@
         },
         {
           "titulo": "Criterios de Amsel: 3 de 4",
-          "fuente": "Amsel",
+          "fuente": "Amsel · Gori 3.ª ed.",
           "cols": [
             "Criterio"
           ],
@@ -5090,32 +5121,37 @@
       "clasificaciones": [
         {
           "titulo": "Estadios de la restricción del crecimiento",
-          "fuente": "Protocolo de Barcelona (verificá el consenso vigente)",
+          "fuente": "Salud de la Mujer (UNLP), UP3",
           "cols": [
             "Estadio",
-            "Criterio",
-            "Finalización orientativa"
+            "Criterios",
+            "Seguimiento",
+            "Finalización"
           ],
           "filas": [
             [
-              "I",
-              "PFE < p3 o Doppler cerebroplacentario o de arteria umbilical alterados",
-              "37 semanas"
+              "I: insuficiencia placentaria leve o moderada",
+              "Basta uno: PFE < p3 · IP de arteria umbilical > p95 · RCP < p5 · ACM < p5 · IP de uterinas > p95",
+              "Semanal",
+              "37 semanas, inducción"
             ],
             [
-              "II",
-              "Diástole ausente en arteria umbilical",
-              "34 semanas"
+              "II: insuficiencia severa",
+              "Diástole ausente en arteria umbilical · flujo reverso en istmo aórtico",
+              "Cada 2 a 3 días",
+              "34 semanas, cesárea"
             ],
             [
-              "III",
-              "Diástole reversa o ductus venoso con IP > p95",
-              "30 semanas"
+              "III: baja sospecha de acidosis",
+              "Diástole reversa en arteria umbilical · IP del ductus venoso > p95",
+              "Cada 1 a 2 días",
+              "30 semanas, cesárea"
             ],
             [
-              "IV",
-              "Ductus con onda a reversa o registro patológico",
-              "Desde las 26 semanas"
+              "IV: alta sospecha de acidosis",
+              "Onda a ausente o reversa en el ductus · variabilidad corta < 3 ms · desaceleraciones",
+              "Cada 12 horas",
+              "Desde las 26 semanas, cesárea, con corticoides"
             ]
           ]
         }
@@ -5362,29 +5398,35 @@
       "clasificaciones": [
         {
           "titulo": "Corionicidad según el momento de la división",
-          "fuente": "Embriología del gemelar monocigótico",
+          "fuente": "Williams 26.ª ed., fig. 48-1 · Schwarcz, cap. 8",
           "cols": [
-            "División (días)",
-            "Resultado"
+            "Resultado",
+            "Williams (días)",
+            "Schwarcz (días)"
           ],
           "filas": [
             [
-              "0 a 3",
-              "Bicorial biamniótico"
+              "Bicorial biamniótico",
+              "0 a 4",
+              "1.er día"
             ],
             [
+              "Monocorial biamniótico",
               "4 a 8",
-              "Monocorial biamniótico"
+              "Antes del 7.º"
             ],
             [
-              "9 a 12",
-              "Monocorial monoamniótico"
+              "Monocorial monoamniótico",
+              "8 a 12",
+              "7.º a 13.º"
             ],
             [
-              "13 o más",
-              "Gemelos unidos"
+              "Gemelos unidos",
+              "Después del 13.º",
+              "Después del 13.º"
             ]
-          ]
+          ],
+          "nota": "Los libros difieren en los cortes: aclará cuál usás."
         }
       ]
     },
@@ -5720,7 +5762,7 @@
       "clasificaciones": [
         {
           "titulo": "Grados de Page",
-          "fuente": "Page",
+          "fuente": "Page (no figura en los libros cotejados)",
           "cols": [
             "Grado",
             "Cuadro"
@@ -6916,7 +6958,7 @@
       "clasificaciones": [
         {
           "titulo": "Sistema Bethesda para citología cervical",
-          "fuente": "Bethesda 2014",
+          "fuente": "Bethesda 2014 · Salud de la Mujer (UNLP), UP4",
           "cols": [
             "Sigla",
             "Significado",
@@ -7497,6 +7539,33 @@
               "Histerectomía; hormonal si desea fertilidad"
             ]
           ]
+        },
+        {
+          "titulo": "Evolución según la clasificación clásica",
+          "fuente": "Gori 3.ª ed., cap. 32",
+          "cols": [
+            "Tipo",
+            "Regresión",
+            "Progresión a cáncer"
+          ],
+          "filas": [
+            [
+              "Simple sin atipia",
+              "60 % espontánea; 84 % con progesterona",
+              "Evolución benigna"
+            ],
+            [
+              "Compleja sin atipia",
+              "56 % espontánea",
+              "3 %"
+            ],
+            [
+              "Con atipia",
+              "55 % con progestágenos",
+              "27 % y 36 %, con y sin tratamiento"
+            ]
+          ],
+          "nota": "La atipia es el principal factor predictivo: coexiste con adenocarcinoma entre el 13 y el 43 % según la serie."
         }
       ]
     },
@@ -7851,45 +7920,55 @@
       "clasificaciones": [
         {
           "titulo": "Estadificación FIGO quirúrgica",
-          "fuente": "FIGO 2009 (existe una actualización FIGO 2023 con datos histológicos y moleculares)",
+          "fuente": "FIGO 2009 · Gori 3.ª ed., cuadros 32-3 y 32-5",
           "cols": [
             "Estadio",
-            "Extensión"
+            "Extensión",
+            "Sobrevida a 5 años"
           ],
           "filas": [
             [
               "IA",
-              "Útero, menos del 50 % del miometrio"
+              "Limitado al endometrio o invasión ≤ 50 % del miometrio",
+              "I: 88 %"
             ],
             [
               "IB",
-              "Útero, 50 % o más del miometrio"
+              "Invasión > 50 % del miometrio",
+              "I: 88 %"
             ],
             [
               "II",
-              "Estroma cervical"
+              "Estroma cervical, sin salir del útero",
+              "75 %"
             ],
             [
               "IIIA",
-              "Serosa uterina o anexos"
+              "Serosa uterina o anexos",
+              "III: 50 %"
             ],
             [
               "IIIB",
-              "Vagina o parametrios"
+              "Vagina, parametrio o peritoneo pelviano",
+              "III: 50 %"
             ],
             [
               "IIIC1 / IIIC2",
-              "Ganglios pelvianos / paraaórticos"
+              "Ganglios pelvianos / paraaórticos",
+              "III: 50 %"
             ],
             [
               "IVA",
-              "Mucosa vesical o rectal"
+              "Vejiga o mucosa rectal",
+              "IV: 20 %"
             ],
             [
               "IVB",
-              "Metástasis a distancia"
+              "Metástasis a distancia, incluidas intraabdominales o ganglios inguinales",
+              "IV: 20 %"
             ]
-          ]
+          ],
+          "nota": "El grado histológico no cambia el estadio. Existe una actualización FIGO 2023 con datos histológicos y moleculares."
         }
       ]
     },
@@ -8520,7 +8599,7 @@
       "clasificaciones": [
         {
           "titulo": "Categorías BI-RADS",
-          "fuente": "American College of Radiology",
+          "fuente": "American College of Radiology · Gori 3.ª ed.",
           "cols": [
             "Categoría",
             "Significado",
@@ -8550,12 +8629,12 @@
               "3",
               "Probablemente benigno",
               "≤ 2 %",
-              "Control a los 6 meses"
+              "Control cada 6 meses durante 2 años o más"
             ],
             [
               "4 (A, B, C)",
               "Sospechoso",
-              "> 2 % a < 95 %",
+              "2 a 94 %",
               "Biopsia"
             ],
             [
@@ -13426,7 +13505,7 @@
       "clasificaciones": [
         {
           "titulo": "Densitometría (T-score)",
-          "fuente": "OMS",
+          "fuente": "OMS · Gori 3.ª ed., cap. 8",
           "cols": [
             "T-score",
             "Diagnóstico"
@@ -13448,7 +13527,8 @@
               "≤ −2,5 con fractura",
               "Osteoporosis grave"
             ]
-          ]
+          ],
+          "nota": "El Z-score (comparación con la misma edad y sexo) no se usa para definir osteoporosis."
         }
       ]
     },
@@ -13720,39 +13800,47 @@
       "clasificaciones": [
         {
           "titulo": "Clasificación de las anomalías müllerianas",
-          "fuente": "AFS / ASRM 1988",
+          "fuente": "ASRM 1988 · Gori 3.ª ed., fig. 22-13",
           "cols": [
             "Clase",
-            "Anomalía"
+            "Anomalía",
+            "Variantes"
           ],
           "filas": [
             [
               "I",
-              "Hipoplasia o agenesia (incluye Rokitansky)"
+              "Hipoplasia o agenesia (incluye Rokitansky)",
+              "Vaginal, cervical, fúndica, tubárica o combinada"
             ],
             [
               "II",
-              "Útero unicorne"
+              "Útero unicorne",
+              "Con cuerno comunicante, no comunicante, sin cavidad o sin cuerno"
             ],
             [
               "III",
-              "Útero didelfo"
+              "Útero didelfo",
+              "—"
             ],
             [
               "IV",
-              "Útero bicorne"
+              "Útero bicorne",
+              "Completo o parcial"
             ],
             [
               "V",
-              "Útero septado"
+              "Útero septado",
+              "Completo o parcial"
             ],
             [
               "VI",
-              "Útero arcuato"
+              "Útero arcuato",
+              "—"
             ],
             [
               "VII",
-              "Relacionada con dietilestilbestrol"
+              "Relacionada con dietilestilbestrol",
+              "—"
             ]
           ]
         }
