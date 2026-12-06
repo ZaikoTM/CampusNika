@@ -1,9 +1,10 @@
 {
  "meta": {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "area": "siam",
   "unidades": {
-   "sm1": "UP1 · El adulto mayor y el agua"
+   "sm1": "UP1 · El adulto mayor y el agua",
+   "sm2": "UP2 · El adulto mayor en su vida cotidiana I"
   },
   "descargo": "Material educativo para estudiantes de medicina, basado en consensos argentinos, Harrison, Farreras y la guía SIAM. Cada ficha cita su fuente. No reemplaza la guía vigente ni el juicio del médico tratante."
  },
@@ -1598,6 +1599,1441 @@
        "Estatinas, omeprazol, corticoides"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "id": "siam-sindrome-metabolico",
+   "area": "siam",
+   "titulo": "Síndrome metabólico",
+   "alias": [
+    "sx metabolico",
+    "resistencia a la insulina",
+    "sindrome x"
+   ],
+   "up": [
+    "sm2"
+   ],
+   "unidad": "UP2 · El adulto mayor en su vida cotidiana I",
+   "estado": "verificar",
+   "definicion": "Conjunto de factores de riesgo cardiometabólico unidos por la resistencia a la insulina y la grasa visceral. Duplica el riesgo de muerte cardiovascular y triplica el de infarto o ACV.",
+   "diagnostico": [
+    "Suele ser asintomático: medir perímetro abdominal sobre la cresta ilíaca, presión, glucemia y perfil lipídico.",
+    "Acantosis nigricans y signos de hígado graso orientan.",
+    "Es un marcador: no reemplaza el cálculo del riesgo cardiovascular global."
+   ],
+   "estudios": [
+    "Presión arterial, perímetro abdominal, glucemia en ayunas o HbA1c, triglicéridos y HDL.",
+    "Según el caso: función renal, transaminasas y estudio de apnea del sueño."
+   ],
+   "fisiopatologia": [
+    "La grasa visceral libera ácidos grasos al hígado: más glucosa, triglicéridos y VLDL, y menor captación de glucosa en el músculo.",
+    "La hiperinsulinemia compensadora aumenta la reabsorción de sodio y la actividad simpática (hipertensión).",
+    "Dislipemia aterogénica con LDL pequeñas y densas; el tejido adiposo libera IL-6 y TNF-α, y baja la adiponectina."
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Base",
+     "pasos": [
+      {
+       "etiqueta": "Peso",
+       "texto": "Bajar 5 a 10 %."
+      },
+      {
+       "etiqueta": "Actividad",
+       "texto": "Aeróbica, al menos 150 minutos por semana."
+      },
+      {
+       "etiqueta": "Hábitos",
+       "texto": "Alimentación saludable (menos sal, azúcares y ultraprocesados) y dejar el tabaco."
+      }
+     ]
+    },
+    {
+     "titulo": "Cada componente",
+     "pasos": [
+      {
+       "etiqueta": "Según su guía",
+       "texto": "Hipertensión, dislipemia (estatinas según el riesgo) y prediabetes o diabetes."
+      }
+     ]
+    }
+   ],
+   "seguimiento": [
+    "Reevaluar peso, perímetro, presión, glucemia y lípidos cada 3 a 6 meses al inicio y luego anualmente."
+   ],
+   "banderas": [
+    "Prevalencia cercana al 50 % en mayores de 60 años.",
+    "Precursor de diabetes tipo 2, hígado graso, apnea del sueño y enfermedad renal crónica."
+   ],
+   "fuente": {
+    "guia": "Harrison, Principios de Medicina Interna, 21.ª ed., cap. 408",
+    "sociedad": "McGraw-Hill",
+    "anio": "2022",
+    "tipo": "libro"
+   },
+   "anatomia": [
+    {
+     "c": "S-418",
+     "t": "Pared y vísceras abdominales: corte paramediano (sagital)"
+    },
+    {
+     "c": "S-336",
+     "t": "Arterias de la pared anterior del abdomen"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Criterios: 3 de 5",
+     "fuente": "Definición de armonización 2009 · Harrison, Principios de Medicina Interna, 21.ª ed., cap. 408 (cuadro 408-1)",
+     "cols": [
+      "Criterio",
+      "Punto de corte"
+     ],
+     "filas": [
+      [
+       "Perímetro abdominal",
+       "Sudamericanos: ≥ 90 cm (varón) y ≥ 80 cm (mujer) · NCEP ATP III: > 102 cm y > 88 cm"
+      ],
+      [
+       "Triglicéridos",
+       "≥ 150 mg/dl (o tratamiento)"
+      ],
+      [
+       "HDL-C",
+       "< 40 mg/dl (varón) o < 50 mg/dl (mujer) (o tratamiento)"
+      ],
+      [
+       "Presión arterial",
+       "≥ 130/85 mm Hg (o tratamiento)"
+      ],
+      [
+       "Glucemia en ayunas",
+       "≥ 100 mg/dl (o tratamiento)"
+      ]
+     ],
+     "nota": "Alcanzan 3 de los 5 criterios. El corte del perímetro depende de la etnia."
+    }
+   ]
+  },
+  {
+   "id": "siam-obesidad",
+   "area": "siam",
+   "titulo": "Obesidad",
+   "alias": [
+    "imc",
+    "sobrepeso",
+    "perimetro abdominal",
+    "cirugia bariatrica"
+   ],
+   "up": [
+    "sm2"
+   ],
+   "unidad": "UP2 · El adulto mayor en su vida cotidiana I",
+   "estado": "verificar",
+   "definicion": "Acumulación excesiva de grasa corporal que perjudica la salud: enfermedad crónica y principal motor del síndrome metabólico, la hipertensión y la diabetes.",
+   "diagnostico": [
+    "IMC (peso en kg dividido talla en m²) y perímetro abdominal, que mide la grasa visceral.",
+    "En el adulto mayor el IMC subestima la adiposidad por sarcopenia (obesidad sarcopénica).",
+    "Complicaciones: diabetes tipo 2, hipertensión, dislipemia, enfermedad cardiovascular, apnea del sueño, hígado graso, artrosis y varios cánceres."
+   ],
+   "estudios": [
+    "Presión arterial, glucemia o HbA1c, perfil lipídico y hepatograma.",
+    "TSH si hay sospecha; polisomnografía si hay síntomas de apnea."
+   ],
+   "fisiopatologia": [
+    "Balance energético positivo sostenido en un ambiente obesogénico: ultraprocesados, sedentarismo, falta de sueño y estrés.",
+    "Genética, regulación del apetito (leptina, grelina, GLP-1), microbiota y resistencia a la leptina.",
+    "Causas secundarias: hipotiroidismo, Cushing, ovario poliquístico y fármacos (corticoides, antipsicóticos, insulina, sulfonilureas, betabloqueantes)."
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Adulto mayor",
+     "pasos": [
+      {
+       "etiqueta": "Objetivo",
+       "texto": "Bajar de peso sin perder masa muscular ni ósea."
+      },
+      {
+       "etiqueta": "Cómo",
+       "texto": "Dieta con proteínas y ejercicio de fuerza; revisar fármacos que engordan; evitar dietas muy restrictivas."
+      }
+     ]
+    }
+   ],
+   "banderas": [
+    "Perímetro: en sudamericanos ≥ 90 cm (varón) y ≥ 80 cm (mujer).",
+    "Pérdida de masa magra en el adulto mayor."
+   ],
+   "fuente": {
+    "guia": "Harrison, Principios de Medicina Interna, 21.ª ed., cap. 402",
+    "sociedad": "McGraw-Hill",
+    "anio": "2022",
+    "tipo": "libro",
+    "nota": "Consenso Intersocietario de Obesidad (SAC y otras) 2026 propone estadificar con EOSS."
+   },
+   "anatomia": [
+    {
+     "c": "S-418",
+     "t": "Pared y vísceras abdominales: corte paramediano (sagital)"
+    },
+    {
+     "c": "S-336",
+     "t": "Arterias de la pared anterior del abdomen"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Clasificación por IMC",
+     "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed., cap. 402 (cuadro 402-1)",
+     "cols": [
+      "Categoría",
+      "IMC (kg/m²)",
+      "Clase",
+      "Riesgo de enfermedad"
+     ],
+     "filas": [
+      [
+       "Peso bajo",
+       "< 18,5",
+       "—",
+       "—"
+      ],
+      [
+       "Peso normal",
+       "18,5 a 24,9",
+       "—",
+       "—"
+      ],
+      [
+       "Sobrepeso",
+       "25,0 a 29,9",
+       "—",
+       "Aumentado"
+      ],
+      [
+       "Obesidad",
+       "30,0 a 34,9",
+       "I",
+       "Alto"
+      ],
+      [
+       "Obesidad",
+       "35,0 a 39,9",
+       "II",
+       "Muy alto"
+      ],
+      [
+       "Obesidad extrema",
+       "≥ 40",
+       "III",
+       "Extremadamente alto"
+      ]
+     ]
+    },
+    {
+     "titulo": "Escalón terapéutico",
+     "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed., cap. 402",
+     "cols": [
+      "Nivel",
+      "Indicación",
+      "Contenido"
+     ],
+     "filas": [
+      [
+       "Estilo de vida",
+       "Todo sobrepeso u obesidad",
+       "Dieta hipocalórica con nutricionista, actividad física, sueño y manejo del estrés; meta inicial de 5 a 10 % del peso"
+      ],
+      [
+       "Fármacos",
+       "IMC ≥ 30, o ≥ 27 con comorbilidad, si fracasó el estilo de vida",
+       "Orlistat, liraglutida y otros agonistas de GLP-1, naltrexona-bupropión"
+      ],
+      [
+       "Cirugía bariátrica",
+       "IMC ≥ 40, o ≥ 35 con comorbilidad grave",
+       "Manga gástrica, bypass en Y de Roux o derivación biliopancreática; seguimiento nutricional de por vida"
+      ]
+     ],
+     "nota": "Los criterios argentinos vigentes (SAOTA / ANMAT y consenso de 2026) pueden diferir."
+    }
+   ]
+  },
+  {
+   "id": "siam-hta",
+   "area": "siam",
+   "titulo": "Hipertensión arterial",
+   "alias": [
+    "hta",
+    "presion alta",
+    "mapa",
+    "antihipertensivos"
+   ],
+   "up": [
+    "sm2"
+   ],
+   "unidad": "UP2 · El adulto mayor en su vida cotidiana I",
+   "estado": "guia",
+   "definicion": "Presión arterial promedio de al menos 2 tomas ≥ 140 mm Hg de sistólica y/o ≥ 90 de diastólica en al menos 2 consultas en días distintos. Principal factor de riesgo de ACV, infarto, insuficiencia cardíaca y enfermedad renal.",
+   "diagnostico": [
+    "Técnica: sentado, 5 minutos de reposo, sin café, mate ni tabaco 30 minutos antes; manguito que cubra 80 a 100 % del brazo.",
+    "En el adulto mayor predomina la hipertensión sistólica aislada por rigidez aórtica; sospechar pseudohipertensión.",
+    "Esencial en 90 a 95 %; sospechar causa secundaria si es grave, resistente o de inicio atípico: renal o renovascular, aldosteronismo, feocromocitoma, apnea, fármacos."
+   ],
+   "tamizaje": [
+    "Entre 18 y 40 años sin riesgo y PA ≤ 130/80: cada 3 a 5 años; mayores de 40, con factores de riesgo o PA 130-139/80-89: una vez al año."
+   ],
+   "estudios": [
+    "ECG, creatinina con filtrado estimado, albuminuria, glucemia, perfil lipídico, ionograma y orina completa.",
+    "Ecocardiograma dentro del primer año para buscar hipertrofia ventricular; MAPA o MDPA ante sospecha de guardapolvo blanco o enmascarada."
+   ],
+   "fisiopatologia": [
+    "Retención renal de sodio, activación del sistema renina-angiotensina-aldosterona, hiperactividad simpática, disfunción endotelial y resistencia a la insulina."
+   ],
+   "tratamiento": [
+    {
+     "titulo": "No farmacológico",
+     "pasos": [
+      {
+       "etiqueta": "Sal",
+       "texto": "5 g por día (alrededor de 2000 mg de sodio)."
+      },
+      {
+       "etiqueta": "Actividad",
+       "texto": "Al menos 150 minutos por semana."
+      },
+      {
+       "etiqueta": "Otros",
+       "texto": "Alcohol: hasta 1 medida por día en mujeres y 2 en varones; bajar el exceso de peso; dejar el tabaco."
+      }
+     ]
+    },
+    {
+     "titulo": "Farmacológico",
+     "pasos": [
+      {
+       "etiqueta": "Inicio",
+       "texto": "Dosis media de IECA, ARA II, amlodipina o tiazida; si no hay meta al mes, asociar un segundo fármaco."
+      },
+      {
+       "etiqueta": "Resistente",
+       "texto": "Con 3 fármacos incluido un diurético: buscar causa secundaria y considerar espironolactona."
+      }
+     ]
+    }
+   ],
+   "banderas": [
+    "Crisis con daño agudo de órgano (encefalopatía, ACV, edema agudo de pulmón, disección): internación y fármacos intravenosos.",
+    "No asociar IECA con ARA II.",
+    "No bajar la presión de forma brusca ni de más en la fragilidad."
+   ],
+   "fuente": {
+    "guia": "Guía de Práctica Clínica Nacional de Hipertensión Arterial",
+    "sociedad": "Ministerio de Salud de la Nación (Argentina)",
+    "anio": "2019",
+    "tipo": "guia",
+    "nota": "Para ≥ 80 años: documento de la SAC (2023)."
+   },
+   "anatomia": [
+    {
+     "c": "S-318",
+     "t": "Arterias coronarias: visiones anterior y posterior"
+    },
+    {
+     "c": "S-307",
+     "t": "Corazón in situ: relación con el esternón, los pulmones y la pleura"
+    },
+    {
+     "c": "S-468",
+     "t": "Arterias de los riñones y la vejiga urinaria"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Puntos de corte según el método",
+     "fuente": "Guía de Práctica Clínica Nacional de Hipertensión Arterial (tabla 1)",
+     "cols": [
+      "Método",
+      "Diagnóstico",
+      "Detalle"
+     ],
+     "filas": [
+      [
+       "Consultorio",
+       "≥ 140 y/o ≥ 90 mm Hg",
+       "Al menos 2 tomas por consulta, promediadas, en 2 consultas distintas"
+      ],
+      [
+       "MAPA (24 h)",
+       "Diurno ≥ 135/85 · nocturno ≥ 120/70 · 24 h ≥ 130/80",
+       "Método de referencia"
+      ],
+      [
+       "Domiciliario (MDPA)",
+       "≥ 135 y/o ≥ 85 (promedio)",
+       "Al menos 3 días; se excluye el primer día"
+      ]
+     ],
+     "nota": "≥ 180/110 en una consulta en una persona asintomática permite el diagnóstico."
+    },
+    {
+     "titulo": "Metas de presión",
+     "fuente": "Guía de Práctica Clínica Nacional de Hipertensión Arterial · documento SAC ≥ 80 años",
+     "cols": [
+      "Población",
+      "Meta"
+     ],
+     "filas": [
+      [
+       "18 a 79 años",
+       "< 140/90 mm Hg"
+      ],
+      [
+       "18 a 79 años con alto riesgo o daño de órgano y bajo riesgo de efectos adversos",
+       "Cercana a 130/80 mm Hg"
+      ],
+      [
+       "≥ 80 años que inician tratamiento",
+       "< 150/90 mm Hg, guiada por la PAS de pie"
+      ],
+      [
+       "Fragilidad",
+       "Individualizar (evaluar con FRAIL)"
+      ]
+     ]
+    },
+    {
+     "titulo": "Fármacos de primera línea",
+     "fuente": "Guía de Práctica Clínica Nacional de Hipertensión Arterial (tablas 2 a 6)",
+     "cols": [
+      "Grupo",
+      "Ejemplos y dosis media",
+      "Notas"
+     ],
+     "filas": [
+      [
+       "IECA",
+       "Enalapril 10 mg cada 12 h · ramipril 5 mg/día",
+       "Tos, angioedema, hiperpotasemia; contraindicados en embarazo"
+      ],
+      [
+       "ARA II",
+       "Losartán 50 mg/día · telmisartán 40 mg/día",
+       "Alternativa si hay tos por IECA"
+      ],
+      [
+       "Antagonistas cálcicos dihidropiridínicos",
+       "Amlodipina 5 mg/día",
+       "Edema maleolar, cefalea"
+      ],
+      [
+       "Tiazidas y símil",
+       "Hidroclorotiazida 25 mg · clortalidona 12,5 a 25 mg · indapamida 2,5 mg",
+       "Hiponatremia, hipopotasemia, hiperuricemia"
+      ],
+      [
+       "Betabloqueantes",
+       "Atenolol 50 mg · bisoprolol 5 mg · carvedilol 12,5 mg cada 12 h",
+       "No son de primera línea después de los 60 años"
+      ],
+      [
+       "Combinación preferida",
+       "IECA o ARA II con amlodipina, o con tiazida",
+       "Nunca IECA con ARA II"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siam-dislipemias",
+   "area": "siam",
+   "titulo": "Dislipemias",
+   "alias": [
+    "colesterol",
+    "hipercolesterolemia familiar",
+    "trigliceridos",
+    "estatinas"
+   ],
+   "up": [
+    "sm2"
+   ],
+   "unidad": "UP2 · El adulto mayor en su vida cotidiana I",
+   "estado": "verificar",
+   "definicion": "Valor anormal de LDL-C, triglicéridos o HDL-C. Se trata para prevenir la pancreatitis en la hipertrigliceridemia grave y la enfermedad cardiovascular aterosclerótica.",
+   "diagnostico": [
+    "Hipercolesterolemia familiar heterocigota: LDL-C > 190 desde el nacimiento, arco corneal y xantomas tendinosos; herencia autosómica dominante.",
+    "Quilomicronemia: TG > 1000, suero lactescente, xantomas eruptivos, pancreatitis recurrente.",
+    "Antes de rotular una dislipemia primaria, descartar causas secundarias: TSH, glucemia, hepatograma, función renal y fármacos."
+   ],
+   "estudios": [
+    "Perfil lipídico, glucemia o HbA1c, TSH, función hepática y renal.",
+    "Lp(a) una vez en la vida si hay riesgo familiar; calcio coronario o apoB si la decisión es dudosa."
+   ],
+   "fisiopatologia": [
+    "La lipoproteína lipasa (cofactor apoC-II, inhibida por apoC-III) libera los triglicéridos de quilomicrones y VLDL.",
+    "El receptor de LDL elimina el LDL-C; la PCSK9 lo degrada: por eso las estatinas y los anti-PCSK9 bajan el LDL-C."
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Escalonado",
+     "pasos": [
+      {
+       "etiqueta": "Estilo de vida",
+       "texto": "Menos grasas saturadas y trans, más fibra, actividad aeróbica, dejar el tabaco y suprimir el alcohol."
+      },
+      {
+       "etiqueta": "LDL-C alto",
+       "texto": "Estatina; si no alcanza, sumar ezetimiba y luego un inhibidor de PCSK9 o ácido bempedoico."
+      },
+      {
+       "etiqueta": "Hipertrigliceridemia grave",
+       "texto": "Fibratos y/o omega 3."
+      }
+     ]
+    },
+    {
+     "titulo": "Prevención secundaria",
+     "pasos": [
+      {
+       "etiqueta": "Meta",
+       "texto": "LDL-C < 70 mg/dl (< 55 en muy alto riesgo según sociedades europeas y argentinas)."
+      }
+     ]
+    }
+   ],
+   "banderas": [
+    "Mialgia con CK elevada y rabdomiólisis: más riesgo con edad avanzada, insuficiencia renal y macrólidos o gemfibrozilo.",
+    "No hace falta pedir CK ni transaminasas de rutina.",
+    "Triglicéridos > 500: riesgo de pancreatitis."
+   ],
+   "fuente": {
+    "guia": "Harrison, Principios de Medicina Interna, 21.ª ed., cap. 407",
+    "sociedad": "McGraw-Hill",
+    "anio": "2022",
+    "tipo": "libro",
+    "nota": "Las metas de LDL-C difieren: Harrison (AHA/ACC) < 70 en prevención secundaria; consensos europeos y argentinos < 55 en riesgo muy alto."
+   },
+   "anatomia": [
+    {
+     "c": "S-318",
+     "t": "Arterias coronarias: visiones anterior y posterior"
+    },
+    {
+     "c": "S-303",
+     "t": "Arterias principales y puntos de localización del pulso"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Patrones de dislipemia",
+     "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed., cap. 407",
+     "cols": [
+      "Patrón",
+      "Valores",
+      "Qué sospechar"
+     ],
+     "filas": [
+      [
+       "Hipercolesterolemia grave",
+       "LDL-C > 190 mg/dl",
+       "Hipercolesterolemia familiar si no hay causa secundaria"
+      ],
+      [
+       "Hipertrigliceridemia moderada",
+       "TG 150 a 500 mg/dl",
+       "Mayor riesgo de ASCVD"
+      ],
+      [
+       "Hipertrigliceridemia grave",
+       "TG > 500 mg/dl",
+       "Riesgo de pancreatitis; con TG > 1000, síndrome de quilomicronemia"
+      ],
+      [
+       "Mixta",
+       "TG > 150 y LDL-C > 130 con HDL bajo",
+       "Obesidad, resistencia a la insulina; hiperlipidemia combinada familiar"
+      ],
+      [
+       "HDL-C bajo",
+       "< 40 (varón) · < 50 (mujer)",
+       "Casi siempre secundario"
+      ]
+     ]
+    },
+    {
+     "titulo": "Causas secundarias",
+     "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed., cap. 407 (cuadro 407-3)",
+     "cols": [
+      "Aumenta",
+      "Causas"
+     ],
+     "filas": [
+      [
+       "LDL-C",
+       "Hipotiroidismo, síndrome nefrótico, colestasis, Cushing, embarazo; corticoides, ciclosporina, resinas"
+      ],
+      [
+       "Triglicéridos",
+       "Diabetes tipo 2, obesidad, alcohol, dieta rica en carbohidratos, enfermedad renal crónica; estrógenos, glucocorticoides, retinoides, betabloqueantes"
+      ]
+     ]
+    },
+    {
+     "titulo": "Hipolipemiantes",
+     "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed., cap. 407 (cuadro 407-4)",
+     "cols": [
+      "Fármaco",
+      "Dosis",
+      "Efecto y observaciones"
+     ],
+     "filas": [
+      [
+       "Atorvastatina",
+       "20-40 → 80 mg/día",
+       "Alta intensidad; mialgias, aumento de transaminasas"
+      ],
+      [
+       "Rosuvastatina",
+       "5-20 → 40 mg/día",
+       "Alta potencia"
+      ],
+      [
+       "Ezetimiba",
+       "10 mg/día",
+       "Baja el LDL-C cerca de 18 %; aditiva con la estatina"
+      ],
+      [
+       "Evolocumab, alirocumab",
+       "Cada 2 semanas por vía subcutánea",
+       "Anti-PCSK9: bajan el LDL-C 45 a 60 %"
+      ],
+      [
+       "Inclisirán",
+       "300 mg cada 6 meses",
+       "siRNA contra PCSK9"
+      ],
+      [
+       "Ácido bempedoico",
+       "180 mg/día",
+       "Aumenta el ácido úrico; sin mialgias"
+      ],
+      [
+       "Fibratos",
+       "Según el producto",
+       "Bajan los TG cerca de 30 %; potencian la warfarina"
+      ],
+      [
+       "Omega 3",
+       "4 g/día",
+       "Bajan los TG cerca de 30 %"
+      ],
+      [
+       "Resinas",
+       "Según la resina",
+       "Pueden subir los TG: evitarlas en la hipertrigliceridemia"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siam-acv-isquemico",
+   "area": "siam",
+   "titulo": "ACV isquémico y accidente isquémico transitorio",
+   "alias": [
+    "acv",
+    "stroke",
+    "ait",
+    "trombolisis",
+    "alteplasa",
+    "trombectomia"
+   ],
+   "up": [
+    "sm2"
+   ],
+   "unidad": "UP2 · El adulto mayor en su vida cotidiana I",
+   "estado": "guia",
+   "definicion": "Déficit neurológico focal de aparición brusca de origen vascular. Alrededor del 80 a 85 % son isquémicos y 10 a 15 % hemorrágicos. Es una enfermedad del adulto mayor: el riesgo se duplica por cada década después de los 55 años.",
+   "diagnostico": [
+    "Debilidad o adormecimiento de un hemicuerpo o de la cara, alteración del habla, pérdida de visión, vértigo con ataxia: escala de Cincinnati.",
+    "Causas: aterotrombótico, cardioembólico (fibrilación auricular), lacunar y otras.",
+    "El AIT es un déficit transitorio sin infarto en la resonancia; es una urgencia (escala ABCD2)."
+   ],
+   "estudios": [
+    "TC de cerebro sin contraste urgente: descarta hemorragia; signos precoces de isquemia y arteria cerebral media hiperdensa; ASPECTS.",
+    "Angio-TC para buscar oclusión de gran vaso; glucemia, ECG y NIHSS."
+   ],
+   "fisiopatologia": [
+    "Oclusión arterial por trombo o émbolo con núcleo infartado y penumbra recuperable: el tiempo es cerebro.",
+    "Edema máximo entre el segundo y el quinto día: vigilar el infarto maligno de la ACM."
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Fase aguda",
+     "pasos": [
+      {
+       "etiqueta": "Código ACV",
+       "texto": "ABC, glucemia, 2 vías, ECG y TC urgente; definir la hora de inicio."
+      },
+      {
+       "etiqueta": "Antiagregación",
+       "texto": "Aspirina 160 a 325 mg y luego 100 mg/día dentro de las 24 a 48 horas; no en las 24 horas posteriores a la alteplasa."
+      },
+      {
+       "etiqueta": "ACV menor o AIT de alto riesgo",
+       "texto": "Aspirina más clopidogrel dentro de las 24 horas, por 21 días."
+      }
+     ]
+    },
+    {
+     "titulo": "Prevención secundaria",
+     "pasos": [
+      {
+       "etiqueta": "Antitrombótico",
+       "texto": "Antiagregación; anticoagulación en fibrilación auricular (regla 1-3-6-12 para iniciarla)."
+      },
+      {
+       "etiqueta": "Control",
+       "texto": "Presión arterial, estatina, diabetes, tabaco."
+      },
+      {
+       "etiqueta": "Carótida",
+       "texto": "Endarterectomía si es sintomática con estenosis ≥ 70 %."
+      }
+     ]
+    }
+   ],
+   "banderas": [
+    "Hemorragia intracerebral sintomática tras la alteplasa: parar la infusión y hacer TC.",
+    "Angioedema orolingual con IECA.",
+    "No anticoagular de urgencia."
+   ],
+   "fuente": {
+    "guia": "Consenso sobre ACV isquémico agudo; Guía del Consejo de Stroke",
+    "sociedad": "Medicina (Buenos Aires) 2019, supl. II · SAC 2021",
+    "anio": "2019",
+    "tipo": "guia"
+   },
+   "anatomia": [
+    {
+     "c": "S-45",
+     "t": "Círculo arterial cerebral (polígono de Willis)"
+    },
+    {
+     "c": "S-44",
+     "t": "Arterias del encéfalo: visión inferior"
+    },
+    {
+     "c": "S-324",
+     "t": "Arterias carótidas"
+    },
+    {
+     "c": "S-31",
+     "t": "Cerebro: visión lateral"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Reperfusión",
+     "fuente": "Consenso sobre ACV isquémico agudo 2019 · Guía SAC 2021",
+     "cols": [
+      "Tratamiento",
+      "Ventana e indicación",
+      "Detalle"
+     ],
+     "filas": [
+      [
+       "Alteplasa intravenosa",
+       "Hasta 4,5 horas",
+       "0,9 mg/kg (máximo 90 mg): 10 % en bolo y 90 % en 1 hora; PA ≤ 185/110"
+      ],
+      [
+       "Trombectomía",
+       "Oclusión de gran vaso: < 6 horas con NIHSS ≥ 6 y ASPECTS ≥ 6; entre 6 y 24 horas seleccionada por imágenes (DAWN, DEFUSE-3)",
+       "Se suma a la alteplasa, no la reemplaza"
+      ],
+      [
+       "Sin ventana",
+       "Más de 4,5 horas sin oclusión de gran vaso",
+       "Antiagregación y cuidados generales"
+      ]
+     ]
+    },
+    {
+     "titulo": "Exclusión de la trombólisis",
+     "fuente": "Consenso sobre ACV isquémico agudo 2019, tablas 7 y 8",
+     "cols": [
+      "Situación",
+      "Criterios"
+     ],
+     "filas": [
+      [
+       "Menos de 3 horas",
+       "Hemorragia en la TC; hemorragia intracerebral previa; ACV o traumatismo de cráneo grave en 3 meses; cirugía intracraneal o espinal en 3 meses; sangrado digestivo en 21 días; glucemia < 50; plaquetas < 100.000; RIN > 1,7; anticoagulantes orales directos; PA > 185/110 a pesar del tratamiento"
+      ],
+      [
+       "Entre 3 y 4,5 horas (además)",
+       "Absolutos: NIHSS > 25 e infarto mayor de 1/3 de la ACM. Relativos: edad > 80 años, anticoagulantes orales, ACV previo con diabetes"
+      ]
+     ]
+    },
+    {
+     "titulo": "Cuidados generales de la fase aguda",
+     "fuente": "Consenso sobre ACV isquémico agudo 2019",
+     "cols": [
+      "Aspecto",
+      "Recomendación"
+     ],
+     "filas": [
+      [
+       "Oxígeno",
+       "Solo si la saturación es < 94 %"
+      ],
+      [
+       "Presión",
+       "No bajar de forma brusca; límite 185/110 si recibe trombólisis"
+      ],
+      [
+       "Glucemia",
+       "Corregir < 60; mantener 140 a 180 mg/dl en 24 h"
+      ],
+      [
+       "Temperatura",
+       "Tratar si > 37,5 °C"
+      ],
+      [
+       "Deglución",
+       "Nada por boca hasta una evaluación validada"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siam-acv-hemorragico",
+   "area": "siam",
+   "titulo": "Hemorragia intracerebral y hemorragia subaracnoidea",
+   "alias": [
+    "hic",
+    "hsa",
+    "aneurisma",
+    "cefalea en trueno"
+   ],
+   "up": [
+    "sm2"
+   ],
+   "unidad": "UP2 · El adulto mayor en su vida cotidiana I",
+   "estado": "verificar",
+   "definicion": "Sangrado dentro del parénquima cerebral o en el espacio subaracnoideo.",
+   "diagnostico": [
+    "Hemorragia intracerebral: déficit focal con cefalea, vómitos y alteración de la conciencia.",
+    "Hemorragia subaracnoidea: cefalea súbita intensa, a veces con pérdida de conciencia."
+   ],
+   "estudios": [
+    "TC de cerebro sin contraste como primer estudio.",
+    "Punción lumbar si la TC es negativa y la sospecha persiste."
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Hemorragia intracerebral",
+     "pasos": [
+      {
+       "etiqueta": "Anticoagulación",
+       "texto": "Vitamina K y concentrado de complejo protrombínico para antagonistas de vitamina K; idarucizumab para dabigatrán."
+      },
+      {
+       "etiqueta": "Presión",
+       "texto": "Reducir hasta una PAS cercana a 140 mm Hg."
+      }
+     ]
+    },
+    {
+     "titulo": "Hemorragia subaracnoidea",
+     "pasos": [
+      {
+       "etiqueta": "Aneurisma",
+       "texto": "Clipado o embolización."
+      },
+      {
+       "etiqueta": "Vasoespasmo",
+       "texto": "Nimodipina."
+      }
+     ]
+    }
+   ],
+   "banderas": [
+    "La TC normal en las primeras 6 horas casi descarta una hemorragia subaracnoidea.",
+    "Hematoma cerebeloso con hidrocefalia: neurocirugía."
+   ],
+   "fuente": {
+    "guia": "Harrison, Principios de Medicina Interna, 21.ª ed., cap. 427",
+    "sociedad": "McGraw-Hill",
+    "anio": "2022",
+    "tipo": "libro",
+    "nota": "Esquema general del tratamiento: verificar con la guía vigente."
+   },
+   "anatomia": [
+    {
+     "c": "S-45",
+     "t": "Círculo arterial cerebral (polígono de Willis)"
+    },
+    {
+     "c": "S-44",
+     "t": "Arterias del encéfalo: visión inferior"
+    },
+    {
+     "c": "S-28",
+     "t": "Meninges y venas cerebrales superficiales"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Dos formas de ACV hemorrágico",
+     "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed., cap. 427",
+     "cols": [
+      "Dato",
+      "Hemorragia intracerebral",
+      "Hemorragia subaracnoidea"
+     ],
+     "filas": [
+      [
+       "Causa",
+       "Hipertensión (ganglios basales, tálamo, protuberancia, cerebelo) y angiopatía amiloide (lobulares)",
+       "Rotura de un aneurisma sacular"
+      ],
+      [
+       "Clínica",
+       "Déficit focal, cefalea, vómitos y depresión de conciencia",
+       "Cefalea en trueno, la peor de la vida, con rigidez de nuca"
+      ],
+      [
+       "Estudio",
+       "TC sin contraste: hiperdensidad",
+       "TC dentro de las 6 horas; si es negativa, punción lumbar (xantocromía)"
+      ],
+      [
+       "Tratamiento",
+       "UTI; revertir la anticoagulación; PAS cerca de 140; neurocirugía si es cerebelosa grande o con hidrocefalia",
+       "Exclusión del aneurisma (clipado o embolización) y nimodipina"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siam-sindromes-focales",
+   "area": "siam",
+   "titulo": "Síndromes focales del encéfalo y afasias",
+   "alias": [
+    "lobulos",
+    "afasia",
+    "broca",
+    "wernicke",
+    "arteria cerebral media",
+    "gerstmann"
+   ],
+   "up": [
+    "sm2"
+   ],
+   "unidad": "UP2 · El adulto mayor en su vida cotidiana I",
+   "estado": "verificar",
+   "definicion": "Alteración neurológica cuyo patrón (motor, sensitivo, del lenguaje, visual o cognitivo) corresponde a una región anatómica concreta; en el ACV predice el territorio arterial.",
+   "diagnostico": [
+    "Afasia: trastorno del lenguaje por lesión del hemisferio dominante; disartria: dificultad para articular con comprensión conservada.",
+    "Plejía es la pérdida completa de fuerza y paresia la parcial."
+   ],
+   "banderas": [
+    "Afasia no es disartria.",
+    "Los síntomas transitorios previos (mareo, diplopía, disartria) pueden anticipar una oclusión basilar."
+   ],
+   "fuente": {
+    "guia": "Harrison, Principios de Medicina Interna, 21.ª ed., cap. 426",
+    "sociedad": "McGraw-Hill",
+    "anio": "2022",
+    "tipo": "libro",
+    "nota": "Capítulos 426 y 427; la correlación clínica general no figura en una tabla del libro."
+   },
+   "anatomia": [
+    {
+     "c": "S-31",
+     "t": "Cerebro: visión lateral"
+    },
+    {
+     "c": "S-45",
+     "t": "Círculo arterial cerebral (polígono de Willis)"
+    },
+    {
+     "c": "S-44",
+     "t": "Arterias del encéfalo: visión inferior"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Síndrome según el lóbulo",
+     "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed., cap. 426",
+     "cols": [
+      "Lóbulo",
+      "Funciones",
+      "Síndrome por lesión"
+     ],
+     "filas": [
+      [
+       "Frontal",
+       "Movimiento voluntario, lenguaje expresivo, mirada, conducta",
+       "Hemiparesia contralateral; afasia de Broca; desviación de la mirada hacia la lesión; abulia"
+      ],
+      [
+       "Parietal",
+       "Sensibilidad cortical, esquema corporal, orientación espacial",
+       "Pérdida sensitiva cortical; dominante: síndrome de Gerstmann; no dominante: heminegligencia y anosognosia"
+      ],
+      [
+       "Temporal",
+       "Audición, comprensión, memoria",
+       "Afasia de Wernicke; cuadrantanopsia superior; alteración de memoria"
+      ],
+      [
+       "Occipital",
+       "Visión",
+       "Hemianopsia homónima contralateral; ceguera cortical; alexia sin agrafia"
+      ]
+     ]
+    },
+    {
+     "titulo": "Afasias",
+     "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed., cap. 426-427",
+     "cols": [
+      "Tipo",
+      "Fluidez",
+      "Comprensión",
+      "Repetición",
+      "Localización"
+     ],
+     "filas": [
+      [
+       "Broca",
+       "Disminuida",
+       "Conservada",
+       "Alterada",
+       "Giro frontal inferior; rama superior de la ACM"
+      ],
+      [
+       "Wernicke",
+       "Aumentada, parafasias",
+       "Alterada",
+       "Alterada",
+       "Giro temporal superior posterior; rama inferior de la ACM"
+      ],
+      [
+       "Conducción",
+       "Conservada",
+       "Conservada",
+       "Muy alterada",
+       "Fascículo arqueado"
+      ],
+      [
+       "Global",
+       "Muy disminuida",
+       "Muy alterada",
+       "Alterada",
+       "Oclusión proximal de la ACM dominante"
+      ],
+      [
+       "Anómica",
+       "Conservada",
+       "Conservada",
+       "Conservada",
+       "Dificultad para nombrar"
+      ]
+     ]
+    },
+    {
+     "titulo": "Síndromes vasculares",
+     "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed., cap. 426-427",
+     "cols": [
+      "Arteria",
+      "Síndrome"
+     ],
+     "filas": [
+      [
+       "Cerebral media",
+       "Hemiplejía, hemianestesia y hemianopsia contralaterales de predominio en cara y brazo; dominante: afasia; no dominante: heminegligencia"
+      ],
+      [
+       "Cerebral anterior",
+       "Paresia y pérdida sensitiva de la pierna contralateral; abulia, incontinencia, apraxia de la marcha"
+      ],
+      [
+       "Cerebral posterior",
+       "Hemianopsia homónima con conservación macular; alexia sin agrafia; síndrome talámico"
+      ],
+      [
+       "Vertebral / PICA",
+       "Síndrome bulbar lateral de Wallenberg: vértigo, pérdida térmica y dolorosa de la cara ipsilateral y del cuerpo contralateral, Horner, sin hemiparesia"
+      ],
+      [
+       "Basilar",
+       "Tetraplejía, alteraciones oculomotoras, coma o enclaustramiento"
+      ],
+      [
+       "Lacunares",
+       "Hemiparesia motora pura, sensitivo puro, hemiparesia atáxica, disartria con mano torpe"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siam-botulismo",
+   "area": "siam",
+   "titulo": "Botulismo y debilidad descendente",
+   "alias": [
+    "toxina botulinica",
+    "paralisis descendente",
+    "guillain barre"
+   ],
+   "up": [
+    "sm2"
+   ],
+   "unidad": "UP2 · El adulto mayor en su vida cotidiana I",
+   "estado": "verificar",
+   "definicion": "Parálisis flácida descendente por la toxina de Clostridium botulinum, que bloquea la liberación presináptica de acetilcolina.",
+   "diagnostico": [
+    "Empieza por los pares craneales (ptosis, diplopía, disartria, disfagia, boca seca) y desciende; es simétrica, con pupilas dilatadas, sin fiebre y con conciencia conservada.",
+    "El diagnóstico es clínico: no se espera el laboratorio. Dos o más casos con el cuadro son casi patognomónicos."
+   ],
+   "estudios": [
+    "Toxina en suero o heces y EMG; el LCR es normal."
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Conducta",
+     "pasos": [
+      {
+       "etiqueta": "Vía aérea",
+       "texto": "Vigilar la capacidad vital; intubación precoz; UTI."
+      },
+      {
+       "etiqueta": "Antitoxina",
+       "texto": "Antitoxina botulínica sin esperar la confirmación."
+      },
+      {
+       "etiqueta": "Salud pública",
+       "texto": "Notificar y buscar otros expuestos."
+      }
+     ]
+    }
+   ],
+   "banderas": [
+    "Insuficiencia respiratoria.",
+    "Cada caso por alimentos es una urgencia sanitaria."
+   ],
+   "fuente": {
+    "guia": "Harrison, Principios de Medicina Interna, 21.ª ed., cap. 153",
+    "sociedad": "McGraw-Hill",
+    "anio": "2022",
+    "tipo": "libro"
+   },
+   "anatomia": [
+    {
+     "c": "S-53",
+     "t": "Nervios craneales: esquema de la distribución motora y sensitiva"
+    },
+    {
+     "c": "S-54",
+     "t": "Núcleos de los nervios craneales en el tronco encefálico: esquema"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Formas de botulismo",
+     "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed., cap. 153",
+     "cols": [
+      "Forma",
+      "Cómo se produce",
+      "Dato clave"
+     ],
+     "filas": [
+      [
+       "Por alimentos",
+       "Se ingiere toxina ya formada en conservas caseras",
+       "Síntomas digestivos antes de los neurológicos"
+      ],
+      [
+       "Por herida",
+       "Esporas en una herida o tejido necrótico; heroína inyectada",
+       "Sin síntomas digestivos"
+      ],
+      [
+       "Infantil",
+       "Colonización intestinal del lactante ≤ 1 año",
+       "No dar miel a menores de 1 año"
+      ],
+      [
+       "Intestinal del adulto",
+       "Colonización tras cirugía digestiva o antibióticos",
+       "Muy rara"
+      ],
+      [
+       "Iatrogénico / inhalatorio",
+       "Toxina terapéutica o cosmética concentrada",
+       "Casi siempre productos no autorizados"
+      ]
+     ]
+    },
+    {
+     "titulo": "Diagnóstico diferencial",
+     "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed., cap. 153",
+     "cols": [
+      "Cuadro",
+      "Cómo se diferencia"
+     ],
+     "filas": [
+      [
+       "Guillain-Barré",
+       "Parálisis ascendente, arreflexia y proteínas elevadas en el LCR"
+      ],
+      [
+       "Miastenia grave",
+       "Debilidad fluctuante con la fatiga; anticuerpos anti-receptor de acetilcolina"
+      ],
+      [
+       "Lambert-Eaton",
+       "Debilidad proximal de las piernas e hiporreflexia; antecedente de cáncer de pulmón"
+      ],
+      [
+       "ACV de tronco",
+       "Asimétrico, con signos de neurona motora superior"
+      ],
+      [
+       "Parálisis por garrapata",
+       "Antecedente epidemiológico; parálisis ascendente"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siam-miastenia",
+   "area": "siam",
+   "titulo": "Miastenia grave",
+   "alias": [
+    "mg",
+    "anticolinesterasicos",
+    "piridostigmina",
+    "crisis miastenica"
+   ],
+   "up": [
+    "sm2"
+   ],
+   "unidad": "UP2 · El adulto mayor en su vida cotidiana I",
+   "estado": "verificar",
+   "definicion": "Autoanticuerpos contra el receptor de acetilcolina (o MuSK, LRP4) reducen la transmisión neuromuscular. Debilidad y fatiga que fluctúan: peor al final del día.",
+   "diagnostico": [
+    "Ptosis y diplopía; puede generalizarse y comprometer deglución y respiración.",
+    "Edad bimodal: mujeres jóvenes y varones de 50 a 60 años."
+   ],
+   "estudios": [
+    "Anticuerpos, estimulación repetitiva o EMG de fibra única y TC de tórax."
+   ],
+   "fisiopatologia": [
+    "Hiperplasia tímica en 60 a 70 % y timoma en 10 a 15 %."
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Crisis miasténica",
+     "pasos": [
+      {
+       "etiqueta": "Qué es",
+       "texto": "Debilidad que compromete la respiración; la causa más frecuente es una infección."
+      },
+      {
+       "etiqueta": "Conducta",
+       "texto": "Ventilación, tratar la infección, plasmaféresis o inmunoglobulina; suspender transitoriamente los anticolinesterásicos para descartar crisis colinérgica."
+      }
+     ]
+    }
+   ],
+   "banderas": [
+    "Evitar aminoglucósidos, quinolonas, macrólidos y betabloqueantes: empeoran la miastenia.",
+    "Con disfagia, tomar la piridostigmina antes de las comidas."
+   ],
+   "fuente": {
+    "guia": "Harrison, Principios de Medicina Interna, 21.ª ed., cap. 448",
+    "sociedad": "McGraw-Hill",
+    "anio": "2022",
+    "tipo": "libro"
+   },
+   "anatomia": [
+    {
+     "c": "S-53",
+     "t": "Nervios craneales: esquema de la distribución motora y sensitiva"
+    },
+    {
+     "c": "S-54",
+     "t": "Núcleos de los nervios craneales en el tronco encefálico: esquema"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Diagnóstico",
+     "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed., cap. 448",
+     "cols": [
+      "Prueba",
+      "Qué se hace e interpretación"
+     ],
+     "filas": [
+      [
+       "Prueba del hielo",
+       "Hielo sobre el párpado con ptosis durante 2 minutos: mejora"
+      ],
+      [
+       "Anticuerpos",
+       "Anti-AChR (alrededor del 85 % de la generalizada), anti-MuSK y anti-LRP4"
+      ],
+      [
+       "Edrofonio",
+       "2 mg y luego 8 mg IV: mejoría a los 30 segundos; se usa cada vez menos"
+      ],
+      [
+       "Electrofisiología",
+       "Estimulación repetitiva a 3 Hz con decremento > 10 %; EMG de fibra única más sensible"
+      ],
+      [
+       "TC de tórax",
+       "Siempre: buscar timoma"
+      ]
+     ]
+    },
+    {
+     "titulo": "Tratamiento escalonado",
+     "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed., cap. 448",
+     "cols": [
+      "Situación",
+      "Tratamiento"
+     ],
+     "filas": [
+      [
+       "Debilidad leve u ocular",
+       "Piridostigmina 30 a 60 mg, 3 a 4 veces al día"
+      ],
+      [
+       "Persisten los síntomas",
+       "Prednisona en dosis creciente"
+      ],
+      [
+       "Ahorrar corticoide",
+       "Azatioprina (no con alopurinol), micofenolato; rituximab en anti-MuSK"
+      ],
+      [
+       "Timoma o generalizada anti-AChR",
+       "Timectomía"
+      ],
+      [
+       "Crisis o antes de cirugía",
+       "Plasmaféresis o inmunoglobulina IV 2 g/kg"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siam-tetanos",
+   "area": "siam",
+   "titulo": "Tétanos",
+   "alias": [
+    "trismo",
+    "risa sardonica",
+    "inmunoglobulina antitetanica",
+    "herida tetanigena"
+   ],
+   "up": [
+    "sm2"
+   ],
+   "unidad": "UP2 · El adulto mayor en su vida cotidiana I",
+   "estado": "verificar",
+   "definicion": "Enfermedad por la tetanoespasmina de Clostridium tetani, que bloquea la liberación de GABA y glicina de las interneuronas inhibidoras. Casi todos los casos ocurren en personas sin vacunación completa.",
+   "diagnostico": [
+    "Trismo, rigidez de cuello y espalda, risa sardónica y disfagia; luego espasmos dolorosos generalizados desencadenados por luz, ruido o tacto, con opistótonos. Conciencia conservada.",
+    "El diagnóstico es clínico. Diferenciales: intoxicación con estricnina, reacciones distónicas, hipocalcemia y absceso dental."
+   ],
+   "tratamiento": [
+    {
+     "titulo": "Medidas",
+     "pasos": [
+      {
+       "etiqueta": "General",
+       "texto": "Ambiente tranquilo y oscuro; vía aérea asegurada (traqueostomía si es grave); UTI."
+      },
+      {
+       "etiqueta": "Toxina",
+       "texto": "Inmunoglobulina antitetánica humana 500 a 5000 UI intramuscular, una parte alrededor de la herida."
+      },
+      {
+       "etiqueta": "Fuente",
+       "texto": "Desbridar la herida; metronidazol 500 mg IV cada 6 horas por 7 días."
+      },
+      {
+       "etiqueta": "Espasmos",
+       "texto": "Benzodiacepinas, sulfato de magnesio y baclofeno; en el grave, bloqueantes neuromusculares con ventilación."
+      },
+      {
+       "etiqueta": "Vacunar",
+       "texto": "La enfermedad no confiere inmunidad: completar el esquema."
+      }
+     ]
+    }
+   ],
+   "banderas": [
+    "Espasmo laríngeo y de los músculos respiratorios: principal causa de muerte.",
+    "Disautonomía en la segunda semana: hipertensión e hipotensión alternantes y arritmias."
+   ],
+   "fuente": {
+    "guia": "Harrison, Principios de Medicina Interna, 21.ª ed., cap. 152",
+    "sociedad": "McGraw-Hill",
+    "anio": "2022",
+    "tipo": "libro",
+    "nota": "Los intervalos de vacunación se verifican con el Calendario Nacional."
+   },
+   "anatomia": [
+    {
+     "c": "S-53",
+     "t": "Nervios craneales: esquema de la distribución motora y sensitiva"
+    },
+    {
+     "c": "S-54",
+     "t": "Núcleos de los nervios craneales en el tronco encefálico: esquema"
+    }
+   ],
+   "clasificaciones": [
+    {
+     "titulo": "Manejo de la herida",
+     "fuente": "Harrison, Principios de Medicina Interna, 21.ª ed., cap. 152 · Calendario Nacional de Vacunación",
+     "cols": [
+      "Situación",
+      "Conducta"
+     ],
+     "filas": [
+      [
+       "Herida limpia y menor; esquema completo y último refuerzo < 10 años",
+       "No requiere vacuna ni inmunoglobulina"
+      ],
+      [
+       "Herida limpia y menor; esquema incompleto o desconocido, o refuerzo > 10 años",
+       "Vacuna y completar el esquema"
+      ],
+      [
+       "Herida tetanígena con vacunación incompleta o desconocida",
+       "Vacuna e inmunoglobulina antitetánica en otro sitio"
+      ],
+      [
+       "Herida tetanígena con esquema completo y último refuerzo > 5 años",
+       "Refuerzo con toxoide; no hace falta inmunoglobulina"
+      ]
+     ],
+     "nota": "Verificá los intervalos del Calendario Nacional vigente."
     }
    ]
   }
