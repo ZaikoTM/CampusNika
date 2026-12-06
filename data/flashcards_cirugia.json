@@ -305,33 +305,33 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Clases de herida quirúrgica",
-     "fuente": "CDC",
+     "titulo": "Clasificación de la cirugía según la contaminación",
+     "fuente": "Giménez 2025, cuadro 9-1",
      "cols": [
-      "Clase",
-      "Definición",
-      "Antibiótico"
+      "Tipo",
+      "Descripción",
+      "Riesgo de ISQ"
      ],
      "filas": [
       [
-       "I · Limpia",
-       "Sin inflamación ni apertura de vísceras huecas",
-       "Profilaxis si hay implante o alto riesgo"
+       "Limpia",
+       "Electiva, no traumática, cierre primario, sin inflamación ni ruptura de la técnica (ej.: hernioplastia)",
+       "< 2 %"
       ],
       [
-       "II · Limpia-contaminada",
-       "Apertura controlada de tubo digestivo, biliar, respiratorio o urinario",
-       "Profilaxis"
+       "Limpia-contaminada",
+       "Apertura electiva de vía respiratoria, digestiva, biliar o genitourinaria sin orina ni bilis infectadas (ej.: colecistectomía programada)",
+       "10 %"
       ],
       [
-       "III · Contaminada",
-       "Derrame grosero, herida traumática reciente o falla de la técnica",
-       "Profilaxis o tratamiento"
+       "Contaminada",
+       "Sitios infectados, derrame digestivo, orina o bilis infectadas, ruptura mayor de la técnica, trauma penetrante de menos de 4 h",
+       "20 %"
       ],
       [
-       "IV · Sucia o infectada",
-       "Infección establecida, víscera perforada o herida antigua",
-       "Tratamiento"
+       "Sucia",
+       "Pus visible, perforación preoperatoria, trauma penetrante de más de 4 h",
+       "40 %"
       ]
      ]
     }
@@ -1009,7 +1009,7 @@
    "clasificaciones": [
     {
      "titulo": "Estado físico ASA",
-     "fuente": "American Society of Anesthesiologists",
+     "fuente": "American Society of Anesthesiologists · Schwartz 10.ª ed., cuadro 46-6",
      "cols": [
       "Clase",
       "Definición",
@@ -2174,46 +2174,55 @@
    "clasificaciones": [
     {
      "titulo": "Score de Alvarado (MANTRELS)",
-     "fuente": "Alvarado, 1986",
+     "fuente": "Alvarado · Giménez 2025, cuadro 70-1",
      "cols": [
+      "Grupo",
       "Variable",
       "Puntos"
      ],
      "filas": [
       [
-       "Migración del dolor a la fosa ilíaca derecha",
+       "Síntomas",
+       "Migración del dolor",
        "1"
       ],
       [
+       "Síntomas",
        "Anorexia",
        "1"
       ],
       [
+       "Síntomas",
        "Náuseas o vómitos",
        "1"
       ],
       [
-       "Dolor en la fosa ilíaca derecha",
+       "Signos",
+       "Defensa o dolor en el punto de McBurney (fosa ilíaca derecha)",
        "2"
       ],
       [
-       "Descompresión dolorosa",
+       "Signos",
+       "Dolor a la descompresión",
        "1"
       ],
       [
-       "Fiebre (≥ 37,3 °C)",
+       "Signos",
+       "Fiebre",
        "1"
       ],
       [
-       "Leucocitosis > 10.000",
+       "Laboratorio",
+       "Leucocitosis",
        "2"
       ],
       [
-       "Desviación a la izquierda",
+       "Laboratorio",
+       "Neutrofilia (desviación a la izquierda)",
        "1"
       ]
      ],
-     "nota": "1-4: improbable · 5-6: posible (observar, imágenes) · 7-8: probable · 9-10: muy probable (cirugía)."
+     "nota": "Total 10. Menos de 5: probabilidad baja (puede externarse) · 5 o 6: intermedia (observación) · 7 o más: alta (indicación de cirugía)."
     }
    ]
   },
@@ -3033,7 +3042,7 @@
    "clasificaciones": [
     {
      "titulo": "Clasificación de Forrest",
-     "fuente": "Forrest, 1974",
+     "fuente": "Forrest, 1974 · Giménez 2025, cuadro 43-1",
      "cols": [
       "Grado",
       "Aspecto endoscópico",
@@ -3062,8 +3071,8 @@
       [
        "IIb",
        "Coágulo adherido",
-       "Intermedio",
-       "Intentar remover y tratar"
+       "Alto",
+       "Sí (remover el coágulo y tratar)"
       ],
       [
        "IIc",
@@ -3593,7 +3602,7 @@
    "clasificaciones": [
     {
      "titulo": "Esofagitis: clasificación de Los Ángeles",
-     "fuente": "Lundell y col., 1999",
+     "fuente": "Giménez 2025, cuadro 37-1",
      "cols": [
       "Grado",
       "Lesión"
@@ -4159,7 +4168,7 @@
    "clasificaciones": [
     {
      "titulo": "Aspecto macroscópico (avanzado)",
-     "fuente": "Borrmann",
+     "fuente": "Borrmann · Giménez 2025, cap. 42",
      "cols": [
       "Tipo",
       "Aspecto"
@@ -4484,7 +4493,7 @@
    "clasificaciones": [
     {
      "titulo": "Clasificación de Hinchey",
-     "fuente": "Hinchey, 1978",
+     "fuente": "Hinchey, 1978 · Giménez 2025, cap. 69",
      "cols": [
       "Estadio",
       "Hallazgo",
@@ -5205,7 +5214,7 @@
    "clasificaciones": [
     {
      "titulo": "Grados de hemorroides internas",
-     "fuente": "Goligher",
+     "fuente": "Goligher · Giménez 2025, cap. 64",
      "cols": [
       "Grado",
       "Prolapso",
@@ -5482,7 +5491,7 @@
    "clasificaciones": [
     {
      "titulo": "Fístulas: clasificación de Parks",
-     "fuente": "Parks, 1976",
+     "fuente": "Parks · Giménez 2025, cap. 64",
      "cols": [
       "Tipo",
       "Trayecto"
@@ -6067,7 +6076,7 @@
     },
     {
      "titulo": "Gravedad",
-     "fuente": "Guías de Tokio 2018",
+     "fuente": "Guías de Tokio 2018 · Giménez 2025, cuadro 53-1",
      "cols": [
       "Grado",
       "Criterios",
@@ -6248,7 +6257,7 @@
     },
     {
      "titulo": "Gravedad de la colangitis aguda",
-     "fuente": "Guías de Tokio 2018",
+     "fuente": "Guías de Tokio 2018 · Giménez 2025, cap. 55",
      "cols": [
       "Grado",
       "Criterios",
@@ -6262,7 +6271,7 @@
       ],
       [
        "II · Moderada",
-       "Dos de: leucocitos > 12.000 o < 4.000 · fiebre ≥ 39 °C · edad ≥ 75 años · bilirrubina ≥ 5 mg/dL · hipoalbuminemia",
+       "Dos de: leucocitos > 12.000 o < 4.000 · fiebre ≥ 39 °C · edad ≥ 75 años · bilirrubina ≥ 5 mg/dL · albúmina < 0,7 del límite normal",
        "Temprano"
       ],
       [
@@ -6271,7 +6280,7 @@
        "Urgente, tras reanimar"
       ]
      ],
-     "nota": "Cardiovascular: hipotensión que exige dopamina ≥ 5 µg/kg/min o cualquier dosis de noradrenalina · Neurológica: deterioro de la conciencia · Respiratoria: PaO₂/FiO₂ < 300 · Renal: oliguria o creatinina > 2 mg/dL · Hepática: RIN > 1,5 · Hematológica: plaquetas < 100.000/mm³"
+     "nota": "Cardiovascular: hipotensión que exige dopamina ≥ 5 µg/kg/min o cualquier dosis de noradrenalina · Neurológica: deterioro de la conciencia · Respiratoria: PaO₂/FiO₂ < 300 · Renal: oliguria o creatinina > 2 mg/dL · Hepática: RIN > 1,5 · Hematológica: plaquetas < 100.000/mm³. El cuadro de Giménez imprime «bilirrubina mayor de 2», pero su propio texto y las TG18 usan ≥ 5 mg/dL."
     }
    ]
   },
@@ -6521,27 +6530,31 @@
     },
     {
      "titulo": "Gravedad",
-     "fuente": "Atlanta revisada 2012",
+     "fuente": "Atlanta revisada 2012/2013 · Giménez 2025, cap. 59",
      "cols": [
       "Grado",
       "Falla orgánica",
-      "Complicaciones locales o sistémicas"
+      "Complicaciones locales o sistémicas",
+      "Mortalidad esperable"
      ],
      "filas": [
       [
        "Leve",
        "No",
-       "No"
+       "No",
+       "0,1 %"
       ],
       [
        "Moderadamente grave",
        "Transitoria (< 48 h)",
-       "Y/o presentes, sin falla persistente"
+       "Y/o presentes, sin falla persistente",
+       "2,1 %"
       ],
       [
        "Grave",
        "Persistente (> 48 h), única o múltiple",
-       "Frecuentes"
+       "Con o sin ellas",
+       "52,1 %"
       ]
      ],
      "nota": "Falla orgánica (Marshall modificado ≥ 2): PaO₂/FiO₂ ≤ 300 · creatinina ≥ 1,9 mg/dL · tensión sistólica < 90 mmHg sin respuesta a fluidos."
@@ -6570,7 +6583,7 @@
     },
     {
      "titulo": "BISAP (primeras 24 h, 1 punto cada uno)",
-     "fuente": "Wu y col., 2008",
+     "fuente": "Wu y col., 2008 · Giménez 2025, cap. 59",
      "cols": [
       "Letra",
       "Criterio"
@@ -6582,7 +6595,7 @@
       ],
       [
        "I",
-       "Alteración del estado mental"
+       "Alteración del estado mental (Glasgow < 15)"
       ],
       [
        "S",
@@ -6597,7 +6610,7 @@
        "Derrame pleural"
       ]
      ],
-     "nota": "≥ 3 puntos: mayor riesgo de falla orgánica y mortalidad."
+     "nota": "0 a 2 puntos: mortalidad < 2 % · 3 o más: > 15 %."
     }
    ]
   },
@@ -7113,7 +7126,7 @@
    "clasificaciones": [
     {
      "titulo": "Puntuación de Child-Pugh",
-     "fuente": "Child-Turcotte-Pugh",
+     "fuente": "Child-Turcotte-Pugh · Schwartz 10.ª ed., cuadro 31-4",
      "cols": [
       "Parámetro",
       "1 punto",
@@ -7152,7 +7165,7 @@
        "Grado 3-4"
       ]
      ],
-     "nota": "Clase A: 5-6 puntos · Clase B: 7-9 · Clase C: 10-15."
+     "nota": "Clase A: 5-6 puntos · Clase B: 7-9 · Clase C: 10-15. Schwartz (cuadro 31-4) corta el RIN en 1,7 a 2,2 y > 2,2."
     }
    ]
   },
@@ -7446,7 +7459,7 @@
    "clasificaciones": [
     {
      "titulo": "Clasificación de Nyhus",
-     "fuente": "Nyhus, 1993",
+     "fuente": "Nyhus · Schwartz 10.ª ed., cuadro 37-2",
      "cols": [
       "Tipo",
       "Hernia"
@@ -7458,7 +7471,7 @@
       ],
       [
        "II",
-       "Indirecta con anillo dilatado y pared posterior conservada"
+       "Indirecta con anillo dilatado, pared posterior conservada, sin llegar al escroto"
       ],
       [
        "IIIa",
@@ -7477,6 +7490,29 @@
        "Recidivada (a: directa · b: indirecta · c: femoral · d: combinada)"
       ]
      ]
+    },
+    {
+     "titulo": "Clasificación de la Sociedad Europea de Hernia (EHS)",
+     "fuente": "Giménez 2025, cuadro 12-1",
+     "cols": [
+      "Criterio",
+      "Códigos"
+     ],
+     "filas": [
+      [
+       "Localización",
+       "L: lateral (indirecta) · M: medial (directa) · F: femoral o crural"
+      ],
+      [
+       "Tamaño del defecto (dedo índice)",
+       "1: un dedo o menos · 2: de uno a dos dedos · 3: tres dedos o más"
+      ],
+      [
+       "Antecedente",
+       "P: primaria · R: recurrente"
+      ]
+     ],
+     "nota": "Es la que adopta por consenso la mayoría de las sociedades de pared abdominal."
     }
    ]
   },
@@ -8245,49 +8281,93 @@
    "clasificaciones": [
     {
      "titulo": "Sistema Bethesda para citología tiroidea",
-     "fuente": "Bethesda 2023",
+     "fuente": "Riesgos: Bethesda 2023 y Giménez 2025, cap. 23",
      "cols": [
       "Categoría",
       "Diagnóstico",
-      "Riesgo de malignidad",
-      "Conducta habitual"
+      "Riesgo (Giménez)",
+      "Riesgo (Bethesda 2023)",
+      "Conducta (Giménez)"
      ],
      "filas": [
       [
        "I",
-       "No diagnóstica",
+       "No diagnóstica o insuficiente",
+       "5-10 %",
        "≈ 13 %",
-       "Repetir PAAF guiada por ecografía"
+       "Repetir PAAF bajo ecografía; si persiste, controlar o resecar"
       ],
       [
        "II",
        "Benigna",
+       "0-3 %",
        "≈ 4 %",
-       "Seguimiento clínico y ecográfico"
+       "Control ecográfico cada 1-2 años"
       ],
       [
        "III",
-       "Atipia de significado indeterminado",
+       "Atipia o lesión folicular de significado indeterminado",
+       "10-30 %",
        "≈ 22 %",
-       "Repetir PAAF, estudio molecular o lobectomía"
+       "Estudio molecular o repetir PAAF; si persiste, cirugía"
       ],
       [
        "IV",
-       "Neoplasia folicular",
+       "Neoplasia folicular o sospecha",
+       "25-40 %",
        "≈ 30 %",
-       "Estudio molecular o lobectomía"
+       "Estudio molecular o cirugía"
       ],
       [
        "V",
        "Sospechosa de malignidad",
+       "50-75 %",
        "≈ 74 %",
-       "Lobectomía o tiroidectomía total"
+       "Cirugía"
       ],
       [
        "VI",
        "Maligna",
+       "97-99 %",
        "≈ 97 %",
-       "Lobectomía o tiroidectomía total"
+       "Cirugía"
+      ]
+     ],
+     "nota": "Los porcentajes cambiaron entre ediciones del sistema: confirmá cuál toma la cátedra."
+    },
+    {
+     "titulo": "Indicación de PAAF según el patrón ecográfico",
+     "fuente": "Giménez 2025, cuadro 23-2",
+     "cols": [
+      "Patrón",
+      "Características",
+      "PAAF"
+     ],
+     "filas": [
+      [
+       "Alta sospecha",
+       "Sólido o sólido-quístico con al menos uno: márgenes irregulares, microcalcificaciones, más alto que ancho, extensión extratiroidea, calcificación anular con extrusión",
+       "≥ 1 cm"
+      ],
+      [
+       "Sospecha intermedia",
+       "Hipoecoico sin otras características de riesgo",
+       "≥ 1 cm"
+      ],
+      [
+       "Baja sospecha",
+       "Isoecoico o hiperecoico, sólido o quístico, sin características de riesgo",
+       "≥ 1,5 cm"
+      ],
+      [
+       "Muy baja sospecha",
+       "Espongiforme o parcialmente quístico sin las características anteriores",
+       "≥ 2 cm"
+      ],
+      [
+       "Benigno",
+       "Quístico puro",
+       "No"
       ]
      ]
     }
@@ -9084,7 +9164,7 @@
    "clasificaciones": [
     {
      "titulo": "Fractura del cuello femoral: Garden",
-     "fuente": "Garden, 1961",
+     "fuente": "Garden · Silberman 3.ª ed., fig. 60-4",
      "cols": [
       "Tipo",
       "Fractura",
@@ -9103,41 +9183,46 @@
       ],
       [
        "III",
-       "Completa, parcialmente desplazada",
+       "Completa, desplazamiento menor del 50 %",
        "Alto"
       ],
       [
        "IV",
-       "Completa, totalmente desplazada",
+       "Completa, desplazamiento mayor del 50 %",
        "Alto"
       ]
      ]
     },
     {
      "titulo": "Ángulo del trazo: Pauwels",
-     "fuente": "Pauwels",
+     "fuente": "Pauwels · Silberman 3.ª ed., fig. 60-3",
      "cols": [
       "Tipo",
-      "Ángulo con la horizontal",
+      "Rango clásico",
+      "Dibujo de Silberman",
       "Estabilidad"
      ],
      "filas": [
       [
        "I",
        "< 30°",
+       "30°",
        "Estable"
       ],
       [
        "II",
        "30° a 50°",
+       "50°",
        "Intermedia"
       ],
       [
        "III",
        "> 50°",
+       "70°",
        "Inestable (cizallamiento)"
       ]
-     ]
+     ],
+     "nota": "Cuanto más vertical el trazo, más inestable y peor pronóstico."
     }
    ]
   },
@@ -9250,7 +9335,7 @@
    "clasificaciones": [
     {
      "titulo": "Clasificación de Gustilo y Anderson",
-     "fuente": "Gustilo (1976, 1984)",
+     "fuente": "Gustilo y Anderson · Silberman 3.ª ed., cap. 45; antibióticos: Orrego, cap. 4",
      "cols": [
       "Tipo",
       "Herida y partes blandas",
@@ -10211,7 +10296,7 @@
    "clasificaciones": [
     {
      "titulo": "Clases de hemorragia",
-     "fuente": "ATLS 10.ª ed.",
+     "fuente": "ATLS 10.ª ed. (no figura en la 11.ª que está en la sala)",
      "cols": [
       "Parámetro",
       "Clase I",
@@ -10824,7 +10909,7 @@
    "clasificaciones": [
     {
      "titulo": "Regla de los 9 (adulto)",
-     "fuente": "Wallace",
+     "fuente": "Pulaski y Tennyson / Wallace · Giménez 2025, cap. 75",
      "cols": [
       "Región",
       "% de superficie corporal"
@@ -10859,7 +10944,7 @@
     },
     {
      "titulo": "Profundidad",
-     "fuente": "Clasificación de Benaim",
+     "fuente": "Clasificación de Benaim · Giménez 2025, cap. 75",
      "cols": [
       "Tipo",
       "Aspecto",
@@ -10875,15 +10960,15 @@
       ],
       [
        "AB (intermedia)",
-       "Fondo blanquecino o moteado",
-       "Variable",
-       "Incierta; puede requerir injerto"
+       "Blanquecina o marrón, sin flictenas; trombosis vascular periférica",
+       "Disminuido",
+       "Incierta: cicatriz hipertrófica o necesidad de injerto"
       ],
       [
        "B (profunda)",
-       "Escara blanca, parda o carbonizada",
+       "Café oscuro, acartonada y dura; destruye epidermis, dermis y anexos",
        "Ausente",
-       "Requiere escarectomía e injerto"
+       "Requiere injertos"
       ]
      ]
     }
@@ -11136,38 +11221,63 @@
    ],
    "clasificaciones": [
     {
-     "titulo": "Estadios de Fontaine",
-     "fuente": "Fontaine",
+     "titulo": "Estadios de Fontaine y categorías de Rutherford",
+     "fuente": "Giménez 2025, cuadro 17-1",
      "cols": [
-      "Estadio",
-      "Clínica"
+      "Fontaine",
+      "Rutherford",
+      "Clínica",
+      "Criterio objetivo"
      ],
      "filas": [
       [
        "I",
-       "Asintomático"
+       "0",
+       "Asintomático",
+       "Cinta o prueba de hiperemia reactiva normal"
       ],
       [
        "IIa",
-       "Claudicación a más de 200 m"
+       "1",
+       "Claudicación leve",
+       "Completa la cinta; presión tras ejercicio > 50 mmHg pero 20 mmHg menor que en reposo"
       ],
       [
        "IIb",
-       "Claudicación a menos de 200 m"
+       "2",
+       "Claudicación moderada",
+       "Entre las categorías 1 y 3"
+      ],
+      [
+       "IIb",
+       "3",
+       "Claudicación grave",
+       "No completa la cinta; presión tras ejercicio < 50 mmHg"
       ],
       [
        "III",
-       "Dolor en reposo"
+       "4",
+       "Dolor isquémico de reposo",
+       "Presión en reposo < 30-50 mmHg; primer dedo < 30 mmHg"
       ],
       [
        "IV",
-       "Úlcera o gangrena"
+       "5",
+       "Pérdida de tejido menor",
+       "Presión en reposo < 50-70 mmHg; dedo < 40 mmHg (diabéticos < 50); tcPO₂ < 30 mmHg"
+      ],
+      [
+       "IV",
+       "6",
+       "Pérdida de tejido mayor",
+       "Similar a Rutherford 5"
       ]
-     ]
+     ],
+     "nota": "En la descripción clásica de Fontaine, el límite entre IIa y IIb es caminar 200 metros."
     },
     {
      "titulo": "Índice tobillo-brazo",
-     "fuente": "Guías de enfermedad arterial periférica",
+     "fuente": "Giménez 2025, cap. 17, y guías de enfermedad arterial periférica",
      "cols": [
       "Valor",
       "Interpretación"
@@ -11175,11 +11285,11 @@
      "filas": [
       [
        "> 1,40",
-       "Arterias no compresibles (calcificadas)"
+       "Arterias rígidas, no compresibles (diabetes, enfermedad renal crónica)"
       ],
       [
        "1,00 a 1,40",
-       "Normal"
+       "Normal en las guías (Giménez: 1,10 a 1,25)"
       ],
       [
        "0,91 a 0,99",
@@ -11190,8 +11300,8 @@
        "Enfermedad arterial periférica"
       ],
       [
-       "< 0,40",
-       "Isquemia grave"
+       "< 0,50",
+       "Isquemia crítica"
       ]
      ]
     }
@@ -11347,6 +11457,36 @@
     }
    ],
    "clasificaciones": [
+    {
+     "titulo": "Viabilidad del miembro (versión de la cátedra)",
+     "fuente": "Rutherford · Giménez 2025, cuadro 16-1",
+     "cols": [
+      "Categoría",
+      "Clínica",
+      "Doppler arterial / venoso",
+      "Conducta"
+     ],
+     "filas": [
+      [
+       "Viable",
+       "Sin déficit sensitivo ni motor",
+       "Audible / audible",
+       "No inmediata: anticoagular y estudiar dentro de las 24 h"
+      ],
+      [
+       "Viabilidad amenazada",
+       "Dolor de reposo, déficit sensitivo (dedos o antepié), motilidad digital afectada",
+       "Inaudible / audible",
+       "Revascularización inmediata"
+      ],
+      [
+       "No viable",
+       "Anestesia profunda, parálisis (rigor)",
+       "Inaudible / inaudible",
+       "Amputación"
+      ]
+     ]
+    },
     {
      "titulo": "Categorías de Rutherford (isquemia aguda)",
      "fuente": "SVS/ISCVS",
@@ -11786,7 +11926,7 @@
    "clasificaciones": [
     {
      "titulo": "Componente clínico (C) de CEAP",
-     "fuente": "CEAP 2020",
+     "fuente": "CEAP · Giménez 2025, cuadro 20-3",
      "cols": [
       "Clase",
       "Signos"
@@ -11802,7 +11942,7 @@
       ],
       [
        "C2",
-       "Várices"
+       "Várices (C2r: recidivadas)"
       ],
       [
        "C3",
@@ -11826,7 +11966,7 @@
       ],
       [
        "C6",
-       "Úlcera activa"
+       "Úlcera activa (C6r: recidivada)"
       ]
      ],
      "nota": "E: etiología · A: anatomía · P: fisiopatología."
@@ -11958,7 +12098,7 @@
    "clasificaciones": [
     {
      "titulo": "Clasificación de Wagner",
-     "fuente": "Wagner-Meggitt",
+     "fuente": "Wagner-Meggitt (descripción clásica)",
      "cols": [
       "Grado",
       "Lesión"
@@ -12209,7 +12349,7 @@
    "clasificaciones": [
     {
      "titulo": "Puntaje IPSS (7 preguntas, 0 a 5 cada una)",
-     "fuente": "IPSS / AUA",
+     "fuente": "IPSS · Manual de Urología SCHU 3.ª ed., cap. 10",
      "cols": [
       "Síntoma",
       "Tipo"
@@ -12964,7 +13104,7 @@
    "clasificaciones": [
     {
      "titulo": "Grupos de grado ISUP",
-     "fuente": "ISUP 2014 / OMS",
+     "fuente": "ISUP / OMS · Manual de Urología SCHU 3.ª ed.",
      "cols": [
       "Grupo",
       "Gleason"
@@ -13109,7 +13249,7 @@
    "clasificaciones": [
     {
      "titulo": "Estado físico ASA",
-     "fuente": "American Society of Anesthesiologists",
+     "fuente": "American Society of Anesthesiologists · Schwartz 10.ª ed., cuadro 46-6",
      "cols": [
       "Clase",
       "Definición",
@@ -13972,7 +14112,7 @@
    "clasificaciones": [
     {
      "titulo": "Puntuación de Child-Pugh",
-     "fuente": "Child-Turcotte-Pugh",
+     "fuente": "Child-Turcotte-Pugh · Schwartz 10.ª ed., cuadro 31-4",
      "cols": [
       "Parámetro",
       "1 punto",
@@ -14011,7 +14151,7 @@
        "Grado 3-4"
       ]
      ],
-     "nota": "Clase A: 5-6 puntos · Clase B: 7-9 · Clase C: 10-15."
+     "nota": "Clase A: 5-6 puntos · Clase B: 7-9 · Clase C: 10-15. Schwartz (cuadro 31-4) corta el RIN en 1,7 a 2,2 y > 2,2."
     }
    ]
   },
@@ -14406,7 +14546,7 @@
    "clasificaciones": [
     {
      "titulo": "Clasificación de Strasberg",
-     "fuente": "Strasberg, 1995",
+     "fuente": "Strasberg · Giménez 2025, cap. 58",
      "cols": [
       "Tipo",
       "Lesión"
@@ -14659,7 +14799,7 @@
     },
     {
      "titulo": "Puntuación de Child-Pugh",
-     "fuente": "Child-Turcotte-Pugh",
+     "fuente": "Child-Turcotte-Pugh · Schwartz 10.ª ed., cuadro 31-4",
      "cols": [
       "Parámetro",
       "1 punto",
@@ -14698,7 +14838,7 @@
        "Grado 3-4"
       ]
      ],
-     "nota": "Clase A: 5-6 puntos · Clase B: 7-9 · Clase C: 10-15."
+     "nota": "Clase A: 5-6 puntos · Clase B: 7-9 · Clase C: 10-15. Schwartz (cuadro 31-4) corta el RIN en 1,7 a 2,2 y > 2,2."
     }
    ]
   },
@@ -15533,7 +15673,7 @@
    "clasificaciones": [
     {
      "titulo": "Clasificación de Siewert",
-     "fuente": "Siewert y Stein",
+     "fuente": "Siewert y Stein · Giménez 2025, fig. 40-1",
      "cols": [
       "Tipo",
       "Centro del tumor respecto del cardias",
@@ -25882,7 +26022,7 @@
    "clasificaciones": [
     {
      "titulo": "Clasificación de Danis-Weber",
-     "fuente": "Danis-Weber",
+     "fuente": "Danis-Weber · Silberman 3.ª ed., fig. 64-2",
      "cols": [
       "Tipo",
       "Fractura del peroné",
@@ -26470,7 +26610,7 @@
    "clasificaciones": [
     {
      "titulo": "Grados radiológicos de Kellgren-Lawrence",
-     "fuente": "Kellgren y Lawrence, 1957",
+     "fuente": "Kellgren y Lawrence · Orrego, tabla 14-1",
      "cols": [
       "Grado",
       "Radiografía"
@@ -26486,15 +26626,15 @@
       ],
       [
        "2",
-       "Leve: osteofitos definidos, posible pinzamiento"
+       "Mínima: osteofito definido, superficie articular conservada"
       ],
       [
        "3",
-       "Moderada: pinzamiento claro, esclerosis"
+       "Moderada: disminución moderada del espacio articular"
       ],
       [
        "4",
-       "Grave: gran pinzamiento, esclerosis y deformidad"
+       "Grave: espacio articular muy deteriorado con esclerosis subcondral"
       ]
      ]
     }
