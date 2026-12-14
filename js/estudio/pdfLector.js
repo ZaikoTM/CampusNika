@@ -288,6 +288,11 @@ html.nkpdf-sin-scroll,html.nkpdf-sin-scroll body{overflow:hidden!important}
 .nkpdf-lim .papelera h6{margin:0 0 6px;font-size:.8rem;color:#bbf7d0;font-weight:800}
 .nkpdf-lim .papelera .fila{display:flex;align-items:center;gap:8px;padding:5px 0;font-size:.76rem}.nkpdf-lim .papelera .fila span{flex:1}
 .nkpdf-lim .papelera .fila button{border:0;border-radius:9px;padding:6px 10px;font:inherit;font-weight:800;font-size:.74rem;cursor:pointer;color:#04210f;background:linear-gradient(90deg,#4ade80,#22d3ee)}
+.pl-gotero{width:100%;margin-top:10px;border:1px dashed rgba(255,255,255,.4);background:transparent;color:#e2e8f0;border-radius:10px;padding:8px;font:inherit;font-weight:800;font-size:.76rem;cursor:pointer}.pl-gotero:hover{background:rgba(255,255,255,.12)}
+.pl-guardar{margin-top:10px;font-size:.74rem;font-weight:700}.pl-guardar .pl-slots{margin:6px 0 0}.pl-guardar .pl-s{height:28px}.pl-guardar em{display:block;margin-top:5px;font-style:normal;color:#86efac}
+.nkpdf-gotero{position:absolute;z-index:39;cursor:crosshair;display:flex;justify-content:center;align-items:flex-start;touch-action:none}
+.nkpdf-gotero div{margin-top:10px;padding:8px 12px;border-radius:999px;background:#1e1b4b;color:#fff;font-size:.78rem;font-weight:800;box-shadow:0 10px 24px rgba(0,0,0,.45);cursor:default}
+.nkpdf-gotero button{margin-left:8px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;border-radius:999px;padding:3px 10px;font:inherit;font-size:.72rem;cursor:pointer}
 .pl-pie{display:flex;align-items:center;gap:8px;margin-top:12px;flex-wrap:wrap;font-size:.74rem}
 .pl-pie label{display:flex;align-items:center;gap:6px;margin-right:auto;cursor:pointer}.pl-pie input[type=color]{width:34px;height:26px;padding:0;border:0;border-radius:8px;background:none;cursor:pointer}
 .pl-pie button{border:1px solid rgba(255,255,255,.25);background:transparent;color:#e2e8f0;border-radius:9px;padding:6px 10px;font:inherit;font-weight:700;font-size:.74rem;cursor:pointer}.pl-pie button:hover{background:rgba(255,255,255,.12)}
@@ -650,53 +655,117 @@ html.nkpdf-sin-scroll,html.nkpdf-sin-scroll body{overflow:hidden!important}
       + '<button class="nkpdf-col nkpdf-mas" data-accion="paleta" aria-label="Más colores y favoritos" aria-haspopup="true">＋</button>';
   }
   function pintarFavoritos() { const g = $('.nkpdf-favs', S.root); if (g) { g.innerHTML = htmlFavoritos(); marcarColor(); } }
-  function paleta(btn) {
-    const ya = $('.nkpdf-paleta', S.root); if (ya) { ya.remove(); return; }
-    cerrarPop(); const mi = S; let f = favoritos(), cfg = cfgFavs(), slot = Math.max(0, f.indexOf(mi.color));
-    const p = document.createElement('div'); p.className = 'nkpdf-paleta'; p.setAttribute('role', 'dialog'); p.setAttribute('aria-label', 'Colores favoritos');
-    const fin = (i) => mezclar(cfg[i]);
+  // Elegir un color lo usa SOLO ahora; los 6 favoritos cambian únicamente con «Guardar en favorito».
+  function paleta(btn, elegido) {
+    const ya = $('.nkpdf-paleta', S.root); if (ya) { ya.remove(); if (!elegido) return; }
+    cerrarPop(); const mi = S; let f = favoritos(), cfg = cfgFavs();
+    let slot = elegido ? -1 : f.indexOf(colorDe(mi.color));
+    let cur = slot >= 0 ? Object.assign({}, cfg[slot]) : cfgBase(colorDe(elegido || mi.color));
+    let aviso6 = '';
+    const p = document.createElement('div'); p.className = 'nkpdf-paleta'; p.setAttribute('role', 'dialog'); p.setAttribute('aria-label', 'Colores');
+    const color = () => mezclar(cur);
+    const slots = (cls, et) => f.map((x, i) => `<button type="button" class="pl-s ${cls}${cls === 'pl-fav' && i === slot ? ' on' : ''}" data-slot="${i}" style="background:${x}" aria-label="${et} ${i + 1}">${i + 1}</button>`).join('');
     const dibujar = () => {
-      const c = cfg[slot];
-      p.innerHTML = `<h5>🎨 Tus 6 colores favoritos</h5><p>Tocá uno para usarlo. Para cambiarlo, dejalo marcado y elegí un color abajo. Se guardan en tu cuenta: te siguen a todos tus dispositivos.</p>
-        <div class="pl-slots">${f.map((x, i) => `<button type="button" class="pl-s${i === slot ? ' on' : ''}" data-slot="${i}" style="background:${x}" aria-label="Favorito ${i + 1}">${i + 1}</button>`).join('')}</div>
+      const c = cur;
+      p.innerHTML = `<h5>🎨 Tus 6 colores favoritos</h5><p>Tocá un favorito o cualquier color para usarlo. Tus favoritos solo cambian si guardás el color en uno.</p>
+        <div class="pl-slots">${slots('pl-fav', 'Usar favorito')}</div>
         <div class="pl-grid">${PALETA.map((x) => `<button type="button" class="pl-c" data-c="${x}" style="background:${x}" aria-label="Color ${x}"></button>`).join('')}</div>
+        <button type="button" class="pl-gotero">💧 Copiar un color del documento</button>
         <div class="pl-mix">
           <label><span>Opacidad</span><input type="range" data-p="o" min="15" max="100" value="${c.o}"><b>${c.o}%</b></label>
           <label><span>Intensidad</span><input type="range" data-p="s" min="0" max="200" value="${c.s}"><b>${c.s}%</b></label>
           <label><span>Brillo</span><input type="range" data-p="l" min="50" max="150" value="${c.l}"><b>${c.l}%</b></label>
-          <div class="pl-prev" aria-hidden="true"><span style="background:${f[slot]}">Así se verá tu marca sobre el texto</span></div>
+          <div class="pl-prev" aria-hidden="true"><span style="background:${color()}">Así se verá tu marca sobre el texto</span></div>
         </div>
+        <div class="pl-guardar"><span>⭐ Guardar este color en el favorito:</span><div class="pl-slots">${slots('pl-gua', 'Guardar en favorito')}</div>${aviso6 ? `<em role="status">${aviso6}</em>` : ''}</div>
         <div class="pl-pie"><label>Color propio <input type="color" class="pl-pick" value="${c.b}"></label><button type="button" class="pl-rmix">Ajustes a 100%</button><button type="button" class="pl-rest">Restaurar favoritos</button><button type="button" class="pl-ok">Listo</button></div>`;
     };
-    const aplicarSlot = (redibujar) => {
-      f[slot] = fin(slot); guardarFavs(f, cfg); mi.color = f[slot]; pintarFavoritos(); if (!['sub', 'pincel', 'forma', 'sello'].includes(mi.modo)) modo('sub');
-      if (redibujar) dibujar();
-    };
+    const usar = () => { mi.color = color(); marcarColor(); if (!['sub', 'pincel', 'forma', 'sello'].includes(mi.modo)) modo('sub'); };
     dibujar();
+    if (elegido) usar();
     p.addEventListener('click', (e) => {
       const b = e.target.closest('button'); if (!b) return;
-      if (b.dataset.slot != null) { slot = +b.dataset.slot; mi.color = f[slot]; marcarColor(); dibujar(); }
-      else if (b.dataset.c) { cfg[slot] = cfgBase(b.dataset.c); aplicarSlot(true); }
-      else if (b.classList.contains('pl-rmix')) { cfg[slot] = cfgBase(cfg[slot].b); aplicarSlot(true); }
-      else if (b.classList.contains('pl-rest')) { f = FAV_DEF.slice(); cfg = f.map(cfgBase); guardarFavs(f, cfg); mi.color = f[slot]; pintarFavoritos(); dibujar(); }
+      aviso6 = '';
+      if (b.classList.contains('pl-fav')) { slot = +b.dataset.slot; cur = Object.assign({}, cfg[slot]); mi.color = f[slot]; marcarColor(); dibujar(); }
+      else if (b.classList.contains('pl-gua')) {
+        slot = +b.dataset.slot; cfg[slot] = Object.assign({}, cur); f[slot] = color(); guardarFavs(f, cfg); pintarFavoritos(); usar(); aviso6 = 'Guardado en el favorito ' + (slot + 1); dibujar();
+      }
+      else if (b.dataset.c) { slot = -1; cur = cfgBase(b.dataset.c); usar(); dibujar(); }
+      else if (b.classList.contains('pl-rmix')) { cur = cfgBase(cur.b); slot = -1; usar(); dibujar(); }
+      else if (b.classList.contains('pl-rest')) { f = FAV_DEF.slice(); cfg = f.map(cfgBase); guardarFavs(f, cfg); slot = 0; cur = cfgBase(f[0]); mi.color = f[0]; pintarFavoritos(); dibujar(); }
+      else if (b.classList.contains('pl-gotero')) { cierra(); gotero(btn); }
       else if (b.classList.contains('pl-ok')) cierra();
     });
     p.addEventListener('input', (e) => {
       const t = e.target;
-      if (t.classList.contains('pl-pick')) { cfg[slot].b = t.value.toLowerCase(); }
-      else if (t.dataset.p) { cfg[slot][t.dataset.p] = +t.value; const lab = t.parentNode.querySelector('b'); if (lab) lab.textContent = t.value + '%'; }
+      if (t.classList.contains('pl-pick')) { cur.b = t.value.toLowerCase(); }
+      else if (t.dataset.p) { cur[t.dataset.p] = +t.value; const lab = t.parentNode.querySelector('b'); if (lab) lab.textContent = t.value + '%'; }
       else return;
-      aplicarSlot(false);
-      const sw = $('.pl-s.on', p); if (sw) sw.style.background = f[slot];
-      const pv = $('.pl-prev span', p); if (pv) pv.style.background = f[slot];
+      slot = -1; usar();
+      const sw = $('.pl-fav.on', p); if (sw) sw.classList.remove('on');
+      const pv = $('.pl-prev span', p); if (pv) pv.style.background = color();
     });
     const rr = mi.root.getBoundingClientRect(), br = btn.getBoundingClientRect();
     mi.root.appendChild(p);
     p.style.top = (br.bottom - rr.top + 8) + 'px'; p.style.left = Math.max(8, Math.min(rr.width - p.offsetWidth - 8, br.left - rr.left - 20)) + 'px';
     p.style.maxHeight = Math.max(260, rr.height - (br.bottom - rr.top) - 24) + 'px';
+    if (p.offsetTop + p.offsetHeight > rr.height - 8) { const alto = Math.min(p.scrollHeight, rr.height - 16); p.style.maxHeight = alto + 'px'; p.style.top = Math.max(8, rr.height - alto - 8) + 'px'; }
     const fuera = (ev) => { if (!p.contains(ev.target) && !btn.contains(ev.target)) cierra(); };
     function cierra() { p.remove(); document.removeEventListener('pointerdown', fuera, true); }
     setTimeout(() => document.addEventListener('pointerdown', fuera, true), 0);
+  }
+
+  // ---------- cuentagotas: toma el color de una marca, un trazo o el texto del propio PDF ----------
+  function colorEnPunto(x, y) {
+    const hoja = document.elementsFromPoint(x, y).find((el) => el.querySelector && el.querySelector(':scope > canvas'));
+    const pg = hoja && S.pags.find((q) => q.el === hoja); if (!pg) return null;
+    const r = hoja.getBoundingClientRect(), nx = (x - r.left) / r.width, ny = (y - r.top) / r.height;
+    // primero lo que esté marcado: se copia el color exacto
+    for (let i = S.marcas.length - 1; i >= 0; i--) {
+      const m = S.marcas[i]; if (m.pagina !== pg.num) continue;
+      const dentro = (m.rects || []).some((q) => {
+        if (q.t === 'p') return (q.p || []).some((pt) => Math.hypot((pt[0] - nx) * r.width, (pt[1] - ny) * r.height) <= Math.max(6, q.w * r.width / 2));
+        if (q.t) return false;
+        return nx >= q.x && nx <= q.x + q.w && ny >= q.y && ny <= q.y + q.h;
+      });
+      if (dentro) return colorDe(m.color);
+    }
+    // si no, el píxel más «con color» alrededor del punto (así no hace falta acertar justo sobre la letra)
+    const cv = hoja.querySelector(':scope > canvas'); if (!cv || !cv.width) return null;
+    const k = cv.width / r.width, lado = Math.max(3, Math.round(9 * k));
+    const x0 = Math.max(0, Math.round((x - r.left) * k - lado / 2)), y0 = Math.max(0, Math.round((y - r.top) * k - lado / 2));
+    let d; try { d = cv.getContext('2d').getImageData(x0, y0, lado, lado).data; } catch (_) { return null; }
+    let mejor = null, puntaje = 24;   // por debajo de esto es papel en blanco
+    for (let i = 0; i < d.length; i += 4) {
+      if (d[i + 3] < 200) continue;
+      const max = Math.max(d[i], d[i + 1], d[i + 2]), min = Math.min(d[i], d[i + 1], d[i + 2]);
+      const n = (max - min) * 2 + (255 - max);
+      if (n > puntaje) { puntaje = n; mejor = [d[i], d[i + 1], d[i + 2]]; }
+    }
+    return mejor ? rgb2h(mejor) : null;
+  }
+  function gotero(btn) {
+    const mi = S, sc = $('.nkpdf-scroll', mi.root); if (!sc) return;
+    const capa = document.createElement('div'); capa.className = 'nkpdf-gotero';
+    const rr = mi.root.getBoundingClientRect(), r = sc.getBoundingClientRect();
+    capa.style.cssText = `top:${r.top - rr.top}px;left:${r.left - rr.left}px;width:${sc.clientWidth}px;height:${sc.clientHeight}px`;
+    capa.innerHTML = '<div>💧 Tocá el color que querés copiar <button type="button">Cancelar</button></div>';
+    const salir = () => { capa.remove(); document.removeEventListener('keydown', tecla, true); };
+    const tecla = (e) => { if (e.key === 'Escape') { e.stopPropagation(); e.preventDefault(); salir(); } };
+    capa.addEventListener('wheel', (e) => { if (e.ctrlKey) return; e.preventDefault(); sc.scrollTop += e.deltaY; sc.scrollLeft += e.deltaX; }, { passive: false });
+    capa.addEventListener('pointerdown', (e) => e.stopPropagation());
+    capa.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (e.target.closest('button')) { salir(); return; }
+      if (S !== mi) { salir(); return; }
+      capa.style.display = 'none';
+      const c = colorEnPunto(e.clientX, e.clientY);
+      capa.style.display = '';
+      if (!c) { aviso('Ahí no hay color: tocá una marca, un título o una letra'); return; }
+      salir(); paleta(btn, c);
+    });
+    document.addEventListener('keydown', tecla, true);
+    mi.root.appendChild(capa);
   }
 
   // ---------- limpiar marcas (por página, rango, color o todo) con doble confirmación ----------
@@ -828,7 +897,7 @@ html.nkpdf-sin-scroll,html.nkpdf-sin-scroll body{overflow:hidden!important}
     a_atajos: { t: 'Atajos de teclado', k: '?', d: 'Todas las teclas rápidas del lector.' },
     a_fs: { t: 'Pantalla completa', k: 'F', d: 'Lee a pantalla completa. Salís con el mismo botón o con Esc.' },
     paleta: { t: 'Más colores', d: 'Elegí entre muchos colores y armá tu propia paleta de 6 favoritos para tenerlos siempre a mano.' },
-    color: { t: 'Color favorito', d: 'Es el color con el que subrayás y pintás. Usá las teclas 1 a 6 para cambiar rápido. Con ＋ cambiás cuáles son tus favoritos.' },
+    color: { t: 'Color favorito', d: 'Es el color con el que subrayás y pintás. Usá las teclas 1 a 6 para cambiar rápido. Con ＋ usás otros colores, copiás uno del documento o cambiás tus favoritos.' },
     rango: { t: 'Tamaño', k: '[  ]', d: 'Grosor del Pincel y de la Goma. Movés la barra o escribís el número (2 a 120 px) y Enter. También con las teclas [ y ].' },
     pag: { t: 'Ir a una página', d: 'Escribí un número de página y tocá Enter para saltar directo.' },
     prog: { t: 'Tu avance', d: 'Páginas leídas sobre el total. Tocá para ver las que te faltan. Se guarda en tu cuenta y se sincroniza entre dispositivos.' },

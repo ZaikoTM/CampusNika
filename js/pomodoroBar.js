@@ -333,7 +333,9 @@ const NikaPomoBar = (() => {
     }
 
     const MATERIAS_CFG = { cirugia: 'Cirugía', ginecologia: 'Ginecología', siam: 'S.I.A.M.', medicinalegal: 'Medicina Legal', medicinadeportiva: 'Medicina Deportiva' };
-    const _opcionesUnidades = (units, upId) => units.map(u => `<option value="${u.id}" ${u.id === upId ? 'selected' : ''}>UP${u.number} · ${String(u.title || '').trim()}</option>`).join('');
+    const _opcionUp = (id, upId, etiqueta, sangria) => `<option value="${id}" data-label="${etiqueta.replace(/"/g, '&quot;')}" ${id === upId ? 'selected' : ''}>${sangria}${etiqueta}</option>`;
+    const _opcionesUnidades = (units, upId) => units.map(u => _opcionUp(u.id, upId, `UP${u.number} · ${String(u.title || '').trim()}`, '')
+        + (u.secciones || []).map((s, i) => _opcionUp(`${u.id}__sec${i + 1}`, upId, `UP${u.number} · ${String(s.title || '').trim()}`, '&nbsp;&nbsp;&nbsp;↳ ')).join('')).join('');
     async function _cambiarMateria() {
         const st = window.PomodoroEngine.getState();
         const mod = document.getElementById('nika-cfg-mod').value;
@@ -377,7 +379,7 @@ const NikaPomoBar = (() => {
         const upId = sel && sel.value ? sel.value : st.upId;
         const unit = upId && window.EstudioState && EstudioState.unitsById ? EstudioState.unitsById[upId] : null;
         const opt = sel && sel.selectedOptions[0];
-        const upLabel = (upId === st.upId && moduleId === st.moduleId) ? st.upLabel : (unit ? unit.title : (opt ? opt.textContent.replace(/^UP\d+\s·\s/, '') : upId));
+        const upLabel = (upId === st.upId && moduleId === st.moduleId) ? st.upLabel : (unit && !String(upId).includes('__sec') ? unit.title : (opt ? (String(upId).includes('__sec') ? opt.dataset.label : opt.dataset.label.replace(/^UP\d+\s·\s/, '')) : upId));
         if (st.mode === 'break' || (st.mode === 'work' && st.status === 'idle')) {
             const r = E.setNextConfig({ workMin: w, breakMin: b, moduleId, upId, upLabel });
             document.getElementById('nika-pomo-cfg').classList.remove('is-open');

@@ -231,16 +231,33 @@
     return `<div class="sala-seat ${tipo === 'host' ? 'host' : tipo === 'espera' ? 'espera' : 'entro'}"><div class="sala-av"><img src="${img}" alt="" onerror="this.style.display='none'">${marca}</div><div class="sala-nom">${esc(nombre || u)}${sub}</div>${cancelar}</div>`;
   }
 
-  function opcionesUnidades(st) {
-    const actual = `${st.moduleId || 'biblioteca'}|${st.upId || 'General'}`;
-    let h = `<option value="biblioteca|General" ${actual === 'biblioteca|General' ? 'selected' : ''}>Estudio libre</option>`;
+  // Cada unidad y, debajo, sus secciones (ej. UP3 de Ginecología). El up_id de una sección es «up3__sec2», igual que en la Sala de Estudio.
+  function gruposUnidades(actual) {
+    let h = '';
     Object.keys(unidades || {}).forEach((m) => {
       h += `<optgroup label="${esc(NOMBRES_MODULO[m] || m)}">` + unidades[m].map((u) => {
-        const v = `${m}|${u.id}`;
-        return `<option value="${esc(v)}" ${v === actual ? 'selected' : ''}>UP${esc(u.number)} · ${esc(String(u.title || '').trim())}</option>`;
+        const op = (id, texto) => `<option value="${esc(m + '|' + id)}" ${m + '|' + id === actual ? 'selected' : ''}>${texto}</option>`;
+        return op(u.id, `UP${esc(u.number)} · ${esc(String(u.title || '').trim())}`)
+          + (u.secciones || []).map((s, i) => op(`${u.id}__sec${i + 1}`, `\u00a0\u00a0\u00a0↳ UP${esc(u.number)} · ${esc(String(s.title || '').trim())}`)).join('');
       }).join('') + '</optgroup>';
     });
     return h;
+  }
+
+  function etiquetaUnidad(moduleId, upId) {
+    const lista = (unidades && unidades[moduleId]) || [];
+    const u = lista.find((x) => x.id === upId);
+    if (u) return String(u.title || '').trim();
+    const m = String(upId || '').match(/^(.+)__sec(\d+)$/);
+    const padre = m && lista.find((x) => x.id === m[1]);
+    const sec = padre && (padre.secciones || [])[+m[2] - 1];
+    return sec ? `UP${padre.number} · ${String(sec.title || '').trim()}` : null;
+  }
+
+  function opcionesUnidades(st) {
+    const actual = `${st.moduleId || 'biblioteca'}|${st.upId || 'General'}`;
+    let h = `<option value="biblioteca|General" ${actual === 'biblioteca|General' ? 'selected' : ''}>Estudio libre</option>`;
+    return h + gruposUnidades(actual);
   }
 
   // Invitado: elige su propia unidad (o sigue la del Host). Se avisa al Host para que le acredite el tiempo ahí.
@@ -248,13 +265,7 @@
     const actual = mia ? `${mia.moduleId}|${mia.upId}` : '';
     let h = `<option value="" ${actual ? '' : 'selected'}>Igual que el Host${tema ? ' · ' + esc(tema) : ''}</option>`;
     h += `<option value="biblioteca|General" ${actual === 'biblioteca|General' ? 'selected' : ''}>Estudio libre</option>`;
-    Object.keys(unidades || {}).forEach((m) => {
-      h += `<optgroup label="${esc(NOMBRES_MODULO[m] || m)}">` + unidades[m].map((u) => {
-        const v = `${m}|${u.id}`;
-        return `<option value="${esc(v)}" ${v === actual ? 'selected' : ''}>UP${esc(u.number)} · ${esc(String(u.title || '').trim())}</option>`;
-      }).join('') + '</optgroup>';
-    });
-    return h;
+    return h + gruposUnidades(actual);
   }
 
   function render(suave) {
@@ -432,8 +443,7 @@
       const [moduleId, upId] = String(miUp.value).split('|');
       let ctx = null;
       if (moduleId && upId) {
-        const u = (unidades[moduleId] || []).find((x) => x.id === upId);
-        ctx = { moduleId, upId, upLabel: u ? String(u.title || '').trim() : 'Estudio libre' };
+        ctx = { moduleId, upId, upLabel: etiquetaUnidad(moduleId, upId) || 'Estudio libre' };
       }
       const r = E().setMyContext(ctx);
       if (!r.ok && r.reason === 'studying') toast('Podés cambiar tu unidad en el descanso o entre bloques.');
@@ -445,9 +455,7 @@
     const w = document.getElementById('sala-w'), b = document.getElementById('sala-b'), up = document.getElementById('sala-up');
     if (!w || !b || !up) return;
     const [moduleId, upId] = String(up.value).split('|');
-    let upLabel = 'Estudio libre';
-    const u = (unidades[moduleId] || []).find((x) => x.id === upId);
-    if (u) upLabel = String(u.title || '').trim();
+    const upLabel = etiquetaUnidad(moduleId, upId) || 'Estudio libre';
     if (enCurso) E().setNextConfig({ workMin: w.value, breakMin: b.value, moduleId, upId, upLabel });
     else E().setRoomConfig({ workMin: w.value, breakMin: b.value, moduleId, upId, upLabel });
   }

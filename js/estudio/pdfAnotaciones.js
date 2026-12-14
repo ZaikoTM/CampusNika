@@ -56,7 +56,16 @@
 .nk-pin.sel .aro,.nk-pin.flash .aro{opacity:.85;animation:nkPinOnda 1.2s ease-out infinite}
 .nk-pin.flash .ico{animation:nkPinSalto .9s ease 2}
 .nk-pin .tip{position:absolute;left:50%;bottom:calc(100% + 4px);transform:translateX(-50%) scale(.9);opacity:0;pointer-events:none;background:#fffdf2;color:#1e293b;border:2px solid var(--c,#f59e0b);border-radius:10px;padding:7px 11px;width:max-content;min-width:120px;max-width:320px;z-index:5;font:600 13px/1.4 'Plus Jakarta Sans',system-ui,sans-serif;box-shadow:0 10px 22px rgba(0,0,0,.4);transition:opacity .18s,transform .18s;white-space:normal;text-align:left}
-.nk-pin:hover .tip,.nk-pin:focus-visible .tip{opacity:1;transform:translateX(-50%) scale(1)}
+.nk-pin .tip::before{content:'';position:absolute;left:0;right:0;top:100%;height:14px}
+.nk-pin .tip.bajo{bottom:auto;top:calc(100% + 4px)}.nk-pin .tip.bajo::before{top:auto;bottom:100%}
+.nk-pin.ver,.nk-pin:focus-visible{z-index:30}
+.nk-pin.ver .tip,.nk-pin:focus-visible .tip{opacity:1;transform:translateX(calc(-50% + var(--dx,0px))) scale(1)}
+.nk-pin.ver .tip{pointer-events:auto;cursor:auto}
+.nk-pin .tip.tip .tb{max-height:var(--tbh,220px);overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;scrollbar-width:thin;padding-right:4px}
+.nk-pin.amplia .tip{width:min(460px,82vw);max-width:none}
+.nk-pin .tip .ac{display:flex;gap:6px;margin-top:7px}
+.nk-pin .tip .ac span{cursor:pointer;border:1px solid var(--c,#f59e0b);border-radius:7px;padding:2px 9px;font-size:11px;font-weight:800;white-space:nowrap}
+.nk-pin .tip .ac span:hover{background:var(--c,#f59e0b);color:#fff}
 .nk-pin .tip i.et{display:block;font-style:normal;color:#6d28d9;font-size:11px;margin-top:3px}.nk-pin .tip b.t{display:block;margin-bottom:2px}
 .nk-pin .tip .tb img{max-width:100%;max-height:170px;border-radius:6px;display:block}.nk-pin .tip .tb{display:block;max-height:260px;overflow:hidden;word-break:break-word;white-space:normal}.nk-pin .tip .tb ul,.nk-pin .tip .tb ol{margin:0;padding-left:18px}
 .nk-pin .pt{position:absolute;right:-2px;top:-2px;width:9px;height:9px;border-radius:50%;background:var(--c,#ef4444);border:2px solid #fff}
@@ -251,12 +260,52 @@
     el.style.cssText = `left:${num(a.pos_x, .5) * 100}%;top:${num(a.pos_y, .5) * 100}%;--c:${{ amarillo: '#f59e0b', rosa: '#ec4899', celeste: '#0ea5e9', verde: '#22c55e', naranja: '#f97316', lila: '#8b5cf6' }[aColorNota(a.color)]}`;
     const resumen = (d.t ? d.t + ' · ' : '') + (d.p || '').replace(/\s+/g, ' ').slice(0, 90);
     const R = window.NikaRich, cuerpo = d.h && R ? R.limpiar(d.h) : (d.p ? (R ? R.aHtml(d.p) : esc(d.p)) : '');
-    el.innerHTML = `<span class="ico">📌</span><i class="aro"></i><span class="pt"></span><span class="tip">${d.t ? '<b class="t">' + esc(d.t) + '</b>' : ''}<span class="tb">${cuerpo || 'Marcador sin texto: tocá para escribir'}</span>${(a.etiquetas || []).length ? '<i class="et">' + a.etiquetas.map((e) => '#' + esc(e)).join(' ') + '</i>' : ''}</span>`;
+    el.innerHTML = `<span class="ico">📌</span><i class="aro"></i><span class="pt"></span><span class="tip">${d.t ? '<b class="t">' + esc(d.t) + '</b>' : ''}<span class="tb">${cuerpo || 'Marcador sin texto: tocá para escribir'}</span>${(a.etiquetas || []).length ? '<i class="et">' + a.etiquetas.map((e) => '#' + esc(e)).join(' ') + '</i>' : ''}${cuerpo ? '<span class="ac"><span data-v="ampliar">⤢ Ver completa</span><span data-v="editar">✎ Editar</span></span>' : ''}</span>`;
     el.setAttribute('aria-label', 'Marcador: ' + (resumen || 'sin texto'));
     el.addEventListener('pointerdown', (e) => e.stopPropagation());
     el.addEventListener('click', (e) => { e.stopPropagation(); if (el._movio) return; abrirPin(S, a, el); });
     mover(S, a, el, pg, el, 6);
+    notaAlPasar(S, a, el, pg);
     return el;
+  }
+  // La nota se puede recorrer con la rueda y abrir entera sin salir del texto: queda a la vista mientras el mouse está encima,
+  // y con «Ver completa» queda fija hasta tocar fuera. Se acomoda arriba o abajo del pin según dónde haya más lugar.
+  function notaAlPasar(S, a, el, pg) {
+    const tip = el.querySelector('.tip'), tb = tip.querySelector('.tb');
+    let t = null, fija = false;
+    const ubicar = () => {
+      const p = el.getBoundingClientRect(), hoja = pg.el.getBoundingClientRect(), sc = pg.el.closest('.nkpdf-scroll');
+      const v = sc ? sc.getBoundingClientRect() : { top: 0, bottom: innerHeight, left: 0, right: innerWidth };
+      const barra = pg.el.closest('.nkpdf') && pg.el.closest('.nkpdf').querySelector('.nkpdf-bar');
+      const top = Math.max(v.top, 0, barra ? barra.getBoundingClientRect().bottom : 0), bot = Math.min(v.bottom, innerHeight), izq = Math.max(hoja.left, v.left), der = Math.min(hoja.right, v.right);
+      const arriba = p.top - top, abajo = bot - p.bottom;
+      const bajo = abajo > arriba && arriba < (el.classList.contains('amplia') ? 520 : 340);
+      tip.classList.toggle('bajo', bajo);
+      // el alto se limita también para que la nota no quede cortada por el borde de la hoja
+      const enHoja = bajo ? hoja.bottom - p.bottom : p.top - hoja.top;
+      const libre = Math.min(bajo ? abajo : arriba, enHoja) - 90;
+      tip.style.setProperty('--tbh', Math.max(90, Math.min(el.classList.contains('amplia') ? 620 : 240, libre)) + 'px');
+      const w = tip.offsetWidth, x = p.left + p.width / 2 - w / 2;
+      tip.style.setProperty('--dx', (Math.max(izq + 6, Math.min(x, der - w - 6)) - x) + 'px');
+    };
+    const cerrar = () => {
+      fija = false; el.classList.remove('ver', 'amplia'); document.removeEventListener('pointerdown', fuera, true);
+      const b = tip.querySelector('[data-v="ampliar"]'); if (b) b.textContent = '⤢ Ver completa';
+    };
+    function fuera(ev) { if (!el.isConnected || !el.contains(ev.target)) cerrar(); }
+    el.addEventListener('pointerenter', (e) => { if (e.pointerType === 'touch') return; clearTimeout(t); if (!el.classList.contains('ver')) { el.classList.add('ver'); ubicar(); } });
+    el.addEventListener('pointerleave', () => { clearTimeout(t); if (!fija) t = setTimeout(cerrar, 350); });
+    ['pointerdown', 'dblclick'].forEach((n) => tip.addEventListener(n, (e) => e.stopPropagation()));
+    tip.addEventListener('wheel', (e) => { if (!e.ctrlKey) e.stopPropagation(); }, { passive: true });
+    tip.addEventListener('click', (e) => {
+      e.stopPropagation(); e.preventDefault();
+      const b = e.target.closest('[data-v]'); if (!b) return;
+      if (b.dataset.v === 'editar') { cerrar(); abrirPin(S, a, el); return; }
+      fija = !el.classList.contains('amplia'); clearTimeout(t);
+      el.classList.toggle('amplia', fija); b.textContent = fija ? '✕ Cerrar' : '⤢ Ver completa';
+      if (!fija) { document.removeEventListener('pointerdown', fuera, true); tb.scrollTop = 0; } else document.addEventListener('pointerdown', fuera, true);
+      ubicar();
+    });
   }
   function abrirPin(S, a, el) {
     document.querySelectorAll('.nk-pin.sel').forEach((x) => x.classList.remove('sel'));
