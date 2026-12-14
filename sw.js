@@ -19,7 +19,7 @@
  *  • Mensajes: CACHE_URLS (descarga por lotes desde el modal de Guardia) y SKIP_WAITING.
  */
 
-const SW_VERSION = "nika-v537";   // subir este número en cada deploy grande
+const SW_VERSION = "nika-v538";   // subir este número en cada deploy grande
 const STATIC_CACHE = `${SW_VERSION}-static`;
 const DATA_CACHE = `${SW_VERSION}-data`;
 const CDN_CACHE = `${SW_VERSION}-cdn`;
@@ -36,7 +36,7 @@ const PRECACHE_URLS = [
     "js/chatManager.js", "js/friendsManager.js", "js/rendimiento.js", "js/examen.js",
     "js/pomodoroEngine.js", "js/pomodoroSyncManager.js",
     "js/notificacionesManager.js", "js/duelosManager.js",
-    "js/offlineStorage.js", "js/syncManager.js", "js/guardiaModal.js", "js/pwa-update.js",
+    "js/offlineStorage.js", "js/syncManager.js", "js/guardiaModal.js", "js/pwa-update.js", "js/nikaAutoReparar.js?v=1",
     "js/productivity/pomodoro.js", "js/productivity/notas.js",
     "js/estudio/estudio.js",
     "js/liga.js", "js/paginaLateral.js", "css/pagina-lateral.css", "css/nika-unificado.css", "js/rachas.js", "js/atajos.js", "js/foro.js", "js/nikaMusic.js", "js/nikafarmaPlus.js", "js/nikafarmaPatologias.js", "js/nikaFlashcards.js", "js/ateneoGlobal.js", "css/flashcards.css", "flashcards.html", "js/voiceManager.js", "js/ateneos.js", "js/onboardingTour.js",
@@ -197,6 +197,8 @@ self.addEventListener("fetch", (event) => {
     if (esSupabaseORealtime(url) || request.method !== "GET") return;
     // Ping de conectividad real: sin caché
     if (url.searchParams.has("nika_ping")) return;
+    // Página de reparación: siempre desde la red, nunca desde la caché
+    if (url.pathname.endsWith("/reparar.html")) return;
     // Descargas parciales (audio/video): que las resuelva el navegador
     if (request.headers.has("range")) return;
 
