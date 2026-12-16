@@ -68,6 +68,13 @@
 .nk-pin .tip .ac span:hover{background:var(--c,#f59e0b);color:#fff}
 .nk-pin .tip i.et{display:block;font-style:normal;color:#6d28d9;font-size:11px;margin-top:3px}.nk-pin .tip b.t{display:block;margin-bottom:2px}
 .nk-pin .tip .tb img{max-width:100%;max-height:170px;border-radius:6px;display:block}.nk-pin .tip .tb{display:block;max-height:260px;overflow:hidden;word-break:break-word;white-space:normal}.nk-pin .tip .tb ul,.nk-pin .tip .tb ol{margin:0;padding-left:18px}
+.nk-pin .tip.tip .tb img{cursor:zoom-in}.nk-pin.amplia .tip.tip .tb img{max-height:none;width:100%}
+.nk-img{position:fixed;inset:0;z-index:2147483300;background:rgba(2,6,23,.92);display:flex;flex-direction:column;font-family:'Plus Jakarta Sans',system-ui,sans-serif}
+.nk-img .bar{display:flex;justify-content:center;align-items:center;gap:8px;padding:10px;flex:none}
+.nk-img .bar button{border:1px solid #475569;background:#1e293b;color:#fff;border-radius:10px;min-width:40px;height:36px;padding:0 12px;font:800 14px/1 'Plus Jakarta Sans',system-ui,sans-serif;cursor:pointer}
+.nk-img .bar button:hover{background:#334155}.nk-img .bar b{color:#cbd5e1;font-size:13px;min-width:52px;text-align:center}
+.nk-img .vp{flex:1;overflow:auto;display:flex;padding:0 12px 12px;cursor:grab;overscroll-behavior:contain}
+.nk-img .vp img{margin:auto;display:block;flex:none;max-width:none;background:#fff;border-radius:8px;user-select:none;-webkit-user-drag:none}
 .nk-pin .pt{position:absolute;right:-2px;top:-2px;width:9px;height:9px;border-radius:50%;background:var(--c,#ef4444);border:2px solid #fff}
 @keyframes nkanEntra{from{opacity:0;transform:translateY(6px) scale(.96)}to{opacity:1;transform:none}}
 @keyframes nkanFlash{0%,100%{box-shadow:0 0 0 2px #7c3aed}30%,70%{box-shadow:0 0 0 8px rgba(124,58,237,.35)}}
@@ -268,6 +275,51 @@
     notaAlPasar(S, a, el, pg);
     return el;
   }
+  // Imagen de una nota a pantalla completa: arranca ajustada a la pantalla; se agranda con los botones, la rueda o un clic, y se arrastra.
+  function abrirImagen(src) {
+    css();
+    const m = document.createElement('div'); m.className = 'nk-img'; m.setAttribute('role', 'dialog'); m.setAttribute('aria-label', 'Imagen de la nota');
+    m.innerHTML = '<div class="bar"><button type="button" data-z="-" title="Achicar">−</button><b></b><button type="button" data-z="+" title="Agrandar">＋</button><button type="button" data-z="0">Ajustar</button><button type="button" data-z="x">✕ Cerrar</button></div><div class="vp"><img alt="Imagen de la nota"></div>';
+    const vp = m.querySelector('.vp'), img = m.querySelector('img'), pct = m.querySelector('b');
+    let z = 1, ajuste = 1, movio = false;
+    const poner = (nz, cx, cy) => {
+      if (!img.naturalWidth) return;
+      nz = Math.max(Math.min(ajuste, 1) / 2, Math.min(nz, ajuste * 8));
+      const r = vp.getBoundingClientRect(), x = cx == null ? r.width / 2 : cx - r.left, y = cy == null ? r.height / 2 : cy - r.top, k = nz / z;
+      const sx = vp.scrollLeft, sy = vp.scrollTop;
+      z = nz; img.style.width = img.naturalWidth * z + 'px'; pct.textContent = Math.round(z / ajuste * 100) + '%';
+      vp.scrollLeft = (sx + x) * k - x; vp.scrollTop = (sy + y) * k - y;
+    };
+    const ajustar = () => { ajuste = Math.min((vp.clientWidth - 24) / img.naturalWidth, (vp.clientHeight - 12) / img.naturalHeight); poner(ajuste); };
+    const cerrar = () => { m.remove(); window.removeEventListener('keydown', tecla, true); };
+    const tecla = (e) => {
+      e.stopPropagation();
+      if (e.key === 'Escape') { e.preventDefault(); cerrar(); }
+      else if (e.key === '+' || e.key === '=') { e.preventDefault(); poner(z * 1.25); }
+      else if (e.key === '-') { e.preventDefault(); poner(z / 1.25); }
+    };
+    window.addEventListener('keydown', tecla, true);
+    m.addEventListener('pointerdown', (e) => e.stopPropagation());
+    m.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const b = e.target.closest('[data-z]');
+      if (b) { const a = b.dataset.z; if (a === 'x') cerrar(); else if (a === '0') ajustar(); else poner(a === '+' ? z * 1.35 : z / 1.35); return; }
+      if (movio) return;
+      if (e.target === img) { if (z > ajuste * 1.05) ajustar(); else poner(ajuste * 2.5, e.clientX, e.clientY); }
+      else if (e.target === vp) cerrar();
+    });
+    vp.addEventListener('wheel', (e) => { e.preventDefault(); e.stopPropagation(); poner(z * (e.deltaY < 0 ? 1.15 : 1 / 1.15), e.clientX, e.clientY); }, { passive: false });
+    vp.addEventListener('pointerdown', (e) => {
+      movio = false; if (e.pointerType === 'touch' || e.button) return; e.preventDefault();
+      const x0 = e.clientX, y0 = e.clientY, sx = vp.scrollLeft, sy = vp.scrollTop;
+      const mv = (ev) => { if (Math.hypot(ev.clientX - x0, ev.clientY - y0) > 4) movio = true; vp.scrollLeft = sx - (ev.clientX - x0); vp.scrollTop = sy - (ev.clientY - y0); };
+      const fin = () => { window.removeEventListener('pointermove', mv); window.removeEventListener('pointerup', fin); };
+      window.addEventListener('pointermove', mv); window.addEventListener('pointerup', fin);
+    });
+    img.onload = ajustar; img.src = src;
+    (document.fullscreenElement || document.body).appendChild(m);
+  }
+
   // La nota se puede recorrer con la rueda y abrir entera sin salir del texto: queda a la vista mientras el mouse está encima,
   // y con «Ver completa» queda fija hasta tocar fuera. Se acomoda arriba o abajo del pin según dónde haya más lugar.
   function notaAlPasar(S, a, el, pg) {
@@ -299,6 +351,7 @@
     tip.addEventListener('wheel', (e) => { if (!e.ctrlKey) e.stopPropagation(); }, { passive: true });
     tip.addEventListener('click', (e) => {
       e.stopPropagation(); e.preventDefault();
+      if (e.target.tagName === 'IMG' && e.target.closest('.tb')) { abrirImagen(e.target.src); return; }
       const b = e.target.closest('[data-v]'); if (!b) return;
       if (b.dataset.v === 'editar') { cerrar(); abrirPin(S, a, el); return; }
       fija = !el.classList.contains('amplia'); clearTimeout(t);
